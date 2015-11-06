@@ -1,7 +1,7 @@
 #Next meeting
 The [[next meeting|Agenda---12th-November-2015]] will be held at 17:00 [UTC](http://www.timeanddate.com/worldclock/converter.html)
 
-##Last meeting
+#Last meeting
 Minutes will go here
 
 #Mission
