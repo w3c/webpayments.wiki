@@ -1,3 +1,9 @@
+#Next meeting
+The [[next meeting|Agenda---12th-November-2015]] will be held at 17:00 [UTC](http://www.timeanddate.com/worldclock/converter.html)
+
+##Last meeting
+Minutes will go here
+
 #Mission
 The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web.
 
@@ -23,3 +29,5 @@ The irc channel for the working group is #wpwg on <http://irc.w3.org:6667>
 #Tools
 Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <http://github.com/> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
 
+#Minutes
+Archive of meeting minutes
