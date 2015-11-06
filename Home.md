@@ -18,8 +18,8 @@ To be confirmed
 ## Teleconference details
 As a result of concerns over abuse of [W3's webex account](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0051.html), the [details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) can be found on a member-only page. 
 
-The irc channel for the working group is #wpwg on <irc.w3.org:6667>
+The irc channel for the working group is #wpwg on <http://irc.w3.org:6667>
 
 #Tools
-Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <github.com> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
+Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <http://github.com/> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
 
