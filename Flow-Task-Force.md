@@ -5,17 +5,23 @@
 ## Approach
 * Identify a set of payments flow types that should be modelled
 * Document the real-life flows currently in use in the wild 
-* Map these flows to proposed future flows for each of the 2 current WG proposals and identity key pieces of data
-* that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
+* Map these flows to proposed future flows for each of the 2 current WG proposals and to ISO 20022 flows and identity key pieces of data that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
+* Initiate process to submit these flows and messages to ISO 20022
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
 
 ## Meetings
 Proposed 09:00 GMT every 2 weeks
 
-
+## Actions
+* Respond on applicability of the proposed meeting day/time above
+* Verify you can access the GitHub repository
+* Verify that you can view and author the diagrams
+* Respond to add items to the list of payment flows types to be modelled
+* Respond to volunteer for any payment flows you will own
+* Begin to review the flows I have uploaded to the repository for; Accuracy & Consistent Naming
+* Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
 
 ## Flows to be analysed (with assignee)
-
 * Credit/Debit/Charge Cards (including tokenisation) - Matt
 * Credit Transfer - Cyril
 * BitCoin
