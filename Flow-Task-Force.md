@@ -1,16 +1,20 @@
-Objectives
+## Objectives
 * Verify the WG proposed flows by the Google and Community Group, ensuring they support flows in use in real life
 * Identify and enhancements to the proposed flows or API to meet real life needs
 
-Approach
+## Approach
 * Identify a set of payments flow types that should be modelled
 * Document the real-life flows currently in use in the wild 
 * Map these flows to proposed future flows for each of the 2 current WG proposals and identity key pieces of data
 * that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
 
+## Meetings
+Proposed 09:00 GMT every 2 weeks
 
-Flows to be analysed (with assignee)
+
+
+## Flows to be analysed (with assignee)
 
 * Credit/Debit/Charge Cards (including tokenisation) - Matt
 * Credit Transfer - Cyril
@@ -20,3 +24,12 @@ Flows to be analysed (with assignee)
 * Masterpass - Laurent
 * Visa Checkout
 * ApplePay
+
+## Tools
+* GitHub for storage <https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows>
+* PlantUML for documentation of flows, mostly as sequence diagrams <http://plantuml.com/sequence.html>
+There are a number of ways of viewing/authoring PlantUML as per this page <http://plantuml.com/download.html>
+Also a Chrome extension is available at <https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj>
+This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button
+For viewing local files, you will need to enable that in the extension (paste this link into Chrome <chrome://extensions/> and tick ‘allow access to file URLs’)
+If you have problems with using local tools (e.g. corporate policy), you can use this webpage to author diagrams <http://plantuml.com/plantuml>
