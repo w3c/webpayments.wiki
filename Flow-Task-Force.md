@@ -1,4 +1,4 @@
-Flows to be analysed
+Flows to be analysed (with assignee)
 
 * Credit/Debit/Charge Cards (including tokenisation) - Matt
 * Credit Transfer - Cyril
