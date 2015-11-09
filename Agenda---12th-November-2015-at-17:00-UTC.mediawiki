@@ -12,6 +12,3 @@
 ===Calls===
 ===Tools===
 * [https://www.w3.org/Payments/WG/track/actions/5 Action 5]: Doug to look into connectivity in both directions between a mailing list and github repo in both directions
-
-# Open actions
-<https://www.w3.org/Payments/WG/track/actions/open>
