@@ -1,3 +1,6 @@
+[[Home|Home]]
+
+A Payments Initiation Architecture for the Web   
 - [[Introduction|A Payments Initiation Architecture for the Web]]
 - [[Definitions|Definitions]]
 - [[Componenets|Components]]
