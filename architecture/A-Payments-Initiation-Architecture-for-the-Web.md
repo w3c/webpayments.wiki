@@ -4,4 +4,15 @@ In other words, different implementations of this architecture may result in com
 
 This architecture is designed to address the scope of work of the W3C Web Payments Working Group and is **therefor not an architecture for end-to-end payments on the web**. The edge components will interface with payment service providers in order to facilitate a payment in the majority of implementations and deployments.
 
-Following the description of each component is a detailed component diagram and then a selection of implementation and deployment examples to illustrate how the architecture may be implemented.
+### Definitions
+
+While the Web Payments WG charter provides definitions for digital wallet, digital payment scheme and digital payment instrument early indications are that these terms have alternate definitions amongst different stakeholder groups and the ambiguity that arises from their use is confusing and results in misunderstandings with regard to the function of each component.
+
+To avoid this, the document explicitly avoids using any of these terms. The list below is provided to help the reader cross reference this document with previous work within the Web Payments activity.
+
+
+| Current Terminology  | Previous Terminology |
+|---|---|
+| Payment App  | Payment Instrument |
+| Payment Method  | Payment Scheme |
+| Payment Mediator  | Digital Wallet |
