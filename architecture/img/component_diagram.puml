@@ -1,0 +1,29 @@
+@startuml
+
+component "Payee Interface" <<interface>> as Payee
+component "Payer Interface" <<interface>> as Payer
+component "Payment Mediator" as Mediator
+
+interface "requestPayment" as requestPaymentFromPayeeInterface
+interface "requestPayment" as requestPaymentFromPaymentMediator
+interface "requestPayment" as requestPaymentFromPaymentApp
+
+node "Payment App Host" {
+[Payment App]
+}
+
+Payer -- [Payment App]
+
+requestPaymentFromPayeeInterface -- [Payee]
+[Payee] --> requestPaymentFromPaymentMediator
+
+requestPaymentFromPaymentMediator -- Mediator
+Mediator --> requestPaymentFromPaymentApp
+Mediator --> getSupportedPaymentMethods <<optional>>
+Mediator --> isPaymentSupported <<optional>>
+
+requestPaymentFromPaymentApp -- [Payment App]
+getSupportedPaymentMethods -- [Payment App]
+isPaymentSupported -- [Payment App]
+
+@enduml
