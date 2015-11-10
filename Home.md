@@ -12,6 +12,7 @@ You can find our [charter](http://www.w3.org/Payments/WG/charter-201510.html) on
 
 ##[[Meetings|Meetings]]
 Regular meetings are conducted via conference calls and IRC. Face to face meetings will be scheduled as required.
+[[More details...|Meetings]]
 
 ##Tools
 Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <http://github.com/> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
