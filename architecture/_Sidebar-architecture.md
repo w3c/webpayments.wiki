@@ -2,6 +2,6 @@
 - [[Definitions|Definitions]]
 - [[Componenets|Components]]
 - Deployment Examples
-- 1. [[All in the Browser|All in the Browser]]
-- 1. [[Browser with remote Payment Instruments|Browser with remote Payment Instruments]]
-- 1. [[Web of Things UA|Web of Things UA]]
+ - [[All in the Browser|All in the Browser]]
+ - [[Browser with remote Payment Instruments|Browser with remote Payment Instruments]]
+ - [[Web of Things UA|Web of Things UA]]
