@@ -5,7 +5,6 @@ component "Payer Interface" <<interface>> as Payer
 component "Payment Mediator" as Mediator
 
 interface "requestPayment" as requestPaymentFromPayeeInterface
-interface "requestPayment" as requestPaymentFromPaymentMediator
 interface "requestPayment" as requestPaymentFromPaymentApp
 
 node "Payment App Host" {
@@ -13,11 +12,10 @@ node "Payment App Host" {
 }
 
 Payer -- [Payment App]
+Payer -- Mediator
 
 requestPaymentFromPayeeInterface -- [Payee]
-[Payee] --> requestPaymentFromPaymentMediator
-
-requestPaymentFromPaymentMediator -- Mediator
+[Payee] -- Mediator
 Mediator --> requestPaymentFromPaymentApp
 Mediator --> getSupportedPaymentMethods <<optional>>
 Mediator --> isPaymentSupported <<optional>>
