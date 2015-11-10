@@ -1,4 +1,4 @@
-A group of members (co-ordinated by @mattsaxon) is has taken on the action of documenting the real-life payment flows for different methods of payment.
+A group of members (co-ordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
 
 ## Objectives
 * Verify the WG proposed flows by the Google and Community Group, ensuring they support flows in use in real life
@@ -24,10 +24,10 @@ Proposed 09:00 GMT every 2 weeks
 * Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
 
 ## Flows to be analysed (with assignee)
-* Credit/Debit/Charge Cards (including tokenisation) - Matt
+* Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon
 * Credit Transfer - Cyril
-* BitCoin
-* PayPal - Matt
+* BitCoin - @adrianhopebailie
+* PayPal - @mattsaxon
 * AliPay - Zephyr
 * Masterpass - Laurent
 * Visa Checkout
