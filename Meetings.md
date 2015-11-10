@@ -1,4 +1,3 @@
-##Meetings
 At the inaugural face to face meeting we agreed to hold two regular teleconferences, timed to be convenient to the Western Hemisphere (in particular the Americas) and Eastern Hemisphere (in particular the Asia Pacific region).
 
 After conducting two questionnaires ([western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/)), we have arranged a biweekly call to suit the western hemisphere and will arrange an eastern teleconference when the number of responses reaches more than 5 participants.
