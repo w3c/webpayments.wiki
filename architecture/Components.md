@@ -1,4 +1,6 @@
-#Payment App
+The following components make up the architecture of a an abstract system required to perform the payment initiation functions defined in the Web Payments WG flows.
+
+###Payment App
 
 The basic building block of the architecture is the Payment App. A Payment App is an application provided by the payer’s payment service provider. It is capable of facilitating a payment on behalf of the payer using one or more payment methods.
 
@@ -10,11 +12,11 @@ This may not always be the case however. Where the payment method supports it, t
 
 The composition of the Payment App will be platform and deployment dependent and many aspects of how the Payment App communicates with the host, interacts with the payer and payee, and communicates with 3rd party services will be determined by the implementer who provides the Payment App Host as an execution environment for the app and the Payment Mediator that mediates all interactions between the Payment App and other components.
 
-#Payment App Host
+###Payment App Host
 
 The Payment App requires an execution environment in which to run. Depending on the implementation this may be tightly integrated with other components such as the Payment Mediator and Payer Interface or may be one or more separate systems hosting individual Payment Apps.
 
-#Payment Mediator
+###Payment Mediator
 
 Whenever a payee requests a payment via the Payee Interface the request will go to the Payment Mediator whose primary role is to co-ordinate the flow of messages between the Payee Interface, Payer Interface and the selected Payment App.
 
