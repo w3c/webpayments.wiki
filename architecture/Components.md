@@ -29,7 +29,7 @@ In some implementations the Payment Mediator will also facilitate interaction be
 The Payee Interface is the component that interfaces with the payee. This may be in the form of an API that the payee calls to request a payment.
 
 **Example 1:** in a Web browser this would be a WebIDL API.  
-**Example 2:** in the case of a machine to machine implementation and deployment it may me a Web API accessed via HTTP.
+**Example 2:** in the case of a machine to machine implementation and deployment it may be a Web API, accessed via HTTPs.
 
 ### Payer Interface
 
