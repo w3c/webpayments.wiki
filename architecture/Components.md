@@ -23,3 +23,15 @@ Whenever a payee requests a payment via the Payee Interface the request will go 
 The Payment Mediator will evaluate the supported payment methods and terms provided by the payee in the payment request against those of the installed Payment Apps. It will use an algorithm (likely involving some user interaction from the payer) to select a single Payment App to facilitate the payment and then pass the necessary payment request data to that Payment App.
 
 In some implementations the Payment Mediator will also facilitate interaction between the Payment App and the Payer Interface.
+
+### Payee Interface
+
+TODO
+
+### Payer Interface
+
+TODO
+
+### Diagram
+
+![See PlantUML source in Wiki git repo](https://raw.githubusercontent.com/wiki/w3c/webpayments/architecture/img/component_diagram.png)
