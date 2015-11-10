@@ -4,6 +4,8 @@ The following components make up the architecture of a an abstract system requir
 
 The basic building block of the architecture is the Payment App. A Payment App is an application provided by the payer’s payment service provider. It is capable of facilitating a payment on behalf of the payer using one or more payment methods.
 
+@@IJ: List some examples here?@@
+
 The Payment App is defined by an app manifest which identifies the payment methods and terms  that the payment app supports. This information is used by the Payment Mediator to filter the installed Payment Apps upon receiving a payment request from the payee.
 
 Payment Apps will often need to render a user interface and/or take advantage of one or more other IO channels for payee or 3rd party (e.g. payment service provider) interaction in facilitating a payment.
