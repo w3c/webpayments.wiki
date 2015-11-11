@@ -1,5 +1,14 @@
+
 == Teleconference logistics==
 * See [http://www.w3.org/2015/11/wpwg.ics WebEx details (Member-only)]
+
+== Introductions==
+* Many have joined since TPAC
+* Welcome new participants (namely, those not in the IG):
+    - Deque Systems
+    - HM Government
+    - Inswave Systems
+    - Qihoo 360
 
 ==Technical work==
 ===Registration===
