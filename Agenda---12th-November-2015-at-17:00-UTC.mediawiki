@@ -19,5 +19,6 @@
 ==Operations==
 * [https://www.w3.org/Payments/WG/track/actions/1 Action 1]: Nick to write up the group operations in a wiki (re email, issues, etc.)
 ===Calls===
+* Still seeking input via [https://lists.w3.org/Archives/Public/public-payments-wg/2015Nov/0004.html questionnaire] about meeting times for participants in Asia.
 ===Tools===
 * [https://www.w3.org/Payments/WG/track/actions/5 Action 5]: Doug to look into connectivity in both directions between a mailing list and github repo in both directions
