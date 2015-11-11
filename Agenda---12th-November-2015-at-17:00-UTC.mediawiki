@@ -4,7 +4,7 @@
 
 == Introductions==
 * Many have joined since TPAC
-* Welcome new participants (namely, those not in the IG):
+* Welcome new participants (namely, those not in the IG and who did not attend the TPAC FTF):
 **Deque Systems
 **HM Government
 **Inswave Systems
