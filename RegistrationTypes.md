@@ -14,3 +14,8 @@ This allows a site to add the details for a particular user into a payment metho
 
 ## Registration of "wallet" service
 This allows a "wallet" service (which might be online or local) to be installed into the user agent. For example, if alicewallet.com wants to provide wallet services instead of using a browser provided wallet then this would allow the user agent to know how to use the service.
+
+# Concerns
+
+1. How are payment instruments registered? An API call? A platform-specific mechanism?
+1. How are payment instruments shared between different browser brands? A discovery process? An export mechanism?
