@@ -32,6 +32,8 @@ Proposed 09:00 GMT every 2 weeks
 * Masterpass - Laurent
 * Visa Checkout
 * ApplePay
+* Samsung Pay - @mountie
+* Escrow Payment - @mountie
 
 ## Tools
 * GitHub for storage <https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows>
