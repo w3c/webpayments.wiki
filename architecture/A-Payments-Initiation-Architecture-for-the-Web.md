@@ -10,9 +10,10 @@ While the Web Payments WG charter provides definitions for digital wallet, digit
 
 To avoid this, the document explicitly avoids using any of these terms. The list below is provided to help the reader cross reference this document with previous work within the Web Payments activity.
 
+| Current Terminology  | Previous Terminology | Definition |
+|---|---|---|
+| Payment App  | Payment Instrument | A piece of software that enables a payer to make payments (usually provided by the payer's PSP) |
+| Payment Method  | Payment Scheme | A way of paying. A system and set of rules for payments. A payment app may support one or more payment methods |
+| Payment Mediator  | Digital Wallet | Coordinates the flow of messages between a payee’s application and the payer’s payment apps |
 
-| Current Terminology  | Previous Terminology |
-|---|---|
-| Payment App  | Payment Instrument |
-| Payment Method  | Payment Scheme |
-| Payment Mediator  | Digital Wallet |
+These definitions are intentionally brief. A full description of the functions of each of these components is provided ([[here|Components]]).
