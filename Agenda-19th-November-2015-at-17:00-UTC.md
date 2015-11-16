@@ -1,0 +1,11 @@
+## Operations (Nick)
+
+## Payment Initiation components/definitions (Adrian)
+Adrian has prepared some ideas on a high level architecture for that describes the various components in scope for our work. It has been captured on the wiki ([[here|A-Payments-Initiation-Architecture-for-the-Web]]) but may change up to 17 November (midnight UTC).
+
+The intention is to get consensus on some naming conventions and functional roles of various components without needing to address controversial topics that can be dealt with in the deployment and implementation details.
+
+## Payment proposals logged at the Web Platform Incubator CG (Zach/Manu)
+We need to put a line in the sand as to when these proposals have been updated with changes based on feedback from TPAC so we can move forward on evaluating them.
+
+## Any other business
