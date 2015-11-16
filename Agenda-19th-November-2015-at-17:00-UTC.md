@@ -14,3 +14,4 @@ We need to put a line in the sand as to when these proposals have been updated w
 When do we need to start talking about testing?
 
 ### Any other business
+* Mirroring Github issues with the mailing list is broken. Every reply seems to get another reply from the mailing list. Do we really need this?
