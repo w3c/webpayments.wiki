@@ -8,7 +8,7 @@ The intention is to get consensus on some naming conventions and functional role
 ### Payment proposals logged at the Web Platform Incubator CG (Zach/Manu)
 We need to put a line in the sand as to when these proposals have been updated with changes based on feedback from TPAC so we can move forward on evaluating them.
 
-###Testing (Shane)
+### Testing (Shane)
 When do we need to start talking about testing?
 
 ### Any other business
