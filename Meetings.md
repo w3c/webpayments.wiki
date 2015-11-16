@@ -12,3 +12,5 @@ To be confirmed
 As a result of concerns over abuse of [W3's webex account](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0051.html), the [details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) can be found on a member-only page. 
 
 The irc channel for the working group is #wpwg on <http://irc.w3.org:6667>
+
+## Previous meetings
