@@ -10,5 +10,5 @@ A Payments Initiation Architecture for the Web
  - [[Payee Interface|Components#payee-interface]]
 - Deployment Examples
  - [[All in the Browser|All in the Browser]]
- - [[Browser with remote Payment Instruments|Browser with remote Payment Instruments]]
+ - [[Browser with remote Payment Apps|Browser with remote Payment Apps]]
  - [[Web of Things UA|Web of Things UA]]
