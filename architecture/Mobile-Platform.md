@@ -8,3 +8,4 @@ The [[Payment App|Components#payment-app]] is simply a mobile app that registers
 
 In this deployment the mobile OS also fulfills the role of Payment App Host.
 
+![See PlantUML source in Wiki git repo](https://raw.githubusercontent.com/wiki/w3c/webpayments/architecture/img/mobile_platform.png)
