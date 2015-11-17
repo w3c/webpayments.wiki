@@ -3,10 +3,12 @@
 
 node "Browser" {
 
-component "App UI" <<html ui>> as AppUI
 component "Payee Website" <<html ui>> as Payee
 component "Payee Interface" <<web idl>> as BrowserAPI
+folder "Payer Interfaces"{
 component "App Selection UI" <<browser ui>> as AppSelectionUI
+component "App UI" <<html ui>> as AppUI
+}
 component "Payment Mediator" as Mediator
 
 interface "requestPayment" as requestPaymentFromPayeeInterface
