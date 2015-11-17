@@ -1,5 +1,9 @@
 The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the Web Payments WG flows. This set of components would normally sit between the PSPs of the payer and payee however there may be exceptions in the case of open payment schemes such as Bitcoin where the components communicate directly into the scheme's infrastructure.
 
+### Diagram
+
+![See PlantUML source in Wiki git repo](https://raw.githubusercontent.com/wiki/w3c/webpayments/architecture/img/component_diagram.png)
+
 ###Payment App
 
 The basic building block of the architecture is the Payment App. A Payment App is an application provided by the payer’s payment service provider. It is capable of facilitating a payment on behalf of the payer using one or more payment methods.
@@ -38,7 +42,3 @@ The Payee Interface is the component that interfaces with the payee. This may be
 
 **Example 1:** in a Web browser this would be a WebIDL API.  
 **Example 2:** in the case of a machine to machine implementation and deployment it may be a Web API, accessed via HTTP.
-
-### Diagram
-
-![See PlantUML source in Wiki git repo](https://raw.githubusercontent.com/wiki/w3c/webpayments/architecture/img/component_diagram.png)
