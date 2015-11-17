@@ -1,0 +1,71 @@
+@startuml
+
+
+node "Mobile Platform" {
+
+
+folder "Browser"{
+ component "Payee Website" <<html ui>> as Payee
+ component "Payee Interface" <<web idl>> as BrowserAPI
+ interface "requestPayment" as requestPaymentFromPayeeInterface
+}
+
+folder "Payer Interfaces"{
+ component "App UI" <<native app ui>> as AppUI
+ component "App Selection UI" <<platform ui>> as AppSelectionUI
+}
+component "Payment Mediator" as Mediator
+component "Payment App" as App
+
+interface "requestPayment" <<app interface>> as requestPaymentFromPaymentApp
+
+database "App Manifests" as Manifests
+
+Payee --> requestPaymentFromPayeeInterface : calls
+requestPaymentFromPayeeInterface -- [BrowserAPI]
+[BrowserAPI] - Mediator
+
+note top of AppUI
+ Payment App UI is
+ standard mobile
+ platform app UI
+end note
+
+
+AppSelectionUI --- Mediator
+
+note top of AppSelectionUI
+ Standard mobile
+ platform app
+ selection UI
+end note
+
+
+Mediator -left-> requestPaymentFromPaymentApp : IPC
+Mediator -right- Manifests
+note bottom of Mediator
+ Matches payment methods/terms in
+ paymentRequest with Payment App
+ manifests. If more than 1 available
+ Payment App, prompts user to select
+ a Payment App.
+
+ Strips out unneeded data from
+ paymentRequest and passes it on to
+ the selected Payment App
+end note
+
+AppUI - App
+
+requestPaymentFromPaymentApp -left- App
+
+note bottom of requestPaymentFromPaymentApp
+ Mobile platform SDK defines payment
+ request entrypoint for apps that
+ are able to process payments
+end note
+
+
+}
+
+@enduml
