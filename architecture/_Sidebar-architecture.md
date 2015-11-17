@@ -11,4 +11,5 @@ A Payments Initiation Architecture for the Web
 - Deployment Examples
  - [[All in the Browser|All in the Browser]]
  - [[Browser with remote Payment Apps|Browser with remote Payment Apps]]
+ - [[Mobile platform|Mobile platform]]
  - [[Web of Things UA|Web of Things UA]]
