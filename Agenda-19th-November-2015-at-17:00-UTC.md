@@ -10,8 +10,13 @@ We need to put a line in the sand as to when these proposals have been updated w
 - https://github.com/WICG/paymentrequest/
 - https://github.com/WICG/web-payments-browser-api
 
+What about these proposals (via manu):
+- https://github.com/web-payments/web-payments-messaging
+- https://github.com/web-payments/web-payments-http-api
+
 ### Testing (Shane)
 When do we need to start talking about testing?
 
 ### Any other business
 * Mirroring Github issues with the mailing list is broken. Every reply seems to get another reply from the mailing list. Do we really need this?
+** This should be fixed now -- manu
