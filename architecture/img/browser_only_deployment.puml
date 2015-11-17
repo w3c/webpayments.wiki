@@ -1,0 +1,70 @@
+@startuml
+
+
+node "Browser (Payment App Host)" {
+
+component "Payee Website" <<html ui>> as Payee
+component "Payee Interface" <<web idl>> as BrowserAPI
+component "App Selection UI" <<browser ui>> as AppSelectionUI
+component "App UI" <<html ui>> as AppUI
+component "Payment Mediator" as Mediator
+
+interface "requestPayment" as requestPaymentFromPayeeInterface
+interface "requestPayment" as requestPaymentFromPaymentApp
+
+database "App Manifests" as Manifests
+
+Payee --> requestPaymentFromPayeeInterface : calls
+
+AppUI ------ [Payment App]
+
+note bottom of AppUI
+ HTML UI from
+ Payment App
+ rendered in
+ an iFrame or
+ separate
+ dialogue
+end note
+
+
+AppSelectionUI ---- Mediator
+
+note bottom of AppSelectionUI
+ Browser
+ rendered UI
+end note
+
+
+Mediator --> requestPaymentFromPaymentApp
+Mediator -- Manifests
+note right of Mediator
+ Matches payment methods/terms in
+ paymentRequest with Payment App
+ manifests. If more than 1 available
+ Payment App, prompts user to select
+ a Payment App.
+
+ Strips out unneeded data from
+ paymentRequest and passes it on to
+ the selected Payment App
+end note
+
+requestPaymentFromPayeeInterface -- [BrowserAPI]
+[BrowserAPI] -- Mediator
+
+[Payment App]
+requestPaymentFromPaymentApp -- [Payment App]
+
+note right of [Payment App]
+ Executes within the browser
+ (could be a browser extension
+ or browser may support installable
+ apps similar to ServiceWorkers)
+end note
+
+
+}
+
+
+@enduml

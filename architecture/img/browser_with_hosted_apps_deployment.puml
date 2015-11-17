@@ -1,0 +1,71 @@
+@startuml
+
+
+node "Browser" {
+
+component "App UI" <<html ui>> as AppUI
+component "Payee Website" <<html ui>> as Payee
+component "Payee Interface" <<web idl>> as BrowserAPI
+component "App Selection UI" <<browser ui>> as AppSelectionUI
+component "Payment Mediator" as Mediator
+
+interface "requestPayment" as requestPaymentFromPayeeInterface
+
+database "App Manifests" as Manifests
+
+Payee --> requestPaymentFromPayeeInterface : calls
+
+note bottom of AppUI
+ HTML UI from
+ Payment App
+ rendered in
+ an iFrame or
+ separate
+ dialogue
+end note
+
+
+AppSelectionUI --- Mediator
+
+note bottom of AppSelectionUI
+ Browser
+ rendered UI
+end note
+
+
+Mediator -right-> requestPaymentFromPaymentApp : https POST
+Mediator -- Manifests
+note bottom of Mediator
+ Matches payment methods/terms in
+ paymentRequest with Payment App
+ manifests. If more than 1 available
+ Payment App, prompts user to select
+ a Payment App.
+
+ Strips out unneeded data from
+ paymentRequest and passes it on to
+ the selected Payment App
+end note
+
+requestPaymentFromPayeeInterface -- [BrowserAPI]
+[BrowserAPI] - Mediator
+
+}
+
+node "Payment App Host" {
+
+interface "requestPayment" <<web api>> as requestPaymentFromPaymentApp
+
+AppUI -- [Payment App] : https response
+
+[Payment App]
+requestPaymentFromPaymentApp -left- [Payment App]
+
+note bottom of [Payment App]
+ Executes within a remote
+ hosted environment
+end note
+
+}
+
+@enduml

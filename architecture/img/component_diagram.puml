@@ -8,19 +8,22 @@ interface "requestPayment" as requestPaymentFromPayeeInterface
 interface "requestPayment" as requestPaymentFromPaymentApp
 interface "selectPaymentApp" as selectPaymentApp
 
+database "App Manifests" as Manifests
+
 node "Payment App Host" {
 [Payment App]
 }
 
 Payer -- [Payment App]
 Payer -- Mediator
+Mediator --> requestPaymentFromPaymentApp
+Mediator -right- Manifests
 
 requestPaymentFromPayeeInterface -- [Payee]
 [Payee] -- Mediator
 
 selectPaymentApp -- [Payer]
 
-Mediator --> requestPaymentFromPaymentApp
 
 
 requestPaymentFromPaymentApp -- [Payment App]
