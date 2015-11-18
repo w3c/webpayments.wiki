@@ -30,7 +30,7 @@ Note: There is a mechanism that requires groups to [contact Dom to setup issue m
     2. [Setup two factor authentication](https://github.com/settings/two_factor_authentication/configure)
     3. Make sure your "delivery mode" is set to "authenticator application".
     4. Make sure you save your recovery codes.
-    5. Save the username and password, recovery codes, and two-factor shared secret key with other W3C staff and chairs for the group.
+    5. Save the username and password, recovery codes, and two-factor shared secret key (save the QRCode image, or the manual code setup). Share this information with other W3C staff and chairs for the group.
 3. [Watch](https://help.github.com/articles/watching-repositories/) Github repositories that the group should be notified of when issues are raised or discussed.
 
 ## How it works
