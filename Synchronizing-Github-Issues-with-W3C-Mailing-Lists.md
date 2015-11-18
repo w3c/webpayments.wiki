@@ -1,6 +1,8 @@
 # Introduction
 
-The W3C has traditionally done most of its work through mailing lists and the W3C issue tracker. New groups at W3C are migrating to Github and need a mechanism that supports the W3C standardization process. This wiki page documents how to enable a group at W3C to use Github for all of their version control and issue tracking needs.
+The W3C has traditionally done most of its work through mailing lists and the W3C issue tracker. New groups at W3C are migrating to Github and need a mechanism that supports the W3C standardization process. This wiki page documents a way to enable a group at W3C to use Github for all of their version control and issue tracking needs.
+
+Note: There is a mechanism that requires groups to [contact Dom to setup issue mirroring](https://github.com/dontcallmedom/github-notify-ml), but the current solution doesn't enable people to respond to issues via a mailing list. 
 
 # Goals
 
