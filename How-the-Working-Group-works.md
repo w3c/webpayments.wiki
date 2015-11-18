@@ -28,8 +28,7 @@ When that account receives mails from Github it forwards them to the mailing lis
 If a new issue is logged or a comment is added to an existing issue then a mail will be sent to the mailing list
 Anyone replying to mails on the mailing list related to issues will see their replies posted against the Github issue.
 
-We still recommend that members of the WG post their comments and issues directly on Github if possible as this has the least chance of creating
-SPAM, messing with formatting or sending out duplicate messages.
+We still recommend that members of the WG post their comments and issues directly on Github if possible as this has the least chance of creating SPAM, messing with formatting or sending out duplicate messages.
 
 ## Contributing
 
@@ -76,13 +75,11 @@ The public mailing list is for:
 
 ## Meetings
 
-It is proposed that we model our meeting and minutes policy on those of the Web Payments Interest Group
-
 ### Meeting policies
 
 1. All agendas are sent to the group's public list
 2. Minutes will initially be in member-only space, giving the IG a chance to review.
-3. The >location< of the minutes will be published immediately after the meeting on the public list
+3. The URI of the minutes will be published immediately after the meeting on the public list
     and linked to the Github wiki.
 4. The minutes will remain member-only until the next telcon or until 5 business days have elapsed,
     whichever comes first.
