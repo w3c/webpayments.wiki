@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-[[How we work|How we work]]
+[[How we work|How-the-Working-Group-works]]
 
 [[Meetings|Meetings]]
 - 12 November 2015  
