@@ -12,7 +12,7 @@ Note: There is a mechanism that requires groups to [contact Dom to setup issue m
 * Enable issues to be responded to via W3C mailing lists (no Github account required).
 * Reduce the attack surface on the mailing lists and Github.
 
-# Setting Up W3C to Github Issue Sync
+# Setting Up Github Issue Syncing
 
 ## Requirements
 
@@ -20,7 +20,7 @@ Note: There is a mechanism that requires groups to [contact Dom to setup issue m
 2. An hour to do the setup and test the configuration.
 3. A smartphone (for two-factor authentication).
 
-## Setting up Issue Mirroring
+## Setup
 
 1. [Create a new user account](https://github.com/join) on Github.
     1. Ensure that the email address you use to register is the public mailing list address for the W3C group. For example: public-payments-wg@w3.org.
