@@ -1,5 +1,5 @@
 ## Purpose
-The purpose of this page is to lay out how a view of how we will work as a working group. At time of writing this remains a proposal to be discussed, edited and agreed. In particular, it seeks to exaplin how a working group member can most effectively contribute to the Web Payments work.
+The purpose of this page is to lay out how a view of how we will work as a working group. At time of writing this remains a proposal to be discussed, edited and agreed. In particular, it seeks to explain how a Working Group participant can most effectively contribute to the Web Payments work.
 
 ## Github repositories
 
