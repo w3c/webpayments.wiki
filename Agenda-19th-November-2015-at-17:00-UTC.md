@@ -1,6 +1,6 @@
 ### Operations (Nick)
 
-Review how we work as a group. I've tried to summarise the current proposed approach - it would be great to hear any thoughts, comments, revisions or additions on the call.
+Review how we work as a group. I've tried to summarise the [[current proposed approach|How-the-Working-Group-works] - it would be great to hear any thoughts, comments, revisions or additions on the call.
 
 ### Payment Initiation components/definitions (Adrian)
 Adrian has prepared some ideas on a high level architecture for that describes the various components in scope for our work. It has been captured on the wiki ([[here|A-Payments-Initiation-Architecture-for-the-Web]]) but may change up to 17 November (midnight UTC).
