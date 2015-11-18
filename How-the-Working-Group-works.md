@@ -21,7 +21,7 @@ Currently, several proposals are being incubated as candidate specifications tha
 
 ### Github to Mailing List automagic
 
-The [charter](http://www.w3.org/Payments/WG/charter-201510.html#communication) of the working group is clear that the group primarily conducts its work on the public mailing list public-payments-wg@w3.org. The allow modern tooling like Github to be used be to be inclusive of members who may not be able to access those tools, there is now a bot [Github user](https://github.com/webpayments/) with the email address [github-w3c-webpayments-wg@w3.org](mailto:github-w3c-webpayments-wg@w3.org). That email account is subscribed to the WG mailing list and is also subscribed to all Github issue notifications on the repos of interest and anything else the group deems appropriate as time goes on. 
+The [charter](http://www.w3.org/Payments/WG/charter-201510.html#communication) of the working group is clear that the group primarily conducts its work on the public mailing list public-payments-wg@w3.org. This allows modern tooling like Github to be used be to be inclusive of members who may not be able to access those tools, there is now a bot [Github user](https://github.com/webpayments/) with the email address [github-w3c-webpayments-wg@w3.org](mailto:github-w3c-webpayments-wg@w3.org). That email account is subscribed to the WG mailing list and is also subscribed to all Github issue notifications on the repos of interest and anything else the group deems appropriate as time goes on. 
 
 When that account receives mails from Github it forwards them to the mailing list.
 
@@ -58,7 +58,9 @@ Alternatively, you can review the document directly on the web interface of Gith
 4. Sync the document to W3C Mercurial (Ian and Manu know how to do this) 
 
 
-## Wiki changes
+## Wiki and wiki changes 
+Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [[this wiki|/]]
+
 Github does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:
 https://github.com/w3c/webpayments/wiki.atom
 
