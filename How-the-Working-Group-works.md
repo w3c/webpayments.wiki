@@ -7,13 +7,14 @@ In a departure from the Web Payments Interest Group's working practices, the con
 
 ### Working with Github
 
-There are a [number](https://help.github.com/) [of](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) [guides](https://guides.github.com/) to using Github. A good primer can be found in this [write-up](https://www.w3.org/2006/tools/wiki/Github) by Leonie Watson. The basic idea is to [watch](https://help.github.com/articles/watching-repositories/) repositories of interest, [clone](https://help.github.com/articles/cloning-a-repository/) repositories that you want to review, and to [fork](https://help.github.com/articles/fork-a-repo/) repositories where you would like to contribute. 
+There are a [number](https://help.github.com/) [of](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) [guides](https://guides.github.com/) to using Github. A good primer can be found in this [write-up](https://www.w3.org/2006/tools/wiki/Github) by Leonie Watson. The basic idea is to [clone](https://help.github.com/articles/cloning-a-repository/) repositories that you want to review, and to [fork](https://help.github.com/articles/fork-a-repo/) repositories where you would like to contribute. 
 
 The principal repository of the working group can be found at 
 
 + <https://github.com/w3c/webpayments> 
 
-Currently, several proposals are being incubated as candidate specifications that need to be assessed. The following repositories are therefore of interest to working group members and we'd recommend that you watch them too: 
+Currently, several proposals are being incubated as candidate specifications that need to be assessed. The following repositories are therefore of interest to working group members and Github issue discussion is automatically reflected to the mailing list: 
+
 + <https://github.com/WICG/web-payments-browser-api>
 + <https://github.com/WICG/paymentrequest>
 + <https://github.com/web-payments/web-payments-messaging/>
