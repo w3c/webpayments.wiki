@@ -26,6 +26,7 @@ Proposed 09:00 GMT every 2 weeks
 ## Flows to be analysed (with assignee)
 * Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon - drafted
 * Credit Transfer - Cyril
+* Direct Debit
 * BitCoin - @adrianhopebailie
 * PayPal - @mattsaxon - drafted
 * AliPay - Zephyr
