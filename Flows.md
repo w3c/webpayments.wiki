@@ -24,14 +24,15 @@ Proposed 09:00 GMT every 2 weeks
 * Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
 
 ## Flows to be analysed (with assignee)
-* Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon
+* Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon - drafted
 * Credit Transfer - Cyril
 * BitCoin - @adrianhopebailie
-* PayPal - @mattsaxon
+* PayPal - @mattsaxon - drafted
 * AliPay - Zephyr
-* Masterpass - Laurent
 * Visa Checkout
-* ApplePay
+* Masterpass - @LaurentCastillo - drafted
+* SEPA SCT - @LaurentCastillo
+* ApplePay (Browser and In-App) - @LaurentCastillo
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
 
