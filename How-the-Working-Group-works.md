@@ -61,9 +61,11 @@ Alternatively, you can review the document directly on the web interface of Gith
 ## Wiki and wiki changes 
 Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [this wiki](https://github.com/w3c/webpayments/wiki/)
 
-Github does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:
+Github does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:  
 https://github.com/w3c/webpayments/wiki.atom
 
+You can also see a history of the Wiki (and compare revisions) here:  
+https://github.com/w3c/webpayments/wiki/_history
 
 ## Mailing list
 The public mailing list is for:
