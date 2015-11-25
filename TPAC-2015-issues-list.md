@@ -1,8 +1,8 @@
 ## Introduction
-At TPAC 2015 this year, we developed a working set of issues that require the attention of the working group. Originally in a shared google doc, we have moved to this wiki to track the development of solutions and consensus (or otherwise)
+At TPAC 2015 this year, we developed a working set of issues that require the attention of the working group. Originally in a [shared google doc](https://docs.google.com/document/d/1yJEba_BCUK0Q1nCaD2sGM4h6HxxxEcT15ruRlvowr7o/edit?usp=sharing), we have moved to this wiki to track the development of solutions and consensus (or otherwise)
 
 ## List
-* Should the API be available only for secure contexts?
+* Should the API be available only for [secure contexts](https://w3c.github.io/webappsec-secure-contexts/)?
 * Should an API call for registration of payment instruments be supported?
 * Should an API call for completion of payment instrument flow be supported?
 * How are refunds handled? What about failure flows?
