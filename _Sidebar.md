@@ -9,6 +9,7 @@
 ([[Agenda|Agenda-19th-November-2015-at-17:00-UTC]] | Minutes)
 
 Current Work
+- [[Issues raised at TPAC|TPAC-2015-issues-list]]
 - [[Documenting Flows|Flows]]
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
