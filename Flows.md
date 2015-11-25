@@ -1,6 +1,6 @@
 A group of members (co-ordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
 
-## Objectives
+### Objectives
 * Verify the WG proposed flows by the Google and Community Group, ensuring they support flows in use in real life
 * Identify any enhancements to the proposed flows or API to meet real life needs
 
