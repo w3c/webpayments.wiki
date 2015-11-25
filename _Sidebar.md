@@ -9,6 +9,6 @@
 ([[Agenda|Agenda-19th-November-2015-at-17:00-UTC]] | Minutes)
 
 Current Work
-- [[Documenting Flows|Flows]]
+- [[Flows|Flows]]
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
