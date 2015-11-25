@@ -12,7 +12,9 @@ A group of members (co-ordinated by @mattsaxon) has taken on the action of docum
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
 
 ## Meetings
-Proposed 09:00 GMT every 2 weeks
+11:00 UTC for 1 hour every 2 weeks
+Conducted via GeneSys meeting centre
+IRC channel tbc
 
 ## Actions
 * Respond on applicability of the proposed meeting day/time above
