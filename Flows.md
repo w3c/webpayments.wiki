@@ -14,7 +14,7 @@ A group of members (co-ordinated by @mattsaxon) has taken on the action of docum
 ## Meetings
 11:00 UTC for 1 hour every 2 weeks
 Conducted via GeneSys meeting centre
-IRC channel tbc
+IRC channel #wpwg
 
 ## Actions
 * Respond on applicability of the proposed meeting day/time above
