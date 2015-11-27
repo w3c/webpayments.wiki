@@ -9,6 +9,9 @@ a.      Cards – Matt
 b.      PayPal - Matt
 
 c.      MasterPass – Laurent
+
 d.      Credit Transfer - Cyril
+
 e.      Other progress
+
 f.      Discussion on initial groups thoughts so far
