@@ -15,3 +15,5 @@ d.      Credit Transfer - Cyril
 e.      Other progress
 
 f.      Discussion on initial groups thoughts so far
+
+Minutes: http://www.w3.org/2015/11/27-wpwg-minutes.html
