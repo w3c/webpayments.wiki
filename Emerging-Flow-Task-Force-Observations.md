@@ -1,0 +1,19 @@
+This page is a working page to keep track of the emerging thoughts from the Flows Tasks Force as it reviews each of the legacy flows to see how well the proposals cater for the interactions required.
+
+#3DS 1.0
+The proposed flows don't address 3DS authentication directly, although there is nothing stopping these interactions occurring outside of the proposed flows. This obviously add complexity for merchants and users though.
+
+#Tokenisation
+The proposed flows don't allow for transient tokenisation of card details in their vanilla form.
+
+One option to support this might be to allow registration of a Payment Application that supports tokenisation as part of the payment flow. This however would mean that it would not have access to the card details stored in the existing wallets, e.g. part of form fill or other PAN based wallet.
+
+Another option might be for the architecture to support a payment 'pipeline' where the primary Payment Application provides the details to a secondary Payment Application for additional processing. This might allow for different payee and payer PSPs to participate in the flow at the client side.
+
+#PayPal
+Many of the existing PayPal flows are not pure 'push' payments. The payment is authorised in the browser, but the execution of the payment is initiated from the merchant site using a REST, SOAP or NVP request. Therefore the merchant will need to be able to handle these types of requests themselves rather than receive a generic acknowledgement message. We will need to ensure that the flows can therefore be proxied by a Merchant PSP as the aggregation of many payment methods.
+
+The other PayPal flows are pure HTML hyperlinks that invoke a PayPal payment page. These don't allow for split authorisation/capture as is expected in various situations, e.g. goods that are shipped later
+
+#Masterpass
+This flow type is not supported by the WG flows and significant rework the MasterPass wallet flows would be required to fit in with the proposal. It needs to be established if it is the aim of the WG to 'Shim' these legacy flows or to petition the wallet providers to accelerate adoption of the standards.
