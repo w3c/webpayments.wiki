@@ -1,4 +1,4 @@
-Schedule (based on participants data [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/)):
+Schedule (based on participant responses [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/)):
 
 * every other week at 17:00 UTC on alternate Thursdays starting 12 November 2015.
 * we also plan to have a meeting that is friendlier to participants in Asia every other week (alternating with the other meeting), but we need five people to commit to attend before we schedule it.
