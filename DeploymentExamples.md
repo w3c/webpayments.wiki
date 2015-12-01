@@ -4,3 +4,5 @@ The Web Payments Working Group is documenting examples of deployment scenarios f
 * [[Browser with remote Payment Apps|Browser with remote Payment Apps]]
 * [[Mobile platform|Mobile platform]]
 * [[Web of Things UA|Web of Things UA]]
+
+Previous section: [[Architecture components|Components]].
