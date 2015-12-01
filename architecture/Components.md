@@ -1,4 +1,4 @@
-The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the Web Payments WG flows. This set of components would normally sit between the PSPs of the payer and payee however there may be exceptions in the case of open payment schemes such as Bitcoin where the components communicate directly into the scheme's infrastructure.
+The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the [https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows Web Payments Working Group flows]. This set of components would normally sit between the PSPs of the payer and payee however there may be exceptions in the case of open payment schemes such as Bitcoin where the components communicate directly into the scheme's infrastructure.
 
 ### Diagram
 
