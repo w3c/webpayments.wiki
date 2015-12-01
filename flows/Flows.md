@@ -42,8 +42,6 @@ IRC channel #wpwg
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
 * PlantUML for documentation of flows, mostly as [sequence diagrams](http://plantuml.com/sequence.html)
-There are a number of ways of viewing/authoring PlantUML as per this page <http://plantuml.com/download.html>
-Also a Chrome extension is available at <https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj>
-This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button
-For viewing local files, you will need to enable that in the extension (paste this link into Chrome <chrome://extensions/> and tick ‘allow access to file URLs’)
-If you have problems with using local tools (e.g. corporate policy), you can use this webpage to author diagrams <http://plantuml.com/plantuml>
+There are a number of ways of viewing/authoring PlantUML (see [downloads page](http://plantuml.com/download.html)).
+* Also a [Chrome extension](https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj) is available. This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button For viewing local files, you will need to enable that in the extension (paste this link into Chrome <chrome://extensions/> and tick ‘allow access to file URLs’)
+If you have problems with using local tools (e.g. corporate policy), there is also a [Web interface](http://plantuml.com/plantuml) to author diagrams.
