@@ -17,4 +17,4 @@ You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IR
 ## Previous meetings
 
 * [12 Nov 2015](http://www.w3.org/2015/11/12-wpwg-minutes.html)
-* [19 Nov](|http://www.w3.org/2015/11/19-wpwg-minutes.html)
+* [19 Nov](http://www.w3.org/2015/11/19-wpwg-minutes.html)
