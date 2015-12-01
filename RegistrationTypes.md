@@ -18,3 +18,6 @@ This allows registration of a "wallet" service (which might be local or remote).
 
 1. How are payment instruments registered? An API call? A platform-specific mechanism?
 1. How are payment instruments shared between different browser brands? A discovery process? An export mechanism?
+
+A note from TPAC discussion:
+* browser-only service (only works on one browser), optional browser-sync service (eg. Firefox Sync), WebDHT-based service (truly decentralized preference discovery)
