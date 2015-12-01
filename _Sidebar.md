@@ -1,17 +1,15 @@
 [[Home|Home]]
 
-[[How we work|How-the-Working-Group-works]]
-
-[[Meetings|Meetings]]
-- 12 November 2015  
-([[Agenda|Agenda-12th-November-2015-at-1700-UTC]] | [[Minutes|http://www.w3.org/2015/11/12-wpwg-minutes.html]])
-- 19 November 2015  
-([[Agenda|Agenda-19th-November-2015-at-1700-UTC]] | [[Minutes|http://www.w3.org/2015/11/19-wpwg-minutes.html]])
-- 3 December 2015
-([[Agenda|Agenda-3rd-December-2015-at-1700-UTC]] | [[Minutes|http://www.w3.org/2015/12/3-wpwg-minutes.html]])
-
-Current Work
-- [[Issues raised at TPAC|TPAC-2015-issues-list]]
-- [[Documenting Flows|Flows]]
-- [[Registration Types|RegistrationTypes]]
-- [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
+A Payments Initiation Architecture for the Web   
+- [[Introduction|A Payments Initiation Architecture for the Web]]
+- [[Components|Components]]
+ - [[Payment App|Components#payment-app]]
+ - [[Payment App Host|Components#payment-app-host]]
+ - [[Payment Mediator|Components#payment-mediator]]
+ - [[Payer Interface|Components#payer-interface]]
+ - [[Payee Interface|Components#payee-interface]]
+- Deployment Examples
+ - [[All in the Browser|All in the Browser]]
+ - [[Browser with remote Payment Apps|Browser with remote Payment Apps]]
+ - [[Mobile platform|Mobile platform]]
+ - [[Web of Things UA|Web of Things UA]]
