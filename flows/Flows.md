@@ -40,8 +40,8 @@ IRC channel #wpwg
 * Escrow Payment - @mountie
 
 ## Tools
-* GitHub for storage <https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows>
-* PlantUML for documentation of flows, mostly as sequence diagrams <http://plantuml.com/sequence.html>
+* [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
+* PlantUML for documentation of flows, mostly as [sequence diagrams](http://plantuml.com/sequence.html)
 There are a number of ways of viewing/authoring PlantUML as per this page <http://plantuml.com/download.html>
 Also a Chrome extension is available at <https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj>
 This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button
