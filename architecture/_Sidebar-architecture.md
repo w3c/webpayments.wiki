@@ -8,7 +8,7 @@ A Payments Initiation Architecture for the Web
  - [[Payment Mediator|Components#payment-mediator]]
  - [[Payer Interface|Components#payer-interface]]
  - [[Payee Interface|Components#payee-interface]]
-- Deployment Examples
+- [[Deployment Examples|DeploymentExamples]]
  - [[All in the Browser|All in the Browser]]
  - [[Browser with remote Payment Apps|Browser with remote Payment Apps]]
  - [[Mobile platform|Mobile platform]]
