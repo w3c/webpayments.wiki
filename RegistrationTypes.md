@@ -6,7 +6,7 @@ The WG will need to consider which, if any, of these should be tackled by the gr
 > of the groups work. They group may decide to pursue some but not all of them.
 
 ## Registration of payment method
-This allows a new way of paying to be installed into the user agent. For example, adding support for bobspay.com to be used as a way of paying.
+This allows a new way of paying to be installed into a user agent. For example, adding support for bobspay.com to be used as a way of paying.
 
 ## Registration of user's payment details
 This allows a site to add the details for a particular user into a payment method already installed. For example, if the UA already has the ability to pay with a credit card then this would allow a bank site to register a user's specific credit card details (PAN, etc.)
