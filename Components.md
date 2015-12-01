@@ -20,7 +20,7 @@ As part of facilitating payment, a Payment App may render a user interface and/o
 
 The composition of a Payment App will be platform and deployment dependent and many aspects of how the Payment App communicates with the host, interacts with the payer and payee, and communicates with third-party services will be determined by the implementer who provides the [[Payment App Host|Components#payment-app-host]], as an execution environment for the app, and the [[Payment Mediator|Components#payment-mediator]], that mediates all interactions between the Payment App and other components.
 
-Implementation Note: Storing information about supported payment methods in a manifest (as opposed to querying the Payment App directly to determine if it supports a payment request) allows the [[Payment Mediator|Components#payment-mediator]] to ultimately select a single Payment App to process the payment without the need to invoke any of the apps during this process.
+_Implementation Note_: Storing information about supported payment methods in a manifest (as opposed to querying the Payment App directly to determine if it supports a payment request) allows the [[Payment Mediator|Components#payment-mediator]] to ultimately select a single Payment App to process the payment without the need to invoke any of the apps during this process.
 
 ###Payment App Host
 
