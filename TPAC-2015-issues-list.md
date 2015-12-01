@@ -1,5 +1,5 @@
 ## Introduction
-At TPAC 2015 this year, we listed a set of issues(https://docs.google.com/document/d/1yJEba_BCUK0Q1nCaD2sGM4h6HxxxEcT15ruRlvowr7o/edit?usp=sharing) that require the attention of the working group. This wiki is a temporary repository for them, allowing the group to edit them before formally adopting them.
+At TPAC 2015 this year, we [listed issues](https://docs.google.com/document/d/1yJEba_BCUK0Q1nCaD2sGM4h6HxxxEcT15ruRlvowr7o/edit?usp=sharing) that require the attention of the working group. This wiki is a temporary repository for them, allowing the group to edit them before formally adopting them.
 
 ## Topics
 
