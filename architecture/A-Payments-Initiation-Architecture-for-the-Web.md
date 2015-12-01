@@ -16,4 +16,4 @@ To avoid this, the document explicitly avoids using any of these terms. The list
 | Payment Method  | Payment Scheme | A way of paying. A system and set of rules for payments. A payment app may support one or more payment methods |
 | Payment Mediator  | Digital Wallet | Coordinates the flow of messages between a payee’s application and the payer’s payment apps |
 
-These definitions are intentionally brief although a full description of the [[functions of each of these components|Components]] is available.
+Next section: descriptions of the [[functions of each of these components|Components]].
