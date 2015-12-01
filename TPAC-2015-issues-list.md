@@ -3,9 +3,9 @@ At TPAC 2015 this year, we [listed issues](https://docs.google.com/document/d/1y
 
 ## Topics
 
-### Payment App Registration
+### Payment App
 * See [[RegistrationTypes]]
-* Are remote Payment Apps in scope?
+* Are remote Payment Apps in scope (e.g., do we need to support their registration)?
 
 ### Payment Mediator
 * How to handle the case when there are no registered payment instruments?
