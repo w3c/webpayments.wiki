@@ -1,4 +1,12 @@
-The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the [Web Payments Working Group flows](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows). This set of components would normally sit between the Payment Service Providers (PSPs) of the payer and payee. However, for some payment schemes such as Bitcoin, the components communicate directly into the scheme's infrastructure.
+The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the [Web Payments Working Group flows](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows):
+
+* Payment App
+* Payment App Host
+* Payment Mediator
+* Payer Interface
+* Payee Interface
+
+This set of components would normally sit between the Payment Service Providers (PSPs) of the payer and payee. However, for some payment schemes such as Bitcoin, the components communicate directly into the scheme's infrastructure.
 
 ### Diagram
 
@@ -30,13 +38,13 @@ The Payment Mediator will evaluate the supported payment methods and terms, prov
 
 In some implementations the Payment Mediator may also facilitate interaction between the [[Payment App|Components#payment-app]] and the [[Payer Interface|Components#payer-interface]].
 
-### Payer Interface
+###Payer Interface
 
 The Payer Interface is the component that provides the payer with the ability to interface with the [[Payment Mediator|Components#payment-mediator]] and [[Payment App|Components#payment-app]]. This allows these components to get payer input to their processes if the implementation and deployment supports it.
 
 **Example:** in a Web Browser this may take the form of a rendered HTML UI.
 
-### Payee Interface
+###Payee Interface
 
 The Payee Interface is the component that interfaces with the payee. This may be in the form of an API that the payee calls to request a payment.
 
