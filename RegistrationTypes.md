@@ -3,7 +3,7 @@ During the F2F meeting in Sapporo, we heard about a number of different "registr
 The WG will need to consider which, if any, of these should be tackled by the group and their relative priority.
 
 > Note: there is no consensus on whether any of these mechanisms should be included in the scope
-> of the groups work. They group may decided to pursue some but not all of them.
+> of the groups work. They group may decide to pursue some but not all of them.
 
 ## Registration of payment method
 This allows a new way of paying to be installed into the user agent. For example, adding support for bobspay.com to be used as a way of paying.
