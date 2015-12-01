@@ -1,4 +1,4 @@
-The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the [Web Payments Working Group flows](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows):
+The following components make up the architecture of an abstract system required to perform the payment initiation functions defined in the [Web Payments Working Group flows](https://github.com/w3c/webpayments/wiki/Flows):
 
 * Payment App
 * Payment App Host
