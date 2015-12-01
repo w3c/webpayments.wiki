@@ -12,7 +12,7 @@ This allows a new way of paying to be installed into a user agent. For example, 
 This allows a site to add the details for a particular user into a payment method already installed. For example, if the UA already has the ability to pay with a credit card then this would allow a bank site to register a user's specific credit card details (PAN, etc.)
 
 ## Registration of "wallet" service
-This allows a "wallet" service (which might be online or local) to be installed into the user agent. For example, if alicewallet.com wants to provide wallet services instead of using a browser provided wallet then this would allow the user agent to know how to use the service.
+This allows a "wallet" service (which might be local or remote) to be installed into the user agent. For example, if alicewallet.com wants to provide wallet services instead of using a browser provided wallet then this would allow the user agent to know how to use the service.
 
 # Questions
 
