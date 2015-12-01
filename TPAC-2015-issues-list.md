@@ -1,8 +1,5 @@
 ## Introduction
-At TPAC 2015 this year, we developed a working set of issues that require the attention of the working group. Originally in a [shared google doc](https://docs.google.com/document/d/1yJEba_BCUK0Q1nCaD2sGM4h6HxxxEcT15ruRlvowr7o/edit?usp=sharing), we have moved to this wiki to track the development of solutions and consensus (or otherwise)
-
-## TODO
-TODO: link to issues or wiki pages which tackle these issues
+At TPAC 2015 this year, we listed a set of issues(https://docs.google.com/document/d/1yJEba_BCUK0Q1nCaD2sGM4h6HxxxEcT15ruRlvowr7o/edit?usp=sharing) that require the attention of the working group. This wiki is a temporary repository for them, allowing the group to edit them before formally adopting them.
 
 ## Topics
 
