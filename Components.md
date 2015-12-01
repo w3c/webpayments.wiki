@@ -54,4 +54,5 @@ The Payee Interface is the component that interfaces with the payee. This may be
 **Example 2:** in the case of a machine to machine implementation and deployment it may be a Web API, accessed via HTTP.
 
 Previous section: [[Architecture overview|A-Payments-Initiation-Architecture-for-the-Web]].
+
 Next section: [[Architecture components|Components]].
