@@ -29,4 +29,3 @@ At TPAC 2015 this year, we [listed issues](https://docs.google.com/document/d/1y
 * Should the API be available only for [secure contexts](https://w3c.github.io/webappsec-secure-contexts/)?
 * Is HTTPS the basic underlying communication semantics/protocol?
 * How are messages trusted (e.g., secure channel between sender and receiver, digital signatures on some messages)?
-* Are digital signatures a thing that need to be considered in phase 1? or should we push them off to a next phase?
