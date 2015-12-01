@@ -30,11 +30,15 @@ The Payment App Host may be tightly integrated with other components such as the
 
 ###Payment Mediator
 
-A payee requests payment via the [[Payee Interface|Components#payee-interface]], which causes the Payment Mediator to co-ordinate the flow of messages between the [[Payee Interface|Components#payee-interface]], [[Payer Interface|Components#payer-interface]] and the selected [[Payment App|Components#payment-app]]. The payment request includes information about the terms of the offer and accepted payment methods. 
+The Payment Mediator fulfills a number of roles:
 
-The Payment Mediator evaluates the payment request, identifies suitable Payment Apps, and through an implementation-dependent algorithm selects a single [[Payment App|Components#payment-app]] to facilitate the payment. The algorithm is likely to involve user interaction (including prior consent). The Payment Mediator passes the payment request to the selected [[Payment App|Components#payment-app]].
+* It helps determine which payer Payment Apps can be used to fulfill the payment request given the payee's accepted payment methods.
+* It helps the payer choose one (typically with explicit interaction or prior consent).
+* It passes payment request data to the payer's selected Payment App.
 
-In some implementations the Payment Mediator may also facilitate interaction between the [[Payment App|Components#payment-app]] and the [[Payer Interface|Components#payer-interface]].
+A Payment Mediator thus co-ordinates the flow of messages between the [[Payee Interface|Components#payee-interface]], [[Payer Interface|Components#payer-interface]] and the selected [[Payment App|Components#payment-app]]. In some implementations the Payment Mediator may also facilitate interaction between the [[Payment App|Components#payment-app]] and the [[Payer Interface|Components#payer-interface]].
+
+A Payment Mediator may implement different algorithms for filtering suitable Payment Apps. 
 
 ###Payer Interface
 
