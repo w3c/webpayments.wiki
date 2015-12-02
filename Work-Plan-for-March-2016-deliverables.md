@@ -1,3 +1,5 @@
+Status: *Proposed; for discussion at 3 December meeting*
+
 The charter defines two [deliverables](http://www.w3.org/Payments/WG/charter-201510.html#deliverables) for March:
  1. Web Payments Messages Recommendation
  1. Web Payments APIs Recommendation
@@ -16,7 +18,7 @@ The chairs have identified two channels that it will use to solicit member input
 @@IJ Note: What is our process for adopting an issue? Is anything that shows up an issue, or do we approve them?
 
 ### Timeline
-*Proposed for discussion at 3 December meeting*
+
 
  - 7 Jan: All flows that are to be addressed in FPWD have been documented
  - 21 Jan: First Editor’s Drafts of both specs
