@@ -8,7 +8,7 @@
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
-- [https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables|Plan to March 2016]
+- [lan to March 2016](https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables)
 - [[Issues raised at TPAC|TPAC-2015-issues-list]]
 - [[Documenting Flows|Flows]]
 - [[Registration Types|RegistrationTypes]]
