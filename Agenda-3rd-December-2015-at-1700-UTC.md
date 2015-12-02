@@ -1,3 +1,7 @@
+### Architecture (@adrianhopebailie)
+
+Follow up on Architecture and Definitions.
+
 ### Work Plan for March 2016 deliverables (@adrianhopebailie)
 
 Discuss the following plan proposed by the chairs: https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables
