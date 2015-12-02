@@ -21,5 +21,5 @@ Manu has started capturing some issue for discussion. We should begin discussing
 ### W3C TAG election
 The [W3C TAG](http://www.w3.org/2001/tag) has started a voting round in order to elect 2 persons for a 2 year mandate.
 
-Candidates: http://www.w3.org/2015/12/01-tag-nominations
+Candidates: http://www.w3.org/2015/12/01-tag-nominations   
 Voting: https://www.w3.org/2002/09/wbs/33280/tag-20151201/
