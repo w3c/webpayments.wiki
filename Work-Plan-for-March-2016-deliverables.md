@@ -10,7 +10,7 @@ Our objectives are to:
 
 The chairs have identified two channels that it will use to solicit member input into this process.
 
- 1. Stakeholders with particular interest in specific use cases must document these use cases as flow diagrams and then identify any issues with the specs that would prevent conformant implementations addressing the use case documented in the flow.
+ 1. Stakeholders with particular interest in specific flows must provide corresponding diagrams and then identify any issues with the specs that would prevent conformant implementations addressing the use case documented in the flow.
  1. Members will log issues directly into the formal issues list. Ideally issues should be accompanied by a pull request against the relevant spec proposing changes that would address the issue. The chairs will prioritize issues for discussion in the calls and face to face meetings that have concrete changes proposed as solutions or rationale why there should be no change to the specification.
 
 ### Timeline
