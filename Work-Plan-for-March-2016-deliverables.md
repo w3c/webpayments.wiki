@@ -1,0 +1,23 @@
+The charter defines two [deliverables](http://www.w3.org/Payments/WG/charter-201510.html#deliverables) for March:
+ 1. Web Payments Messages Recommendation
+ 1. Web Payments APIs Recommendation
+
+To get ourselves to a FPWD of our two deliverables by March we need to set out a few milestones that we need to hit over the coming months.
+
+Our objectives are to:
+- Merge the two API spec proposals into one.
+- Produce a message spec that combines the Credentials CG spec with any relevant input from the Google spec.
+
+The chairs have identified two channels that it will use to solicit member input into this process.
+
+ 1. Stakeholders with particular interest in specific use cases must document these use cases as flow diagrams and then identify any issues with the specs that would prevent conformant implementations addressing the use case documented in the flow.
+ 1. Members will log issues directly into the formal issues list. Ideally issues should be accompanied by a pull request against the relevant spec proposing changes that would address the issue. The chairs will prioritize issues for discussion in the calls and face to face meetings that have concrete changes proposed as solutions or rationale why there should be no change to the specification.
+
+### Timeline
+*Proposed for discussion at 3 December meeting*
+
+ - 7 Jan: All flows that are to be addressed in FPWD have been documented
+ - 21 Jan: First Editor’s Drafts of both specs
+ - Third week of Feb: Last call for proposed changes to address outstanding issues
+ - Last week of Feb: FTF meeting to review proposals for (and hopefully resolve) hard issues 
+ - 22 March: FPWD
