@@ -33,7 +33,7 @@ IRC channel #wpwg
 * PayPal - @mattsaxon - drafted
 * AliPay - Zephyr
 * Visa Checkout - tbc
-* Masterpass - @LaurentCastillo - drafted
+* [Masterpass - @LaurentCastillo - drafted](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml)
 * SEPA SCT - @LaurentCastillo
 * ApplePay (Browser and In-App) - @LaurentCastillo
 * Samsung Pay - @mountie
