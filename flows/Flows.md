@@ -38,6 +38,7 @@ IRC channel #wpwg
 * ApplePay (Browser and In-App) - @LaurentCastillo
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
+* [example diagram link](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-CGProposal.pml)
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
