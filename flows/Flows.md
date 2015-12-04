@@ -27,7 +27,7 @@ IRC channel #wpwg
 
 ## Flows to be analysed (with assignee)
 * Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon - drafted
-* Credit Transfer - Cyril (to be confirmed)
+* Credit Transfer - Cyril
 * Direct Debit - tbc
 * BitCoin - @adrianhopebailie
 * PayPal - @mattsaxon - drafted
