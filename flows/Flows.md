@@ -26,9 +26,11 @@ IRC channel #wpwg
 * Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
 
 ## Flows to be analysed (with assignee)
-* [Credit/Debit/Charge Cards (including tokenisation) - @mattsaxon](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml)
+* Credit/Debit/Charge Cards - @mattsaxon
+[Standard](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml)
+[With 3DS](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml)
+[Just in Time Tokenisation](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
 
-* [With 3DS](https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml)
 * Credit Transfer - Cyril
 * Direct Debit - tbc
 * BitCoin - @adrianhopebailie
