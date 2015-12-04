@@ -16,15 +16,6 @@ A group of members (co-ordinated by @mattsaxon) has taken on the action of docum
 Conducted via GeneSys meeting centre
 IRC channel #wpwg
 
-## Actions
-* Respond on applicability of the proposed meeting day/time above
-* Verify you can access the GitHub repository
-* Verify that you can view and author the diagrams
-* Respond to add items to the list of payment flows types to be modelled
-* Respond to volunteer for any payment flows you will own
-* Begin to review the flows I have uploaded to the repository for; Accuracy & Consistent Naming
-* Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
-
 ## Flows to be analysed (with assignee)
 * Credit/Debit/Charge Cards [Standard](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml), [3DS](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml), [Tokenisation](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
 * [General Redirect](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml)
@@ -46,3 +37,4 @@ IRC channel #wpwg
 There are a number of ways of viewing/authoring PlantUML (see [downloads page](http://plantuml.com/download.html)).
 * Also a [Chrome extension](https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj) is available. This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button For viewing local files, you will need to enable that in the extension (paste this link into Chrome <chrome://extensions/> and tick ‘allow access to file URLs’)
 If you have problems with using local tools (e.g. corporate policy), there is also a [Web interface](http://plantuml.com/plantuml) to author diagrams.
+* The files can be rendered directly in a browser with no extensions using a proxy service with the URL format as follows http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=[sourcefile]: extension of the PlantUML proxy for SVG output, courtesy of Shane McCarron
