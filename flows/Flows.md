@@ -26,25 +26,19 @@ IRC channel #wpwg
 * Confirm usual location and travel till end of Feb 2016 to assist with planning a face to face
 
 ## Flows to be analysed (with assignee)
-1. Credit/Debit/Charge Cards - @mattsaxon
-
-* [Standard](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml)
-* [With 3DS](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml)
-* [Just in Time Tokenisation](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
-
-2. Credit Transfer - Cyril
-3. Direct Debit - tbc
-4. BitCoin - @adrianhopebailie
-5. [PayPal - @mattsaxon](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml)
-
-6. AliPay - Zephyr
-7. Visa Checkout - tbc
-8. [Masterpass - @LaurentCastillo - drafted](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml)
-9. SEPA SCT - @LaurentCastillo
-10. ApplePay (Browser and In-App) - @LaurentCastillo
-11. Samsung Pay - @mountie
-12. Escrow Payment - @mountie
-* [example diagram link](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-CGProposal.pml)
+* Credit/Debit/Charge Cards [Standard](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml), [3DS](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml), [Tokenisation](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
+* [General Redirect](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml)
+* Credit Transfer - Cyril
+* Direct Debit - tbc
+* BitCoin - @adrianhopebailie
+* [PayPal](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml)
+* AliPay - Zephyr
+* Visa Checkout - tbc
+* [Masterpass](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml)
+* SEPA SCT - @LaurentCastillo
+* ApplePay (Browser and In-App) - @LaurentCastillo
+* Samsung Pay - @mountie
+* Escrow Payment - @mountie
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
