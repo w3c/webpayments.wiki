@@ -27,8 +27,11 @@ IRC channel #wpwg
 
 ## Flows to be analysed (with assignee)
 * Credit/Debit/Charge Cards - @mattsaxon
+
 [Standard](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml)
+
 [With 3DS](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml)
+
 [Just in Time Tokenisation](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
 
 * Credit Transfer - Cyril
