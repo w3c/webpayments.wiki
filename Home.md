@@ -1,10 +1,6 @@
 ##Next meeting
 17 December 2015 at 17:00 ([[UTC|http://www.timeanddate.com/worldclock/fixedtime.html?hour=17&min=0&sec=0&p1=0]]) ([[Agenda|Agenda-17th-December-2015-at-1700-UTC]])
 
-##Last meeting
-3 December 2015 at 17:00 ([[UTC|http://www.timeanddate.com/worldclock/fixedtime.html?hour=17&min=0&sec=0&p1=0]])
-([[Agenda|Agenda-3rd-December-2015-at-1700-UTC]])|([Minutes](http://www.w3.org/2015/12/03-wpwg-minutes.html))
-
 ##Mission
 The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web.
 
