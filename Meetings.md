@@ -6,7 +6,7 @@
 This schedule was based on participant responses [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/).
 
 ## Teleconference details
-As a result of concerns over abuse of [W3's webex account](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0051.html), the [details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) can be found on a member-only page. 
+As a result of concerns over abuse of [W3C's webex account](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0051.html), the [details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) can be found on a member-only page. 
 
 The irc channel for the working group is #wpwg on irc.w3.org.  
 You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
