@@ -20,6 +20,3 @@ Unlike the Web Payments Interest Group, the consensus within the working group w
 
 ##Actions
 Actions are currently captured in the w3c's [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open), which has the advantage of being integrated into the irc channel ("trackbot"). Whether we should move to using Github issues is an open question.
-
-##Minutes
-Archive of meeting minutes
