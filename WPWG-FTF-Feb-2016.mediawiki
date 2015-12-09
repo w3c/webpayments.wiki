@@ -1,5 +1,6 @@
 Meeting page for the [http://www.w3.org/Payments/WG/ Web Payments Working Group]. Questions? Doug Schepers &lt;schepers@w3.org&gt; or Ian Jacobs &lt;ij@w3.org&gt;
 
+* '''[https://www.w3.org/2002/09/wbs/83744/ftf-201602/ Register]'''
 * When: 23-24 February 2016. See also the [https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Feb2016 22 February Web Payments Interest Group Meeting].
 * Where: Google, 345 Spear St, San Francisco, US
 
