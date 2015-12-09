@@ -3,9 +3,10 @@ Meeting page for the [http://www.w3.org/Payments/WG/ Web Payments Working Group]
 * '''[https://www.w3.org/2002/09/wbs/83744/ftf-201602/ Registration]''' for Web Payment Working Group participants.
 * When: 23-24 February 2016. See also the [https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Feb2016 22 February Web Payments Interest Group Meeting].
 * Where: Google, 345 Spear St, San Francisco, US
+** Transportation details coming soon
 
 == Hotels ==
-* Coming soon
+* @@Hotel details coming soon
 
 == Meeting Goals ==
 
