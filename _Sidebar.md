@@ -4,6 +4,7 @@
 
 [[Meetings]]
 - 17 December 2015
+- [[Feb 2016 FTF|WPWG-FTF-Feb-2016]]
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
