@@ -29,6 +29,7 @@ IRC channel #wpwg
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
 * Realtime Payments - Vincent
+* Cross Border Credit Transfer - Vincent
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
