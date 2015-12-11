@@ -19,17 +19,16 @@ IRC channel #wpwg
 ## Flows to be analysed (with assignee)
 * Credit/Debit/Charge Cards [Standard](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml), [3DS](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml), [Tokenisation](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml)
 * [General Redirect](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml)
-* [Credit Transfer](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/NotificationOfAvailableFunds.pml)
-* Direct Debit - tbc
+* [SEPA Credit Transfer](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/NotificationOfAvailableFunds.pml)
+* SEPA Direct Debit - Vincent
 * BitCoin - @adrianhopebailie
 * [PayPal](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml)
 * AliPay - Zephyr
-* Visa Checkout - tbc
 * [Masterpass](http://pandora.aptest.com:8090/plantuml/proxy?format=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml)
-* SEPA SCT - @LaurentCastillo
 * ApplePay (Browser and In-App) - @LaurentCastillo
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
+* Realtime Payments - Vincent
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
