@@ -25,5 +25,5 @@ The chairs have identified two channels that it will use to solicit member input
  - 7 Jan: All flows that are to be addressed in FPWD have been documented
  - 21 Jan: First Editor’s Drafts of both specs
  - Third week of Feb: Last call for proposed changes to address outstanding issues
- - Last week of Feb: FTF meeting to review proposals for (and hopefully resolve) hard issues 
+ - 23-24: FTF meeting to review proposals for (and hopefully resolve) hard issues 
  - 22 March: FPWD
