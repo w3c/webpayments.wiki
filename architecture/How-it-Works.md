@@ -37,19 +37,24 @@ navigator.payments.registerPaymentApp({
     "endpoint" : "https://mybank.com/app/v2",
 });
 ```
-*__note:__ the mobile os platform specific extensions might allow the API call in a mobile browser to trigger a prompt to the user to install the mobile app from the app store.*
+Here are some notes on what this data is intended to mean:
 
-On mobile some of the app meta data would be provided in the app manifest or whatever platform specific mechanism is used to provide app meta-data (such as supported custom-URL protocols and intents etc) or not be required (such as for label and icon).
+* The label and icon would be used by the payment mediator when prompting the user to select a payment app.
+* The id is private data used by the Payment App provider to identify the app (e.g., version information).
+* The strings identify Payment Methods (see [Issue 34](https://github.com/WICG/paymentrequest/issues/34)).
+* On mobile some of the app meta data would be provided in the app manifest or whatever platform-specific mechanism is used to provide app meta-data (such as supported custom-URL protocols and intents etc) or not be required (such as for label and icon). *__note:__ The mobile os platform specific extensions might allow the API call in a mobile browser to trigger a prompt to the user to install the mobile app from the app store.*
 
-The label and icon would be used by the payment mediator when prompting the user to select a payment app.
+
+
+
 
 In our example let's assume the user has multiple "funding sources"/"payment instruments" through this bank; a VISA debit card, a MasterCard credit card, direct debits from their bank account and the bank's proprietary loyalty points system (let's call it BankBucks).
 
 The payment app (through the registration process) supplied the payment mediator with a manifest that provides, at a minimum, the publisher's origin and the supported payment methods (identified by their payment method identifier):
- - EMV Tokenised Visa Debit (https://visa.com/emvco_tokenized_debit/)
- - Legacy MasterCard (https://w3.org/payments/methods/legacy_card/mastercard/)
- - ACH Direct Debit (https://nacha.org/directdebit/)
- - BankBucks (https://mybank.com/bankbucks/)
+ - [EMV Tokenised Visa Debit](https://visa.com/emvco_tokenized_debit/)
+ - [Legacy MasterCard](https://w3.org/payments/methods/legacy_card/mastercard/)
+ - [ACH Direct Debit](https://nacha.org/directdebit/)
+ - [BankBucks](https://mybank.com/bankbucks/)
 
 In this case the Legacy MasterCard payment method is a very simple protocol (defined by the W3C during the Web Payments standardization process) where the payment app simply returns the clear PAN, expiry and CVV2 to the merchant.
 
