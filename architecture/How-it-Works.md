@@ -69,7 +69,9 @@ Notes on some scenarios:
 Based on the Payment Methods accepted by the merchant and the Pyment Methods supported by the user's registered Payment Apps, the Payment Mediator prompts the user to select one Payment App for the transaction. In this example, because the Payment Mediator is part of the user's desktop browser, the browser provides the UI to prompt the user to choose the Payment App. On a mobile device, for example, we might expect the mobile OS to follow the usual app selection patterns.
 Note that in this model the user selects a Payment App in this model, not a payment instrument/funding source/payment method.
 
-Let's assume here the user selects the BankBucks app. The Payment Mediator invokes the app and sends it a version of the payment request that has been "trimmed" to include only the data relevant for the supported Payment Methods.
+Let's assume here the user selects the BankBucks app. The Payment Mediator invokes the app and sends it the payment request.
+
+*__sidenote:__ For discussion: should it be possible to trim the request sent to the Payment App to include only the data relevant for the supported Payment Methods? or should data from the merchant be left untouched?
 
 *__sidenote:__ There could be a way that the merchant can influence the choice of payment method after a user has picked a payment app so this is not entirely under the control of the payment app. The risk is that payment app publishers will try to maximise the fees they earn at the expense of the merchant while the user is potentially ignorant of this even happening. At a minimum the merchant should be able to incentivize the user to use specific payment methods by surfacing price differences that may be available during app selection.*
 
