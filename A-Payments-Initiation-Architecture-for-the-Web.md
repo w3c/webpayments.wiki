@@ -17,7 +17,7 @@ To deal with this, the architecture proposes **a single payment mediator and mul
 
 Payment apps specify which payment methods they support and in this way the payment mediator (knowing which payment methods the payee supports) can present the user with a choice of apps applicable for a given transaction. In this model, users select from among applicable payments apps, as people would choose a payment instrument from a wallet in the physical world. In this model payment apps can further assist the user: those that hold multiple payment instruments can offer choices to the user based on various computations or preferences, or with prior user consent and configuration could handle selection automatically.
 
-The table below is provided to help the reader cross reference this document with previous work within the Web Payments activity. **Please keep in mind that there is not a one-to-one mapping from the previous terminology to the current terminology**, as the modeling is fundamentally different. For example, a Payment App now encapsulates Payment Instruments as an implementation detail (with respect to the core architecture); Payment App is not just a new term for Payment Instrument.
+The following is a summary of the terminology in this document and relation to previous terminology attempts. **Note: there is not a one-to-one mapping from the previous terminology to the current terminology**, as the modeling is fundamentally different. For example, a Payment App now encapsulates Payment Instruments as an implementation detail (with respect to the core architecture); Payment App is not just a new term for Payment Instrument.
 
 | Current Terminology  | Previous Terminology | Definition |
 |---|---|---|
