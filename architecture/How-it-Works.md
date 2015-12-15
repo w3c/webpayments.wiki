@@ -3,13 +3,22 @@ Here we outline the different steps envisioned under this architecture:
 * Registration of Payment Apps
 * Payment Initiation
 
-### Registration/Installation
+### Registration
 
 In this model, "registration" is the process of communicating Payment App information to the Payment Mediator. At a minimum, this involves information about the Payment Methods that the Payment App supports. Depending on the deployment scenario, registration may also involve installation of software (e.g., installation of a native mobile platform payment application). 
 
-*__Examples:__ On a mobile device this may be through the mobile platform's app store. On a desktop it may be through a browser API call initiated when the user visits the website of the app publisher. For this example let's assume the app publisher is the user's bank and the user has logged into their internet banking on their desktop, the website has called a registration API and the payment mediator (built into the desktop UA) has registered this new payment app. The user has also installed the banks mobile app on their smartphone.*
+Example registration scenarios (see the group's [Registration scenarios](https://github.com/w3c/webpayments/wiki/RegistrationTypes):
 
-The registration API call in the desktop browser may look something like this:
+ * On a mobile device this may be through the mobile platform's app store.
+ * On a desktop it may be through a browser API call initiated when the user visits the website of the app publisher.
+
+In the example described below:
+
+* A bank has published a Payment App.
+* A bank customer has logged into the bank's Web site. The user's browser has a built-in Payment Mediator.
+* The customer also has also installed the bank's native mobile app.
+
+The customer visiting the bank's Web site registers the Payment App. The registration API call to the Payment Mediator might look something like this:
 
 ```javascript
 navigator.payments.registerPaymentApp({
