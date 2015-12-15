@@ -27,10 +27,9 @@ navigator.payments.registerPaymentApp({
     "icon"  : "https://mybank.com/icons/app.png",
     "supportedPaymentMethods", : [
         "https://visa.com/emvco_tokenized_debit/", 
-        //"https://w3.org/payments/methods/legacy_card/visa_debit/", excluded due to security concerns - see below
         "https://w3.org/payments/methods/legacy_card/mastercard_credit/",
         "https://nacha.org/directdebit/", 
-        "https://mybank.com/bankbucks/", 
+        "https://banksbucks.example.com/", 
     ],
     "appstoreId" : "87345656", //Platform specific extension for iOS
     "playstoreId" : "com.mybank.paymentapp", //Platform specific extension for Android
@@ -41,26 +40,14 @@ Here are some notes on what this data is intended to mean:
 
 * The label and icon would be used by the payment mediator when prompting the user to select a payment app.
 * The id is private data used by the Payment App provider to identify the app (e.g., version information).
-* The strings identify Payment Methods (see [Issue 34](https://github.com/WICG/paymentrequest/issues/34)).
+* The strings identify Payment Methods (see [Issue 34](https://github.com/WICG/paymentrequest/issues/34)). In this example, the customer has multiple ways to pay represented by those strings:
+** a VISA debit card. Visa has defined the EMV Tokenized Visa Debit payment method which has a mechanism whereby the app returns an EMVCo tokenization scheme compliant token instead of the clear PAN. This requires the app to either store this token of fetch it from a token server as required. To support this payment method the payment app must be capable of doing this and understand the format of the request and response messages it must process and return.
+** a MasterCard credit card. The Legacy MasterCard payment method is a very simple protocol (that could be defined by the W3C) where the payment app simply returns the clear PAN, expiry and CVV2 to the merchant.
+** direct debits from the bank account 
+** bank's proprietary loyalty points system (let's call this fictional program BankBucks).
 * On mobile some of the app meta data would be provided in the app manifest or whatever platform-specific mechanism is used to provide app meta-data (such as supported custom-URL protocols and intents etc) or not be required (such as for label and icon). *__note:__ The mobile os platform specific extensions might allow the API call in a mobile browser to trigger a prompt to the user to install the mobile app from the app store.*
 
-
-
-
-
-In our example let's assume the user has multiple "funding sources"/"payment instruments" through this bank; a VISA debit card, a MasterCard credit card, direct debits from their bank account and the bank's proprietary loyalty points system (let's call it BankBucks).
-
-The payment app (through the registration process) supplied the payment mediator with a manifest that provides, at a minimum, the publisher's origin and the supported payment methods (identified by their payment method identifier):
- - [EMV Tokenised Visa Debit](https://visa.com/emvco_tokenized_debit/)
- - [Legacy MasterCard](https://w3.org/payments/methods/legacy_card/mastercard/)
- - [ACH Direct Debit](https://nacha.org/directdebit/)
- - [BankBucks](https://mybank.com/bankbucks/)
-
-In this case the Legacy MasterCard payment method is a very simple protocol (defined by the W3C during the Web Payments standardization process) where the payment app simply returns the clear PAN, expiry and CVV2 to the merchant.
-
-However, Visa have defined the EMV Tokenized Visa Debit payment method which has a mechanism whereby the app returns an EMVCo tokenization scheme compliant token instead of the clear PAN. This requires the app to either store this token of fetch it from a token server as required. To support this payment method the payment app must be capable of doing this and understand the format of the request and response messages it must process and return.
-
-The bank could have supported a "Legacy Visa Debit" payment method for the Visa Debit card too but chose not to because they feel enough merchants support the tokenised payment method and they don't want to take on the risk of sending the debit card numbers in the clear.
+Through registration, Payment App data (in the form of a manifest) is provided to the Payment Mediator. 
 
 ### Payment Request
 
