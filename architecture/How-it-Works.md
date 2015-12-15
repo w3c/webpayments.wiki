@@ -59,30 +59,26 @@ The user visits a merchant Web site, adds some items to a shopping cart, and pro
  - [Bitcoin](https://bitcoin.org/web_payment/)
  - [Bitcoin via Coinbase](https://coinbase/) 
 
-The merchant has chosen not to support the "Legacy MasterCard" payment method because they have chosen to not put their website in scope for PCI DSS so they don't support methods that send card data in the clear. 
+In this example, the merchant has chosen not to support the "Legacy MasterCard" payment method because they have chosen to not put their website in scope for PCI DSS so they don't support methods that send card data in the clear. 
 
-*__sidenote:__ The merchant could offload this entire process to their PSP by allowing the PSP to call the payment API from an iframe. This implies we should allow calls to the payment API even if they are not from the top-level browsing context however this would need to be carefully controlled for security.*
+Notes on some scenarios:
 
-If the merchant makes a call to the payment API and there are no payment method matches then they simply direct the user to a payment page hosted by their PSP where the user is able to make payments using legacy payment methods or even directly through a traditional payments page.
-i.e. Using the payments API does not have to replace their existing process it simply offers an upgrade of the experience for users that are able to exploit it.
-
-*__sidenote:__ There should be a way that the merchant can influence the choice of payment method after a user has picked a payment app so this is not entirely under the control of the payment app. The risk is that payment app publishers will try to maximise the fees they earn at the expense of the merchant while the user is potentially ignorant of this even happening. At a minimum the merchant should be able to incentivize the user to use specific payment methods by surfacing price differences that may be available during app selection.*
-
-*__TODO: Log an issue to track this__*
-
-Based on the payment methods supported by the merchant and the payment methods supported by the installed payment apps on the users device, the payment mediator prompts the user to select a __payment app__ to use for the payment (N.B. the user chooses between payment apps not payment instruments, funding sources or payment methods).
-
-Let's assume our user has a variety of apps installed but selects the bank app we described in the registration.
-
-*__TODO: Describe the process if the user has no payment apps installed__*
+* If the user has no matching Payment Apps, the merchant could redirect the user to a payment page hosted by the merchant PSP where the user is able to use legacy payment methods, or simply offer the user a "traditional" payments page. Especially during a transition period when the protocol is being adopted across user agents, it will be important for merchants to provide a usable fallback experience.
+* @@Todo: Describe the process if the user has no payment apps installed
+* The merchant could offload this entire process to their PSP by allowing the PSP to call the payment API from an iframe. (@@Todo: Add an issue for the WG's attention: This implies we should allow calls to the payment API even if they are not from the top-level browsing context however this would need to be carefully controlled for security.)
 
 ### Payment App Invocation
 
-The payment mediator invokes the payment app selected by the user, passing it the payment request (trimmed down so that only the data relevant for the payment methods supported by that app are present).
+Based on the Payment Methods accepted by the merchant and the Pyment Methods supported by the user's registered Payment Apps, the Payment Mediator prompts the user to select one Payment App for the transaction. In this example, because the Payment Mediator is part of the user's desktop browser, the browser provides the UI to prompt the user to choose the Payment App. On a mobile device, for example, we might expect the mobile OS to follow the usual app selection patterns.
+Note that in this model the user selects a Payment App in this model, not a payment instrument/funding source/payment method.
 
-*__Examples:__ On a mobile device the payment mediator will be the mobile OS and the selection of a payment app will be the familiar app selection pattern. On a desktop the browser will likely be the mediator and will prompt the user to select a payment app through some custom browser UI (hopefully better than the client certificate selection UI) which will use the label and icon provided by the app during registration.*
+Let's assume here the user selects the BankBucks app. The Payment Mediator invokes the app and sends it a version of the payment request that has been "trimmed" to include only the data relevant for the supported Payment Methods.
 
-*Step 3:* The payment app helps the user make their payment using their selected payment instrument/funding source.
+*__sidenote:__ There could be a way that the merchant can influence the choice of payment method after a user has picked a payment app so this is not entirely under the control of the payment app. The risk is that payment app publishers will try to maximise the fees they earn at the expense of the merchant while the user is potentially ignorant of this even happening. At a minimum the merchant should be able to incentivize the user to use specific payment methods by surfacing price differences that may be available during app selection.*
+
+### Payment App Interactions
+
+The Payment App helps the user make their payment using their selected payment instrument/funding source.
 
 The user is now interacting with UI provided by the payment app. In this case it is their bank's app that they selected and the app has prompted the user to login (perhaps through a fingerprint scan on their mobile or an OTP) if they are not already authenticated with the app.
 
