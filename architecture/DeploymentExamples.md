@@ -1,3 +1,5 @@
+@@IJ: This page is confusing. May need multiple pages.
+
 The Web Payments Working Group is documenting examples of deployment scenarios for the chartered APIs:
 
 * [[All in the Browser|All in the Browser]]
