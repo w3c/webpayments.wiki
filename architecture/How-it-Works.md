@@ -51,16 +51,16 @@ Through registration, Payment App data (in the form of a manifest) is provided t
 
 ### Payment Initiation
 
-The user visits a website, adds some items to a shopping cart and wishes to checkout. The merchant site calls the payment API passing a payment request object that lists the payment methods they support.
+The user visits a merchant Web site, adds some items to a shopping cart, and proceeds to checkout. The merchant site calls the payment API passing a payment request object that lists accepted Payment Methods.
 
 This merchant is a rewards/loyalty partner of the user's bank so the supported methods are:
- - EMV Tokenised Visa Debit (https://visa.com/emvco_tokenized_debit/)
- - ACH Direct Debit (https://nacha.org/directdebit/)
- - BankBucks (https://mybank.com/bankbucks/)
- - Bitcoin (https://bitcoin.org/web_payment/)
- - Bitcoin via Coinbase (https://coinbase/) 
+ - [EMV Tokenised Visa Debit](https://visa.com/emvco_tokenized_debit/)
+ - [ACH Direct Debit](https://nacha.org/directdebit/)
+ - [BankBucks](https://bankbucks.example.com/)
+ - [Bitcoin](https://bitcoin.org/web_payment/)
+ - [Bitcoin via Coinbase](https://coinbase/) 
 
-The merchant doesn't support the "Legacy MasterCard" payment method because they have chosen to not put their website in scope for PCI DSS so they don't support methods that send card data in the clear. 
+The merchant has chosen not to support the "Legacy MasterCard" payment method because they have chosen to not put their website in scope for PCI DSS so they don't support methods that send card data in the clear. 
 
 *__sidenote:__ The merchant could offload this entire process to their PSP by allowing the PSP to call the payment API from an iframe. This implies we should allow calls to the payment API even if they are not from the top-level browsing context however this would need to be carefully controlled for security.*
 
