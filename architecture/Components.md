@@ -14,7 +14,7 @@ This set of components would normally sit between the Payment Service Providers 
 
 ###Payment App
 
-The basic building block of the architecture is the Payment App. A Payment App is an application provided by the payer’s Payment Service Provider. The Payment App facilitates a payment on behalf of the payer using one or more payment methods (@@IJ: include examples of payment methods here@@). The Payment App communicates information about supported payment methods with the [[Payment Mediator|Components#payment-mediator]].
+The basic building block of the architecture is the Payment App. A Payment App is an application provided by the payer’s Payment Service Provider. The Payment App facilitates a payment on behalf of the payer using one or more Payment Methods (@@IJ: include examples of payment methods here@@). The Payment App communicates information about supported payment methods with the [[Payment Mediator|Components#payment-mediator]].
 
 As part of facilitating payment, a Payment App may render a user interface and/or take advantage of one or more other IO channels for payer or third-party interaction (e.g., payment service provider). In some cases and where supported by a payment method, a Payment App may be able to facilitate a payment without immediate user interaction based on prior payer consent. (Example: A Web of Things scenario where the payer is a machine capable of executing payments in accordance with predefined rules and logic).
 
