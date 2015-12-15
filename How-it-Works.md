@@ -91,4 +91,6 @@ The app returns a response to the website with the details of the payment, a por
 
 The merchant takes the response and passes it to their PSP who processes the two payments.
 
-Previous section: [[Architecture components|Components]].
+Previous section: [[Architecture components|Components]]
+
+Next section: [[DeploymentExamples|Deployment Examples]].
