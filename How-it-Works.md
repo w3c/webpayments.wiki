@@ -93,4 +93,4 @@ The merchant takes the response and passes it to their PSP who processes the two
 
 Previous section: [[Architecture components|Components]]
 
-Next section: [[DeploymentExamples|Deployment Examples]].
+Next section: [[Deployment Examples|DeploymentExamples]].
