@@ -4,7 +4,7 @@ Here we outline the different steps envisioned under this architecture.
 
 In this model, "registration" is the process of communicating Payment App information to the Payment Mediator. At a minimum, this involves information about the Payment Methods that the Payment App supports. Depending on the deployment scenario, registration may also involve installation of software (e.g., installation of a native mobile platform payment application). 
 
-Example registration scenarios (see the group's [Registration scenarios](https://github.com/w3c/webpayments/wiki/RegistrationTypes):
+Example registration scenarios (see the group's [Registration scenarios](https://github.com/w3c/webpayments/wiki/RegistrationTypes)):
 
  * On a mobile device this may be through the mobile platform's app store.
  * On a desktop it may be through a browser API call initiated when the user visits the website of the app publisher.
