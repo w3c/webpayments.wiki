@@ -76,11 +76,9 @@ Let's assume here the user selects the BankBucks app. The Payment Mediator invok
 
 *__sidenote:__ There could be a way that the merchant can influence the choice of payment method after a user has picked a payment app so this is not entirely under the control of the payment app. The risk is that payment app publishers will try to maximise the fees they earn at the expense of the merchant while the user is potentially ignorant of this even happening. At a minimum the merchant should be able to incentivize the user to use specific payment methods by surfacing price differences that may be available during app selection.*
 
-### Payment App Interactions
+### Payment App Interaction
 
-The Payment App helps the user make their payment using their selected payment instrument/funding source.
-
-The user is now interacting with UI provided by the payment app. In this case it is their bank's app that they selected and the app has prompted the user to login (perhaps through a fingerprint scan on their mobile or an OTP) if they are not already authenticated with the app.
+The Payment App helps the user make the payment from among supported Payment Methods.
 
 The bank's app fetches the latest balance for all of the user's funding sources. The user doesn't have enough BankBucks points for this purchase but is given the option to split the payment and use their points for a portion and pay the balance using an ACH direct debit/their VISA card.
 
