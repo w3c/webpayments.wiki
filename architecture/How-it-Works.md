@@ -49,9 +49,9 @@ Here are some notes on what this data is intended to mean:
 
 Through registration, Payment App data (in the form of a manifest) is provided to the Payment Mediator. 
 
-### Payment Request
+### Payment Initiation
 
-*Step 1:* The user visits a website, adds some items to a shopping cart and wishes to checkout. The merchant site calls the payment API passing a payment request object that lists the payment methods they support.
+The user visits a website, adds some items to a shopping cart and wishes to checkout. The merchant site calls the payment API passing a payment request object that lists the payment methods they support.
 
 This merchant is a rewards/loyalty partner of the user's bank so the supported methods are:
  - EMV Tokenised Visa Debit (https://visa.com/emvco_tokenized_debit/)
@@ -77,7 +77,9 @@ Let's assume our user has a variety of apps installed but selects the bank app w
 
 *__TODO: Describe the process if the user has no payment apps installed__*
 
-*Step 2:* The payment mediator invokes the payment app selected by the user, passing it the payment request (trimmed down so that only the data relevant for the payment methods supported by that app are present).
+### Payment App Invocation
+
+The payment mediator invokes the payment app selected by the user, passing it the payment request (trimmed down so that only the data relevant for the payment methods supported by that app are present).
 
 *__Examples:__ On a mobile device the payment mediator will be the mobile OS and the selection of a payment app will be the familiar app selection pattern. On a desktop the browser will likely be the mediator and will prompt the user to select a payment app through some custom browser UI (hopefully better than the client certificate selection UI) which will use the label and icon provided by the app during registration.*
 
