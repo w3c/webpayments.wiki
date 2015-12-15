@@ -21,8 +21,8 @@ The following is a summary of the terminology in this document and relation to p
 
 | Current Terminology  | Previous Terminology | Definition |
 |---|---|---|
-| Payment App  | Digital Wallet & Payment Instruments | A piece of software that enables a payer to make payments (usually provided by the payer's PSP) |
-| Payment Method  | Payment Scheme | A way of paying. A system and set of rules for payments. A payment app may support one or more payment methods |
-| Payment Mediator  | Digital Wallet & Payment Instruments | Coordinates the flow of messages between a payee’s application and the payer’s payment apps |
+| Payment App  | Digital Wallet & Payment Instrument | A piece of software that enables a payer to make payments (usually provided by the payer's payment service provider (PSP)) |
+| Payment Method  | Payment Scheme | A system and set of rules for payments. A payment app may support one or more payment methods. |
+| Payment Mediator  | Digital Wallet & Payment Instruments | A piece of software that coordinates the flow of messages between a payee’s (Web) application and the payer’s Payment Apps |
 
 Next section: [[Architecture components|Components]].
