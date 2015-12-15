@@ -1,4 +1,7 @@
-Here we outline the different steps envisioned under this architecture.
+Here we outline the different steps envisioned under this architecture:
+
+* Registration of Payment Apps
+* Payment Initiation
 
 ### Registration/Installation
 
