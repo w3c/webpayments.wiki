@@ -5,8 +5,6 @@ The Web Payments Working Group is documenting examples of deployment scenarios f
 * [[Mobile platform|Mobile platform]]
 * [[Web of Things UA|Web of Things UA]]
 
-A generic example of how the registration and use of a payment app may occur is given below:
-
 ### Registration/Installation
 
 Registration/installation of a payment app involves, at a minimum making the payment mediator aware of the availability of the payment app and which payment methods it supports (registering it with the payment mediator). This process may, in certain deployment scenarios, involve the installation of offline processing capabilities (installation).
