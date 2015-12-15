@@ -7,4 +7,4 @@ The Web Payments Working Group is documenting examples of deployment scenarios f
 * [[Mobile platform|Mobile platform]]
 * [[Web of Things UA|Web of Things UA]]
 
-Previous section: [[Architecture components|Components]].
+Previous section: [[How it Works|How it Works]].
