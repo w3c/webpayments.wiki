@@ -51,12 +51,11 @@ Through registration, Payment App data (in the form of a manifest) is provided t
 
 ### Payment Initiation
 
-The user visits a merchant Web site, adds some items to a shopping cart, and proceeds to checkout. The merchant site calls the payment API passing a payment request object that lists accepted Payment Methods.
+The user visits a merchant Web site, adds some items to a shopping cart, and proceeds to checkout. The merchant site calls the payment API passing a payment request object that lists accepted Payment Methods (identifiers not shown):
 
-This merchant is a rewards/loyalty partner of the user's bank so the supported methods are:
  - [EMV Tokenised Visa Debit](https://visa.com/emvco_tokenized_debit/)
  - [ACH Direct Debit](https://nacha.org/directdebit/)
- - [BankBucks](https://bankbucks.example.com/)
+ - [BankBucks](https://bankbucks.example.com/). This merchant is a rewards/loyalty partner with the bank.
  - [Bitcoin](https://bitcoin.org/web_payment/)
  - [Bitcoin via Coinbase](https://coinbase/) 
 
