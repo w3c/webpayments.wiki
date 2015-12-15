@@ -9,7 +9,7 @@ The Web Payments Working Group is documenting examples of deployment scenarios f
 
 ### Registration/Installation
 
-Registration/installation of a payment app involves, at a minimum making the payment mediator aware of the availability of the payment app and which payment methods it supports (registering it with the payment mediator). This process may, in certain deployment scenarios, involve the installation of offline processing capabilities (installation).
+In this model, "registration" is the process of communicating Payment App information to the Payment Mediator. At a minimum, this involves information about the Payment Methods that the Payment App supports. Depending on the deployment scenario, registration may also involve installation of software (e.g., installation of a native mobile platform payment application).
 
 *__Examples:__ On a mobile device this may be through the mobile platform's app store. On a desktop it may be through a browser API call initiated when the user visits the website of the app publisher. For this example let's assume the app publisher is the user's bank and the user has logged into their internet banking on their desktop, the website has called a registration API and the payment mediator (built into the desktop UA) has registered this new payment app. The user has also installed the banks mobile app on their smartphone.*
 
