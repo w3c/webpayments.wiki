@@ -1,7 +1,4 @@
-Here we outline the different steps envisioned under this architecture:
-
-* Registration of Payment Apps
-* Payment Initiation
+Here we outline the different steps envisioned under this architecture.
 
 ### Registration
 
@@ -76,19 +73,15 @@ Let's assume here the user selects the BankBucks app. The Payment Mediator invok
 
 *__sidenote:__ There could be a way that the merchant can influence the choice of payment method after a user has picked a payment app so this is not entirely under the control of the payment app. The risk is that payment app publishers will try to maximise the fees they earn at the expense of the merchant while the user is potentially ignorant of this even happening. At a minimum the merchant should be able to incentivize the user to use specific payment methods by surfacing price differences that may be available during app selection.*
 
-### Payment App Interaction
+### Payment App User Interaction
 
-The Payment App helps the user make the payment from among supported Payment Methods.
+The Payment App helps the user select from among supported Payment Methods. In this example, the Payment App fetches the latest balance for all of the user's funding sources. The user doesn't have enough BankBucks points for this purchase but is given the option to split the payment: points for a portion and ACH direct debit or Visa for the rest. The user selects points plus the VISA Debit card. 
 
-The bank's app fetches the latest balance for all of the user's funding sources. The user doesn't have enough BankBucks points for this purchase but is given the option to split the payment and use their points for a portion and pay the balance using an ACH direct debit/their VISA card.
+### Payment App Response
 
-The user decides to use their VISA Debit card to make the balance of the payment and the app makes a call to the bank's tokenisation service for an EMVCo compliant token for that card.
+The Payment App calls the bank's tokenisation service for an EMVCo compliant token for the Visa cardm, then returns a response to the Web site with relevant information, such as which portion was paid with points, which portion with Visa, and the tokenized Visa Debit payment details. The merchant forwards the response to their PSP, who processes the two payments.
 
-The app returns a response to the website with the details of the payment, a portion paid via BankBucks points and the remainder via the EMV Tokenised Visa Debit payment method.
-
-*__sidenote:__ the ability to split a payment between two payment methods will likely not be supported by the standard in v1 as this requires consideration of a number of complex failure scenarios. Rather it is expected that PSPs that wish to support this will wrap it in their own custom payment method (such as BankBucks in this case). The response will be a BankBucks format response but will have another payment method response embedded instructing the PSP to split the payment. The PSP, knowing how to interpret BankBucks responses will know how to extract the other payment method response and how to deal with the complex failure scenarios should one payment method fail.*
-
-The merchant takes the response and passes it to their PSP who processes the two payments.
+*__sidenote:__ The ability to split a payment between two payment methods will likely not be supported by the standard in "version 1" as this requires consideration of a number of complex failure scenarios. Rather it is expected that PSPs that wish to support this will wrap it in their own custom payment method (such as BankBucks in this case). The response will be a BankBucks format response but will have another payment method response embedded instructing the PSP to split the payment. The PSP, knowing how to interpret BankBucks responses will know how to extract the other payment method response and how to deal with the complex failure scenarios should one payment method fail.*
 
 Previous section: [[Architecture components|Components]]
 
