@@ -6,7 +6,7 @@ This architecture is designed to address the scope of work of the [W3C Web Payme
 
 ### Definitions
 
-While the [Web Payments WG charter](http://www.w3.org/Payments/WG/charter-201510.html) provides definitions for digital wallet, digital payment scheme and digital payment instrument early indications are that these terms have alternate definitions amongst different stakeholder groups and the ambiguity that arises from their use is confusing and results in misunderstandings with regard to the function of each component.
+While the [Web Payments WG charter](http://www.w3.org/Payments/WG/charter-201510.html) provides definitions for digital wallet, digital payment scheme and digital payment instrument early indications are that these terms have alternate definitions amongst different stakeholder groups, which gives rise to confusion.
 
 Further, the digital wallet metaphor has proven to be difficult to replicate on the Web for the following reasons:
 * In the physical world it is not practical for users to have multiple wallets. On the Web this is possible and for there to be a copies of the same payment instrument in more than one wallet.
