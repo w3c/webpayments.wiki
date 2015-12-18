@@ -42,7 +42,7 @@ end note
 
 
 Mediator -left-> requestPaymentFromPaymentApp : IPC
-Mediator -rights- Manifests
+Mediator -right- Manifests
 note bottom of Mediator
  Matches payment methods/terms in
  paymentRequest with Payment App
