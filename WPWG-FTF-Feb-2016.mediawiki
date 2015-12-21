@@ -6,7 +6,24 @@ Meeting page for the [http://www.w3.org/Payments/WG/ Web Payments Working Group]
 ** Transportation details coming soon
 
 == Hotels ==
-* @@Hotel details coming soon
+This is a list of hotels near the meeting venue. There are no special rates for W3C meeting participants.
+=== Hotel Vitale===
+* 8 Mission Street, San Francisco, CA 94105
+* 1-888-890-8688
+* Italian for vitality, Hotel Vitale is surrounded by light and water in the midst of San Francisco's bayside Embarcadero renaissance. Hotel Vitale is a full service luxury hotel with 24-hour room service. 
+
+=== W Hotel ===
+* 181 Third Street, San Francisco, CA 94103
+* 1-877-822-0000
+* In the heart of the SoMa district, and neighbors with the San Francisco Museum of Modern Art, W San Francisco faces the beautiful Yerba Buena gardens and is a short walk to Union Square's shops.
+=== Harbor Court Hotel - Kimpton Group ===
+* 165 Steuart Street, San Francisco, CA 94105
+* 1-866-792-6283
+* A boutique hotel on Embarcadero is near the Financial District and the Ferry Building. Harbor Court Hotel, a Kimpton Hotel, is also near AT&T Park. Pet friendly. Eco friendly. Best rate guaranteed.
+===Hotel Griffon===
+* 155 Steuart Street, San Francisco, CA 95105
+* 1-800-321-2201
+* Hotel Griffon is Bay View Hotel by embarcadero offering 62 Rooms with Fine Amenities like Complimentary High Speed WIFI Access, Daily Newspaper, Business Center, Valet Parking, Non-Smoking Property.
 
 == Meeting Goals ==
 
