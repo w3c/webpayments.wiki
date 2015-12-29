@@ -13,3 +13,4 @@ Current Work
 - [[Documenting Flows|Flows]]
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
+- [[Differences between proposals|Key-Differences-Between-Current-Proposals-to-WG]]
