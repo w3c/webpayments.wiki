@@ -30,7 +30,7 @@ Note: Our "prioritized" flows are those received from Working Group participants
 * [PayPal](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml)
 * AliPay - Zephyr
 * [Masterpass](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml)
-* ApplePay (Browser and In-App) - @LaurentCastillo
+* Apple Pay ([Native-App](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml))
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
 * Realtime Payments - Vincent
