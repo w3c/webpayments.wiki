@@ -1,14 +1,8 @@
-##Next meeting
-(See sidebar)
-
 ##Mission
-The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web.
-
-##Charter
-You can find our [charter](http://www.w3.org/Payments/WG/charter-201510.html) on the main W3 website
+The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web. See the [charter](http://www.w3.org/Payments/WG/charter-201510.html) for more information.
 
 ##[[Meetings|Meetings]]
-Regular meetings are conducted via conference calls and IRC. Face to face meetings will be scheduled as required.
+Regular meetings are conducted via conference calls and IRC. Face to face meetings will be scheduled as required. See sidebar for next meeting.
 [[More details...|Meetings]]
 
 ##Tools
