@@ -3,7 +3,7 @@
 [[How we work|How-the-Working-Group-works]]
 
 [[Meetings]]
-- [[17 December 2015|Agenda-17th-December-2015-at-1700-UTC]]
+- [[7 January 2016|Agenda-20160107]]
 - [[Feb 2016 FTF|WPWG-FTF-Feb-2016]]
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
