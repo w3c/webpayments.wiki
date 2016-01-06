@@ -25,7 +25,7 @@ Note: Our "prioritized" flows are those received from Working Group participants
 * [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml)
 * SEPA Credit Transfer [Raw](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/NotificationOfAvailableFunds.pml)
 , [Web Initiated via PSP](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml)
-* [SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SDD%20one%20off%20e-mandate)
+* [SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/DirectDebit/SDD-One-Off-e-Mandate.pml)
 * BitCoin - @adrianhopebailie
 * [PayPal](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml)
 * AliPay - Zephyr
@@ -33,7 +33,7 @@ Note: Our "prioritized" flows are those received from Working Group participants
 * Apple Pay ([Native-App](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml))
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
-* Realtime Payments - Vincent
+* [Realtime Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/RealTime/RealTimePayments.pml)
 * Cross Border Credit Transfer - Vincent
 
 ## Tools
