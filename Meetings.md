@@ -10,6 +10,21 @@ This schedule was based on participant responses [western](https://www.w3.org/20
 * To join by phone (without WebEx): +1-617-324-0000, access code: 640 741 633
 * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
 
+## Meeting policies
+
+1. All agendas are sent to the group's public list
+2. Minutes will initially be in member-only space, giving the IG a chance to review.
+3. The URI of the minutes will be published immediately after the meeting on the public list
+    and linked to the Github wiki.
+4. The minutes will remain member-only until the next telcon or until 5 business days have elapsed,
+    whichever comes first.
+5. People can comment on the minutes on email.  Comments should
+    (but not must) be limited to the following cases:
+        a. Where the commenter has been misquoted or under-quoted.
+        b. Where the commenter had said something that was missed in the minutes.
+6. On the following telcon, it will still be possible to comment on the minutes, but discussion
+     without first having sent email will be frowned on ☹.
+
 ## Previous meetings
 
 * [17 Dec 2015](http://www.w3.org/2015/12/17-wpwg-minutes)
