@@ -74,10 +74,3 @@ The public mailing list is for:
 * announcements of new things in github
 * reflecting issues raised in github
 * communications with the outside world who are not yet familiar with our policies
-
-
-## Meetings
-
-
-### Recurring Meetings
-Meeting schedule is discussed on the main page
