@@ -22,3 +22,6 @@ This flow type is not supported by the WG flows and significant rework the Maste
 A key part of today's ecosystem is the ability for merchant to delegate the entire processing of all payments their Payment Service Provider. This simplifies the merchant integration in that it doesn't need to understand the details of each different payment type and how to handle those. Another important factor is the ability for a very simple technical integration, e.g. just a URL link to initiate the payment.
 
 IN the target model the ability for this handoff should remain such that the manifest and flows should be able to flow to an origin other than this that first initiated the payment. Whilst the PSP could be considered the merchant in this case, it is important to see that this origin will be aggregating payments for many merchants and consider what security/privacy challenges this may imply.
+
+#Need for a consistent flow items naming convention.
+The flows as defined today do not have a consistent naming convention for actors/sequences/roles - those elements should be defined in a similar way throughout all flows.
