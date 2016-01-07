@@ -26,4 +26,4 @@ The chairs have identified two channels that it will use to solicit member input
  - 21 Jan: First Editor’s Drafts of both specs
  - Third week of Feb: Last call for proposed changes to address outstanding issues
  - 23-24: FTF meeting to review proposals for (and hopefully resolve) hard issues 
- - 22 March: FPWD
+ - 29 March: FPWD (see [moratorium](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0151.html) around AC meeting).
