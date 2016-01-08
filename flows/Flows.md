@@ -49,3 +49,16 @@ There are a number of ways of viewing/authoring PlantUML (see [downloads page](h
 * The files can be rendered directly in a browser with no extensions using a proxy service with the URL format as follows http://www.plantuml.com/plantuml/proxy?fmt=svg&src=[sourcefile]: extension of the PlantUML proxy for SVG output, courtesy of Shane McCarron
 * Also a [Chrome extension](https://chrome.google.com/webstore/detail/plantuml-viewer/legbfeljfbjgfifnkmpoajgpgejojooj) is available. This allows you when using Chrome to view a GitHub file to view the diagrams by simply clicking on the ‘Raw’ button For viewing local files, you will need to enable that in the extension (paste this link into Chrome <chrome://extensions/> and tick ‘allow access to file URLs’)
 * If you have problems with using local tools for authoring (e.g. corporate policy), there is also a [Web interface](http://plantuml.com/plantuml) to author diagrams.
+
+## Working Group Review team
+Once the flows have been internally reviewed by the Task Force they will be reviewed by the Working Group
+
+The volunteers so far are;
+
+Manu - Credit Card
+Nick - PSP, General Redirect, BitCoin
+Ian - 3DS
+AdrianHB - 3DS
+Dave Longley - PayPal
+
+Manu and Matt are working towards an approach for how these review will be formally completed.
