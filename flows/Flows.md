@@ -29,7 +29,7 @@ Review Cycle 1 - Questions to Author by 15th January 2016, Pull Request submitte
 
 Review Cycle 2 - Questions to Author by 29th January 2016, Pull Request submitted by 4th February 2016
 * [PSP Hosted Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/PSPHosted-CardPayment-Current.pml) - Author: mattsaxon
-* [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) - Author: mattsaxon
+* [Bank Supplied Wallet](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/BankMobileWalletsCheckout.pml) - Author: laurentcastillo
 * [SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/DirectDebit/SDD-One-Off-e-Mandate.pml) - Author: vincentkuntz
 * BitCoin - [Basic](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Basic-Bitcoin-Transfer.pml), [Bitcoin Payment Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Bitcoin-Payment-Protocol-(BIP70).pml) - Author: adrianhopebailey
 * [PayPal](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml) - Author: mattsaxon
@@ -40,7 +40,7 @@ Review Cycle 3 - Questions to Authors by 12th February 2016, Pull Request submit
 * Samsung Pay - @mountie
 * Escrow Payment - @mountie
 * [Cross Border Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CrossBorder/CrossBorderCreditTransferWithForeignCurrency.pml) - Author: vincentkuntz
-* [Bank Supplied Wallet](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/BankMobileWalletsCheckout.pml) - Author: laurentcastillo
+* [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) - Author: mattsaxon
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
