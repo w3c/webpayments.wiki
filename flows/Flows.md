@@ -32,7 +32,7 @@ Review Cycle 2 - Questions to Author by 29th January 2016, Pull Request submitte
 * [Bank Supplied Wallet](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/BankMobileWalletsCheckout.pml) - Author: laurentcastillo
 * [SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/DirectDebit/SDD-One-Off-e-Mandate.pml) - Author: vincentkuntz
 * BitCoin - [Basic](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Basic-Bitcoin-Transfer.pml), [Bitcoin Payment Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Bitcoin-Payment-Protocol-(BIP70).pml) - Author: adrianhopebailey
-* [PayPal](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-PayPal-Current.pml) - Author: mattsaxon
+* PayPal [Standard](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/MerchantPSPIntermediated-PayPal-Current.pml), [Intermediated] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/PayPal-Current.pml) - Author: mattsaxon
 
 Review Cycle 3 - Questions to Authors by 12th February 2016, Pull Request submitted by 18th February 2016
 * AliPay - @Zephyr (complete, but needs laying out in PlantUML)
