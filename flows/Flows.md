@@ -37,7 +37,7 @@ Review Cycle 2 - Questions to Author by 29th January 2016, Pull Request submitte
 Review Cycle 3 - Questions to Authors by 12th February 2016, Pull Request submitted by 18th February 2016
 * AliPay - @Zephyr (complete, but needs laying out in PlantUML)
 * Apple Pay [Native-App](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml) - Author: mattsaxon
-* Samsung Pay [SamsungPay Init](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/SamsungPay/SamsungPayInit.pml), [SamsungPay Use](https://goo.gl/entNQy) - Author: mountie
+* Samsung Pay [SamsungPay Init](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/SamsungPay/SamsungPayInit.pml), [SamsungPay Use](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/SamsungPay/SamsungPayUse.pml) - Author: mountie
 * [Escrow Payment - Customer Protection case](https://goo.gl/N1s7rr) - Author: mountie
 * [Cross Border Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CrossBorder/CrossBorderCreditTransferWithForeignCurrency.pml) - Author: vincentkuntz
 * [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) - Author: mattsaxon
