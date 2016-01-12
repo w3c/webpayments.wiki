@@ -1,37 +1,60 @@
 ## Purpose
 The purpose of this page is to lay out how a view of how we will work as a working group. At time of writing this remains a proposal to be discussed, edited and agreed. In particular, it seeks to explain how a Working Group participant can most effectively contribute to the Web Payments work.
 
-## Github repositories
+## GitHub repositories
 
 In a departure from the Web Payments Interest Group's working practices, the consensus at the face to face meeting in Sapporo was to try to manage most of the working group's activities through interactions in [Github](https://www.github.com). 
 
-### Working with Github
+### Working with GitHub
 
-There are a [number](https://help.github.com/) [of](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) [guides](https://guides.github.com/) to using Github. A good primer can be found in this [write-up](https://www.w3.org/2006/tools/wiki/Github) by Leonie Watson. The basic idea is to [clone](https://help.github.com/articles/cloning-a-repository/) repositories that you want to review, and to [fork](https://help.github.com/articles/fork-a-repo/) repositories where you would like to contribute. 
+There are a [number](https://help.github.com/) [of](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) [guides](https://guides.github.com/) to using GitHub. A good primer can be found in this [write-up](https://www.w3.org/2006/tools/wiki/Github) by Leonie Watson. The basic idea is to [clone](https://help.github.com/articles/cloning-a-repository/) repositories that you want to review, and to [fork](https://help.github.com/articles/fork-a-repo/) repositories where you would like to contribute. 
 
-The principal repository of the working group can be found at 
+The main repository of the working group can be found at 
 
 + <https://github.com/w3c/webpayments> 
 
-Currently, several proposals are being incubated as candidate specifications that need to be assessed. The following repositories are therefore of interest to working group members and Github issue discussion is automatically reflected to the mailing list: 
+This repository does not hold any specifications as these will each be put into their own repository. The main repository is used to house any artifacts of the group that are being used to perform it's work. Also, since GitHub provides an issue list and wiki for each repository the issue list and wiki on the main repo are being used by the group as it's main wiki and meta-issues list. (i.e. Any issues, actions, proposals, questions that are raised for discussion or record but are not tied to a spec that the group is working on are logged here)
+
+Currently, several proposals are being incubated as candidate specifications that need to be assessed. The following repositories are therefore of interest to working group members and GitHub issue discussion is automatically reflected to the mailing list: 
 
 + <https://github.com/WICG/web-payments-browser-api>
 + <https://github.com/WICG/paymentrequest>
 + <https://github.com/web-payments/web-payments-messaging/>
 + <https://github.com/web-payments/web-payments-http-api>
 
-### Github to Mailing List automagic
+### GitHub to Mailing List automagic
 
-The [charter](http://www.w3.org/Payments/WG/charter-201510.html#communication) of the working group is clear that the group primarily conducts its work on the public mailing list public-payments-wg@w3.org. This allows modern tooling like Github to be used be to be inclusive of members who may not be able to access those tools, there is now a bot [Github user](https://github.com/webpayments/) with the email address [github-w3c-webpayments-wg@w3.org](mailto:github-w3c-webpayments-wg@w3.org). That email account is subscribed to the WG mailing list and is also subscribed to all Github issue notifications on the repos of interest and anything else the group deems appropriate as time goes on. 
+The [charter](http://www.w3.org/Payments/WG/charter-201510.html#communication) of the working group is clear that the group primarily conducts its work on the public mailing list public-payments-wg@w3.org. This allows modern tooling like GitHub to be used be to be inclusive of members who may not be able to access those tools, there is now a bot [GitHub user](https://github.com/webpayments/) with the email address [github-w3c-webpayments-wg@w3.org](mailto:github-w3c-webpayments-wg@w3.org). That email account is subscribed to the WG mailing list and is also subscribed to all GitHub issue notifications on the repos of interest and anything else the group deems appropriate as time goes on. 
 
-When that account receives mails from Github it forwards them to the mailing list.
+When that account receives mails from GitHub it forwards them to the mailing list.
 
 If a new issue is logged or a comment is added to an existing issue then a mail will be sent to the mailing list
-Anyone replying to mails on the mailing list related to issues will see their replies posted against the Github issue.
+Anyone replying to mails on the mailing list related to issues will see their replies posted against the GitHub issue.
 
-We still recommend that members of the WG post their comments and issues directly on Github if possible as this has the least chance of creating SPAM, messing with formatting or sending out duplicate messages.
+_We still recommend that members of the WG post their comments and issues directly on GitHub if possible as this has the least chance of creating SPAM, messing with formatting or sending out duplicate messages._
 
 ## Contributing
+
+Group members can contribute directly to specification work or less directly through participation in the discussions pertaining to the group's work.
+
+This process is derived from the guidance of the W3C staff and other groups that are using GitHub effectively.
+
+### Design Discussions and Meta-Issues
+
+Not all work of the group is done directly against a specification. Design principles, theoretical questions and meta-issues arise and are logged in the main issue list.
+
+Labels are used to organize these issues.
+
+#### Actions
+Actions can be logged in the issue list and labelled as "action". They should be assigned to whoever is expected to complete the action and if possible tied to a milestone for tracking.
+
+#### Questions
+Meta-questions and high-level discussions should be logged in the issues list and labelled as "question". The group will use that thread to discuss the issue and if a member feels they have a proposal that will resolve the issue (and observes support for their ideas in the discussion) they can create a proposal.
+
+#### Proposals
+Where a question has been discussed at length by the group and a member feels they have a proposal that captures the consensus of the group they can log this as an issue and label is "proposal".
+
+The issue should then be assigned to one of the chairs @adrianhopebailie or @mountainhippo who will link the proposal to a meeting milestone and put it on the agenda for that meeting to be put forward, and hopefully resolved, by the group.
 
 ### Review Comments
 
@@ -43,34 +66,34 @@ One of the best ways of contributing to the group is to do a review and suggest 
 
 The owners of the document will see it and respond to you with changes that they made, requests for clarifications, or rejections and the reason the change request was rejected. 
 
-Alternatively, you can review the document directly on the web interface of Github without any cloning or forking, and raise issues directly on the document.
-
+Alternatively, you can review the document directly on the web interface of GitHub without any cloning or forking, and raise issues directly on the document.
 
 ### Document Creation Workflow
-1. Documents start out with new submissions to Github. New artefacts should be announced on the mailing list. 
+1. Documents start out with new submissions to GitHub. New artifacts should be announced on the mailing list. 
 2. Reviewers should fork the repository, edit locally and issue pull requests as above.
 3. A few weeks before FPWD for the document, it moves into ReSpec format (see Editor Workflow below) 
 
 ### Editor Workflow (lifted directly from the WPIG wiki)
-1. Use git and checkout the Web Payments WG Github repository. 
+1. Use git and checkout the Web Payments WG GitHub repository. 
 2. Edit the HTML document (in ReSpec format). 
 3. Commit the changes. 
 4. Sync the document to W3C Mercurial (Ian and Manu know how to do this) 
 
-
 ## Wiki and wiki changes 
 Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [this wiki](https://github.com/w3c/webpayments/wiki/)
 
-Github does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:  
+GitHub does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:  
 https://github.com/w3c/webpayments/wiki.atom
 
 You can also see a history of the Wiki (and compare revisions) here:  
 https://github.com/w3c/webpayments/wiki/_history
 
+Significant changes to the wiki should be announced to the mailing list.
+
 ## Mailing list
 The public mailing list is for:
 * meeting announcements and notification of administrivia like agendas and minutes
-* things not yet in github
-* announcements of new things in github
-* reflecting issues raised in github
+* things not yet in GitHub
+* announcements of new things in GitHub
+* reflecting issues raised in GitHub
 * communications with the outside world who are not yet familiar with our policies
