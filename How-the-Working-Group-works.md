@@ -33,6 +33,18 @@ Anyone replying to mails on the mailing list related to issues will see their re
 
 _We still recommend that members of the WG post their comments and issues directly on GitHub if possible as this has the least chance of creating SPAM, messing with formatting or sending out duplicate messages._
 
+## Milestones
+
+The group will make extensive use of milestones in GitHub to track issues, PRs, actions etc against both goals and dates.
+
+### Meeting Milestones
+
+A milestone will be created for each meeting and any issues for discussion or actions due for that meeting will be linked to that milestone.
+
+### Goal Milestones
+
+The group will set itself goals regarding delivery of artifacts and where appropriate milestones will be created for these and issues and PRs linked to them.
+
 ## Contributing
 
 Group members can contribute directly to specification work or less directly through participation in the discussions pertaining to the group's work.
