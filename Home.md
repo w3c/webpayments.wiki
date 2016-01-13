@@ -28,7 +28,7 @@ These are the specifications of the two proposals that are being developed in pa
  * [Web Payments HTTP API 1.0](http://web-payments.github.io/web-payments-http-api/)
 * **Web Incubator Community Group proposal by Google and Microsoft:**
  * [Payment Request Architecture](http://wicg.github.io/paymentrequest/specs/architecture.html)
- * [Payment Method Identifiers) (outline and issues only](http://wicg.github.io/paymentrequest/specs/method-identifiers.html)
+ * [Payment Method Identifiers](http://wicg.github.io/paymentrequest/specs/method-identifiers.html).
  * [Payment Request API](http://wicg.github.io/paymentrequest/specs/paymentrequest.html)
 
 We have also begun to track [differences between the proposals](https://github.com/w3c/webpayments/wiki/Key-Differences-Between-Current-Proposals-to-WG).
