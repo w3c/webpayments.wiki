@@ -31,6 +31,8 @@ These are the specifications of the two proposals that are being developed in pa
  * [Payment Method Identifiers) (outline and issues only](http://wicg.github.io/paymentrequest/specs/method-identifiers.html)
  * [Payment Request API](http://wicg.github.io/paymentrequest/specs/paymentrequest.html)
 
+We have also begun to track [differences between the proposals](https://github.com/w3c/webpayments/wiki/Key-Differences-Between-Current-Proposals-to-WG).
+
 ##[[Meetings|Meetings]]
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) meet regularly by phone and face-to-face 2-3 times annually. Procedings are public. 
 [[More details on meetings...|Meetings]]
