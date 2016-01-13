@@ -16,20 +16,20 @@ Concurrently, members of the working group are working on proposals for the arch
 We have set 22 March 2015 as our goal for finalizing this initial step, publication as an official W3C First Public Working draft (FPWD).
 
 For more details, please see these resource pages:
-* [[Work-Plan-for-March-2016-deliverables](Work Plan for March 2016 deliverables)
-* [[Flows]](Payment Flows)
-* [[A-Payments-Initiation-Architecture-for-the-Web]](A Payments Initiation Architecture for the Web)
+* [[Work Plan for March 2016 deliverables|Work-Plan-for-March-2016-deliverables]]
+* [[Payment Flows|Flows]]
+* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]]
 
 ### Specification Proposals
 There are two competing technical approaches proposed. They are not yet a precise 1:1 match in focus.
 * **Web Payments Community Group proposal:**
- * [http://web-payments.github.io/web-payments-messaging/](Web Payments Messaging 1.0)
- * [https://web-payments.org/specs/source/web-payments-api/](Web Payments Browser API 1.0)
- * [http://web-payments.github.io/web-payments-http-api/](Web Payments HTTP API 1.0)
+ * [Web Payments Messaging 1.0](http://web-payments.github.io/web-payments-messaging/]
+ * [Web Payments Browser API 1.0](https://web-payments.org/specs/source/web-payments-api/]
+ * [Web Payments HTTP API 1.0](http://web-payments.github.io/web-payments-http-api/]
 * **Web Incubator Community Group proposal by Google and Microsoft:**
- * [http://wicg.github.io/paymentrequest/specs/architecture.html](Payment Request Architecture)
- * [http://wicg.github.io/paymentrequest/specs/method-identifiers.html](Payment Method Identifiers) (outline and issues only)
- * [http://wicg.github.io/paymentrequest/specs/paymentrequest.html](Payment Request API)
+ * [Payment Request Architecture](http://wicg.github.io/paymentrequest/specs/architecture.html]
+ * [Payment Method Identifiers) (outline and issues only](http://wicg.github.io/paymentrequest/specs/method-identifiers.html]
+ * [Payment Request API](http://wicg.github.io/paymentrequest/specs/paymentrequest.html]
 
 ##[[Meetings|Meetings]]
 Teleconference (telcon) meetings are open to participation by Web Payments WG members. The minutes are publicly available on the group mailing list.
