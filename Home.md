@@ -2,9 +2,9 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 ## Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
-1) a set of messages that can be used to accomplish a payment,
-2) message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
-3) an Application Programming Interface (API) to allow Web applications to participate in these flows.
+1. a set of messages that can be used to accomplish a payment,
+2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
+3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
 
 It's expected that browsers, kiosks, and other point-of-payment interfaces will support these technical specifications. It's also expected that websites and payment service providers (PSPs) will transition over time to supplement and eventually replace their existing payment interfaces and APIs to use these standard and secure ways for their users to make transactions.
 
@@ -16,20 +16,20 @@ Concurrently, members of the working group are working on proposals for the arch
 We have set 22 March 2015 as our goal for finalizing this initial step, publication as an official W3C First Public Working draft (FPWD).
 
 For more details, please see these resource pages:
-* [[Work-Plan-for-March-2016-deliverables|Work Plan for March 2016 deliverables]]
-* [[Flows|Payment Flows]]
-* [[A-Payments-Initiation-Architecture-for-the-Web|A Payments Initiation Architecture for the Web]]
+* [[Work-Plan-for-March-2016-deliverables](Work Plan for March 2016 deliverables)
+* [[Flows]](Payment Flows)
+* [[A-Payments-Initiation-Architecture-for-the-Web]](A Payments Initiation Architecture for the Web)
 
 ### Specification Proposals
 There are two competing technical approaches proposed. They are not yet a precise 1:1 match in focus.
-* Web Payments Community Group proposal:
- * [http://web-payments.github.io/web-payments-messaging/ Web Payments Messaging 1.0]
- * [https://web-payments.org/specs/source/web-payments-api/ Web Payments Browser API 1.0]
- * [http://web-payments.github.io/web-payments-http-api/ Web Payments HTTP API 1.0]
-* Web Incubator Community Group proposal by Google and Microsoft:
- * [http://wicg.github.io/paymentrequest/specs/architecture.html Payment Request Architecture]
- * [http://wicg.github.io/paymentrequest/specs/method-identifiers.html Payment Method Identifiers] (outline and issues only)
- * [http://wicg.github.io/paymentrequest/specs/paymentrequest.html Payment Request API]
+* **Web Payments Community Group proposal:**
+ * [http://web-payments.github.io/web-payments-messaging/](Web Payments Messaging 1.0)
+ * [https://web-payments.org/specs/source/web-payments-api/](Web Payments Browser API 1.0)
+ * [http://web-payments.github.io/web-payments-http-api/](Web Payments HTTP API 1.0)
+* **Web Incubator Community Group proposal by Google and Microsoft:**
+ * [http://wicg.github.io/paymentrequest/specs/architecture.html](Payment Request Architecture)
+ * [http://wicg.github.io/paymentrequest/specs/method-identifiers.html](Payment Method Identifiers) (outline and issues only)
+ * [http://wicg.github.io/paymentrequest/specs/paymentrequest.html](Payment Request API)
 
 ##[[Meetings|Meetings]]
 Teleconference (telcon) meetings are open to participation by Web Payments WG members. The minutes are publicly available on the group mailing list.
