@@ -19,7 +19,7 @@ Concurrently, participants are working on proposals for the architecture and tec
 
 For more details about the group's evolving plan, please see [[Work Plan for March 2016 deliverables|Work-Plan-for-March-2016-deliverables]].
 
-### Specification Proposals
+### Current Proposals
 These are the specifications of the two proposals that are being developed in parallel. They differ in both scope and approach, and thus are shedding light on [issues](https://github.com/w3c/webpayments/issues) that the Working Group will address as part of preparing for First Public Working Draft.
 
 * **Web Payments Community Group proposal:**
