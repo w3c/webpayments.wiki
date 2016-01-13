@@ -35,5 +35,6 @@ These are the specifications of the two proposals that are being developed in pa
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) meet regularly by phone and face-to-face 2-3 times annually. Procedings are public. 
 [[More details on meetings...|Meetings]]
 
-##Tools
-The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). 
+##[[How-the-Working-Group-works|How the Working Group Works]]
+
+The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[How-the-Working-Group-works|how the Working Group works]].
