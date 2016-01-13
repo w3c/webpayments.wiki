@@ -14,7 +14,7 @@ The working group is now creating documents and diagrams that detail various rea
 
 Concurrently, members of the working group are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once these different camps have solidified their proposals, the working group as a whole will evaluate the features of each to verify that it satisfies the principle payment flows we identify, and merge the best parts of each proposal into a single set of coherent technical specifications. These specifications will be published for open review.
 
-We have set 22 March 2015 as our goal for finalizing this initial step, publication as an official W3C First Public Working draft (FPWD).
+We have set 22 March 2016 as our goal for finalizing this initial step, publication as an official W3C First Public Working draft (FPWD).
 
 For more details, please see these resource pages:
 * [[Work Plan for March 2016 deliverables|Work-Plan-for-March-2016-deliverables]]
