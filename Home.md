@@ -10,14 +10,14 @@ The Web Payments WG is committed to deliver technical specifications that cover 
 It's expected that browsers, kiosks, and other point-of-payment interfaces will support these technical specifications. It's also expected that websites and payment service providers (PSPs) will transition over time to supplement and eventually replace their existing payment interfaces and APIs to use these standard and secure ways for their users to make transactions.
 
 ### Current status
-The Working Group is documenting various real-world [payment flows](https://github.com/w3c/webpayments/wiki/Flows) to help us ensure that the APIs will support priority flows.
+The Working Group is developing a number of resources to help guide the API development:
+
+* Representation of popular [payment flows](https://github.com/w3c/webpayments/wiki/Flows) will help us ensure that the APIs will support priority flows.
+* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]] intends to create a shared understanding of basic architectural expectations and some frequently used terminology.
 
 Concurrently, participants are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once they have solidified their proposals, the Working Group as a whole will evaluate the features of each to determine whether they satisfy the priority payment flows (and how easily). The group will then chart a course forward (e.g., identifying areas where there is already strong consensus, combining features into a single specification, etc.). Our goal is to publish a single architecture (via a small number of specifications) as a First Public Working Draft around 29 March 2016. We will invite broad public review of these early drafts.
 
-For more details, please see these resource pages:
-* [[Work Plan for March 2016 deliverables|Work-Plan-for-March-2016-deliverables]]
-* [[Payment Flows|Flows]]
-* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]]
+For more details about the group's evolving plan, please see [[Work Plan for March 2016 deliverables|Work-Plan-for-March-2016-deliverables]].
 
 ### Specification Proposals
 There are two competing technical approaches proposed. They are not yet a precise 1:1 match in focus.
