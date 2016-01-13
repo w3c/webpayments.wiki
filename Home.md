@@ -10,7 +10,7 @@ The Web Payments WG is committed to deliver technical specifications that cover 
 It's expected that browsers, kiosks, and other point-of-payment interfaces will support these technical specifications. It's also expected that websites and payment service providers (PSPs) will transition over time to supplement and eventually replace their existing payment interfaces and APIs to use these standard and secure ways for their users to make transactions.
 
 ### Current status
-The working group is now creating documents and diagrams that detail various real-world payment flows, so we can prioritize which payment flows the APIs will support.
+The working group is now creating documents and diagrams that detail various real-world [payment flows](https://github.com/w3c/webpayments/wiki/Flows), so we can prioritize which payment flows the APIs will support.
 
 Concurrently, members of the working group are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once these different camps have solidified their proposals, the working group as a whole will evaluate the features of each to verify that it satisfies the principle payment flows we identify, and merge the best parts of each proposal into a single set of coherent technical specifications. These specifications will be published for open review.
 
