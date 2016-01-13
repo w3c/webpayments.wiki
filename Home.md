@@ -2,9 +2,10 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 ## Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
+
 1. a set of messages that can be used to accomplish a payment,
-1. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
-1. an Application Programming Interface (API) to allow Web applications to participate in these flows.
+2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
+3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
 
 It's expected that browsers, kiosks, and other point-of-payment interfaces will support these technical specifications. It's also expected that websites and payment service providers (PSPs) will transition over time to supplement and eventually replace their existing payment interfaces and APIs to use these standard and secure ways for their users to make transactions.
 
