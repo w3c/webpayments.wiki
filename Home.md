@@ -32,10 +32,8 @@ These are the specifications of the two proposals that are being developed in pa
  * [Payment Request API](http://wicg.github.io/paymentrequest/specs/paymentrequest.html)
 
 ##[[Meetings|Meetings]]
-Teleconference (telcon) meetings are open to participation by Web Payments WG members. The minutes are publicly available on the group mailing list.
-
-Regular meetings are conducted via conference calls and IRC. Face to face meetings will be scheduled as required. See sidebar for next meeting.
-[[More details...|Meetings]]
+[Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) meet regularly by phone and face-to-face 2-3 times annually. Procedings are public. 
+[[More details on meetings...|Meetings]]
 
 ##Tools
 Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <http://github.com/> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
