@@ -36,7 +36,4 @@ These are the specifications of the two proposals that are being developed in pa
 [[More details on meetings...|Meetings]]
 
 ##Tools
-Unlike the Web Payments Interest Group, the consensus within the working group was to use the toolset provided within Github to manage the majority of the group's activity, including this wiki. Some members raised concerns around access to the <http://github.com/> domain - we will monitor this closely as a group and revisit the tooling if this proves a barrier to member participation. 
-
-##Actions
-Actions are currently captured in the w3c's [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open), which has the advantage of being integrated into the irc channel ("trackbot"). Whether we should move to using Github issues is an open question.
+The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). 
