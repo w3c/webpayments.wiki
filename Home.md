@@ -12,7 +12,7 @@ It's expected that browsers, kiosks, and other point-of-payment interfaces will 
 ### Current status
 The working group is now creating documents and diagrams that detail various real-world [payment flows](https://github.com/w3c/webpayments/wiki/Flows), so we can prioritize which payment flows the APIs will support.
 
-Concurrently, members of the working group are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once these different camps have solidified their proposals, the working group as a whole will evaluate the features of each to verify that it satisfies the principle payment flows we identify, and merge the best parts of each proposal into a single set of coherent technical specifications. These specifications will be published for open review.
+Concurrently, participants are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once these different camps have solidified their proposals, the working group as a whole will evaluate the features of each to verify that it satisfies the principle payment flows we identify, and merge the best parts of each proposal into a single set of coherent technical specifications. These specifications will be published for open review.
 
 We have set 22 March 2016 as our goal for finalizing this initial step, publication as an official W3C First Public Working draft (FPWD).
 
