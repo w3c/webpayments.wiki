@@ -7,7 +7,12 @@ The Web Payments WG is committed to deliver technical specifications that cover 
 2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
 3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
 
-It's expected that browsers, kiosks, and other point-of-payment interfaces will support these technical specifications. It's also expected that websites and payment service providers (PSPs) will transition over time to supplement and eventually replace their existing payment interfaces and APIs to use these standard and secure ways for their users to make transactions.
+Improved interoperability between payer and payee systems will offer a number of benefits:
+
+* A better checkout experience for users, particularly on mobile devices. The standards should facilitate automation, one approach to improving the user experience.
+* Streamlined payment flow, which is expected to reduce the percentage of transactions abandoned prior to completion ("shopping cart abandonment").
+* Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
+* Added value through machine-readable digital payment requests and payment responses.
 
 ### Current Status
 The Working Group is developing a number of resources to help guide the API development:
