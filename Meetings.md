@@ -1,7 +1,7 @@
 ## Schedule
 
-* every other week at 17:00 UTC on alternate Thursdays starting 12 November 2015.
-* we also plan to have a meeting that is friendlier to participants in Asia every other week (alternating with the other meeting), but we need five people to commit to attend before we schedule it.
+* Every weeok at 17:00 UTC on alternate Thursdays starting 21 January 2016. (Previously we met every other week.)
+* We also plan to have a meeting that is friendlier to participants in Asia every other week (alternating with the other meeting), but we need five people to commit to attend before we schedule it.
 
 This schedule was based on participant responses [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/).
 
@@ -27,6 +27,7 @@ This schedule was based on participant responses [western](https://www.w3.org/20
 
 ## Previous meetings
 
+* [7 Jan 2016](http://www.w3.org/2016/01/21-wpwg-minutes.html)
 * [7 Jan 2016](http://www.w3.org/2016/01/07-wpwg-minutes.html)
 * [17 Dec 2015](http://www.w3.org/2015/12/17-wpwg-minutes)
 * [3 Dec](http://www.w3.org/2015/12/03-wpwg-minutes.html)
