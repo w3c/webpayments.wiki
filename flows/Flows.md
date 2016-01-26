@@ -57,9 +57,14 @@ Once the flows have been internally reviewed by the Task Force they will be revi
 The volunteers so far are;
 
 Manu - Credit Card
+
 Nick - PSP, General Redirect, BitCoin
+
 Ian - 3DS
+
 AdrianHB - 3DS
+
 Dave Longley - PayPal
+
 
 Manu and Matt are working towards an approach for how these review will be formally completed.
