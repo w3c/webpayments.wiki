@@ -35,7 +35,9 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 ** API observations (issue building)
 * Demos (including UI, polyfill)
 * Issue resolution
-** How we will manage issues and decisions (including 1-week window)
+** How we will manage issues and decisions
+*** Limiting time then postponing
+*** 1-week post meeting review
 ** Criteria for consideration
 *** Charter scope
 *** Web architecture
