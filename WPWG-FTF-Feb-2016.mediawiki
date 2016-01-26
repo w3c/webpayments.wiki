@@ -32,7 +32,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 === Agenda Notes ===
 * Plan a late lunch so that Nick/Ian can go to an appointment 1-2:30.
 * Flows
-** API obesrvations
+** API observations (issue building)
 * Issue resolution
 ** How we will manage issues and decisions (including 1-week window)
 ** Criteria for consideration
