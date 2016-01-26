@@ -42,7 +42,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 *** Charter scope
 *** Web architecture
 *** Developer views
-*** JavaScript evolution
+*** JavaScript evolution (coordinate with TC39?)
 *** W3C experience with API design
 *** Flow support
 ** Issue review
