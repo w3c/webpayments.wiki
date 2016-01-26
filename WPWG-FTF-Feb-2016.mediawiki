@@ -33,7 +33,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 * Plan a late lunch so that Nick/Ian can go to an appointment 1-2:30.
 * Flows
 ** API observations (issue building)
-* Demos (including UI, polyfill)
+* Demos (including UI, polyfill, example payment apps)
 * Issue resolution
 ** How we will manage issues and decisions
 *** Limiting time then postponing
