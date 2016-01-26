@@ -33,6 +33,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 * Plan a late lunch so that Nick/Ian can go to an appointment 1-2:30.
 * Flows
 ** API observations (issue building)
+* Demos (including UI, polyfill)
 * Issue resolution
 ** How we will manage issues and decisions (including 1-week window)
 ** Criteria for consideration
@@ -44,7 +45,6 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 *** Flow support
 ** Issue review
 *** We plan to list issues here by 16 Feb at the latest
-* Demos (including UI, polyfill)
 * Plan to get to FPWD
 * Testing
 
