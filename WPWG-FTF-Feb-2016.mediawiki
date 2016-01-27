@@ -65,6 +65,7 @@ Note: Issue details will be inserted closer to the meeting.
 *** JavaScript evolution (coordinate with TC39?)
 *** W3C experience with API design
 *** Flow support
+*** Cost of adoption (e.g., modification of existing systems)
 ** Issue review
 *** We plan to list issues here by 16 Feb at the latest
 * Plan to get to FPWD
