@@ -30,6 +30,18 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 == Agenda ==
 === 23 Feb ===
 * 08:30-09:00: Setup
+* 09:00-10:30: Welcome, Flows
+* 10:30-11:00: Break
+* 11:00-12:30: Demos
+* 12:30-13:30: Lunch
+* 13:30-15:00: Issue management strategy, Issues
+* 15:00-15:30: Break
+* 15:30-17:30: Issues
+* Dinner
+
+=== 24 Feb ===
+
+* 08:30-09:00: Setup
 * 09:00-10:30: 
 * 10:30-11:00: Break
 * 11:00-12:30: 
@@ -38,8 +50,6 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 * 15:00-15:30: Break
 * 15:30-17:30: 
 * Dinner
-
-=== 24 Feb ===
 
 === Agenda Notes ===
 * Plan a late lunch so that Nick/Ian can go to an appointment 1-2:30.
