@@ -40,13 +40,10 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 === 24 Feb ===
 
 * 08:30-09:00: Setup
-* 09:00-10:30: Issues
-* 10:30-11:00: Break
-* 11:00-12:30: Issues
-* 12:30-13:30: Lunch
-* 13:30-15:00: Issues
-* 15:00-15:30: Break
-* 15:30-17:30: Next steps, plan to reach FPWD
+* 09:00-13:00 Issues (breaks as needed)
+* 13:00-14:00: Lunch
+* 14:00-16:00 Issues (breaks as needed)
+* 16:00-17:00 Next steps, plan to reach FPWD
 * Dinner
 
 === Agenda Notes ===
