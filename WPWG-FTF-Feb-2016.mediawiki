@@ -32,11 +32,9 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 * 08:30-09:00: Setup
 * 09:00-10:30: Welcome, Flows
 * 10:30-11:00: Break
-* 11:00-12:30: Demos
-* 12:30-13:30: Lunch
-* 13:30-15:00: Issue management strategy, Issues
-* 15:00-15:30: Break
-* 15:30-17:30: Issues
+* 11:00-13:00: Demos
+* 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
+* 14:00-17:30: Issue management strategy, Issues (break as needed)
 * Dinner
 
 === 24 Feb ===
