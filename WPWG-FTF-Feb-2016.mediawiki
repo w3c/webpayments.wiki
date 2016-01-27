@@ -35,7 +35,7 @@ Note: Issue details will be inserted closer to the meeting.
 * 08:30-09:00: Setup
 * 09:00-10:30: Welcome, Flows
 * 10:30-11:00: Break
-* 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management.
+* 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
 * 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
 * 14:00-17:30: Issue management strategy, Issues (break as needed)
 * Dinner
