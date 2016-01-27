@@ -28,6 +28,9 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 == Meeting Goals ==
 
 == Agenda ==
+
+Note: Issue details will be inserted closer to the meeting.
+
 === 23 Feb ===
 * 08:30-09:00: Setup
 * 09:00-10:30: Welcome, Flows
