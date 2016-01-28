@@ -7,7 +7,7 @@ This schedule was based on participant responses [western](https://www.w3.org/20
 
 ## Teleconference details
 * [WebEx details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) (Member-only)
-* To join by phone (without WebEx): +1-617-324-0000, access code: 640 741 633
+* To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
 * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
 
 ## Meeting policies
