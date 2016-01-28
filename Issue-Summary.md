@@ -35,7 +35,7 @@ Under each issue one or more proposals are listed and following each are the:
 
 ## Stateful vs stateless API
 * Discussion: [41](https://github.com/w3c/webpayments/issues/41)
-* Proposals: []()
+* Proposals: [64](https://github.com/w3c/webpayments/issues/64)
 * Consensus Reached: No
 
 ### ISSUE 2:
