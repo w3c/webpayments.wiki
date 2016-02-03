@@ -75,6 +75,7 @@ Note: Issue details will be inserted closer to the meeting.
 
 == Guests ==
 
+* Laurent Castillo (Gemalto)
 * Tony Arcieri (Day 1)
 * Peter Davey (for some of the meeting both days)
 * 4-5 people from Facebook
