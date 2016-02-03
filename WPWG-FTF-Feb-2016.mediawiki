@@ -36,8 +36,8 @@ Note: Issue details will be inserted closer to the meeting.
 * 09:00-10:30: Welcome, Flows
 * 10:30-11:00: Break
 * 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
-** Web Payments CG Browser API Demo - 15 minutes (Manu)
-** Verifiable Claims Ecosystem Demo - 30 minutes (Manu)
+** Web Payments CG Browser API Demo - 30 minutes (Manu)
+** Verifiable Claims Ecosystem Demo as it relates to Payments - 30 minutes (Manu)
 * 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
 * 14:00-17:30: Issue management strategy, Issues (break as needed)
 * Dinner
