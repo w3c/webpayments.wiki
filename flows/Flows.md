@@ -69,6 +69,8 @@ Dave Longley - PayPal
 
 Manu and Matt are working towards an approach for how these review will be formally completed.
 
+##Working Glossary
+
 W3C Web Payments Term | Common Terms  |  ISO 20022 definition
 -----------------------------------|------------------------|-----------------------------
 Payee | Merchant | Creditor, Beneficiary
