@@ -68,3 +68,10 @@ Dave Longley - PayPal
 
 
 Manu and Matt are working towards an approach for how these review will be formally completed.
+
+W3C Web Payments Term | Common Terms  |  ISO 20022 definition
+-----------------------------------|------------------------|-----------------------------
+Payee | Merchant | Creditor, Beneficiary
+Payee PSP | Acquirer, Gateway | Acquirer, Intermediary
+Payer | Shopper, Consumer, User | Debtor, Initiator
+Payer PSP | Wallet | Intermediary
