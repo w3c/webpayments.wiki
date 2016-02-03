@@ -73,7 +73,7 @@ Manu and Matt are working towards an approach for how these review will be forma
 
 W3C Web Payments Term | Common Terms  |  ISO 20022 definition
 -----------------------------------|------------------------|-----------------------------
-Payee | Merchant | Creditor, Beneficiary
-Payee PSP | Acquirer, Gateway | Acquirer, Intermediary
-Payer | Shopper, Consumer, User | Debtor, Initiator
-Payer PSP | Wallet | Intermediary
+Payee | Merchant | Acceptor, Creditor
+Payee PSP | Gateway | Acquirer, Intermediary
+Payer | Shopper, Consumer, User | Cardholder, Debtor
+Payer PSP | Wallet | Issuer, Intermediary
