@@ -58,7 +58,7 @@ function finishCheckout(data) {
   // do some async stuff to build a payment request
   buildPaymentRequest(data).then(function(paymentRequest) {
     // complete, this calls `navigator.payment.request(paymentRequest)` internally
-    return checkout.finish(pr);
+    return checkout.finish(paymentRequest);
   }).catch(function(err) {
     // user did not complete checkout
     // potentially check `err` for another promise if they didn't fully cancel
