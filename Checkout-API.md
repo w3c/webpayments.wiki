@@ -43,11 +43,11 @@ This API is also designed so that the flow occurs in a straightforward, determin
 // create checkout
 var checkout = new navigator.payment.Checkout();
 checkout
-  .send(lineItemEstimate)
-  .request('shippingAddress')
-  .request('somethingElse')
-  .start()
-  .then(finishCheckout);
+  .send(lineItemEstimate)      // will send estimate to UI
+  .request('shippingAddress')  // requests UI collect shippingAddress
+  .request('somethingElse')    // requests UI collect something else
+  .start()                     // start the checkout UI
+  .then(finishCheckout);       // checkout UI has collected the info
 
 function finishCheckout(data) {
   // got requested checkout data, eg:
