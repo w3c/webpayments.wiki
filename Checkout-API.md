@@ -17,7 +17,7 @@ To start, imagine that a low-level payment request API exists that looks like th
 var promise = navigator.payment.request(paymentRequest);
 ```
 
-This API will send a payment request message to the browser. If no "user checkout flow" (an in-browser UI) has started, one will be auto-started and the user will be asked to pick their payment app (with prices shown next to payment apps). Control is passed to the payment app until it responds with a payment acknowledgement which is returned to the merchant site in the resolved promise.
+This API will send a payment request message to the browser. If no in-browser UI has started, one will be auto-started and the user will be asked to pick their payment app (with prices shown next to payment apps). Control is passed to the payment app until it responds with a payment acknowledgement which is returned to the merchant site in the resolved promise.
 
 This low-level API can be used by merchants that want more control over their checkout process, but want to delegate control over the payment itself.
 
