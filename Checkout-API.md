@@ -43,10 +43,10 @@ This API is also designed so that the flow occurs in a straightforward, determin
 // create checkout
 var checkout = new navigator.payment.Checkout();
 checkout
-  .show(lineItemEstimate)
+  .send(lineItemEstimate)
   .request('shippingAddress')
   .request('somethingElse')
-  .startFlow()
+  .start()
   .then(finishCheckout);
 
 function finishCheckout(data) {
