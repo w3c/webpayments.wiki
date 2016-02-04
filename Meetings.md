@@ -27,6 +27,7 @@ This schedule was based on participant responses [western](https://www.w3.org/20
 
 ## Previous meetings
 
+* [4 Feb 2016](https://www.w3.org/2016/02/04-wpwg-minutes.html)
 * [28 Jan 2016](http://www.w3.org/2016/01/28-wpwg-minutes.html)
 * [21 Jan 2016](http://www.w3.org/2016/01/21-wpwg-minutes.html)
 * [7 Jan 2016](http://www.w3.org/2016/01/07-wpwg-minutes.html)
