@@ -43,10 +43,10 @@ This API is also designed so that the flow occurs in a straightforward, determin
 // create checkout
 var checkout = new navigator.payment.Checkout();
 checkout
-  .send(lineItemEstimate)
+  .show(lineItemEstimate)
   .request('shippingAddress')
   .request('somethingElse')
-  .start()
+  .startFlow()
   .then(finishCheckout);
 
 function finishCheckout(data) {
@@ -56,8 +56,11 @@ function finishCheckout(data) {
   // if desired, instead call checkout.cancel();
 
   // do some async stuff to build a payment request
+  // note that the merchant site writes this
+  // 'buildPaymentRequest' method
   buildPaymentRequest(data).then(function(paymentRequest) {
-    // complete, this calls `navigator.payment.request(paymentRequest)` internally
+    // complete, the checkout.finish() call invokes 
+    // `navigator.payment.request(paymentRequest)` internally
     return checkout.finish(paymentRequest);
   }).catch(function(err) {
     // user did not complete checkout
