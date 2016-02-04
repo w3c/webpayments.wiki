@@ -9,7 +9,7 @@
 
 Current Work
 - [Plan to March 2016](https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables)
-- [[Dashboard]](https://waffle.io/w3c/webpayments/)
+- [Dashboard](https://waffle.io/w3c/webpayments/)
 - [[Documenting Flows|Flows]]
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
