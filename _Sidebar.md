@@ -14,3 +14,4 @@ Current Work
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
 - [[Differences between proposals|Key-Differences-Between-Current-Proposals-to-WG]]
+- [[Checkout API|Checkout-API]]
