@@ -4,7 +4,7 @@ Meeting page for the [http://www.w3.org/Payments/WG/ Web Payments Working Group]
 * When: 23-24 February 2016. See also the [https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Feb2016 22 February Web Payments Interest Group Meeting].
 * Where: Google, 345 Spear St, San Francisco, US (on the seventh floor)
 ** '''NOTE''': Elevators will be unlocked those three days *until* 9am. At 9am, elevators will be locked down again, so it's important for people to make it before then. If people arrive after 9am, they will need to go to the 4th floor lobby to check in. At that point, they'll be escorted by security to the 7th floor (or by Zach).
-** We will be in one room on 23 Feb and another on 24 Feb.
+** We will be in one room on 23 Feb and another on 24 Feb; follow the signs!
 
 == Hotels ==
 This is a list of hotels near the meeting venue. There are no special rates for W3C meeting participants.
