@@ -82,3 +82,5 @@ Note: Issue details will be inserted closer to the meeting.
 * Facebook: Namrata Ganatra, Vipan Nalla, Blair Vanderhoof, Yanhua Mao, Roy McElmurry
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
+
+Also anticipating remote participation from Samsung, Vantiv.
