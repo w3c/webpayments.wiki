@@ -74,7 +74,6 @@ AdrianBa: There may be many occasions where a site wants to request a payment me
 
 ###Proposal 2 (Rouslan)
 
-* is_billing_agreement": true
-
+* is_billing_agreement: true
 **For periodic billing: the amount should be the estimated periodic charge amount.
 **For future charge: the amount should be the estimated future charge.
