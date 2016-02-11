@@ -78,7 +78,7 @@ Note: Issue details will be inserted closer to the meeting.
 
 * Laurent Castillo (Gemalto)
 * Tony Arcieri (Day 1)
-* Peter Davey (for some of the meeting both days)
+* Matt de Ganon (both days), Peter Davey (Day 2)
 * Facebook: Namrata Ganatra, Vipan Nalla, Blair Vanderhoof, Yanhua Mao, Roy McElmurry
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
