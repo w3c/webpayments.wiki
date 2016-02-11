@@ -62,3 +62,16 @@ Under each issue one or more proposals are listed and following each are the:
 * Title: Payment Request Status
 * Issues Number: [35](https://github.com/w3c/webpayments/issues/35)
 * Consensus Reached: No
+
+## Separation of enrollment from payment
+
+Ian scenario: Service asks user at enrollment to register payment details for future use. API is used to retrieve those details, but no payment should actually take place."
+
+AdrianBa: There may be many occasions where a site wants to request a payment method but not to make a charge. For example, it is common to provide a credit card number to book a car rental or to make a hotel reservation but the payment is made later, in person, and potentially with a different payment method. The merchant may charge the original payment method under some circumstances (for example no show at the hotel).
+
+###Proposal 1 (Zach, AdrianBa)
+* Use amount = 0 
+###Proposal 2 (Rouslan)
+* is_billing_agreement": true
+**For periodic billing: the amount should be the estimated periodic charge amount.
+**For future charge: the amount should be the estimated future charge.
