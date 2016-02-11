@@ -82,5 +82,6 @@ Note: Issue details will be inserted closer to the meeting.
 * Facebook: Namrata Ganatra, Vipan Nalla, Blair Vanderhoof, Yanhua Mao, Roy McElmurry
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
+* Stephen Miller (DDS, Japan)
 
 Also anticipating remote participation from Samsung, Vantiv, Target, IBM (3 ... IG meeting)
