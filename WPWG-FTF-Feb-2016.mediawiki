@@ -83,4 +83,4 @@ Note: Issue details will be inserted closer to the meeting.
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
 
-Also anticipating remote participation from Samsung, Vantiv, Target
+Also anticipating remote participation from Samsung, Vantiv, Target, IBM (3 ... IG meeting)
