@@ -76,12 +76,12 @@ Note: Issue details will be inserted closer to the meeting.
 
 == Guests ==
 
-* Laurent Castillo (Gemalto)
-* Tony Arcieri (Day 1)
-* Matt de Ganon (both days), Peter Davey (Day 2)
+* Laurent Castillo (Gemalto). Also IG.
+* Tony Arcieri (WG Day 1)
+* Matt de Ganon (WG both days), Peter Davey (Day 2)
 * Facebook: Namrata Ganatra, Vipan Nalla, Blair Vanderhoof, Yanhua Mao, Roy McElmurry
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
-* Stephen Miller (DDS, Japan)
+* Stephen Miller (DDS, Japan). Also IG.
 
 Also anticipating remote participation from Samsung, Vantiv, Target, IBM (3 ... IG meeting)
