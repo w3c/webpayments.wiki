@@ -24,7 +24,9 @@ Under each issue one or more proposals are listed and following each are the:
 
   * The reasoning for this comes from the fact that user agents already hold this data and re-using for a better checkout user experience aligns precisely with one of the primary goals of this group: reducing the number of users that drop off from a checkout.
 
-  * No other pieces of data can be gathered directly from the browser. This feature would not require a direct channel of communication between the payment app and the website (feature that may be impossible to provide in some deployment scenarios such as mobile). 
+  * No other pieces of data can be gathered directly from the browser. This feature would not require a direct channel of communication between the payment app and the website (feature that may be impossible to provide in some deployment scenarios such as mobile).
+
+  * The point at which shipping address is collected during online shopping may affect cart abandonment rates, for example, collecting it at the end of the process can cause sticker shock leading to abandoned carts. Codifying its collection into a high-level API that every site is expected to use could be at odds with improving certain aspects of online commerce or potentially detrimental.
 
 ### Proposal 2
 **Getting the shipping address via this API will enable the user experience to be implemented by browsers in a way that will improve the checkout experience and is an appropriate use of the browsers ability to provide this data.**
@@ -32,6 +34,8 @@ Under each issue one or more proposals are listed and following each are the:
 * Physical good purchases are the majority of online transactions and part of that flow is the collection of shipping information. 
 
 * Shipping information is special because, unlike loyalty cards, etc, it is impossible to fulfill the transaction without it. It is both ubiquitous and critical across all physical good transactions.
+
+*  There may be an "80%" case where a high-level checkout API makes sense for collecting shipping address and other common information, like shipping option, but that high-level API should be composed of smaller low-level APIs that sites could compose together and call at times that work best for them. If the group is not yet ready to create every composable low-level API, it should focus on those that it is ready to work on and design the high-level API with composability in mind.
 
 ## Stateful vs stateless API
 * Discussion: [41](https://github.com/w3c/webpayments/issues/41)
