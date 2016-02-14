@@ -32,7 +32,7 @@ Flow Name | Author(s) | Reviewed By | Reviewed Against Specification|
 [Bitcoin Payment Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Bitcoin-Payment-Protocol-(BIP70).pml) | Adrian Hope-Bailie | Vincent Kuntz ||
 [PayPal Standard] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/PayPal-Current.pml) | Matt Saxon ||| 
 [PayPal Intermediated](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/MerchantPSPIntermediated-PayPal-Current.pml) | Matt Saxon | Dave Longley & Vincent Kuntz ||
-AliPay | Zephyr |||
+[AliPay](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AliPay/AliPay-Current.pml) | Zephyr |||
 [Apple Pay Native](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml) | Matt Saxon | Laurent Castillo ||
 [SamsungPay Init](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayInit.pml) | mountie |||
 [SamsungPay Use](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayUse.pml) | mountie |||
