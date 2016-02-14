@@ -1,7 +1,7 @@
 A group of members (co-ordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
 
 ## Objectives
-* Verify whether and how the proposals (from Zach Koch and from the Web Payments Community Group) support flows in use in real life
+* Verify whether and how the proposals support flows in use in real life
 * Identify any enhancements to the proposed flows or API to meet real life needs
 
 ## Approach
@@ -13,35 +13,33 @@ A group of members (co-ordinated by @mattsaxon) has taken on the action of docum
 
 ## Meetings
 11:00 UTC for 1 hour every 2 weeks
-Conducted via GeneSys meeting centre
-IRC channel #wpwg
 
 ## Flows to be analysed
 
 Note: Our "prioritized" flows are those that were submitted by Working Group participants by 7 January 2016.
 
-
-Review Cycle 1 - TF Review completed, ready for WG review
-* Credit/Debit/Charge Cards [Standard](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml), [3DS](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml), [Tokenisation](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml) - Author: mattsaxon
-* [SEPA Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml) - Authors: cyrilvignet & mattsaxon
-* [Masterpass](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml) - Author: laurentcastillo
-* [Realtime Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/RealTime/RealTimePayments.pml) - Author: vincentkuntz
-
-Review Cycle 2 - Questions to Author by 29th January 2016, Pull Request submitted by 4th February 2016
-* [PSP Hosted Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/PSPHosted-CardPayment-Current.pml) - Author: mattsaxon
-* [Bank Supplied Wallet](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/BankMobileWalletsCheckout.pml) - Author: laurentcastillo
-* [SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/DirectDebit/SDD-One-Off-e-Mandate.pml) - Author: fredmeignien
-* BitCoin - [Basic](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Basic-Bitcoin-Transfer.pml), [Bitcoin Payment Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Bitcoin-Payment-Protocol-(BIP70).pml) - Author: adrianhopebailie
-* PayPal [Standard] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/PayPal-Current.pml), [Intermediated](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/MerchantPSPIntermediated-PayPal-Current.pml) - Author: mattsaxon
-
-Review Cycle 3 - Questions to Authors by 12th February 2016, Pull Request submitted by 18th February 2016
-* AliPay - @Zephyr (complete, but needs laying out in PlantUML)
-* Apple Pay [Native-App](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml) - Author: mattsaxon
-* Samsung Pay [SamsungPay Init](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayInit.pml), [SamsungPay Use](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayUse.pml) - Author: mountie
-* [Escrow Payment - Customer Protection case](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/Escrow/CustomerProtect.pml) - Author: mountie
-* [Cross Border Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CrossBorder/CrossBorderCreditTransferWithForeignCurrency.pml) - Author: vincentkuntz
-* [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) - Author: mattsaxon
-* [Interledger Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ILP/Interledger%20-%20Universal%20mode.pml) - Author: adrianhopebailie
+Flow Name | Author(s) | Reviewed By | Reviewed Against Specification|
+----------|-----------|-------------|-------------------------------|
+[Legacy Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml) | Matt Saxon |||
+[Card with 3DS](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml) | Matt Saxon | Ian Jacobs ||
+[JIT Tokenised Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml) | Matt Saxon |||
+[SEPA Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml) | Cyril Vignet & Matt Saxon |||
+[Masterpass](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml) |Laurent Castillo |||
+[Realtime Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/RealTime/RealTimePayments.pml)| Vincent Kuntz |||
+[PSP Hosted Payment](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/PSPHosted-CardPayment-Current.pml) | Matt Saxon | Vincent Kuntz||
+[Bank Supplied Wallet](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/BankMobileWalletsCheckout.pml) | Laurent Castillo | Vincent Kuntz ||
+[SEPA Direct Debit] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/DirectDebit/SDD-One-Off-e-Mandate.pml) | Fred Meignien | Vincent Kuntz ||
+[Bitcoin Payment Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Bitcoin/Bitcoin-Payment-Protocol-(BIP70).pml) | Adrian Hope-Bailie | Vincent Kuntz ||
+[PayPal Standard] (http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/PayPal-Current.pml) | Matt Saxon ||| 
+[PayPal Intermediated](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/PayPal/MerchantPSPIntermediated-PayPal-Current.pml) | Matt Saxon | Dave Longley & Vincent Kuntz ||
+AliPay | Zephyr |||
+[Apple Pay Native](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ApplePay/ApplePay-Native-Current.pml) | Matt Saxon | Laurent Castillo ||
+[SamsungPay Init](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayInit.pml) | mountie |||
+[SamsungPay Use](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/SamsungPay/SamsungPayUse.pml) | mountie |||
+[Escrow Payment - Customer Protection case](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/Escrow/CustomerProtect.pml) | mountie |||
+[Cross Border Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CrossBorder/CrossBorderCreditTransferWithForeignCurrency.pml) | Vincent Kuntz |||
+[General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) | Matt Saxon |||
+[Interledger Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ILP/Interledger%20-%20Universal%20mode.pml) | Adrian Hope-Bailie |||
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
