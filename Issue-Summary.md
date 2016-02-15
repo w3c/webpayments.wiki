@@ -9,6 +9,8 @@ Under each issue one or more proposals are listed and following each are the:
 * Proposals: [63](https://github.com/w3c/webpayments/issues/63) - January 21
 * Consensus Reached: No
 
+QUESTION: Does this issue include the "events model" question? Or should that live outside this?
+
 ### Proposal
 **The Web Payments browser API SHOULD NOT support the collection of shipping information through API calls**
 
