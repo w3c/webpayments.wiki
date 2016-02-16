@@ -39,6 +39,7 @@ Note: Issue details will be inserted closer to the meeting; see [https://github.
 * 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
 ** Web Payments CG Browser API Demo - 30 minutes (Manu)
 ** Verifiable Claims Ecosystem Demo as it relates to Payments - 30 minutes (Manu)
+** Demo of full payment flow using polyfill of paymentRequest proposal - 30 minutes (Adrian/Stefan)
 * 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
 * 14:00-17:30: Issue management strategy, Issues (break as needed)
 * Dinner
