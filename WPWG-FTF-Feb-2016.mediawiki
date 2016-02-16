@@ -30,7 +30,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 
 == Agenda ==
 
-Note: Issue details will be inserted closer to the meeting.
+Note: Issue details will be inserted closer to the meeting; see [https://github.com/w3c/webpayments/wiki/Issue-Summary](Issue summary)
 
 === 23 Feb ===
 * 08:30-09:00: Setup
