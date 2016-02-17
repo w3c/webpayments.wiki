@@ -38,6 +38,9 @@ It is suggested that these should be modelled in the API as generic statuses wit
 # Risk Processing
 Many deferred payment methods (or those that allow reversal in dispute) need to support risk processing, so the merchant can decide if it wishes to accept the payment credentials, e.g. blacklisting of credit cards that are used frequently or correlation with geographic location. Items such as address verification are also used. The API flows need to support insertion of these checks into the flow at the appropriate point and also the availability of credentials to perform the check, e.g. location (IP address?), addresses (email, shipping), identity. This obviously has implications of privacy, so the acceptance of information transfer will be to be part of the UX. 
 
+# Regulatory requirements
+Emerging regulations like PSD 2 need to be considered. For example PSD 2 calls for 'Strong Authentication' of payment initiation.
+
 #Payment Settlement
 Although the payment settlement is not part of the API as such, the different settlement channels will add entry requirements at the API level. To illustrate this comment, a small example: if the payment is executed through a credit transfer or a direct debit, the API must capture the account details of the payee and the payer, so that the payment may be executed. In today's ecosystem, in most case web merchants are sending their bank account information through the purchase confirmation, as no possibility exists to initiate the payment directly or alternatively, the merchant's PSP could provide a link to the bank interface to execute the payment.
 Remark: we should probably document this latter flow as an additional flow (use today in Belgium already).
