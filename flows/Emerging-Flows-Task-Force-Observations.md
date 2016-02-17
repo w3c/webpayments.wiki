@@ -3,7 +3,7 @@ This page is a working page to keep track of the emerging thoughts from the Flow
 #3DS 1.0
 The proposed flows don't address 3DS authentication directly, although there is nothing stopping these interactions occurring outside of the proposed flows. This will obviously add complexity for merchants for integration, likely result in different experiences and be less intuitive to users. It would make sense for the WG to look to create reference implementatons either for 3DS 1.0 or the forthcoming 2.0 specification http://www.emvco.com/specifications.aspx?id=299
 
-#Tokenisation (ref issue [#11](https://github.com/w3c/webpayments/issues/11)
+#Tokenisation :ref issue [#11](https://github.com/w3c/webpayments/issues/11)
 The proposed flows don't allow for transient tokenisation of card details in their vanilla form. People are likely to be faimilar with the pre-tokenisation as used by ApplePay, where the tokens are generated in a client OS prior to payment and presented at payment time. In transient tokenisation, the token is generated when the user enters their card details at payment time. It is a mechanism to prevent PAN details transmitted on the wire to the merchant.
 
 In this situation, the tokenisation algorithm and key must to shared/exchanged with the Merchant PSP at payment time today, meaning the Merchant PSP has code running in the user-agent.
