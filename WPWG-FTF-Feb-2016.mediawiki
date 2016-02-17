@@ -74,6 +74,13 @@ Note: Issue details will be inserted closer to the meeting; see [https://github.
 *** We plan to list issues here by 16 Feb at the latest
 * Plan to get to FPWD
 * Testing
+* Adoption/Transition (from Matt Saxon)
+**Finding the relevant payment application
+**If merchant can prefer one payment app over another if there are multiple apps that can perform the same method
+**Fall-back methods when no such app exists (or the shopper doesn't want to sign-up to the terms & conditions)
+**What our expectation is for situations where the merchant wants to override the 1.0 implementations to better control the flow
+
+
 
 == Guests ==
 
