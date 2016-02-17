@@ -69,6 +69,12 @@ QUESTION: Does this issue include the "events model" question? Or should that li
 * Issues Number: [35](https://github.com/w3c/webpayments/issues/35)
 * Consensus Reached: No
 
+### Difference 8:
+* Title: HTTP API
+* Issues Number: [97](https://github.com/w3c/webpayments/issues/35)
+* Consensus Reached: Yes, it has been agreed we need an HTTP API< but it is consider lowed priority
+
+
 ## Separation of enrollment from payment
 
 Ian scenario: Service asks user at enrollment to register payment details for future use. API is used to retrieve those details, but no payment should actually take place."
