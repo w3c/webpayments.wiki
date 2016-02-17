@@ -71,7 +71,7 @@ QUESTION: Does this issue include the "events model" question? Or should that li
 
 ### Difference 8:
 * Title: HTTP API
-* Issues Number: [97](https://github.com/w3c/webpayments/issues/35)
+* Issues Number: [97](https://github.com/w3c/webpayments/issues/97) [17](https://github.com/w3c/webpayments/issues/17)
 * Consensus Reached: Yes, it has been agreed we need an HTTP API< but it is consider lowed priority
 
 
