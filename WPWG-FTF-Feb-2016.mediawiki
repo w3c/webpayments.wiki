@@ -68,6 +68,7 @@ Note: Issue details will be inserted closer to the meeting; see [https://github.
 *** Developer views
 *** JavaScript evolution (coordinate with TC39?)
 *** W3C experience with API design
+*** What are key requirements (e.g., include shipping)
 *** Flow support
 *** Cost of adoption (e.g., modification of existing systems)
 ** Issue review
