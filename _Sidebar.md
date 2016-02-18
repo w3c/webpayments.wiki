@@ -3,7 +3,6 @@
 [[How we work|How-the-Working-Group-works]]
 
 [[Meetings]]
-- [[11 Feb Teleconf|Agenda-20160211]]
 - [[Feb 2016 FTF|WPWG-FTF-Feb-2016]]
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
