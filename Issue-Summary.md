@@ -39,6 +39,10 @@ QUESTION: Does this issue include the "events model" question? Or should that li
 
 *  There may be an "80%" case where a high-level checkout API makes sense for collecting shipping address and other common information, like shipping option, but that high-level API should be composed of smaller low-level APIs that sites could compose together and call at times that work best for them. If the group is not yet ready to create every composable low-level API, it should focus on those that it is ready to work on and design the high-level API with composability in mind.
 
+  * Websites often need to collect a variety of different pieces of information in order to aid people in their online shopping experience. This may include collecting shipping address information, loyalty cards, coupons, etc. Sometimes websites will want to collect this information at different times. This speaks to a need to have a low-level API for requesting information **outside** of a checkout flow. However, if they do want to collect that information during a checkout flow, it would be ideal if the user agent could simplify the UI experience for the user so they aren't taken through multiple screens if unnecessary.
+
+  * There seem to be two low-level primitives involved here: obtaining customer information and requesting payment. We could define each of these as low-level APIs and then create a high-level checkout API that can be started to unify the UI when a website wants to ask for information and then request payment all at once.
+
 ## Stateful vs stateless API
 * Discussion: [41](https://github.com/w3c/webpayments/issues/41)
 * Proposals: [64](https://github.com/w3c/webpayments/issues/64)
