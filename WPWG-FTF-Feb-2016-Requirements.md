@@ -1,6 +1,6 @@
 This purpose of this document is to help structure discussion at the February Face-to-Face meeting of the Web Payments Working Group. This document does not reflect group consensus.
 
-The document includes a list of requirements. The group has not agreed to these requirements. In some cases, there is a set of related requiremnts, some of which are mutually exclusive.  The goal of this exercise is to discuss them at the face-to-face meeting and determine whether there is consensus (or not). This is not an exhaustive list of requirements but is intended to cover some of the issues the group has been discussing.
+The document includes a list of requirements. The group has **not** agreed to these requirements. In some cases, there is a set of related requirements, some of which are mutually exclusive.  The goal of this exercise is to discuss the requirements at the face-to-face meeting and determine where there is consensus (or not). This is not an exhaustive list of requirements but is intended to cover some of the issues the group has been discussing.
 
 Web Payments Working Group participants are invited to add to this document.
 
