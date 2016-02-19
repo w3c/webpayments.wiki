@@ -31,7 +31,11 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 
 == Agenda ==
 
-Note: Issue details will be inserted closer to the meeting; see [https://github.com/w3c/webpayments/wiki/Issue-Summary issue summary]
+We will be fleshing out the agenda by collating information from:
+ * [https://github.com/w3c/webpayments/wiki/Issue-Summary issue summary]
+ * [https://github.com/w3c/webpayments/issues/89 prioritized issues thread on github]
+ * [https://github.com/w3c/webpayments/wiki/WPWG-FTF-Feb-2016-Requirements requirements list]
+
 
 === 23 Feb ===
 * 08:30-09:00: Setup
