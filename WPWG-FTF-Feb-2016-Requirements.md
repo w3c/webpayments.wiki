@@ -4,7 +4,7 @@ The document includes a list of requirements. The group has not agreed to these 
 
 Web Payments Working Group participants are invited to add to this document.
 
-Questions? Ian Jacobs <ij@w3.org>
+Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 # General assumptions about user agent 
 
