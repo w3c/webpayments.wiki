@@ -2,6 +2,8 @@ This purpose of this document is to help structure discussion at the February Fa
 
 The document includes a list of requirements. The group has **not** agreed to these requirements. In some cases, there is a set of related requirements, some of which are mutually exclusive.  The goal of this exercise is to discuss the requirements at the face-to-face meeting and determine where there is consensus (or not). This is not an exhaustive list of requirements but is intended to cover some of the issues the group has been discussing.
 
+Also note that this is not the only tool that the Working Group will use to determine a path forward. See also the flows, developer considerations, etc.
+
 Web Payments Working Group participants are invited to add to this document.
 
 Questions? Ian Jacobs &lt;ij@w3.org&gt;
