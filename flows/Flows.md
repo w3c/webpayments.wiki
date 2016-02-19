@@ -42,7 +42,7 @@ Flow Name | Author(s) | Reviewed By | Reviewed Against Specification|
 [Escrow Payment - Customer Protection case](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/mountielee/webpayments/patch-1/PaymentFlows/Escrow/CustomerProtect.pml) | mountie |||
 [Cross Border Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CrossBorder/CrossBorderCreditTransferWithForeignCurrency.pml) | Vincent Kuntz |||
 [General Redirect](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MerchantPSPIntermediated-GenericRedirectPayment-Current.pml) | Matt Saxon |||
-[Interledger Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ILP/Interledger%20-%20Universal%20mode.pml) | Adrian Hope-Bailie |||
+[Interledger Protocol](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/ILP/Interledger-UniversalMode.pml) | Adrian Hope-Bailie |||
 
 ## Tools
 * [GitHub for storage](https://github.com/w3c/webpayments/tree/gh-pages/PaymentFlows)
