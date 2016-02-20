@@ -41,8 +41,8 @@ We will be fleshing out the agenda by collating information from:
 * 09:00-10:30: Welcome, Flows
 * 10:30-11:00: Break
 * 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
-** Web Payments CG Browser API Demo - 30 minutes (Manu)
-** Verifiable Claims Ecosystem Demo as it relates to Payments - 30 minutes (Manu)
+** [https://docs.google.com/presentation/d/1ckU7ZJWmKqtbygAgN2BZhx6aT1fYe6DZsS_WntJ8UK4/edit Web Payments CG Payments API and Checkout API Demo] - 30 minutes (Manu)
+** [https://docs.google.com/presentation/d/1SJahZgGCqB5aGG8TCQ_cmQMNtCxUruAoKe7Izl02rig/edit Payments and Verifiable Claims]  - 30 minutes (Manu)
 ** Demo of full payment flow using polyfill of paymentRequest proposal - 30 minutes (Adrian/Stefan)
 * 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
 * 14:00-17:30: Issue management strategy, Issues (break as needed)
