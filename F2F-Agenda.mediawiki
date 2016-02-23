@@ -8,7 +8,7 @@ We will be fleshing out the agenda by collating information from:
 * 09:00-09:10: Intros
 * 09:10-09:20: Background (Nick)
 * 09:20-09:30: [https://github.com/w3c/webpayments/wiki/A-Payments-Initiation-Architecture-for-the-Web Architecture] Overview (Adrian)
-* 09:30-10:30: [https://github.com/w3c/webpayments/wiki/Flows Flows] Matt Saxon ([https://github.com/w3c/webpayments/blob/gh-pages/Flow.Update.pptx Slides]
+* 09:30-10:30: [https://github.com/w3c/webpayments/wiki/Flows Flows] (Matt Saxon) ([https://github.com/w3c/webpayments/blob/gh-pages/Flow.Update.pptx Slides])
 * 10:30-11:00: Break
 * 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
 ** Google/Microsoft Proposal - 30 minutes (Zach/AdrianB)
