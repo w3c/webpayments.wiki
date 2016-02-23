@@ -11,6 +11,7 @@ We will be fleshing out the agenda by collating information from:
 * 09:30-10:30: Flows (Matt)
 * 10:30-11:00: Break
 * 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
+** Google/Microsoft Proposal - 30 minutes (Manu)
 ** [https://docs.google.com/presentation/d/1ckU7ZJWmKqtbygAgN2BZhx6aT1fYe6DZsS_WntJ8UK4/edit Web Payments CG Payments API and Checkout API Demo] - 30 minutes (Manu)
 ** Demo of full payment flow using polyfill of paymentRequest proposal - 30 minutes (Adrian/Stefan)
 ** [https://www.lucidchart.com/documents/edit/343a7484-c5e1-4569-bb94-1e0201d8dd27/0 UX wireframes] - 15 minutes (Adrian)
