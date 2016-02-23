@@ -36,6 +36,7 @@ These are the specifications of the two proposals that are being developed in pa
  * [Payment Method Identifiers](http://wicg.github.io/paymentrequest/specs/method-identifiers.html).
  * [Payment Request API](http://wicg.github.io/paymentrequest/specs/paymentrequest.html)
  * [Payment App Registration](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
+ * [Basic Card Payment](http://wicg.github.io/paymentrequest/specs/basic-card-payment.html)
 
 We have also begun to track [differences between the proposals](https://github.com/w3c/webpayments/wiki/Key-Differences-Between-Current-Proposals-to-WG).
 
