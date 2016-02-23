@@ -31,31 +31,7 @@ This is a list of hotels near the meeting venue. There are no special rates for 
 
 == Agenda ==
 
-We will be fleshing out the agenda by collating information from:
-* [https://github.com/w3c/webpayments/wiki/Issue-Summary Issue summary]
-* [https://github.com/w3c/webpayments/issues/89 Issues thread on github]
-* [https://github.com/w3c/webpayments/wiki/WPWG-FTF-Feb-2016-Requirements Candidate requirements]
-
-=== 23 Feb ===
-* 08:30-09:00: Setup
-* 09:00-10:30: Welcome, Flows
-* 10:30-11:00: Break
-* 11:00-13:00: Demos. These may generate issues and therefore are scheduled before we begin issue management. We will list demos as we get commitments from people.
-** [https://docs.google.com/presentation/d/1ckU7ZJWmKqtbygAgN2BZhx6aT1fYe6DZsS_WntJ8UK4/edit Web Payments CG Payments API and Checkout API Demo] - 30 minutes (Manu)
-** [https://docs.google.com/presentation/d/1SJahZgGCqB5aGG8TCQ_cmQMNtCxUruAoKe7Izl02rig/edit Payments and Verifiable Claims]  - 30 minutes (Manu)
-** Demo of full payment flow using polyfill of paymentRequest proposal - 30 minutes (Adrian/Stefan)
-* 13:00-14:00: Lunch. (Note: Ian and Nick have another commitment)
-* 14:00-17:30: Issue management strategy, Issues (break as needed)
-* Dinner
-
-=== 24 Feb ===
-
-* 08:30-09:00: Setup
-* 09:00-13:00 Issues (breaks as needed)
-* 13:00-14:00: Lunch
-* 14:00-16:00 Issues (breaks as needed)
-* 16:00-17:00 Next steps, plan to reach FPWD
-* Dinner
+Moved to stand-alone [[F2F Agenda]] page
 
 === Agenda Notes ===
 * Plan a late lunch so that Nick/Ian can go to an appointment 1-2:30.
