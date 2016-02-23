@@ -32,6 +32,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 * It must be possible to initiate payment without specification of the final amount.
 * It must be possible to register a payment instrument independent of a specific transaction.
+* It must be possible to provide different prices, where there is a dependency on which payment instrument is selected.
 
 # Shipping Information
 
