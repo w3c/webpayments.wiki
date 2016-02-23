@@ -43,8 +43,8 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 ## Requirements
 
-* It must be possible for the user agent to offer a single user experience that includes both capture of payment application information and shipping information.
-* It must be possible for the user agent to offer a single user experience that includes only the capture of payment application information.
+* It must be possible for the user agent to offer a single user experience that includes both selection of payment app and shipping information.
+* It must be possible for the user agent to offer a single user experience that includes only the selection of payment app.
 * For transactions where a shipping address is required before authorizing payment, it must be possible to satisfy that constraint.
 * It must be possible to update the final price based on shipping information.
 * It must be possible to change the shipping information any number of times as part of a single user experience for a given transaction.
