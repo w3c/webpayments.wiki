@@ -72,7 +72,6 @@ Moved to stand-alone [[F2F Agenda]] page
 * Sanjay Bakshi (Intel)
 * Mark Watson (Netflix)
 * Stephen Miller (DDS, Japan). Also IG.
-* Normand Provost (Desjardins). 
 
 Also anticipating remote participation from Samsung, Vantiv, Target (SG and MM), IBM (3 ... IG meeting), Mark D'Agostino (Deloitte for IG), Walmart if not in person, MIT, ETA
 
