@@ -49,6 +49,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * It must be possible to update the final price based on shipping information.
 * It must be possible to change the shipping information any number of times as part of a single user experience for a given transaction.
 * It must be possible to update the shipping information without updating the price.
+* It must be possible to update the shipping information before displaying price information.
 * It is not a requirement that a merchant be able to use the API to capture shipping information outside of a payment.
 * It must be possible to update payment request data asynchronously (e.g., price based on shipping information). (The corollary is the UI should not be blocking.)
 
