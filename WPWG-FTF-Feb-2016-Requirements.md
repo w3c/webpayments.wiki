@@ -25,6 +25,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * The API must not expose user data without user consent.
 * The user must always be able to cancel a payment request before it is carried out.
 * Merchant knows how to handle response data from any accepted payment app.
+* Data security is dependent on payment app
 
 # Payment Scenarios
 
