@@ -26,6 +26,7 @@ We will be fleshing out the agenda by collating information from:
 * 13:00-14:00: Lunch
 * 14:00-16:00 Issues (breaks as needed)
 * 16:00-17:00 Next steps, plan to reach FPWD
+** Update Flows task force priorities?
 * Dinner
 
 === To be scheduled ===
