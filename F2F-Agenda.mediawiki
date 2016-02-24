@@ -22,13 +22,12 @@ We will be fleshing out the agenda by collating information from:
 === 24 Feb ===
 
 * 08:30-09:00: Setup
-* 09:00-13:00 Issues (breaks as needed)
+* 09:00-11:00: Requirements
+* 11:00-11:30: Break
+* 11:30-13:00: Breakouts (API design and Flows/Requirements)
 * 13:00-14:00: Lunch
-* 14:00-16:00 Issues (breaks as needed)
+* 14:00-16:00 TBD
+** [https://docs.google.com/presentation/d/1SJahZgGCqB5aGG8TCQ_cmQMNtCxUruAoKe7Izl02rig/edit Payments and Verifiable Claims]
+** IoT video (Nick) 
 * 16:00-17:00 Next steps, plan to reach FPWD
-** Update Flows task force priorities?
 * Dinner
-
-=== To be scheduled ===
-* [https://docs.google.com/presentation/d/1SJahZgGCqB5aGG8TCQ_cmQMNtCxUruAoKe7Izl02rig/edit Payments and Verifiable Claims]  - 30 minutes (Manu)
-* IoT demo (Nick) 
