@@ -49,8 +49,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 ** ACTION: Vincent to share info with the group about how ISO20022 discusses payment obligations.
 * It must be possible call the API prior to knowing the final amount.
 * It must be possible to register a payment instrument independent of a specific transaction.
-* It must be possible to provide different prices, where there is a dependency on which payment method is selected.
-** IJ observes that we seem to be nearing consensus on this as of 24 Feb 2016
+* It should be possible to specify prices that vary based on payment method (Consensus 2016-02-24)
 * It must be possible to specify a recurring payment via the API without providing any details about the nature of that recurring payment.
 * It must be possible to specify a recurring payment via the API, where the API is how the user gives consent to the obligation details.
 ** E.g., a flag that says "this will be a recurring payment"
