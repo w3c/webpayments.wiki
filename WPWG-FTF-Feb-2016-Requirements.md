@@ -131,7 +131,7 @@ Note: Shipping information above is intended to be distinct from billing informa
 
 * It must be possible to register a payment instrument independent of a specific transaction.
 * The API must allow the merchant to determine whether the user has registered an app associated with the origin of the merchant.
-* The API must allow the merchant to determine whether the user has registered an app associated with the origin of the merchant, unless the user disables that feature.
+* The API must allow the merchant to determine whether the user has registered an app associated with the origin of the merchant, but only with user consent.
 
 ## Questions
 
