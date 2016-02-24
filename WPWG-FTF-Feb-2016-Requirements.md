@@ -81,6 +81,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * The source of shipping information is out of scope for the API used to make a payment.
 * It must be possible for the user to procure shipping information from other services.
 * It must be possible to specify split shipping: multiple shipping addresses for transactions that involve shipping multiple items.
+* It must be possible to provide both billing information and shipping information; for example VAT may be applied basedon billing address rather than where the item is shipped.
 
 Note: Shipping information above is intended to be distinct from billing information.
 
