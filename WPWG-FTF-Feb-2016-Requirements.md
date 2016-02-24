@@ -147,7 +147,8 @@ Note: Shipping information above is intended to be distinct from billing informa
 * It must be possible for the merchant to provide labels for user information procured via the API.
 * It must be possible for the merchant to specify a preferred order when displaying payment apps.
 * It must be possible for the user to specify a preferred order when displaying payment apps.
-
+* The user must be able set a default payment method.
+* The user must be able set a default payment method per origin.
 # Security
 
 * It is not a requirement that payment only be initiated with detectable user presence.
