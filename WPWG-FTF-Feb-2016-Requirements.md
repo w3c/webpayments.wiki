@@ -45,12 +45,15 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 ## Requirements
 
 * It must be possible to use the API to establish a payment obligation without a specified amount.
+** E.g., flag that says "this is just an authorization"
 ** ACTION: Vincent to share info with the group about how ISO20022 discusses payment obligations.
 * It must be possible call the API prior to knowing the final amount.
 * It must be possible to register a payment instrument independent of a specific transaction.
-* It must be possible to provide different prices, where there is a dependency on which payment instrument is selected.
+* It must be possible to provide different prices, where there is a dependency on which payment method is selected.
 * It must be possible to specify a recurring payment via the API, where the API is how the user gives consent to the obligation details.
+** E.g., a flag that says "this will be a recurring payment"
 ** Subscription services, donations.
+* It must be possible for the user to revoke previous consent for a recurring payment.
 
 # Shipping Information
 
