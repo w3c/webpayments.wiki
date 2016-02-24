@@ -29,21 +29,28 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 # General requirements
 
-* The API must not expose user data without user consent (including consent to reuse information for recurring payments, authentication in various contexts etc.) 
+* The API (Implementation of the API?) must not expose user-provided data without user consent (including consent to reuse information for recurring payments, etc.) 
 ** See advice from the Privacy Interest Group
+** See EU privacy-by-design
 ** See TAG advice on long-lived identifiers
-** ACTION: Ian to work with Wendy to get Privacy Interest Group feedback on data protection.
+** Is there a requirement here related to identity providers?
+** ACTION: Ian to work with Wendy to get Privacy Interest Group feedback on user data protection.
+* The merchant must be able to request user data.
 * The user must always be able to cancel a payment request before it is carried out.
-* Merchant knows how to handle response data from any accepted payment app.
+* Merchant knows how to handle response data from any accepted payment method.
 * Payment apps determine the security mechanisms used to secure data outside the API.
 
 # Payment Scenarios
 
 ## Requirements
 
-* It must be possible to initiate payment without specification of the final amount.
+* It must be possible to use the API to establish a payment obligation without a specified amount.
+** ACTION: Vincent to share info with the group about how ISO20022 discusses payment obligations.
+* It must be possible call the API prior to knowing the final amount.
 * It must be possible to register a payment instrument independent of a specific transaction.
 * It must be possible to provide different prices, where there is a dependency on which payment instrument is selected.
+* It must be possible to specify a recurring payment via the API, where the API is how the user gives consent to the obligation details.
+** Subscription services, donations.
 
 # Shipping Information
 
@@ -122,6 +129,10 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * The user agent must present a trustworthy UI.
 * It must be possible for the merchant to specify a preferred order when displaying payment apps.
 * It must be possible for the user to specify a preferred order when displaying payment apps.
+
+# Security
+
+* It is not a requirement that payment only be initiated with detectable user presence.
 
 # Miscellaneous Notes
 
