@@ -98,6 +98,7 @@ Note: Shipping information above is intended to be distinct from billing informa
 
 ## Requirements
 
+* Every payment method identifier must be affiliated with a payment method response specification.
 * It must be possible for anyone to mint a payment method identifier for any payment instrument.
 * It must be possible for the Working Group to mint a payment method identifier for any payment instrument.
 * It must be possible for the anyone to mint a payment method identifier for an method under their control.
