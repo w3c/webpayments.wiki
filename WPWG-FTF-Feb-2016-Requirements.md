@@ -21,13 +21,18 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 # General design goals
 
-* Create a streamlined user experience to reduce cart abandonment. This includes minimizing the number of steps a user must complete to make a payment, reducing or eliminating data entry, and so on.
+* Streamline the checkout experience.
+* Striking a balance between giving merchants tools to improve the retail experience while empowering users to make informed choices --with enhanced usability-- for their purchase decisions. 
+** How will we gather data to demonstrate that the API does so?
 * For the first version, keep the API to the minimum viable API to address common ecommerce transactions.
-* Limit API capabilities to those that are useful independnet of which payment application the user selects.
+* Limit API capabilities to those that are useful independent of which payment application the user selects.
 
 # General requirements
 
-* The API must not expose user data without user consent.
+* The API must not expose user data without user consent (including consent to reuse information for recurring payments, authentication in various contexts etc.) 
+** See advice from the Privacy Interest Group
+** See TAG advice on long-lived identifiers
+** ACTION: Ian to work with Wendy to get Privacy Interest Group feedback on data protection.
 * The user must always be able to cancel a payment request before it is carried out.
 * Merchant knows how to handle response data from any accepted payment app.
 * Payment apps determine the security mechanisms used to secure data outside the API.
