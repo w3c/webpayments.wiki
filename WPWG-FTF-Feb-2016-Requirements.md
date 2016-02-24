@@ -50,6 +50,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * It must be possible call the API prior to knowing the final amount.
 * It must be possible to register a payment instrument independent of a specific transaction.
 * It must be possible to provide different prices, where there is a dependency on which payment method is selected.
+* It must be possible to specify a recurring payment via the API without providing any details about the nature of that recurring payment.
 * It must be possible to specify a recurring payment via the API, where the API is how the user gives consent to the obligation details.
 ** E.g., a flag that says "this will be a recurring payment"
 ** Subscription services, donations.
@@ -67,11 +68,17 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * It must be possible for the user agent to offer a single user experience that includes only the selection of payment app.
 * For transactions where a shipping address is required before authorizing payment, it must be possible to satisfy that constraint.
 * It must be possible to update the final price based on shipping information.
+** Question: Is this mandatory in Europe?
+* It must be possible for the user to update the shipping information without requiring the developer to write code that updates the price.
 * It must be possible to change the shipping information any number of times as part of a single user experience for a given transaction.
-* It must be possible to update the shipping information without updating the price.
 * It must be possible to update the shipping information before displaying price information.
-* It is not a requirement that a merchant be able to use the API to capture shipping information outside of a payment.
+* It is not a requirement that a merchant be able to use the API to capture shipping information outside of a payment. (Consensus 2016-02-23)
 * It must be possible to update payment request data asynchronously (e.g., price based on shipping information). (The corollary is the UI should not be blocking.)
+* The source of shipping information is out of scope for the API used to make a payment.
+* It must be possible for the user to procure shipping information from other services.
+* It must be possible to specify split shipping: multiple shipping addresses for transactions that involve shipping multiple items.
+
+Note: Shipping information above is intended to be distinct from billing information.
 
 ## Questions
 
@@ -86,16 +93,18 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * The API must include a standard field for a transaction identifier.
 * Because only some payment applications require a billing address, that should not be a mandatory feature of the API.
 
-# Payment Application Identifiers
+# Payment Method Identifiers
 
 ## Requirements
 
-* It must be possible for anyone to mint a payment instrument identifier for any payment instrument.
-* It must be possible for the Working Group to mint a payment instrument identifier for any payment instrument.
-* It must be possible for the anyone to mint a payment instrument identifier for an instrument under their control.
-* It must be possible to use a standard short string (e.g., "visa") to identify a payment instrument.
+* It must be possible for anyone to mint a payment method identifier for any payment instrument.
+* It must be possible for the Working Group to mint a payment method identifier for any payment instrument.
+* It must be possible for the anyone to mint a payment method identifier for an method under their control.
+* It must be possible to use a standard short string (e.g., "visa") to identify a payment method.
+* For any short string used to identify a payment method, there must be a URI equivalent.
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
-* It is not a requirement that we maintain a registry of standard payment application identifiers outside of the specification.
+* It is not a requirement that we maintain a registry of standard payment method identifiers outside of the specification.
+* It is not a requirement that we define any standard payment method identifiers.
 
 # Version information
 
@@ -130,6 +139,8 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 ## Requirements
 
 * The user agent must present a trustworthy UI.
+* It must be possible for the merchant to specify a custom display of payment app information.
+* It must be possible for the merchant to provide labels for user information procured via the API.
 * It must be possible for the merchant to specify a preferred order when displaying payment apps.
 * It must be possible for the user to specify a preferred order when displaying payment apps.
 
