@@ -4,14 +4,19 @@ The document includes a list of requirements. The group has **not** agreed to th
 
 Also note that this is not the only tool that the Working Group will use to determine a path forward. See also the flows, developer considerations, etc.
 
+Goal: 
+* Requirements are the basis of testable assertions.
+
 Web Payments Working Group participants are invited to add to this document.
 
 Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 # General assumptions about user agent 
 
-* The user agent stores information securely.
-* The user agent can present a trustworthy UI for payment that is not easily spoofable.
+* The user agent stores information securely (at least as well as it does for passwords and other sensitive user information).
+* The user agent stores information in a way that is inaccessible to web content without user consent.
+* How the user agent stores information securely is an implementation detail.
+* The user agent can present a trustworthy UI for payment.
 * User agents should distinguish themselves on the quality of the user experience.
 
 # General design goals
@@ -109,6 +114,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 ## Requirements
 
+* The user agent must present a trustworthy UI.
 * It must be possible for the merchant to specify a preferred order when displaying payment apps.
 * It must be possible for the user to specify a preferred order when displaying payment apps.
 
