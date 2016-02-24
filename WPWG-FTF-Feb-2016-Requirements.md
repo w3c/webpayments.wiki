@@ -55,6 +55,8 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 ** E.g., a flag that says "this will be a recurring payment"
 ** Subscription services, donations.
 * It must be possible for the user to revoke previous consent for a recurring payment.
+* It must be possible to pre-authorize a payment
+** E.g., use cases of hotel reservations and gas payments
 
 # Shipping Information
 
