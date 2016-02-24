@@ -105,6 +105,13 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * Do we need to specify anything around storage of payment app info?
 * How are payment apps validated at registration (to avoid spoofing, for example)?
 
+# Mediator Display
+
+## Requirements
+
+* It must be possible for the merchant to specify a preferred order when displaying payment apps.
+* It must be possible for the user to specify a preferred order when displaying payment apps.
+
 # Miscellaneous Notes
 
 * What is a payment app?
