@@ -57,6 +57,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * It must be possible for the user to revoke previous consent for a recurring payment.
 * It must be possible to pre-authorize a payment
 ** E.g., use cases of hotel reservations and gas payments
+* It must be possible to make multi-tender payments.
 
 # Shipping Information
 
