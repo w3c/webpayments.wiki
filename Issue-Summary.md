@@ -100,3 +100,5 @@ AdrianBa: There may be many occasions where a site wants to request a payment me
 * And what is role of HTTP API in remote payment apps?
 
 ## How does payment app registration work?
+
+## Multiple pricing options?
