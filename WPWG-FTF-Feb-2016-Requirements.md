@@ -58,6 +58,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 * It must be possible to pre-authorize a payment
 ** E.g., use cases of hotel reservations and gas payments
 * It must be possible to make multi-tender payments.
+* It must be possible to specify different amounts, for different currencies.
 
 # Shipping Information
 
