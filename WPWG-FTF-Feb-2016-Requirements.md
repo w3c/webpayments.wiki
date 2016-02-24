@@ -64,6 +64,7 @@ Questions? Ian Jacobs &lt;ij@w3.org&gt;
 
 ## Requirements
 
+* It must be possible for the merchant to specify which payment methods they accept.
 * It must be possible for the user agent to offer a single user experience that includes both selection of payment app and shipping information.
 * It must be possible for the user agent to offer a single user experience that includes only the selection of payment app.
 * For transactions where a shipping address is required before authorizing payment, it must be possible to satisfy that constraint.
