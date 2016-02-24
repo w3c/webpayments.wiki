@@ -147,8 +147,8 @@ Note: Shipping information above is intended to be distinct from billing informa
 * It must be possible for the merchant to provide labels for user information procured via the API.
 * It must be possible for the merchant to specify a preferred order when displaying payment apps.
 * It must be possible for the user to specify a preferred order when displaying payment apps.
-* It must be possible for the merchant to know the order of payment methods that was actually displayed.
-** (Note: That is problematic for privacy reasons.)
+* It must be possible for the merchant to know the displayed order of the accepted payment methods.
+** Note: this does not imply the merchant knowing the subset of those methods that the user has registered, but it would still reveal information about the user's preferences.
 * The user must be able set a default payment method.
 * The user must be able set a default payment method per origin.
 # Security
