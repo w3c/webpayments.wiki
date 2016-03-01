@@ -21,18 +21,17 @@ The chairs have identified two channels that it will use to solicit member input
 
 ### Timeline
 
-
-*7 Jan: All flows that are to be addressed in FPWD have been documented
-*21 Jan: First Editor’s Drafts of both specs
-*Third week of Feb: Last call for proposed changes to address outstanding issues
-*23-24: FTF meeting to review proposals for (and hopefully resolve) hard issues 
-*10 Mar: Determine whether we will meet subsequent schedule
-*17 Mar: Call for consensus to publish FPWD until 24 March
-*20-22 Mar: AC meeting (see [moratorium](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0151.html) around AC meeting)
-*24 Mar: Chairs announce resolution (which may include objections)
+* 7 Jan: All flows that are to be addressed in FPWD have been documented
+* 21 Jan: First Editor’s Drafts of both specs
+* Third week of Feb: Last call for proposed changes to address outstanding issues
+* 23-24: FTF meeting to review proposals for (and hopefully resolve) hard issues 
+* 10 Mar: Determine whether we will meet subsequent schedule
+* 17 Mar: Call for consensus to publish FPWD until 24 March
+* 20-22 Mar: AC meeting (see [moratorium](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0151.html) around AC meeting)
+* 24 Mar: Chairs announce resolution (which may include objections)
 ** Draft transition request
-*28 Mar: Send transition request to Director
+* 28 Mar: Send transition request to Director
 ** Draft publication request
-*1 Apr: Send publication request for 5 April
-*5 Apr: FPWD
+* 1 Apr: Send publication request for 5 April
+* 5 Apr: FPWD
 ** Home page news and tweet
