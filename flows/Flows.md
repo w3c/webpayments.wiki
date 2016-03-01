@@ -12,7 +12,15 @@ A group of members (co-ordinated by @mattsaxon) has taken on the action of docum
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
 
 ## Meetings
-11:00 UTC for 1 hour every 2 weeks
+15:00 UTC for 1 hour every 2 weeks. Contact mailing list for invite.
+
+## Mailing List
+public-webpayments-flows@w3.org
+
+The Archive is here
+https://lists.w3.org/Archives/Public/public-webpayments-flows/
+
+Where you can set-up a subscription
 
 ## Flows to be analysed
 
