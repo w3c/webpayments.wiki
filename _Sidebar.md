@@ -13,6 +13,3 @@ Current Work
 - [[Registration Types|RegistrationTypes]]
 - [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
 - [[Issue Summary|Issue-Summary]]
-- [[Checkout API|Checkout-API]]
-- [Web Payments CG browser payments spec](http://wicg.github.io/web-payments-browser-api/)
-- [Web Platform Incubator CG payment spec](http://wicg.github.io/paymentrequest/specs/paymentrequest.html)
