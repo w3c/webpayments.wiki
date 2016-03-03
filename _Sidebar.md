@@ -3,7 +3,7 @@
 [[How we work|How-the-Working-Group-works]]
 
 [[Meetings]]
-- [[3 March Telco|Agenda-for-3rd-March-telco]]
+- 10 March Telco
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
