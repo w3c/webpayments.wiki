@@ -12,3 +12,5 @@
 * F2F meetings
     * For editors?
     * For WG?
+        * July publication of HTTP API...meet in June to review it, payment request API?
+        * Sep FTF meeting at TPAC...prepare for CR, look at testing plan in detail
