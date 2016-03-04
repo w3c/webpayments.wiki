@@ -2,6 +2,10 @@
 
 [[How we work|How-the-Working-Group-works]]
 
+Mailing lists
+- [Public Mailing List](https://lists.w3.org/Archives/Public/public-webpayments/)
+- [Members-only Mailing List] (https://lists.w3.org/Archives/Public/private-webpayments/)
+
 [[Meetings]]
 - 10 March Telco
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
