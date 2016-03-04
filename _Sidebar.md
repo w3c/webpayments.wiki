@@ -3,7 +3,7 @@
 [[How we work|How-the-Working-Group-works]]
 
 Mailing list archives
-- [Public Mailing List](https://lists.w3.org/Archives/Public/public-webpayments/)
+- [Public Mailing List](https://lists.w3.org/Archives/Public/public-payments-wg/)
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
