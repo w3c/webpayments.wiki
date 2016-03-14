@@ -15,10 +15,18 @@ Improved interoperability between payer and payee systems will offer a number of
 * Added value through machine-readable digital payment requests and payment responses.
 
 ### Current Status
+
+* The Working Group met Face-to-face in February 2016; see a [blog post summarizing the meeting](https://www.w3.org/blog/wpwg/2016/03/04/fpwd/) as well as minutes from [day 1](https://www.w3.org/2016/02/23-wpwg-minutes) and [day 2](https://www.w3.org/2016/02/24-wpwg-minutes).
+* The Working Group [[plans|Work-Plan-for-March-2016-deliverables]] to publish First Public Working Drafts in early April of a [Payment Request API](https://w3c.github.io/browser-payment-api/specs/paymentrequest.html). The Working Group will also decide which [companion specifications](https://w3c.github.io/browser-payment-api/specs/paymentrequest.html) to publish at the same time.
+* The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API.
+* The Working Group plans to continue to work on a number of topics that are unlikely to be addressed in FPWD documents:
+** Payment application registration
+** HTTP API for making payments
+
+
 The Working Group is developing a number of resources to help guide the API development:
 
-* Representation of popular [payment flows](https://github.com/w3c/webpayments/wiki/Flows) will help us ensure that the APIs will support priority flows.
-* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]] intends to create a shared understanding of basic architectural expectations and some frequently used terminology.
+* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]] intends to create a shared understanding of basic architectural expectations and some frequently used terminology. Note: Part of this work may be folded into an [architecture specification](https://w3c.github.io/browser-payment-api/specs/architecture.html).
 
 Concurrently, participants are working on proposals for the architecture and technical details of the APIs. We have two main efforts that focus on different solutions. Once they have solidified their proposals, the Working Group as a whole will evaluate the features of each to determine whether they satisfy the priority payment flows (and how easily). The group will then chart a course forward (e.g., identifying areas where there is already strong consensus, combining features into a single specification, etc.). Our goal is to publish a single architecture (via a small number of specifications) as a First Public Working Draft around 29 March 2016. We will invite broad public review of these early drafts.
 
