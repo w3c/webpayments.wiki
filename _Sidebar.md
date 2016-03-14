@@ -12,8 +12,11 @@ Mailing list archives
 
 Current Work
 - [Plan to March 2016](https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables)
-- [Dashboard](https://waffle.io/w3c/webpayments/)
 - [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
-- [[Architecture|A-Payments-Initiation-Architecture-for-the-Web]]
-- [[Issue Summary|Issue-Summary]]
+
+Issues
+- [General](https://github.com/w3c/webpayments/issues)
+- [Payment Request](https://github.com/w3c/browser-payment-api/issues)
+- [Flows](https://github.com/w3c/webpayments-flows/issues)
+- [Dashboard](https://waffle.io/w3c/webpayments/)
