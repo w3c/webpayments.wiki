@@ -20,7 +20,7 @@ Improved interoperability between payer and payee systems will offer a number of
 * The Working Group [[plans|Work-Plan-for-March-2016-deliverables]] to publish First Public Working Drafts in early April of a [Payment Request API](https://w3c.github.io/browser-payment-api/specs/paymentrequest.html). The Working Group will also decide which [companion specifications](https://w3c.github.io/browser-payment-api/specs/paymentrequest.html) to publish at the same time.
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API.
 * The Working Group plans to continue to work on a number of topics that are unlikely to be addressed in FPWD documents:
-** Payment application registration
+** Payment application registration (see [registration types](https://github.com/w3c/webpayments/wiki/RegistrationTypes)).
 ** HTTP API for making payments
 
 The Working Group is developing a number of resources to help guide the API development:
