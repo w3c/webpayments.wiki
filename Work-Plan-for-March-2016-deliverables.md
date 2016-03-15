@@ -28,10 +28,10 @@ The chairs have identified two channels that it will use to solicit member input
 * 10 Mar: Determine whether we will meet subsequent schedule
 * 17 Mar: Call for consensus to publish FPWD until 24 March
 * 20-22 Mar: AC meeting (see [moratorium](https://lists.w3.org/Archives/Member/chairs/2015OctDec/0151.html) around AC meeting)
-* 24 Mar: Chairs announce resolution (which may include objections)
- * Draft transition request
-* 28 Mar: Send transition request to Director
+* 24 Mar: No meeting.
+* 31 Mar: Chairs announce resolution (which may include objections)
+* 31 Mar: Send transition request to Director
  * Draft publication request
-* 1 Apr: Send publication request for 5 April
-* 5 Apr: FPWD
+* 4 Apr: Send publication request for 5 April
+* 7 Apr: FPWD
  * Home page news and tweet
