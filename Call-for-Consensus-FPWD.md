@@ -1,48 +1,24 @@
-At our telecon on 17th March 2016 <-link here-> we discussed four specifications and asked for comment in advance of moving each to a first public working draft (FPWD).
+This is a Call for Consensus (CfC) to publish one or more documents as First Public Working Drafts (FPWD) of the Web Payments Working Group.
 
-The FPWD is a significant milestone in the life of any specification because...
+* Proposal 1: Publish "Payment Request API" as a FPWD <link>
+* Proposal 2: Publish "Payment Request API Architecture" as a FPWD <link>
+* Proposal 3: Publish "Payment Method Identifiers" as a FPWD <link>
+* Proposal 4: Publish "Basic Card Payment" as a FPWD <link>
 
-It is not...
+For each proposal:
 
-The call concluded with the action for me to formally issue a "call for consensus" to publish each of the four documents as FPWDs.
+* Silence will be taken to mean there is no objection, but positive responses are encouraged.
+* If there are no Formal Objections by <date>, the proposal will carry and the Chairs will request (no sooner than <date>) that the Director approve publication as FPWD(s).
 
-What are the four specifications
+Working Group participants may register a [Formal Objection](https://www.w3.org/2015/Process-20150901/#WGArchiveMinorityViews) to publishing a specification as a FPWD. Per the W3C Process: "An individual who registers a Formal Objection should cite technical arguments and propose changes that would remove the Formal Objection; these proposals may be vague or incomplete. Formal Objections that do not provide substantive arguments or rationale are unlikely to receive serious consideration by the Director."
 
-Link1
-Link2
-Link3
-Link4
+If there are Formal Objections, the Chairs plan to contact the individual(s) who made the Formal Objection to see whether there are changes that would address the concern and increase consensus to publish. Depending on the number and nature of the Formal Objections, the Chairs will make a decision either to pursue FPWD and report the Formal Objections to the Director (as required by W3C Process), or to postpone publication until there is greater consensus to publish. If there is a decision not to publish a document, we will adjust our communications to let people know about the Editor's Drafts and the decision to delay their publication as FPWDs.
 
-What does this mean?
+NOTES:
 
-If there is consensus to publish one or more of the documents as FPWDs then we publish the specifications and formally ask for a broader audience including the W3C membership to review the specifications and provide feedback on both the direction of the Web Payments Working Group's work, and specifically on each of the issues that are highlighted in the specification documents.
+* Publication as a FPWD does NOT indicate that a document is complete or represent Working Group consensus. 
+* Publication of a FPWD is a signal to the broader community that we are seeking review of the specification(s) in their early stages. To frame that discussion, we plan to publish a [blog post](https://www.w3.org/2016/03/15-wpwg-blog.txt) to accompany the publication.
+* Publication of a FPWD triggers an event under the W3C Patent Policy.
+* The Working Group discussed this Call for Consensus at its [17 March 2016 teleconference](https://www.w3.org/2016/03/17-wpwg-minutes).
 
-What are the alternatives?
-
-1. Publish all four
-
-1. Publish some of the four. It is possible for a FPWD to reference other documents which themselves have not passed that milestone. So if it were felt that some of the documents are not sufficiently mature to publish, it would possible to publish only some of the specifications as FPWD and leave the remainder as "editor's drafts". This option is probably only meaningful if the main API specification <-link-> moves to FPWD.
-
-1. Don't publish yet. If there is not consensus to publish any documents then as a group we would need to focus very hard on rapidly closing any issues out that are preventing publication
-
-What do I need to do?
-
-If you are a member of the Web Payments Working Group then we would like you to indicate on the mailing list for each specification whether you support or do not support moving to FPWD. If you do not support moving to publication for any of the specifications, I would ask you to indicate <em>as precisely as you can</em> what changes would be needed to change your position (for example with pointers to issues or pull requests in the github repos or with an articulation of the issue at hand).
-
-If you strongly object to the publications then you can also <-link-> formally object - I would  direct you to this process page which explains the specific meaning of formal object <-link-> but I'd also ask that you reach out to Adrian Hope-Bailie or myself so that we can work with you on resolving the objections.
-
-What happens next?
-
-<-insert stuff about 7 days and formal decision policy->
-
-If there is consensus around publication of one or more of the specifications, then we will do this (?what? reference process document), accompanied by this explainer text <-link-> which provides context for the milestone for W3C members and the wider community of potential reviewers
-
-tl;dr - Please respond by email to the public list with your support or otherwise for publication of
-spec 1
-spec 2
-spec 3
-spec 4
-
-Thanks 
 Nick
-
