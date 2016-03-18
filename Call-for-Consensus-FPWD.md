@@ -7,7 +7,8 @@ This is a Call for Consensus (CfC) to publish one or more documents as First Pub
 
 For each proposal:
 
-* Silence will be taken to mean there is no objection, but positive responses are encouraged.
+* We invite responses on this thread to each of the proposals.
+* Silence will be taken to mean there is no Formal Objection, but positive responses are encouraged.
 * If there are no Formal Objections by (date), the proposal will carry and the Chairs will request (no sooner than (date)) that the Director approve publication as FPWD(s).
 
 Working Group participants may register a [Formal Objection](https://www.w3.org/2015/Process-20150901/#WGArchiveMinorityViews) to publishing a specification as a FPWD. Per the W3C Process: "An individual who registers a Formal Objection should cite technical arguments and propose changes that would remove the Formal Objection; these proposals may be vague or incomplete. Formal Objections that do not provide substantive arguments or rationale are unlikely to receive serious consideration by the Director."
