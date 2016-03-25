@@ -19,3 +19,6 @@ In this Webinar we will discuss the goals of this standards effort, the emerging
 * AB: Demo (10 mins)
 * AHB: Other activities and discussions going on at W3C (e.g., security, inter ledger, verifiable attributes, regulatory impact on capabilities, maybe blockchain). (10 mins)
 * Q&A (10 mins)
+
+# Presentation
+* [template](http://www.w3.org/2016/03/mag.pptx)
