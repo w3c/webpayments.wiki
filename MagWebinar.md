@@ -12,10 +12,10 @@ In this Webinar we will discuss the goals of this standards effort, the emerging
 
 # Agenda
 
-* Intro to W3C. Background the evolution of the web platform, etc. leading to payments. (5 mins)
-* Impact of the API from the merchant perspective (10 mins)
-* Impact of the API from the processor perspective (5 mins)
-* Intro to the payment request API (10 mins)
-* Demo (10 mins)
-* Other activities and discussions going on at W3C (e.g., security, inter ledger, verifiable attributes, regulatory impact on capabilities, maybe blockchain). (10 mins)
+* IJ: Intro to W3C. Background the evolution of the web platform, etc. leading to payments. (5 mins)
+* ??: Impact of the API from the merchant perspective (10 mins)
+* NTR: Impact of the API from the processor perspective (5 mins)
+* ZK: Intro to the payment request API (10 mins)
+* AB: Demo (10 mins)
+* AHB: Other activities and discussions going on at W3C (e.g., security, inter ledger, verifiable attributes, regulatory impact on capabilities, maybe blockchain). (10 mins)
 * Q&A (10 mins)
