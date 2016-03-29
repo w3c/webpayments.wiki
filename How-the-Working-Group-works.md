@@ -64,7 +64,7 @@ Actions can be logged in the issue list and labelled as "action". They should be
 Meta-questions and high-level discussions should be logged in the issues list and labelled as "question". The group will use that thread to discuss the issue and if a member feels they have a proposal that will resolve the issue (and observes support for their ideas in the discussion) they can create a proposal.
 
 #### Proposals
-Where a question has been discussed at length by the group and a member feels they have a proposal that captures the consensus of the group they can log this as an issue and label is "proposal".
+The preferred way to achieve changes to a specification is to propose a concrete change. Where a question has been discussed at length by the group and a member feels they have a proposal that captures the consensus of the group they can log this as an issue and label is "proposal".
 
 The issue should then be assigned to one of the chairs @adrianhopebailie or @mountainhippo who will link the proposal to a meeting milestone and put it on the agenda for that meeting to be put forward, and hopefully resolved, by the group.
 
