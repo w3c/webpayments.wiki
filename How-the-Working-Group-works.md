@@ -91,6 +91,15 @@ Alternatively, you can review the document directly on the web interface of GitH
 3. Commit the changes. 
 4. Sync the document to W3C Mercurial (Ian and Manu know how to do this) 
 
+### Issue markers in specifications
+
+From [Chair email about issue markers](https://lists.w3.org/Archives/Public/public-payments-wg/2016Mar/0170.html):
+
+* When an issue is relevant to a specification and there is no  proposal in the specification, we will include an issue marker.
+* When an issue is relevant to a specification and there is corresponding text in the specification, we will include an issue marker only for the purpose of drawing attention to a specific part of the text. We will not include an issue marker using general text with a comments or question about potential alternatives. (Discussion should continue on the GitHub issues list until there are concrete proposals.)
+* When an issue is not relevant to a specification, we will not  include an issue marker in that specification.
+* Whether or not an issue is relevant to a specification, when there are concerns that the topic is out of scope for the Working Group, we will not include an issue marker in a specification until the Working Group has made a decision on the scope. This is to reduce the breadth of organizations' patent policy reviews until there is a decision from the Working Group.
+
 ## Wiki and wiki changes 
 Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [this wiki](https://github.com/w3c/webpayments/wiki/)
 
