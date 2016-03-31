@@ -33,7 +33,8 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 # Mediator Extensibility 
 
-* It may be useful formally to distinguish the mediator role from the browser role (where the Web application runs). In practice it may not be important to do so in the short term because the browser makers have indicated that they do not anticipating supporting third-party mediators.
+* It may be useful (for design purposes) to distinguish the mediator role from the browser role (where the Web application runs). 
+   * In practice it may not be important to do so in the short term because the browser makers have indicated that they do not anticipating supporting third-party mediators.
 
 # Payment App Extensibility 
 
