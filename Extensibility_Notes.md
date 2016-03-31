@@ -1,5 +1,10 @@
 Status: This page has no Web Payments Working Group consensus. Ian Jacobs has started this page to gather notes on the topic of extensibility of the components in the Payments Request API set of specifications
 
+# Things to think about
+
+* How to design the API so that we can extend it later in the WG. (That is: how do we avoid cutting off future possibilities?)
+
+
 # Payment Request API Extensibility 
 
 ## Requirements 
