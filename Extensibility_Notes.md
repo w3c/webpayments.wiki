@@ -40,5 +40,6 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 # Payment App Extensibility 
 
 * The API must support registration of and communication with third party payment applications. 
-* It is not a requirement that a mediator recognize registrations that happen with another mediator.
+* It is not a requirement that a mediator recognize registrations that happen with another mediator. 
+* It is not a requirement that mediators be able to read registration information from a third party application. (This might be an optimization to reduce the effort of multiple registrations, but it is not critical path and therefore should not be part of V1 of the API in any case.)
 * It is a requirement that any mediator that knows about a registered payment app must have access to update information when that payment app is updated.
