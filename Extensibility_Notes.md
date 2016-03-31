@@ -6,7 +6,7 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 * The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementors must be able to determine which version of the API is supported by a browser.
 
-# Payment Method 
+# Payment Method Extensibility
 
 ## Requirements 
 
