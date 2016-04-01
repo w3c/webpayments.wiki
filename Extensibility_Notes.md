@@ -5,12 +5,15 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 * How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.)
 * How can people provide custom data? Is it necessary to provide custom data through all arguments of the paymentRequest API or does the fourth argument suffice?
 
-
 # Payment Request API Extensibility 
 
 ## Requirements 
 
 * The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementors must be able to determine which version of the API is supported by a browser.
+
+## Notes
+
+* Should the list of transaction types be extensible (see issue 19)?
 
 # Payment Method Extensibility
 
