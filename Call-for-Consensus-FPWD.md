@@ -25,8 +25,10 @@ If there are Formal Objections, the Chairs plan to contact the individual(s) who
 NOTES:
 
 * Publication as a FPWD does NOT indicate that a document is complete or represent Working Group consensus. 
-* Publication of a FPWD is a signal to the broader community that we are seeking review of the specification(s) in their early stages. To frame that discussion, we plan to publish a [blog post](https://www.w3.org/2016/03/15-wpwg-blog.txt) to accompany the publication.
+* Publication of a FPWD is a signal to the broader community that we are seeking review of the specification(s) in their early stages. To frame that discussion, we plan to publish a blog post with the publication:
+  * https://www.w3.org/2016/03/15-wpwg-blog.txt
 * Publication of a FPWD triggers an event under the W3C Patent Policy.
-* The Working Group discussed this Call for Consensus at its [17 March 2016 teleconference](https://www.w3.org/2016/03/17-wpwg-minutes).
+* The Working Group discussed this Call for Consensus at its 17 March 2016 teleconference
+  * https://www.w3.org/2016/03/17-wpwg-minutes
 
 Nick
