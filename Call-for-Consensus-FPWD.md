@@ -3,10 +3,14 @@
 
 This is a Call for Consensus (CfC) to publish one or more documents as First Public Working Drafts (FPWD) of the Web Payments Working Group.
 
-* Proposal 1: Publish "Payment Request API" as a FPWD (link)
-* Proposal 2: Publish "Payment Request API Architecture" as a FPWD (link)
-* Proposal 3: Publish "Payment Method Identifiers" as a FPWD (link)
-* Proposal 4: Publish "Basic Card Payment" as a FPWD (link)
+* Proposal 1: Publish "Payment Request API" as a FPWD
+  * @@link1
+* Proposal 2: Publish "Payment Request API Architecture" as a FPWD
+  * @@link2
+* Proposal 3: Publish "Payment Method Identifiers" as a FPWD
+  * @@link3
+* Proposal 4: Publish "Basic Card Payment" as a FPWD
+  * @@link4
 
 For each proposal:
 
