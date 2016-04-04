@@ -27,8 +27,7 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 # Payment Mediator Extensibility 
 
 * It may be useful (for design purposes) to distinguish the mediator role from the browser role (where the Web application runs). 
-* It is not a requirement that a browser support third party mediator functionality as payment applications can fulfill this role. (Browser makers have indicated in any case that they do not plan to do so.)
-
+* It is not a requirement that a browser support third party mediator functionality because payment applications can fulfill this role.
 
 # Payment Method Identifier Extensibility 
 
