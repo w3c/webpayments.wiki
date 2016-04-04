@@ -51,6 +51,6 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 ## Notes
 
-* Should the list of transaction types be extensible (see issue 19)?
+* Should the list of transaction types be extensible (see [issue 19](https://github.com/w3c/browser-payment-api/issues/19))?
 
 
