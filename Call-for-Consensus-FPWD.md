@@ -15,7 +15,7 @@ This is a Call for Consensus (CfC) to publish one or more documents as First Pub
 For each proposal:
 
 * We invite responses on this thread to each of the proposals.
-* Silence will be taken to mean there is no Formal Objection, but positive responses are encouraged.
+* Silence will be taken to mean there is no Formal Objection [1], but positive responses are encouraged.
 * If there are no Formal Objections by 8 April 2016 (1pm EDT), the proposal will carry and the Chairs will request that the Director approve publication as FPWD(s).
 
 Please do not register a Formal Objection about specific issues that the Working Group has not yet resolved; Working Group discussion will continue until those issues have been resolved. Any Formal Objections should be scoped to whether the group should publish these as First Public Working Drafts, and should be accompanied by substantive arguments or rationale for consideration by the W3C Director.
