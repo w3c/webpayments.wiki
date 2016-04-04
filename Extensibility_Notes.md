@@ -22,7 +22,6 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 ## Notes 
 
 * The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Method API.
-* Question: In order to support encrypted data, do we need the API spec to explicitly say base64 support is required (or something similar)?
 
 # Payment Mediator Extensibility 
 
