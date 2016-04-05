@@ -1,5 +1,7 @@
 This is documentation of the (evolving) practices of the Web Payments Working Group.
 
+NOTE: Ian Jacobs updated this information on 5 April 2016 and plans to socialize with the WG at the 7 April 2016 teleconference.
+
 # Ways to contribute
 
 We encourage participants to contribute and there are many ways to do so, including:
@@ -31,6 +33,8 @@ To learn more about using GitHub:
 * [ReadwriteWeb primer](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
 * [Guides on GitHub](https://guides.github.com/)
 
+If you have questions about the use of GitHub or require access rights, please contact the Chairs or Team Contacts.
+
 # Mailing Lists
 
 * The Working Group's primary mailing list is public-payments-wg@w3.org ([archive](https://lists.w3.org/Archives/Public/public-payments-wg/)).
@@ -46,16 +50,39 @@ To learn more about using GitHub:
 
 # Specifications
 
+## Formatting
+
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
-* There is a proposals folder in the main repo for new proposals.
 
-# Issue and Action Tracking
+## Creating New Specifications 
 
-@@
+* If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has taken up the specification.
 
-Notes:
+## Proposing changes
 
-* We use "Milestones" in GitHub to assign due dates to action items.
+* We recommend forking the specification, making changes in your fork, then making pull requests. 
+* The Editors will merge uncontroversial pull requests without further group discussion.
+* For substantive change requests, or ones that address issues, the Working Group will discuss the proposals before they are merged.
+
+# Issues, Actions, and Decisions
+
+Many important Working Group decisions follow from issues that are raised about deliverables. The following describes general expectations about issue management
+
+## Issue States
+
+* Raised: A Working Group participant has raised an issue and there is not yet a proposal to address the issue. One way to make progress on an issue is to assign an action (with a deadline) to a participant to write a proposal to address the issue.
+* In Progress: There is one or more proposal to resolve the issue, for consideration by the Working Group.
+* Closed: The Chairs have closed the issue and no further discussion is anticipated unless there is new information. An issue may be closed for diverse reasons, including reaching a decision, indicating that the issue has been subsumed by another issue, or because the person who raised it wishes to close it without further discussion. Chairs may reopen a closed issue when presented with compelling new information, in which case the issue moves back to the "Raised" state.
+
+Use of GitHub labels for issue and action tracking.
+
+* "Raised": for the raised state
+* "Closed": for the closed state
+* "Milestones": used for action item due dates
+
+## Proposals to address issues
+
+* Participants are encouraged to write concrete proposals to address issues and to submit them as GitHub pull requests.
 
 ## Postponed issues
 
@@ -69,32 +96,3 @@ From [Chair email about issue markers](https://lists.w3.org/Archives/Public/publ
 * When an issue is relevant to a specification and there is corresponding text in the specification, we will include an issue marker only for the purpose of drawing attention to a specific part of the text. We will not include an issue marker using general text with a comments or question about potential alternatives. (Discussion should continue on the GitHub issues list until there are concrete proposals.)
 * When an issue is not relevant to a specification, we will not  include an issue marker in that specification.
 * Whether or not an issue is relevant to a specification, when there are concerns that the topic is out of scope for the Working Group, we will not include an issue marker in a specification until the Working Group has made a decision on the scope. This is to reduce the breadth of organizations' patent policy reviews until there is a decision from the Working Group.
-
-
-## Milestones
-
-The group will make extensive use of milestones in GitHub to track issues, PRs, actions etc against both goals and dates.
-
-
-#### Actions
-Actions can be logged in the issue list and labelled as "action". They should be assigned to whoever is expected to complete the action and if possible tied to a milestone for tracking.
-
-#### Questions
-Meta-questions and high-level discussions should be logged in the issues list and labelled as "question". The group will use that thread to discuss the issue and if a member feels they have a proposal that will resolve the issue (and observes support for their ideas in the discussion) they can create a proposal.
-
-#### Proposals
-The preferred way to achieve changes to a specification is to propose a concrete change. Where a question has been discussed at length by the group and a member feels they have a proposal that captures the consensus of the group they can log this as an issue and label is "proposal".
-
-The issue should then be assigned to one of the chairs @adrianhopebailie or @mountainhippo who will link the proposal to a meeting milestone and put it on the agenda for that meeting to be put forward, and hopefully resolved, by the group.
-
-### Review Comments
-
-One of the best ways of contributing to the group is to do a review and suggest changes to the documents that the group is working on. Here's how you can do that:
-
-1. Read a Web Payments document. 
-1. Fork that repository so that you can work on a local copy. 
-1. When you find an issue, make the change and issue a pull request for owner of the document to review the proposed change
-
-The owners of the document will see it and respond to you with changes that they made, requests for clarifications, or rejections and the reason the change request was rejected. 
-
-Alternatively, you can review the document directly on the web interface of GitHub without any cloning or forking, and raise issues directly on the document.
