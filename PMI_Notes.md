@@ -20,6 +20,14 @@ These are proposed in the PMI specification:
   * Other semantics are specified outside the identifiers. For example, if we include the ability for a merchant or payment application to indicate "do not support" a payment method, this information would be recorded outside of the identifiers.
 * Limit the need to access the network.
 
+# Groups and hierarchies
+
+* In a system without groups or hierarchies, the primary action associated with PMIs will be to determine the intersection of two sets of PMIs: those supported by the merchant and those registered by the user.
+  * There are related questions that are not addressed in this document (cf [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111)).
+* From the mediator implementation perspective, the easiest way to manage this for all PMIs to be independent.
+* We are aware of situations where there is a social desire to create hierarchies or groups (e.g., "visa" includes "visa credit" and "visa debit", etc.). 
+* @@Verbosity
+
 # Other considerations
 
 * URLs make it possible to associate useful resources with these identifiers (e.g., payment method specifications). However, there is a cost to servicing URIs. That cost may be high in practice (even if there is guidance to implementations NOT to dereference these URIs automatically).
