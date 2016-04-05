@@ -24,3 +24,9 @@ These are proposed in the PMI specification:
 # Other considerations
 
 * URLs make it possible to associate useful resources with these identifiers (e.g., payment method specifications). However, there is a cost to servicing URIs. That cost may be high in practice (even if there is guidance to implementations NOT to dereference these URIs automatically).
+
+# Stories
+
+* At checkout on her favorite online store, Mary has an option to choose Visa. The merchant accepts both Visa Credit and Visa Debit.
+* At checkout on her favorite online store, Mary has an option to choose between Visa Credit and Visa Debit.
+* BigShop accepts many forms of Visa payment except one sub-brand (due to terms and conditions).
