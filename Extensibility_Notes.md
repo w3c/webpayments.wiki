@@ -1,16 +1,17 @@
 Status: This page has no Web Payments Working Group consensus. Ian Jacobs has started this page to gather notes on the topic of extensibility of the components in the Payments Request API set of specifications
 
-# Things to think about
+# General API Design Considerations
 
 * How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.)
-* How can people provide custom data? Is it necessary to provide custom data through all arguments of the paymentRequest API or does the fourth argument suffice?
-
 
 # Payment App Extensibility 
 
 * The API must support registration of and communication with third party payment applications. (This is especially important if third-party mediators are uncommon).
 * Any mediator that knows about a registered payment app must have access to update information when that payment app is updated.
 * It is not a requirement that mediators expose (or share) registration information with other mediators. Although centralizing registration via a third party app could offer convenience for the user by reducing the need for multiple registrations, it is not critical path and therefore should not be part of V1 of the API.
+
+* Question: How can people provide custom data? Is it necessary to provide custom data through all arguments of the paymentRequest API or does the fourth argument suffice?
+
 
 # Payment Method Extensibility
 
