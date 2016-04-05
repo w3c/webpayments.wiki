@@ -92,7 +92,9 @@ Use of GitHub labels for issue and action tracking.
 
 ## Postponed Features
 
-* From time to time the group will resolve not to include a feature in the current version of a specification. We will use GitHub labels to indicate which of these features are "postponed" so that we can consider them in future versions.
+* From time to time the group will resolve not to include a feature in the current version of a specification. Use of GitHub labels for postponed features:
+
+* "PostponedFeature": For postponed features. (We should not say "v2" as that is unnecessarily specific.)
 
 ## Issue Markers in Specifications
 
