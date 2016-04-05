@@ -16,12 +16,12 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 ## Requirements 
 
-* The Payment Method API must support diverse payment methods. Payment method inputs and outputs will vary. (We expect payment method specifications to define expected inputs and outputs.)
-* The Payment Method API must enable the payer to supply custom data in addition to the data required by the payment method (for input or output).
+* The Payment Request API must support diverse payment methods. Payment method inputs and outputs will vary. (We expect payment method specifications to define expected inputs and outputs.)
+* The Payment Request API must enable the payer to supply custom data in addition to the data required by the payment method (for input or output).
 
 ## Notes 
 
-* The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Method API.
+* The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Request API.
 
 # Payment Mediator Extensibility 
 
