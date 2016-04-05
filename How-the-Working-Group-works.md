@@ -103,17 +103,3 @@ Alternatively, you can review the document directly on the web interface of GitH
 2. Edit the HTML document (in ReSpec format). 
 3. Commit the changes. 
 4. Sync the document to W3C Mercurial (Ian and Manu know how to do this) 
-
-### Issue markers in specifications
-
-
-## Wiki and wiki changes 
-Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [this wiki](https://github.com/w3c/webpayments/wiki/)
-
-GitHub does not send email notifications of wiki changes but it is possible to track changes to the wiki by following this ATOM feed:  
-https://github.com/w3c/webpayments/wiki.atom
-
-You can also see a history of the Wiki (and compare revisions) here:  
-https://github.com/w3c/webpayments/wiki/_history
-
-Significant changes to the wiki should be announced to the mailing list.
