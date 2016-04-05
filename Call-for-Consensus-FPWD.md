@@ -32,6 +32,7 @@ NOTES:
 * The Working Group discussed this Call for Consensus at its 17 March 2016 teleconference
   * https://www.w3.org/2016/03/17-wpwg-minutes
 
-Nick
+For the Chairs,
+Adrian Hope-Bailie
 
 [1] https://www.w3.org/2015/Process-20150901/#WGArchiveMinorityViews
