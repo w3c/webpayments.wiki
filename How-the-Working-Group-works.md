@@ -14,6 +14,13 @@ We encourage participants to contribute and there are many ways to do so, includ
 * Help communicate the group's work (e.g., via developer documentation, visuals, slide decks, etc.)
 * Raise awareness in other fora about the group's work.
 
+# Decisions
+
+* We have a [decision policy in our charter](https://www.w3.org/Payments/WG/charter-201510.html#decisions).
+* For important decisions, the Chairs will issue calls for consensus on the public mailing list that allow 7 days for responses.
+* The W3C Process Document includes more information about W3C's [expectations about consensus decisions](https://www.w3.org/2015/Process-20150901/#Consensus).
+
+
 # GitHub
 
 The Working Group manages issues and specifications on GitHub in multiple repositories:
@@ -58,12 +65,6 @@ If you have questions about the use of GitHub or require access rights, please c
 ## Creating New Specifications 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
 * If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has taken up the specification.
-
-# Decisions
-
-* We have a [decision policy in our charter](https://www.w3.org/Payments/WG/charter-201510.html#decisions).
-* For important decisions, the Chairs will issue calls for consensus on the public mailing list that allow 7 days for responses.
-* The W3C Process Document includes more information about W3C's [expectations about consensus decisions](https://www.w3.org/2015/Process-20150901/#Consensus).
 
 # Issues and Actions
 
