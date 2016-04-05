@@ -32,6 +32,10 @@ To learn more about using GitHub:
    * Track changes on the [wiki atom feed](https://github.com/w3c/webpayments/wiki.atom); see [edit history](https://github.com/w3c/webpayments/wiki/_history).
 * When you add a page that you consider important, please announce to public-payments-wg.
 
+# Specifications
+
+* We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
+
 # Issue Tracking
 
 @@
@@ -97,9 +101,3 @@ Alternatively, you can review the document directly on the web interface of GitH
 1. Documents start out with new submissions to GitHub. New artifacts should be announced on the mailing list. 
 2. Reviewers should fork the repository, edit locally and issue pull requests as above.
 3. A few weeks before FPWD for the document, it moves into ReSpec format (see Editor Workflow below) 
-
-### Editor Workflow (lifted directly from the WPIG wiki)
-1. Use git and checkout the Web Payments WG GitHub repository. 
-2. Edit the HTML document (in ReSpec format). 
-3. Commit the changes. 
-4. Sync the document to W3C Mercurial (Ian and Manu know how to do this) 
