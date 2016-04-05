@@ -32,4 +32,4 @@ NOTES:
 For the Chairs,
 Adrian Hope-Bailie
 
-[1] https://www.w3.org/2015/Process-20150901/#WGArchiveMinorityViews
+[1] https://www.w3.org/2015/Process-20150901/#Consensus
