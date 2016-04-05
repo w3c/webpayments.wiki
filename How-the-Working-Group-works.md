@@ -83,11 +83,11 @@ At a high-level, issues, actions, and decisions frequently relate as follows:
 * In Progress: There is one or more proposal to resolve the issue, for consideration by the Working Group.
 * Closed: The Chairs have closed the issue and no further discussion is anticipated unless there is new information. An issue may be closed for diverse reasons, including reaching a decision, indicating that the issue has been subsumed by another issue, or because the person who raised it wishes to close it without further discussion. Chairs may reopen a closed issue when presented with compelling new information, in which case the issue moves back to the "Raised" state.
 
-Use of GitHub labels for issue and action tracking.
+Use of GitHub:
 
-* "Raised": for the raised state
-* "Closed": for the closed state
-* "Milestones": used for action item due dates
+* "Open" and "Closed" are GitHub issue states.
+* "In Progress" is determined by the presence of a proposal associated with the issue (e.g., unmerged pull request).
+* "Milestones": label used in conjunction with action item due dates
 
 ## Postponed Features
 
