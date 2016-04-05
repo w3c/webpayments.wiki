@@ -69,7 +69,7 @@ At a high-level, issues, actions, and decisions frequently relate as follows:
 
 * A participant raises an issue (e.g., on GitHub or via the mailing list). Where possible, the participant should include a concrete proposal for how to address the issue.
 * The Chairs are responsible for prioritizing issues and seeking consensus resolutions. This is often done by assigning action items to people to create proposals for addressing the issue. Generally participants are encouraged to submit proposals as GitHub pull requests.
-* Those proposals are reviewed by the Working Group and may lead to revised proposals.
+* Those proposals are reviewed by the Working Group (by email and during meetings); this may lead to revisions.
 * When there is a decision to adopt a proposal, the issue is closed.
 * If a decision involves edits to a Working Group deliverable, the Editors will be responsible for incorporating the changes.
 
