@@ -26,6 +26,12 @@ To learn more about using GitHub:
 * The Working Group uses member-payments-wg@w3.org internal administrative matters.
 * The Working Group receives public comments on public-payments-wg@w3.org.
 
+# Wiki
+
+* Group participants are invited to create new pages in the [group's main wiki](https://github.com/w3c/webpayments/wiki/). 
+   * Track changes on the [wiki atom feed](https://github.com/w3c/webpayments/wiki.atom); see [edit history](https://github.com/w3c/webpayments/wiki/_history).
+* When you add a page that you consider important, please announce to public-payments-wg.
+
 # Issue Tracking
 
 @@
