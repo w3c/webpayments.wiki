@@ -96,8 +96,3 @@ One of the best ways of contributing to the group is to do a review and suggest 
 The owners of the document will see it and respond to you with changes that they made, requests for clarifications, or rejections and the reason the change request was rejected. 
 
 Alternatively, you can review the document directly on the web interface of GitHub without any cloning or forking, and raise issues directly on the document.
-
-### Document Creation Workflow
-1. Documents start out with new submissions to GitHub. New artifacts should be announced on the mailing list. 
-2. Reviewers should fork the repository, edit locally and issue pull requests as above.
-3. A few weeks before FPWD for the document, it moves into ReSpec format (see Editor Workflow below) 
