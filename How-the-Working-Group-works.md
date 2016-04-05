@@ -68,8 +68,8 @@ Many important Working Group decisions follow from issues that are raised about 
 
 At a high-level, issues, actions, and decisions frequently relate as follows:
 
-* A participant raises an issue (e.g., on GitHub or via the mailing list). Where possible, the participant should include a proposal for how to address the issue.
-* The Chairs are responsible for prioritizing issues and seeking consensus resolutions. This is often done by assigning action items to people to create proposals for addressing the issue.
+* A participant raises an issue (e.g., on GitHub or via the mailing list). Where possible, the participant should include a concrete proposal for how to address the issue.
+* The Chairs are responsible for prioritizing issues and seeking consensus resolutions. This is often done by assigning action items to people to create proposals for addressing the issue. Generally participants are encouraged to submit proposals as GitHub pull requests.
 * Those proposals are reviewed by the Working Group and may lead to revised proposals.
 * When there is a decision to adopt a proposal, the issue is closed.
 * If a decision involves edits to a Working Group deliverable, the Editors will be responsible for incorporating the changes.
@@ -90,11 +90,7 @@ Use of GitHub labels for issue and action tracking.
 * "Closed": for the closed state
 * "Milestones": used for action item due dates
 
-## Proposals to address issues
-
-* Participants are encouraged to write concrete proposals to address issues and to submit them as GitHub pull requests.
-
-## Postponed issues
+## Postponed Features
 
 * From time to time the group will resolve not to include a feature in the current version of a specification. We will use GitHub labels to indicate which of these features are "postponed" so that we can consider them in future versions.
 
