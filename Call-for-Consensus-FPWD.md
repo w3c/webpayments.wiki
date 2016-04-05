@@ -4,13 +4,13 @@
 This is a Call for Consensus (CfC) to publish one or more documents as First Public Working Drafts (FPWD) of the Web Payments Working Group.
 
 * Proposal 1: Publish "Payment Request API" as a FPWD
-  * @@link1
+  * https://cdn.rawgit.com/w3c/browser-payment-api/0d1d5d7ff0f1bb7b37970994f1eb719101aaccbc/fpwd/paymentrequest.html
 * Proposal 2: Publish "Payment Request API Architecture" as a FPWD
-  * @@link2
+  * https://cdn.rawgit.com/w3c/browser-payment-api/0d1d5d7ff0f1bb7b37970994f1eb719101aaccbc/fpwd/architecture.html
 * Proposal 3: Publish "Payment Method Identifiers" as a FPWD
-  * @@link3
+  * https://cdn.rawgit.com/w3c/browser-payment-api/0d1d5d7ff0f1bb7b37970994f1eb719101aaccbc/fpwd/method-identifiers.html
 * Proposal 4: Publish "Basic Card Payment" as a FPWD
-  * @@link4
+  * https://cdn.rawgit.com/w3c/browser-payment-api/0d1d5d7ff0f1bb7b37970994f1eb719101aaccbc/fpwd/basic-card-payment.html
 
 For each proposal:
 
