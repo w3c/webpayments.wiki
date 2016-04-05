@@ -29,9 +29,7 @@ To learn more about using GitHub:
 * [W3C on GitHub](https://w3c.github.io/)
    * [Slide deck on W3C on GitHub](https://www.w3.org/2016/Talks/0321-github-w3c/)
 * [Write-up by Leonie Watson](https://www.w3.org/2006/tools/wiki/Github)
-* [GitHub Help](https://help.github.com/) 
-* [ReadwriteWeb primer](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
-* [Guides on GitHub](https://guides.github.com/)
+* See also: [GitHub Help](https://help.github.com/) and [Guides on GitHub](https://guides.github.com/)
 
 If you have questions about the use of GitHub or require access rights, please contact the Chairs or Team Contacts.
 
