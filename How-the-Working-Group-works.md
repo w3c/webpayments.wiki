@@ -64,6 +64,10 @@ If you have questions about the use of GitHub or require access rights, please c
 
 Many important Working Group decisions follow from issues that are raised about deliverables. The following describes general expectations about issue management
 
+## Prioritization
+
+* See [Matt Saxon proposal](https://github.com/w3c/browser-payment-api/issues/105)
+
 ## Issue States
 
 * Raised: A Working Group participant has raised an issue and there is not yet a proposal to address the issue. One way to make progress on an issue is to assign an action (with a deadline) to a participant to write a proposal to address the issue.
