@@ -12,7 +12,8 @@ The Working Group manages issues and specifications on GitHub in multiple reposi
 
 To learn more about using GitHub:
 
-* [W3C Usage of GitHub](https://www.w3.org/2016/Talks/0321-github-w3c/)
+* [W3C on GitHub](https://w3c.github.io/)
+   * [Slide deck on W3C on GitHub](https://www.w3.org/2016/Talks/0321-github-w3c/)
 * [Write-up by Leonie Watson](https://www.w3.org/2006/tools/wiki/Github)
 * [GitHub Help](https://help.github.com/) 
 * [ReadwriteWeb primer](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
