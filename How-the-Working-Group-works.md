@@ -35,6 +35,7 @@ To learn more about using GitHub:
 # Specifications
 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
+* There is a proposals folder in the main repo for new proposals.
 
 # Issue Tracking
 
