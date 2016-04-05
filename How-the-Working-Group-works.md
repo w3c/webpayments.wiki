@@ -46,7 +46,7 @@ If you have questions about the use of GitHub or require access rights, please c
 
 * Group participants are invited to create new pages in the [group's main wiki](https://github.com/w3c/webpayments/wiki/). 
    * Track changes on the [wiki atom feed](https://github.com/w3c/webpayments/wiki.atom); see [edit history](https://github.com/w3c/webpayments/wiki/_history).
-* When you add a page that you consider important, please announce to public-payments-wg.
+* When you add a page that you consider important, notify the Working Group on public-payments-wg.
 
 # Specifications
 
