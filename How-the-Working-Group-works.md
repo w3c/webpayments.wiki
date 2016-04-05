@@ -1,5 +1,17 @@
 This is documentation of the (evolving) practices of the Web Payments Working Group.
 
+# Ways to contribute
+
+We encourage participants to contribute and there are many ways to do so, including:
+
+* Review specifications and raise issues. 
+* Write proposals to address issues
+* Author specifications (e.g., payment method specifications)
+* Implement the group's technical work
+* Contribute to the (soon-to-exist) test suite
+* Help communicate the group's work (e.g., via developer documentation, visuals, slide decks, etc.)
+* Raise awareness in other fora about the group's work.
+
 # GitHub
 
 The Working Group manages issues and specifications on GitHub in multiple repositories:
@@ -37,9 +49,17 @@ To learn more about using GitHub:
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
 * There is a proposals folder in the main repo for new proposals.
 
-# Issue Tracking
+# Issue and Action Tracking
 
 @@
+
+Notes:
+
+* We use "Milestones" in GitHub to assign due dates to action items.
+
+## Postponed issues
+
+* From time to time the group will resolve not to include a feature in the current version of a specification. We will use GitHub labels to indicate which of these features are "postponed" so that we can consider them in future versions.
 
 ## Issue Markers in Specifications
 
@@ -55,25 +75,6 @@ From [Chair email about issue markers](https://lists.w3.org/Archives/Public/publ
 
 The group will make extensive use of milestones in GitHub to track issues, PRs, actions etc against both goals and dates.
 
-### Meeting Milestones
-
-A milestone will be created for each meeting and any issues for discussion or actions due for that meeting will be linked to that milestone.
-
-### Goal Milestones
-
-The group will set itself goals regarding delivery of artifacts and where appropriate milestones will be created for these and issues and PRs linked to them.
-
-## Contributing
-
-Group members can contribute directly to specification work or less directly through participation in the discussions pertaining to the group's work.
-
-This process is derived from the guidance of the W3C staff and other groups that are using GitHub effectively.
-
-### Design Discussions and Meta-Issues
-
-Not all work of the group is done directly against a specification. Design principles, theoretical questions and meta-issues arise and are logged in the main issue list.
-
-Labels are used to organize these issues.
 
 #### Actions
 Actions can be logged in the issue list and labelled as "action". They should be assigned to whoever is expected to complete the action and if possible tied to a milestone for tracking.
