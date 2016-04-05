@@ -50,19 +50,15 @@ If you have questions about the use of GitHub or require access rights, please c
 
 # Specifications
 
-## Formatting
-
-* We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
-
-## Creating New Specifications 
-
-* If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has taken up the specification.
-
-## Proposing changes
+## Proposing changes to existing specifications
 
 * We recommend forking the specification, making changes in your fork, then making pull requests. 
 * The Editors will merge uncontroversial pull requests without further group discussion.
 * For substantive change requests, or ones that address issues, the Working Group will discuss the proposals before they are merged.
+
+## Creating New Specifications 
+* We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
+* If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has taken up the specification.
 
 # Issues, Actions, and Decisions
 
