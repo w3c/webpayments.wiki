@@ -1,6 +1,3 @@
-@@Need to update:
-* Links
-
 This is a Call for Consensus (CfC) to publish one or more documents as First Public Working Drafts (FPWD) of the Web Payments Working Group.
 
 * Proposal 1: Publish "Payment Request API" as a FPWD
