@@ -17,8 +17,7 @@ These are proposed in the PMI specification:
 * Embed no semantics in the identifier
   * Do not use identifier syntax to create hierarchies.
   * Do not require other forms of comparison beyond equivalence to determine the relationship between identifiers.
-* Other semantics are specified outside the identifiers
-  * For example, if we include the ability for a merchant or payment application to indicate "do not support" a payment method, this information would be recorded outside of the identifiers.
+  * Other semantics are specified outside the identifiers. For example, if we include the ability for a merchant or payment application to indicate "do not support" a payment method, this information would be recorded outside of the identifiers.
 * Limit the need to access the network.
 
 # Other considerations
