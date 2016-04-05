@@ -1,37 +1,41 @@
-## Purpose
-The purpose of this page is to lay out how a view of how we will work as a working group. At time of writing this remains a proposal to be discussed, edited and agreed. In particular, it seeks to explain how a Working Group participant can most effectively contribute to the Web Payments work.
+This is documentation of the (evolving) practices of the Web Payments Working Group.
 
-## GitHub repositories
+# GitHub
 
-In a departure from the Web Payments Interest Group's working practices, the consensus at the face to face meeting in Sapporo was to try to manage most of the working group's activities through interactions in [Github](https://www.github.com). 
+The Working Group manages issues and specifications on GitHub in multiple repositories:
+* [General](https://github.com/w3c/webpayments/issues): For general issues and the group's main wiki.
+   * Track events from this repo at [public-payments-wg@w3.org](https://lists.w3.org/Archives/Public/public-payments-wg/)
+* [Payment Request API](https://github.com/w3c/browser-payment-api/issues): For issues specific to the suite of specifications around Payment Request API
+   * Track events from this repo at [public-webpayments-specs@w3.org](https://lists.w3.org/Archives/Public/public-webpayments-specs/)
+* [Flows](https://github.com/w3c/webpayments-flows/issues): For flow work.
+   * Track events from this repo at [public-webpayments-flows@w3.org](https://lists.w3.org/Archives/Public/public-webpayments-flows/)
 
-### Working with GitHub
+To learn more about using GitHub:
 
-There are a [number](https://help.github.com/) [of](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) [guides](https://guides.github.com/) to using GitHub. A good primer can be found in this [write-up](https://www.w3.org/2006/tools/wiki/Github) by Leonie Watson. The basic idea is to [clone](https://help.github.com/articles/cloning-a-repository/) repositories that you want to review, and to [fork](https://help.github.com/articles/fork-a-repo/) repositories where you would like to contribute. 
+* [Write-up by Leonie Watson](https://www.w3.org/2006/tools/wiki/Github)
+* [GitHub Help](https://help.github.com/) 
+* [ReadwriteWeb primer](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
+* [Guides on GitHub](https://guides.github.com/)
 
-The main repository of the working group can be found at 
+# Mailing Lists
 
-+ <https://github.com/w3c/webpayments> 
+* The Working Group's primary mailing list is public-payments-wg@w3.org ([archive](https://lists.w3.org/Archives/Public/public-payments-wg/)).
+* The list is used for important communications such as meeting agendas and calls for consensus around proposals. People may use the list to raise issues, although it is preferred to use GitHub directly.
+* The Working Group uses member-payments-wg@w3.org internal administrative matters.
 
-This repository does not hold any specifications as these will each be put into their own repository. The main repository is used to house any artifacts of the group that are being used to perform it's work. Also, since GitHub provides an issue list and wiki for each repository the issue list and wiki on the main repo are being used by the group as it's main wiki and meta-issues list. (i.e. Any issues, actions, proposals, questions that are raised for discussion or record but are not tied to a spec that the group is working on are logged here)
+# Issue Tracking
 
-Currently, several proposals are being incubated as candidate specifications that need to be assessed. The following repositories are therefore of interest to working group members and GitHub issue discussion is automatically reflected to the mailing list: 
+@@
 
-+ <https://github.com/WICG/web-payments-browser-api>
-+ <https://github.com/WICG/paymentrequest>
-+ <https://github.com/web-payments/web-payments-messaging/>
-+ <https://github.com/web-payments/web-payments-http-api>
+## Issue Markers in Specifications
 
-### GitHub to Mailing List automagic
+From [Chair email about issue markers](https://lists.w3.org/Archives/Public/public-payments-wg/2016Mar/0170.html):
 
-The [charter](http://www.w3.org/Payments/WG/charter-201510.html#communication) of the working group is clear that the group primarily conducts its work on the public mailing list public-payments-wg@w3.org. This allows modern tooling like GitHub to be used be to be inclusive of members who may not be able to access those tools, there is now a bot [GitHub user](https://github.com/webpayments/) with the email address [github-w3c-webpayments-wg@w3.org](mailto:github-w3c-webpayments-wg@w3.org). That email account is subscribed to the WG mailing list and is also subscribed to all GitHub issue notifications on the repos of interest and anything else the group deems appropriate as time goes on. 
+* When an issue is relevant to a specification and there is no  proposal in the specification, we will include an issue marker.
+* When an issue is relevant to a specification and there is corresponding text in the specification, we will include an issue marker only for the purpose of drawing attention to a specific part of the text. We will not include an issue marker using general text with a comments or question about potential alternatives. (Discussion should continue on the GitHub issues list until there are concrete proposals.)
+* When an issue is not relevant to a specification, we will not  include an issue marker in that specification.
+* Whether or not an issue is relevant to a specification, when there are concerns that the topic is out of scope for the Working Group, we will not include an issue marker in a specification until the Working Group has made a decision on the scope. This is to reduce the breadth of organizations' patent policy reviews until there is a decision from the Working Group.
 
-When that account receives mails from GitHub it forwards them to the mailing list.
-
-If a new issue is logged or a comment is added to an existing issue then a mail will be sent to the mailing list
-Anyone replying to mails on the mailing list related to issues will see their replies posted against the GitHub issue.
-
-_We still recommend that members of the WG post their comments and issues directly on GitHub if possible as this has the least chance of creating SPAM, messing with formatting or sending out duplicate messages._
 
 ## Milestones
 
@@ -93,12 +97,6 @@ Alternatively, you can review the document directly on the web interface of GitH
 
 ### Issue markers in specifications
 
-From [Chair email about issue markers](https://lists.w3.org/Archives/Public/public-payments-wg/2016Mar/0170.html):
-
-* When an issue is relevant to a specification and there is no  proposal in the specification, we will include an issue marker.
-* When an issue is relevant to a specification and there is corresponding text in the specification, we will include an issue marker only for the purpose of drawing attention to a specific part of the text. We will not include an issue marker using general text with a comments or question about potential alternatives. (Discussion should continue on the GitHub issues list until there are concrete proposals.)
-* When an issue is not relevant to a specification, we will not  include an issue marker in that specification.
-* Whether or not an issue is relevant to a specification, when there are concerns that the topic is out of scope for the Working Group, we will not include an issue marker in a specification until the Working Group has made a decision on the scope. This is to reduce the breadth of organizations' patent policy reviews until there is a decision from the Working Group.
 
 ## Wiki and wiki changes 
 Where a quick note or knowledge article is needed, it may be easiest to simply create a new page in [this wiki](https://github.com/w3c/webpayments/wiki/)
