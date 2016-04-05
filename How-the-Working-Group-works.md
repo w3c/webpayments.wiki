@@ -89,6 +89,13 @@ Use of GitHub:
 * "In Progress" is determined by the presence of a proposal associated with the issue (e.g., unmerged pull request).
 * "Milestones": label used in conjunction with action item due dates
 
+## Categorization
+
+Beyond tracking the state of an issue, the group uses GitHub labels for other categorization:
+
+* To indicate or determine which document an issue refers to, look for the current set of labels that include the "Doc:" prefix.
+* The Working Group is also using (multi-colored) labels to categorize issues by topic (e.g., security or extensibility). These labels are primarily used to help with prioritization.
+
 ## Postponed Features
 
 * From time to time the group will resolve not to include a feature in the current version of a specification. Use of GitHub labels for postponed features:
