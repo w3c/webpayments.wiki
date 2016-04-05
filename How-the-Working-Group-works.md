@@ -22,8 +22,9 @@ To learn more about using GitHub:
 # Mailing Lists
 
 * The Working Group's primary mailing list is public-payments-wg@w3.org ([archive](https://lists.w3.org/Archives/Public/public-payments-wg/)).
-* The list is used for important communications such as meeting agendas and calls for consensus around proposals. People may use the list to raise issues, although it is preferred to use GitHub directly.
+* The list is used for important communications such as meeting agendas, discussions of topics not yet in GitHub, and calls for consensus around proposals. People may use the list to raise issues, although it is preferred to use GitHub directly.
 * The Working Group uses member-payments-wg@w3.org internal administrative matters.
+* The Working Group receives public comments on public-payments-wg@w3.org.
 
 # Issue Tracking
 
@@ -110,11 +111,3 @@ You can also see a history of the Wiki (and compare revisions) here:
 https://github.com/w3c/webpayments/wiki/_history
 
 Significant changes to the wiki should be announced to the mailing list.
-
-## Mailing list
-The public mailing list is for:
-* meeting announcements and notification of administrivia like agendas and minutes
-* things not yet in GitHub
-* announcements of new things in GitHub
-* reflecting issues raised in GitHub
-* communications with the outside world who are not yet familiar with our policies
