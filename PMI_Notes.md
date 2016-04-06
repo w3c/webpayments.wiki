@@ -12,7 +12,7 @@ These are proposed in the PMI specification:
 # Design Goals
 
 * The only computational requirement for identifiers is equivalence testing.
-  * The definition of equivalence may vary in complexity, but the goal is to limit implementation requirements to that comparison.
+  * The definition of equivalence may vary in complexity, but the goal is to limit requirements for processing the identifiers themselves to that comparison.
   * Any short form identifier should be mappable into a "full form" identifier for equivalence testing.
 * Embed no semantics in the identifier
   * Do not use identifier syntax to create hierarchies.
