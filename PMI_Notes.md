@@ -30,7 +30,7 @@ These are proposed in the PMI specification:
 
 # Other considerations
 
-* URLs make it possible to associate useful resources with these identifiers (e.g., payment method specifications). However, there is a cost to servicing URIs. That cost may be high in practice (even if there is guidance to implementations NOT to dereference these URIs automatically).
+* URLs make it possible to associate useful resources with these identifiers (e.g., payment method specifications). However, there is a cost to servicing URLs. That cost may be high in practice if, for example, we start to see software dereferencing a URL on a significant scale, even though we may provide guidance to implementers against doing so.
 
 # Stories
 
