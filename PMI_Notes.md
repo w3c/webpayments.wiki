@@ -6,8 +6,9 @@ These are proposed in the PMI specification:
 
 * It must be possible for the Working Group to mint a payment method identifier for any payment method.
 * It must be possible for the anyone to mint a payment method identifier for a payment method under their control.
-* It should be possible to use a standard short string to identify common payment methods.
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
+* It should be possible to use a standard short string to identify common payment methods.
+
 
 # Design Goals
 
