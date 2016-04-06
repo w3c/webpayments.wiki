@@ -26,7 +26,7 @@ These are proposed in the PMI specification:
 * In a system without groups or hierarchies, the primary action associated with PMIs will be to determine the intersection of two sets of PMIs: those supported by the merchant and those registered by the user.
   * There are related questions that are not addressed in this document (cf [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111)).
 * From the mediator implementation perspective, the easiest way to manage this for all PMIs to be independent, and sets are determined by equivalence testing.
-* We are aware of situations where there is a desire (for convenience and to reduce the amount of data in the payment request) to create hierarchies or groups (e.g., "visa" includes "visa credit" and "visa debit", etc.). 
+* We are aware of situations where there is a desire  to create hierarchies or groups (e.g., "visa" includes "visa credit" and "visa debit", etc.). This is useful for convenience, to reduce the amount of data in the payment request, to make it easier to maintain code over time as payment methods proliferate, etc.
 
 # Other considerations
 
