@@ -2,11 +2,11 @@
 
 # Questions about Payment Request API
 
-# What specifications did the Web Payments Working Group publish?
+## What specifications did the Web Payments Working Group publish?
 
 @@Update following the Call for Consensus, with a brief description of each.
 
-# Who is participating in this work?
+## Who is participating in this work?
 
 Please see the [list of participating organizations](https://www.w3.org/2004/01/pp-impl/83744/status).
 
