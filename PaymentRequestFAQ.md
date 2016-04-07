@@ -10,9 +10,22 @@ Buying things on the web, particularly on mobile, can be a frustrating experienc
 
 The group's drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
 
+## What are the scenarios where Web sites can use the API?
+
+The API can be used in any scenario where someone (e.g., a merchant, an app developer, an individual) wishes to request payment from the user.
+
 ## What payment methods does the API support?
 
 The API is intended to support a large number of payment methods. The Working Group's [flows task force](https://github.com/w3c/webpayments-flows/wiki) is working to ensure that the API will work for widely deployed and emerging payment methods.
+
+## How do I make the API work with my payment method?
+
+To use a payment method with this API, the following information will be required:
+
+* One or more identifiers for that payment method; see the [Payment Method Identifier specification](http://www.w3.org/TR/payment-method-id/).
+* Descriptions of what data will be carried by the Payment Request API through the payment request and response.
+
+The Working Group's [Basic Card Payment specification](http://www.w3.org/TR/payment-method-basic-card/) illustrates how to write a specification for a payment method. The Working Group anticipates publishing such specifications for a variety of payment methods, but others may also publish their own payment method specifications.
 
 # Questions about Publication
 
