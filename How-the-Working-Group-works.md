@@ -64,7 +64,7 @@ If you have questions about the use of GitHub or require access rights, please c
 
 ## Creating New Specifications 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
-* If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has taken up the specification.
+* If you wish to create a new specification, please use the "Proposals" folder of the group's main repo until the group has decided to take up the specification.
 * Once the group has taken up the specification, we will create a repo for the new specification.
 
 # Issues and Actions
