@@ -1,6 +1,20 @@
 **Status**: This (**draft**) FAQ was created to accompany the First Public Working Draft of the Payment Request API specification. Questions? Please write to public-webpayments-wg@w3.org.
 
-# Questions about the Payment Request API
+# Questions about Payment Request API
+
+## What problems does the specification address?
+
+Buying things on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
+
+## How does the Payment Request API address these issues?
+
+The group's drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
+
+## What payment methods does the API support?
+
+The API is intended to support a large number of payment methods. The Working Group's [flows task force](https://github.com/w3c/webpayments-flows/wiki) is working to ensure that the API will work for widely deployed and emerging payment methods.
+
+# Questions about Publication
 
 ## What does First Public Working Draft Mean?
 
@@ -17,6 +31,8 @@ Please see the [Payment Request API issues list](https://github.com/w3c/browser-
 We invite people who are not Working Group participants to send comments to public-payments-wg@w3.org, a mailing list with a [public archive](https://lists.w3.org/Archives/Public/public-payments-wg/).
 
 Working Group participants may also use GitHub.
+
+# Questions about Schedule
 
 ## When will we see implementations?
 
