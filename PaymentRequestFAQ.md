@@ -2,6 +2,14 @@
 
 # Questions about Payment Request API
 
+# What specifications did the Web Payments Working Group publish?
+
+@@Update following the Call for Consensus, with a brief description of each.
+
+# Who is participating in this work?
+
+Please see the [list of participating organizations](https://www.w3.org/2004/01/pp-impl/83744/status).
+
 ## What problems do the set of specifications address?
 
 Buying things on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
