@@ -43,9 +43,7 @@ Please see the [Payment Request API issues list](https://github.com/w3c/browser-
 
 ## How can I provide feedback on the specifications?
 
-We invite people who are not Working Group participants to send comments to public-payments-wg@w3.org, a mailing list with a [public archive](https://lists.w3.org/Archives/Public/public-payments-wg/).
-
-Working Group participants may also use GitHub.
+We invite people who are not Working Group participants to send comments to public-payments-wg@w3.org, a mailing list with a [public archive](https://lists.w3.org/Archives/Public/public-payments-wg/). People may also raise issues in the group's [GitHub repo](https://github.com/w3c/browser-payment-api/issues).
 
 # Questions about Schedule
 
