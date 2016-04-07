@@ -10,7 +10,13 @@ First Public Working Drafts are generally incomplete and do not yet represent Wo
 
 ## What are the open issues the Working Group will address?
 
-Please see the [Payment Request API issues list](https://github.com/w3c/browser-payment-api/issues).
+Please see the [Payment Request API issues list](https://github.com/w3c/browser-payment-api/issues). Markers in the draft specifications also refer to these issues.
+
+## How can I provide feedback on the specifications?
+
+We invite people who are not Working Group participants to send comments to public-payments-wg@w3.org, a mailing list with a [public archive](https://lists.w3.org/Archives/Public/public-payments-wg/).
+
+Working Group participants may also use GitHub.
 
 ## When will we see implementations?
 
