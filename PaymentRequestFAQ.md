@@ -18,7 +18,7 @@ The API can be used in any scenario where someone (e.g., a merchant, an app deve
 
 The API is intended to support a large number of payment methods. The Working Group's [flows task force](https://github.com/w3c/webpayments-flows/wiki) is working to ensure that the API will work for widely deployed and emerging payment methods.
 
-## How do I make the API work with my payment method?
+## How do I make the API work with payment method X?
 
 To use a payment method with this API, the following information will be required:
 
