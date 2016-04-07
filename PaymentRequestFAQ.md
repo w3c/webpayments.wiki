@@ -6,7 +6,7 @@
 
 Buying things on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
 
-## How will users experience the API once adopted?
+## How will users experience the future standards?
 
 The group's drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
 
