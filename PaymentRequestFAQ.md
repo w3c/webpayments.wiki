@@ -27,6 +27,8 @@ To use a payment method with this API, the following information will be require
 
 The Working Group's [Basic Card Payment specification](http://www.w3.org/TR/payment-method-basic-card/) illustrates how to write a specification for a payment method. The Working Group anticipates publishing such specifications for a variety of payment methods, but others may also publish their own payment method specifications.
 
+For more information about payment methods in discussion by the Working Group, see the Working Group's [flows task force wiki](https://github.com/w3c/webpayments-flows/wiki).
+
 # Questions about Publication
 
 ## What does First Public Working Draft Mean?
