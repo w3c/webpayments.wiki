@@ -62,3 +62,13 @@ The [Working Group charter](https://www.w3.org/Payments/WG/charter-201510.html) 
 No. The Working Group anticipates publishing additional specifications to complete this set around the Payment Request API. The Working Group expects to develop additional payment method specifications for a variety of payment methods (beyond basic card payments), as well as a test suite to promote interoperability.
 
 In addition, per its [charter](https://www.w3.org/Payments/WG/charter-201510.html), the Working Group anticipates working on an HTTP API for payments.
+
+## Who will benefit from these standards?
+
+There will be a number of direct and indirect benefits primarily to merchants and their customers, Web developers, and payment services providers. We also expect there to be secondary benefits for banks, mobile network operators, and other parties. For example:
+
+* Users will benefit from streamlined checkout across Web sites, and a consistent experience across devices (especially mobile).
+* For merchants, standards for representing information about payment instruments accepted by the merchant and available to the user will make it possible for merchants to more easily support large numbers of payment systems without jeopardizing the user's payment experience. n turn, streamlined payment flow and improved user experience should contribute to reducing cart abandonment rates.
+* For developers, checkout flows are traditionally complex and require many hours of development time to correctly implement. A standard payment API will allow developers to integrate purchase flows into their web applications or sites more quickly, avoid building complex forms, and add payment methods to checkout more easily.
+* Because it will be easier to bring new payment methods to the Web, all parties should benefit from easier adoption of more secure payment methods (e.g., tokenization).
+* In the longer term, it should become more practical to use payment instruments that are complex to use but have very low (or zero fees) to make micro-payments for on-demand services. 
