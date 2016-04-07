@@ -10,7 +10,7 @@ Buying things on the web, particularly on mobile, can be a frustrating experienc
 
 The group's drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
 
-## What are the scenarios where Web sites can use the API?
+## What are the scenarios where people can use the API?
 
 The API can be used in any scenario where someone (e.g., a merchant, an app developer, an individual) wishes to request payment from the user.
 
