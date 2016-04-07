@@ -73,9 +73,12 @@ In addition, per its [charter](https://www.w3.org/Payments/WG/charter-201510.htm
 
 ## Who will benefit from these standards?
 
-There will be a number of direct and indirect benefits primarily to merchants and their customers, Web developers, and payment services providers. We also expect there to be secondary benefits for banks, mobile network operators, and other parties. For example:
+Users will benefit from streamlined checkout across Web sites, and a consistent experience across devices (especially mobile).
 
-* Users will benefit from streamlined checkout across Web sites, and a consistent experience across devices (especially mobile).
+The ultimate goal is to solve those problems for users—and to help others solve those problems for users.
+
+So, in solving those problems for users, there are also a number of direct and indirect benefits primarily to merchants and their customers, Web developers, and payment services providers. We also expect there to be secondary benefits for banks, mobile network operators, and other parties. For example:
+
 * For merchants, standards for representing information about payment instruments accepted by the merchant and available to the user will make it possible for merchants to more easily support large numbers of payment systems without jeopardizing the user's payment experience. n turn, streamlined payment flow and improved user experience should contribute to reducing cart abandonment rates.
 * For developers, checkout flows are traditionally complex and require many hours of development time to correctly implement. A standard payment API will allow developers to integrate purchase flows into their web applications or sites more quickly, avoid building complex forms, and add payment methods to checkout more easily.
 * Because it will be easier to bring new payment methods to the Web, all parties should benefit from easier adoption of more secure payment methods (e.g., tokenization).
