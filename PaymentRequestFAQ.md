@@ -19,7 +19,7 @@ Buying things on the web, particularly on mobile, can be a frustrating experienc
 The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address use cases](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) similar to the core part of the Payment Request API. 
 However, along with the fact that rAC has not been adopted by implementers other than Chrome, rAC is limited in a number of ways compared to the Payment Request API:
 
-* rAC is limited to credit card scenarios (and thus only works with form field)
+* rAC is limited to credit card scenarios (and thus only works with form fielda)
 * rAC cannot collect a system-level payment mechanism from newer systems like Apple Pay
 * rAC was not designed for integration with financial systems or third party software
 
