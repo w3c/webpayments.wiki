@@ -16,7 +16,7 @@ Buying things on the web, particularly on mobile, can be a frustrating experienc
 
 ## What happened to requestAutocomplete?
 
-The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address essentially the same problems](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) as core part of the Payment Request API. However, along with the fact that rAC didn’t find broad support among implementers other the Chrome, rAC has a number of different limitations:
+The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address essentially the same problems](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) as the core part of the Payment Request API. However, along with the fact that rAC didn’t find broad support among implementers other the Chrome, rAC has a number of different limitations:
 
 * rAC can only handle form fields
 * rAC can't collect a system-level payment mechanism from newer systems like Apple Pay
