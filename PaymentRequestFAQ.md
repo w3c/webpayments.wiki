@@ -14,16 +14,16 @@ Please see the [list of participating organizations](https://www.w3.org/2004/01/
 
 Buying things on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
 
-## What happened to requestAutocomplete?
+## What is the relationship of this work to requestAutocomplete?
 
-The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address essentially the same problems](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) as the core part of the Payment Request API. However, along with the fact that rAC didn’t find broad support among implementers other the Chrome, rAC has a number of different limitations:
+The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address use cases](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) similar to the core part of the Payment Request API. 
+However, along with the fact that rAC has not been adopted by implementers other than Chrome, rAC is limited in a number of ways compared to the Payment Request API:
 
-* rAC can only handle form fields
-* rAC can't collect a system-level payment mechanism from newer systems like Apple Pay
-* rAC wasn't designed for integration from a financial system or 3rd party
-* rAC was limited to credit-card scenarios
+* rAC is limited to credit card scenarios (and thus only works with form field)
+* rAC cannot collect a system-level payment mechanism from newer systems like Apple Pay
+* rAC was not designed for integration with financial systems or third party software
 
-For those reasons, agreement emerged that a mechanism without those limitations was needed, and the Payment Request API evolved from that agreement.
+The Payment Request API endeavors to address these limitations and offer additional functionality.
 
 ## How will users experience the future standards?
 
