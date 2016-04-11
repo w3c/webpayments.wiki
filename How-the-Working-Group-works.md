@@ -56,11 +56,15 @@ If you have questions about the use of GitHub or require access rights, please c
 
 # Specifications
 
-## Proposing changes to existing specifications
+## Proposing changes to existing Editors' Drafts
 
 * We recommend forking the specification, making changes in your fork, then making pull requests. 
 * The Editors will merge uncontroversial pull requests without further group discussion.
 * For substantive change requests, or ones that address issues, the Working Group will discuss the proposals before they are merged.
+
+## Publishing TR specifications
+
+* @@We need a WPWG policy
 
 ## Creating New Specifications 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
