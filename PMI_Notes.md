@@ -9,6 +9,13 @@ These are proposed in the PMI specification:
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
 * It should be possible to use a standard short string to identify common payment methods.
 
+# Priorities
+
+In this order:
+
+* Equivalence testing (required)
+* Dereferenceability (nice to have)
+
 
 # Design Goals
 
