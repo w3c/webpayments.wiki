@@ -1,9 +1,5 @@
 Status: This page has no Web Payments Working Group consensus. Ian Jacobs has started this page to gather notes on the topic of extensibility of the components in the Payments Request API set of specifications
 
-# General API Design Considerations
-
-* How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.)
-
 # Payment App Extensibility 
 
 * The API must support registration of and communication with third party payment applications. (This is especially important if third-party mediators are uncommon).
@@ -47,7 +43,7 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 ## Requirements 
 
-* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementors must be able to determine which version of the API is supported by a browser.
+* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementors must be able to determine which version of the API is supported by a browser. How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.)
 
 ## Notes
 
