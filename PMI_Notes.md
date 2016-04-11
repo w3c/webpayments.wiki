@@ -34,6 +34,7 @@ In this order:
   * There are related questions that are not addressed in this document (cf [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111)).
 * From the mediator implementation perspective, the easiest way to manage this for all PMIs to be independent, and sets are determined by equivalence testing.
 * We are aware of situations where there is a desire  to create hierarchies or groups (e.g., "visa" includes "visa credit" and "visa debit", etc.). This is useful for convenience, to reduce the amount of data in the payment request, to make it easier to maintain code over time as payment methods proliferate, etc.
+* IJ design goal: Do not support explicit grouping (e.g., databases that map identifiers to a set of identifiers), but recognize implicit grouping by supporting "not" (to enable explicit statements that will lead to a better user experience).
 
 # Other considerations
 
