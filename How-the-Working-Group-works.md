@@ -86,6 +86,7 @@ At a high-level, issues, actions, and decisions frequently relate as follows:
 
 ## Prioritization
 
+* The Chairs are responsible for prioritizing issues and what the editors should be working on. The Chairs do this by soliciting input from the Working Group.
 * See [Matt Saxon proposal](https://github.com/w3c/browser-payment-api/issues/105) for a proposed prioritization as of early April 2016
 
 Use of GitHub:
