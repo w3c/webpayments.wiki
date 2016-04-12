@@ -59,12 +59,11 @@ If you have questions about the use of GitHub or require access rights, please c
 ## Proposing changes to existing Editors' Drafts
 
 * We recommend forking the specification, making changes in your fork, then making pull requests. 
-* The Editors will merge uncontroversial pull requests without further group discussion.
-* For substantive change requests, or ones that address issues, the Working Group will discuss the proposals before they are merged.
+* See [14 April 2016 agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160414) for more discussion on policy that could go here.
 
 ## Publishing TR specifications
 
-* @@We need a WPWG policy
+* See [14 April 2016 agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160414) for more discussion on policy that could go here.
 
 ## Creating New Specifications 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
