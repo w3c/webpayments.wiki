@@ -14,11 +14,6 @@ The chairs have identified two channels that it will use to solicit member input
 
  1. Participants interested in specific flows provide corresponding diagrams and then identify any issues with the specs that would prevent implementation of the flow.
  1. Participants log issues directly into the formal issues list. Ideally issues should be accompanied by a pull request against the relevant spec proposing changes that would address the issue. The chairs will prioritize issues for discussion in the calls and face to face meetings that have concrete changes proposed as solutions or rationale why there should be no change to the specification.
-
-@@Questions:
-* What is our process for adopting an issue? Is anything that shows up an issue, or do we approve them?
-* How will we evaluate which APIs or pieces of APIs we wish to adopt (e.g., enables satisfaction of priority flow)?
-
 ### Timeline
 
 * 7 Jan: All flows that are to be addressed in FPWD have been documented
