@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [14 April meeting agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160414)
+- [21 April meeting agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160421)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
