@@ -14,7 +14,7 @@ Please see the [list of participating organizations](https://www.w3.org/2004/01/
 
 ## What problems do the set of specifications address?
 
-Buying things on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
+Making purchases on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
 
 ## What is the relationship of this work to requestAutocomplete?
 
