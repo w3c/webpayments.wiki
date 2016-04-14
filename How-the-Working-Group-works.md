@@ -59,11 +59,13 @@ If you have questions about the use of GitHub or require access rights, please c
 ## Proposing changes to existing Editors' Drafts
 
 * We recommend forking the specification, making changes in your fork, then making pull requests. 
-* See [14 April 2016 agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160414) for more discussion on policy that could go here.
 
-## Publishing TR specifications
+## Updating TR specifications
 
-* See [14 April 2016 agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160414) for more discussion on policy that could go here.
+* At the [14 April 2016 teleconference](https://www.w3.org/2016/04/14-wpwg-minutes#item02) the Working Group adopted the following process for updating TR specifications:
+  * Editors may incorporate proposals that reflect consensus, and changes for editorial and bug fixes, without an explicit group decision. Editors will use their best judgment when assessing consensus (e.g., strong support and no objections to a proposal on GitHub).
+  * On topics or proposals where there is not yet consensus, the Working Group Chairs will organize discussion and a decision prior to changes being incorporated by the Editors.
+  * The Working Group resolved to adopt auto-publishing: Editor's drafts will be pushed to the TR page when the Editors' drafts change.
 
 ## Creating New Specifications 
 * We use [ReSpec](https://www.w3.org/respec/) as the source format for specifications.
