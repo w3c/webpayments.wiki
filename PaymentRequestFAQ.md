@@ -29,7 +29,7 @@ The Payment Request API endeavors to address these limitations and offer additio
 
 ## How will users experience the future standards?
 
-The group's drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
+The group's editors' drafts include an [overview of the anticipated user experience](https://w3c.github.io/browser-payment-api/specs/architecture.html#overview-of-anticipated-user-experience).
 
 ## What are the scenarios where people can use the API?
 
