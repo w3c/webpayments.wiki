@@ -60,7 +60,7 @@ If you have questions about the use of GitHub or require access rights, please c
 
 * We recommend forking the specification, making changes in your fork, then making pull requests. 
 
-## Updating TR specifications
+## On Editors Incorporating Changes and Updating TR documents
 
 * At the [14 April 2016 teleconference](https://www.w3.org/2016/04/14-wpwg-minutes#item02) the Working Group adopted the following process for updating TR specifications:
   * Editors may incorporate proposals that reflect consensus, and changes for editorial and bug fixes, without an explicit group decision. Editors will use their best judgment when assessing consensus (e.g., strong support and no objections to a proposal on GitHub).
