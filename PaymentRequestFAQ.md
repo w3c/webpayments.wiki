@@ -1,4 +1,4 @@
-**Status**: This (**draft**) FAQ was created to accompany the First Public Working Draft of the Payment Request API specification. Questions? Please write to public-webpayments-wg@w3.org.
+**Status**: This (**draft**) FAQ was created to accompany the First Public Working Draft of the Payment Request API specification. Questions? Please write to public-webpayments-wg@w3.org. See also the previous [Web Payments Working Group Charter FAQ](https://www.w3.org/Payments/IG/wiki/Web_Payments_WG_Charter_FAQ).
 
 # Questions about Payment Request API
 
