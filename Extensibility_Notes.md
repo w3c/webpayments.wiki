@@ -4,10 +4,11 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 * The API must support registration of and communication with third party payment applications. (This is especially important if third-party mediators are uncommon).
 * Any mediator that knows about a registered payment app must have access to update information when that payment app is updated.
-* It is not a requirement that mediators expose (or share) registration information with other mediators. Although centralizing registration via a third party app could offer convenience for the user by reducing the need for multiple registrations, it is not critical path and therefore should not be part of V1 of the API.
+* It is not a requirement that mediators expose (or share) registration information with other mediators. Although centralizing registration via a third party app could offer convenience for the user by reducing the need for multiple registrations, it is not critical path and therefore should not be part of V1 of the API. [issue 38](https://github.com/w3c/browser-payment-api/issues/38)
 
 * Question: How can people provide custom data? Is it necessary to provide custom data through all arguments of the paymentRequest API or does the fourth argument suffice?
 
+[MattS], we need extensibility of both the input and output data from the payment application.
 
 # Payment Method Extensibility
 
@@ -16,14 +17,18 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 * The Payment Request API must support diverse payment methods. Payment method inputs and outputs will vary. (We expect payment method specifications to define expected inputs and outputs.)
 * The Payment Request API must enable the payer to supply custom data in addition to the data required by the payment method (for input or output).
 
+[MattS: Merchant should be able to supply custom data as well as the payer]
+
 ## Notes 
 
-* The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Request API.
+* The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Request API. [issue 45](https://github.com/w3c/browser-payment-api/issues/45)
 
 # Payment Mediator Extensibility 
 
 * It may be useful (for design purposes) to distinguish the mediator role from the browser role (where the Web application runs). 
-* It is not a requirement that a browser support third party mediator functionality (because payment applications can fulfill this role).
+* It is not a requirement that a browser support third party mediator functionality (because payment applications can fulfill this role). [MattS: I dont' believe the App can do all roles, the mediator has a view of all the apps registered and plays a critical role in helping the user choose between apps and instruments [issue 103](https://github.com/w3c/browser-payment-api/issues/103)]
+
+[MattS: Whilst I'm happy for this for V1, I would like to see a User-Agent to Mediator interface defined and art of conformance such that the choice of user-agent(browser) does not imply a choice of mediator. This opens the eco-system to allow a payee to choose a single mediator cross-platform which will significantly ease their experience, even on a single system, there may be multiple user-agents and not all of them might be a traditional browser, e.g. embedded WebKit browser in a native app]
 
 # Payment Method Identifier Extensibility 
 
@@ -34,6 +39,8 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 * It should be possible to use a standard short string to identify common payment methods.
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
 
+[MattS: It should be possible for someone minting a non-standard identifier to be able to lookup similar methods, or check that their requirement is not met using an exisitng PMI]
+
 ## Notes 
 
 * In practice, people may use payment method identifiers to group closely related payment methods. The API does not need to know that people are using the APIs in this way.
@@ -43,10 +50,10 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 ## Requirements 
 
-* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementors must be able to determine which version of the API is supported by a browser. How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.)
+* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementers must be able to determine which version of the API is supported by a browser. How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.) [issue 33](https://github.com/w3c/browser-payment-api/issues/33)
 
 ## Notes
 
-* Should the list of transaction types be extensible (see [issue 19](https://github.com/w3c/browser-payment-api/issues/19))?
+* Should the list of transaction types be extensible (see [issue 19](https://github.com/w3c/browser-payment-api/issues/19))? also [issue 122](https://github.com/w3c/browser-payment-api/issues/112)
 
 
