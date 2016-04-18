@@ -74,7 +74,7 @@ If you have questions about the use of GitHub or require access rights, please c
 
 ## Preparing specifications
 
-* Use [rawgit](https://rawgit.com/) (with same path to GitHub repo for spec) or ghpages version with [pubrules](https://www.w3.org/2005/07/pubrules).
+* Use [rawgit](https://rawgit.com/) (with same path to GitHub repo for spec *minus* the "blob" piece of the path) or ghpages version with [pubrules](https://www.w3.org/2005/07/pubrules).
 
 # Issues and Actions
 
