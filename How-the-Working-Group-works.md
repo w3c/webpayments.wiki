@@ -74,7 +74,7 @@ If you have questions about the use of GitHub or require access rights, please c
 
 ## Preparing specifications
 
-* Use [spec-generator](https://labs.w3.org/spec-generator/) to extract a [pubrules](https://www.w3.org/2005/07/pubrules)-ready spec.
+* Use [rawgit](https://rawgit.com/) (with same path to GitHub repo for spec) or ghpages version with [pubrules](https://www.w3.org/2005/07/pubrules).
 
 # Issues and Actions
 
