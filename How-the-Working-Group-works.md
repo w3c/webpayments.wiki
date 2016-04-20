@@ -120,13 +120,12 @@ Beyond tracking the state of an issue, the group uses GitHub labels for other ca
 
 ## Postponed Features
 
-* From time to time the group will resolve not to include a feature in the current version of a specification. 
+* From time to time the group will resolve not to include a feature in the current version of a specification; see the [List of postponed features](https://github.com/w3c/browser-payment-api/issues?q=is%3Aissue+is%3Aopen+label%3APostponedFeature)
 
 Use of GitHub:
 
-* "PostponedFeature": Used to label issues related to postponed features. (We should not say "v2" as that is unnecessarily specific.) 
-
-[List of postponed features](https://github.com/w3c/browser-payment-api/issues?q=is%3Aissue+is%3Aopen+label%3APostponedFeature)
+* "PostponedFeature": Used to label issues related to postponed features. 
+  * (We should not say "v2" as that is unnecessarily specific.) 
 
 ## Issue Markers in Specifications
 
