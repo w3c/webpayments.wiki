@@ -1,5 +1,14 @@
 Status: This page has no Web Payments Working Group consensus. Ian Jacobs has started this page to gather notes on the topic of extensibility of the components in the Payments Request API set of specifications
 
+# Payment Message Extensibility [added by Manu]
+
+* a payment message (object), and the sub-objects in a payment message, should be able to be universally identified (via a UUID, URL, or other URI-based mechanism). For example, being able to uniquely identify a payment app, payment instrument, payment response, etc.
+* attributes/keys in a payment message (such as "description", "amount", "token", or other data) should be able to be disambiguated in a universal way. Another way to state this is that we should be able to prevent conflicts between two payment apps using a term like "appToken" in a payment response but meaning different things.
+* a payment message should be able to include relationships in the message where the relationship refers to an object on a different domain. For example, a payment response referring to an acknowledgement code using a URL or a payment request including a machine-readable terms of service URL for a purchased item.
+* a payment message should be able to provide a description in multiple languages where the displayed language is unknown. For example, an English website providing a description for a product in a payment request in English and Spanish.
+* a way to associate datatypes with payment message values such as dates and times so that the format for the data is clearly declared
+* a way to express the relationships between organizations, products, and payment messages in a single document.
+
 # Payment App Extensibility 
 
 * The API must support registration of and communication with third party payment applications. (This is especially important if third-party mediators are uncommon).
