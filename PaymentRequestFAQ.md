@@ -4,7 +4,7 @@
 
 ## What specifications did the Web Payments Working Group publish?
 
-* [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes an user agent (e.g. browser) API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents will facilitate the payment flow between merchant and user.
+* [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a user agent API (aka browser API) to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents will facilitate the payment flow between merchant and user.
 * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment identifier strings and how they are created.
 * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
 
