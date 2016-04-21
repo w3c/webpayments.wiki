@@ -4,7 +4,7 @@
 
 ## What specifications did the Web Payments Working Group publish?
 
-* [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user.
+* [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes an user agent (e.g. browser) API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents will facilitate the payment flow between merchant and user.
 * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment identifier strings and how they are created.
 * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
 
@@ -14,14 +14,14 @@ Please see the [list of participating organizations](https://www.w3.org/2004/01/
 
 ## What problems do the set of specifications address?
 
-Making purchases on the web, particularly on mobile, can be a frustrating experience for users. Every web site has its own flow and its own validation rules, and most require users to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
+Making purchases on the web, particularly on mobile, can be a frustrating experience for people. Every web site has its own flow and its own validation rules, and most require us to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create good checkout flows that support various payment schemes.
 
 ## What is the relationship of this work to requestAutocomplete?
 
 The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address use cases](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) similar to the core part of the Payment Request API. 
 However, along with the fact that rAC has not been adopted by implementers other than Chrome, rAC is limited in a number of ways compared to the Payment Request API:
 
-* rAC is limited to credit card scenarios (and thus only works with form fielda)
+* rAC is limited to credit card scenarios (and thus only works with form fields)
 * rAC cannot collect a system-level payment mechanism from newer systems like Apple Pay
 * rAC was not designed for integration with financial systems or third party software
 
@@ -88,13 +88,13 @@ In addition, per its [charter](https://www.w3.org/Payments/WG/charter-201510.htm
 
 ## Who will benefit from these standards?
 
-Users will benefit from streamlined checkout across Web sites, and a consistent experience across devices (especially mobile).
+Customers will benefit from streamlined checkout across Web sites, and a consistent experience across devices (especially mobile).
 
-The ultimate goal is to solve those problems for users—and to help others solve those problems for users.
+The ultimate goal is to solve those problems for customers—and to help others solve those problems for customers.
 
-So, in solving those problems for users, there are also a number of direct and indirect benefits primarily to merchants and their customers, Web developers, and payment services providers. We also expect there to be secondary benefits for banks, mobile network operators, and other parties. For example:
+So, in solving those problems for customers, there are also a number of direct and indirect benefits primarily to merchants, Web developers, and payment services providers. We also expect there to be secondary benefits for banks, mobile network operators, and other parties. For example:
 
-* For merchants, standards for representing information about payment instruments accepted by the merchant and available to the user will make it possible for merchants to more easily support large numbers of payment systems without jeopardizing the user's payment experience. n turn, streamlined payment flow and improved user experience should contribute to reducing cart abandonment rates.
+* For merchants, standards for representing information about payment instruments accepted by the merchant and available to the customer will make it possible for merchants to more easily support large numbers of payment systems without jeopardizing the customer's payment experience. In turn, streamlined payment flow and improved customer experience should contribute to reducing cart abandonment rates.
 * For developers, checkout flows are traditionally complex and require many hours of development time to correctly implement. A standard payment API will allow developers to integrate purchase flows into their web applications or sites more quickly, avoid building complex forms, and add payment methods to checkout more easily.
 * Because it will be easier to bring new payment methods to the Web, all parties should benefit from easier adoption of more secure payment methods (e.g., tokenization).
 * In the longer term, it should become more practical to use payment instruments that are complex to use but have very low (or zero fees) to make micro-payments for on-demand services. 
