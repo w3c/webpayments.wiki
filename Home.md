@@ -16,19 +16,15 @@ Improved interoperability between payer and payee systems will offer a number of
 
 ### Current Status
 
-* The Working Group met Face-to-face in February 2016; see a [blog post summarizing the meeting](https://www.w3.org/blog/wpwg/2016/03/04/fpwd/) as well as minutes from [day 1](https://www.w3.org/2016/02/23-wpwg-minutes) and [day 2](https://www.w3.org/2016/02/24-wpwg-minutes).
-* The Working Group [[plans|Work-Plan-for-March-2016-deliverables]] to publish First Public Working Drafts in early April of a [Payment Request API](https://w3c.github.io/browser-payment-api/specs/paymentrequest.html). The Working Group will also decide which [companion specifications](https://w3c.github.io/browser-payment-api/) to publish at the same time.
- * [Payment Request API Architecture](https://w3c.github.io/browser-payment-api/specs/architecture.html)
- * [Payment Method Identifiers](https://w3c.github.io/browser-payment-api/specs/method-identifiers.html)
- * [Basic Card Payment](https://w3c.github.io/browser-payment-api/specs/basic-card-payment.html)
+* On 21 April the Working Group published [three First Public Working Drafts](https://www.w3.org/blog/wpwg/2016/04/21/first-public-working-drafts-of-payment-request-api/):
+  * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user.
+  * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.</li>
+  * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
+* One 21 April 2016 the Working Group also resolved to take on the following new proposals: @@to be completed@@
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API.
 * The Working Group plans to continue to work on a number of topics that are unlikely to be addressed in FPWD documents:
   * Payment application registration (see [registration types](https://github.com/w3c/webpayments/wiki/RegistrationTypes)).
   * HTTP API for making payments
-
-The Working Group is developing a number of resources to help guide the API development:
-
-* [[A Payments Initiation Architecture for the Web|A-Payments-Initiation-Architecture-for-the-Web]] intends to create a shared understanding of basic architectural expectations and some frequently used terminology. Note: Part of this work may be folded into an [architecture specification](https://w3c.github.io/browser-payment-api/specs/architecture.html).
 
 ##[[How the Working Group Works|How-the-Working-Group-works]]
 
