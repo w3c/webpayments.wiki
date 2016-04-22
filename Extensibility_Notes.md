@@ -12,14 +12,9 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 # Payment App Extensibility 
 
 * The API must support registration of and communication with third party payment applications. (This is especially important if third-party mediators are uncommon).
-* Any mediator that knows about a registered payment app must have access to update information when that payment app is updated.
-* It is not a requirement that mediators expose (or share) registration information with other mediators. Although centralizing registration via a third party app could offer convenience for the user by reducing the need for multiple registrations, it is not critical path and therefore should not be part of V1 of the API. [issue 38](https://github.com/w3c/browser-payment-api/issues/38)
-
-* Question: How can people provide custom data? Is it necessary to provide custom data through all arguments of the paymentRequest API or does the fourth argument suffice?
-
-[MattS], we need extensibility of both the input and output data from the payment application.
-[Manu] How is update information provided for the payment app? Do mediator's pull new information for the payment app? If so what are the access controls around that? Who is responsible for pulling this information? This sounds like a spec in and of itself.
-[Manu] While it's true that sharing of registration information is not required with other mediators, that said, centralizing the information isn't the only way to solve the problem. Not saying we can do this for v1, but I think we should be strongly opposed to centralized solutions unless there is no other viable alternative.
+* Any mediator that knows about a registered payment app must have access to update information when that payment app is updated. [Manu: that sounds like a spec in itself]
+* It is not a requirement that mediators expose (or share) registration information with other mediators. Although centralizing registration via a third party app could offer convenience for the user by reducing the need for multiple registrations, it is not critical path and therefore should not be part of V1 of the API. [issue 38](https://github.com/w3c/browser-payment-api/issues/38). [Manu] While it's true that sharing of registration information is not required with other mediators, that said, centralizing the information isn't the only way to solve the problem. Not saying we can do this for v1, but I think we should be strongly opposed to centralized solutions unless there is no other viable alternative.
+* [MattS] Payment apps must be extensible for both input and output data.
 
 # Payment Method Extensibility
 
@@ -27,12 +22,11 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 * The Payment Request API must support diverse payment methods. Payment method inputs and outputs will vary. (We expect payment method specifications to define expected inputs and outputs.)
 * The Payment Request API must enable the payer to supply custom data in addition to the data required by the payment method (for input or output).
-
-[MattS: Merchant should be able to supply custom data as well as the payer]
-[Manu] Many of the Payment Message Extensibility section applies to this section as well. The inputs and outputs are just more specific types of payment messages (payment request and payment response).
+* [MattS] The merchant and payer should both be able to supply custom data.
 
 ## Notes 
 
+* [Manu] Many of the Payment Message Extensibility section applies to this section as well. The inputs and outputs are just more specific types of payment messages (payment request and payment response).
 * The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Request API. [issue 45](https://github.com/w3c/browser-payment-api/issues/45)
 
 [Manu] A better, more generalized approach has been suggested here: http://manu.sporny.org/tmp/wpwg/webpayments/proposals/core-messages/
