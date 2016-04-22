@@ -28,18 +28,12 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 
 * [Manu] Many of the Payment Message Extensibility section applies to this section as well. The inputs and outputs are just more specific types of payment messages (payment request and payment response).
 * The group anticipates publishing a specification that describes how to use JSON-LD with the Payment Request API. [issue 45](https://github.com/w3c/browser-payment-api/issues/45)
-
-[Manu] A better, more generalized approach has been suggested here: http://manu.sporny.org/tmp/wpwg/webpayments/proposals/core-messages/
+* [Manu] A better, more generalized approach has been suggested here: http://manu.sporny.org/tmp/wpwg/webpayments/proposals/core-messages/
 
 # Payment Mediator Extensibility 
 
 * It may be useful (for design purposes) to distinguish the mediator role from the browser role (where the Web application runs). 
-* It is not a requirement that a browser support third party mediator functionality (because payment applications can fulfill this role). [MattS: I dont' believe the App can do all roles, the mediator has a view of all the apps registered and plays a critical role in helping the user choose between apps and instruments [issue 103](https://github.com/w3c/browser-payment-api/issues/103)]
-
-[MattS: Whilst I'm happy for this for V1, I would like to see a User-Agent to Mediator interface defined and art of conformance such that the choice of user-agent(browser) does not imply a choice of mediator. This opens the eco-system to allow a payee to choose a single mediator cross-platform which will significantly ease their experience, even on a single system, there may be multiple user-agents and not all of them might be a traditional browser, e.g. embedded WebKit browser in a native app]
-
-[Manu] Agree w/ MattS on second bullet point.
-[Manu] I'm having a hard time understanding what a Payment Mediator spec would look like. Could someone please create one so we can have a discussion around that?
+* It is not a requirement that a browser support third party mediator functionality (because payment applications can fulfill this role). [MattS] I don't believe the Payment App can do all roles, the mediator has a view of all the apps registered and plays a critical role in helping the user choose between apps and instruments [issue 103](https://github.com/w3c/browser-payment-api/issues/103)]. [MattS, with agreement from Manu] Whilst I'm happy for this for V1, I would like to see a User-Agent to Mediator interface defined and art of conformance such that the choice of user-agent(browser) does not imply a choice of mediator. This opens the eco-system to allow a payee to choose a single mediator cross-platform which will significantly ease their experience, even on a single system, there may be multiple user-agents and not all of them might be a traditional browser, e.g. embedded WebKit browser in a native app]
 
 # Payment Method Identifier Extensibility 
 
@@ -50,25 +44,21 @@ Status: This page has no Web Payments Working Group consensus. Ian Jacobs has st
 * It should be possible to use a standard short string to identify common payment methods.
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
 
-[MattS: It should be possible for someone minting a non-standard identifier to be able to lookup similar methods, or check that their requirement is not met using an exisitng PMI]
-[Manu] I think I'm a -1 to that MattS, primarily because "similar method" and "requirement is not met" require some way of programmatically doing that comparison.
-
 ## Notes 
 
+* [MattS: It should be possible for someone minting a non-standard identifier to be able to lookup similar methods, or check that their requirement is not met using an exisitng PMI]. [Ian] I don't think this is an extensibility requirement. This is an operations optimization. [Manu] I think I'm a -1 to that MattS, primarily because "similar method" and "requirement is not met" require some way of programmatically doing that comparison.
 * In practice, people may use payment method identifiers to group closely related payment methods. The API does not need to know that people are using the APIs in this way.
    * QUESTION: Should we define "not supported" semantics for payment method identifiers for cases where people are using these "broadly applicable" PMIs but want to explicitly exclude more specific ones? 
-      * [Manu] Seems like if we're going to enable "grouped payment methods" that either you support all of them or not. Providing nuance adds complexity to the implementations and we shouldn't do that unless there are very strong reasons to do so.
+   * [Manu] Seems like if we're going to enable "grouped payment methods" that either you support all of them or not. Providing nuance adds complexity to the implementations and we shouldn't do that unless there are very strong reasons to do so.
 
 # Payment Request API Extensibility 
 
 ## Requirements 
 
-* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementers must be able to determine which version of the API is supported by a browser. How to design the API so that we can extend it later in the WG. (That is: we want to be careful so that we do not hinder our ability to add features.) [issue 33](https://github.com/w3c/browser-payment-api/issues/33)
-
-[Manu] We may not want to do version detection in the API and rather do feature detection (as different browser vendors may implement features on different schedules). If we do feature detection, we should ensure that new features are polyfillable as helper libraries
+* The Web Payments Working Group anticipates adding features to a future version of the API. Therefore, implementers must be able to do feature detection. We want to be careful so that we do not hinder our ability to add features. [issue 33](https://github.com/w3c/browser-payment-api/issues/33)
+* [Manu] If we do feature detection, we should ensure that new features are polyfillable as helper libraries
 
 ## Notes
 
-* Should the list of transaction types be extensible (see [issue 19](https://github.com/w3c/browser-payment-api/issues/19))? also [issue 122](https://github.com/w3c/browser-payment-api/issues/112)
-  * [Manu] Should the list of transaction types be extensible - yes, they should. We may have SubscriptionRequest, PreapprovalRequest, and other items. We may find that in 5+ years time that this API turns into more of a "Funds Request" API rather than just a Payment Request API.
+* Should the list of transaction types be extensible (see [issue 19](https://github.com/w3c/browser-payment-api/issues/19))? also [issue 122](https://github.com/w3c/browser-payment-api/issues/112). [Manu] Yes, they should. We may have SubscriptionRequest, PreapprovalRequest, and other items. We may find that in 5+ years time that this API turns into more of a "Funds Request" API rather than just a Payment Request API.
  
