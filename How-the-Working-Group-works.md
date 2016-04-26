@@ -91,11 +91,16 @@ At a high-level, issues, actions, and decisions frequently relate as follows:
 ## Prioritization
 
 * The Chairs are responsible for prioritizing issues activities of the participants (e.g., Editors, test suite contributors, etc.). The Chairs do this by soliciting input from the Working Group.
-* See [Matt Saxon proposal](https://github.com/w3c/browser-payment-api/issues/105) for a proposed prioritization as of early April 2016
+  * See [Matt Saxon proposal](https://github.com/w3c/browser-payment-api/issues/105) for a proposed prioritization as of early April 2016
+* Issue priority reflects a variety of considerations, including:
+  * Whether other issues depend on its resolution
+  * Whether it is blocking implementations.
+* Low priority issues are "back burner" issues and discussion will not likely be encouraged until higher-priority issues have been addressed. 
+* People may petition the chairs to change the prioritization of issues.
 
 Use of GitHub:
 
-* We mark issue priority via a label ([Priority: Low](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Low), [Priority: Medium](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Medium), or [Priority: High](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20High)).
+* We mark issue priority via a label ([Priority: Low](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Low), [Priority: Medium](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Medium), or [Priority: High](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20High)). 
 
 * Issues that have been postponed for a future version of the work are marked as [Priority: Postponed](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Postponed).
 
