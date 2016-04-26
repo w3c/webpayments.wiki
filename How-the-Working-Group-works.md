@@ -1,7 +1,5 @@
 This is documentation of the (evolving) practices of the Web Payments Working Group.
 
-NOTE: Ian Jacobs updated this information on 5 April 2016 and plans to socialize with the WG at the 7 April 2016 teleconference.
-
 # Ways to contribute
 
 We encourage participants to contribute and there are many ways to do so, including:
@@ -97,18 +95,20 @@ At a high-level, issues, actions, and decisions frequently relate as follows:
 
 Use of GitHub:
 
-* We mark issue priority via a Milestone (low, medium, or high priority).
+* We mark issue priority via a label ([Priority: Low](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Low), [Priority: Medium](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Medium), or [Priority: High](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20High)).
+
+* Issues that have been postponed for a future version of the work are marked as [Priority: Postponed](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Postponed).
 
 ## Issue States
 
-* Raised: A Working Group participant has raised an issue and there is not yet a proposal to address the issue. One way to make progress on an issue is to assign an action (with a deadline) to a participant to write a proposal to address the issue.
-* In Progress: There is one or more proposal to resolve the issue, for consideration by the Working Group.
-* Closed: The Chairs have closed the issue and no further discussion is anticipated unless there is new information. An issue may be closed for diverse reasons, including reaching a decision, indicating that the issue has been subsumed by another issue, or because the person who raised it wishes to close it without further discussion. Chairs may reopen a closed issue when presented with compelling new information, in which case the issue moves back to the "Raised" state.
+* question: A Working Group participant has raised an question and there is not yet a proposal to address the issue. One way to make progress on an issue is to assign an action (with a deadline) to a participant to write a proposal to address the issue.
+* help wanted: The chairs are looking for someone to make a concrete proposal to address the issue.
+* proposal - needs discussion: There is one or more proposal to resolve the issue, for consideration by the Working Group.
+* closed: The Chairs have closed the issue and no further discussion is anticipated unless there is new information. An issue may be closed for diverse reasons, including reaching a decision, indicating that the issue has been subsumed by another issue, or because the person who raised it wishes to close it without further discussion. Chairs may reopen a closed issue when presented with compelling new information.
 
 Use of GitHub:
 
 * "Open" and "Closed" are GitHub issue states.
-* "In Progress" is determined by the presence of a proposal associated with the issue (e.g., unmerged pull request).
 * "Milestones": label used in conjunction with action item due dates
 
 ## Categorization
@@ -116,16 +116,12 @@ Use of GitHub:
 Beyond tracking the state of an issue, the group uses GitHub labels for other categorization:
 
 * To indicate or determine which document an issue refers to, look for the current set of labels that include the "Doc:" prefix.
-* The Working Group is also using (multi-colored) labels to categorize issues by topic (e.g., security or extensibility). These labels are primarily used to help with prioritization.
+* The Working Group is also using labels to categorize issues by topic (e.g., design or extensibility). These labels are primarily used to help with prioritization. These labels use the prefix "Cat:"
+* Issues that should be considered as part of a horizontal review for wider topics like security, privacy, accessibility etc are marked with an "HR:*" label.
 
 ## Postponed Features
 
-* From time to time the group will resolve not to include a feature in the current version of a specification; see the [List of postponed features](https://github.com/w3c/browser-payment-api/issues?q=is%3Aissue+is%3Aopen+label%3APostponedFeature)
-
-Use of GitHub:
-
-* "PostponedFeature": Used to label issues related to postponed features. 
-  * (We should not say "v2" as that is unnecessarily specific.) 
+* From time to time the group will resolve not to include a feature in the current version of a specification; see the [List of postponed features](https://github.com/w3c/browser-payment-api/labels/Priority%3A%20Postponed)
 
 ## Issue Markers in Specifications
 
