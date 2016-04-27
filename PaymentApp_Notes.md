@@ -29,8 +29,9 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **matching payment app**: an enabled payment app that:
   * has at least one enabled payment method that the payee accepts.
   * is not an ignored payment app.
-* **displayed payment app**: a payment app displayed by the browser for user selection.
-* **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
+* **recommended payment app**: an unregistered payment app recommended by the payee or browser.
+* **displayed payment app**: a matching or recommended payment app displayed by the browser for user selection.
+* **selected payment app**: a displayed payment app selected by the user to make a payment for a given transaction.
 * **invoked payment app**: a selected payment app that has been run by the browser.
 
 ## Payment Data
@@ -54,8 +55,6 @@ Data is likely to include (some optionally):
 * This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
-* This document does not (yet) discuss the display of matching payment apps to the user.
-* This document does not (yet) discuss handling of payee-recommended or browser-recommended payment apps.
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 * This document does not discuss accessible requirements; the editor expects these to be addressed in subsequent specifications.
@@ -79,12 +78,15 @@ Data is likely to include (some optionally):
 # Payment App Display by the Browser
 
 * The user agent must display all matching payment apps.
-* The browser must distinguish for the user matching payment apps from any other type of displayed payment app (e.g., payee-recommended or browser-recommended).
+* The user agent may display recommended payment apps.
+* The browser must distinguish for the user matching payment apps from recommended payment apps.
 * The browser should display any payee-recommended apps in the order specified by the payee.
+* The user agent may allow the user to configure the display of matching payment apps (e.g., the user may wish to list preferred payment apps "at the top of the list").
 
 # Payment App Selection by the User
 
-* The user must be able to select any matching payment app or any other displayed payment app.
+* The user must be able to select any displayed payment app.
+* Selection of a recommended (but unregistered) payment app should lead to payment app registration before invocation.
 
 # Browser Invocation of Selected Payment App
 
