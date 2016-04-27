@@ -9,7 +9,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
 
-## Payment app capabilities
+## Payment Method Support
 
 * **supported payment method**: a payment method a payment app can be configured to support.
 * **enabled payment method**: a payment method a payment app has been configured to support.
