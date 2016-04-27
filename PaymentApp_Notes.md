@@ -43,7 +43,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 Data is likely to include (some optionally):
 
 * Transaction-specific information (e.g., amount, currency, etc.)
-* Supported payment method information (e.g., supported or unsupported payment methods)
+* Payment method information (e.g., supported or unsupported payment methods)
 * Input and output data specific to a selected payment method
 * Instructions from the payee (e.g., capture shipping address, where payment method data is optional whether the payee requires it for a given transaction).
 
