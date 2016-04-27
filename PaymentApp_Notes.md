@@ -34,10 +34,18 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Payment Data
 
-* **paymentRequest API input**: Data provided by the merchant's Web application to the browser via the paymentRequest API.
-* **paymentRequest API response**: Data provided to the merchant's Web application by the browser after completion of the paymentRequest API.
+* **paymentRequest API input**: Data provided by the merchant's Web application to the browser via the paymentRequest API. * **paymentRequest API response**: Data provided to the merchant's Web application by the browser after completion of the paymentRequest API.
 * **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input.
 * **payment app response**: Data provided by the invoked payment app to the browser after user interaction.
+
+### Note on data
+
+Data is likely to include (some optionally):
+
+* Transaction-specific information (e.g., amount, currency, etc.)
+* Supported payment method information (e.g., supported or unsupported payment methods)
+* Input and output data specific to a selected payment method
+* Instructions from the merchant (e.g., capture shipping address, where payment method data is optional whether the merchant requires it for a given transaction).
 
 # Scope of this document
 
