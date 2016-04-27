@@ -4,7 +4,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Types of Payment Apps
 
-* **browser-based payment app**: a payment application that runs in a browser (or other Web-based user agent).
+* **browser-based payment app**: a payment application that runs in a browser (or other Web-based user agent). **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
 * **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system (e.g., FirefoxOS).
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
@@ -35,7 +35,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Scope of this document
 
-* This document is limited to discussion of browser-based payment apps. In the text below, the term **payment app** is therefore short-hand for **browser-based payment app**.
+* This document is limited to discussion of browser-based payment apps.
 * This document does not discuss the computation of "matching payment app".
   * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
@@ -76,16 +76,13 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * Disadvantages:
   * A fairly new approach for interaction with Web applications
 
-
 ### HTTP ##
 
-* This approach involves providing the browser with a URL to an HTTP server at registration time.
-some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+* This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
 * Advantages:
-  * Flexible, as it does not require agreement on a single HTTP interface, which may make it easier to connect to existing systems. It also allows the payment app provider to manage client and server communications as they prefer.
-  * Capable of adhering to the Web security model (same-origin)
+  * Familiar Web technology
 * Disadvantages:
-  * A fairly new approach for interaction with Web applications
+  * Requires payment apps to support HTTP. This may 
 
 ## Input requirements
 
