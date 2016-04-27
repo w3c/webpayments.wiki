@@ -21,12 +21,15 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **unregistered payment app**: a payment app that is unknown to the browser, either because it has never been registered, or it has been unregistered.
 * **enabled payment app**: a registered payment app with at least one enabled payment method.
 * **ignored payment app**: a payment app that, per user configuration, the user agent does not display as matching and does not invoke for payment. A payment app may be ignored in some cases and not ignored in others. For instance, if a browser allows a user to configure a default payment app for a particular Web site, other payment apps are considered ignored for that site.
-* **matching payment app**: an enabled payment app that matches a merchant-accepted payment method and is not an ignored payment app.
+* **matching payment app**: an enabled payment app that:
+  * has at least one enabled payment method that the merchant accepts.
+  * is not an ignored payment app.
 
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps. In the text below, the term **payment app** is therefore short-hand for **browser-based payment app**.
-* This document does not discuss how a payment app is determined to be a matching payment app (e.g., after computation of the intersection of the merchant's accepted payment methods and the app's enabled payment methods).
+* This document does not discuss the computation of "matching payment app".
+  * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
 
 # Payment App Lifecycle
