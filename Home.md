@@ -20,6 +20,7 @@ Improved interoperability between payer and payee systems will offer a number of
   * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user.
   * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
   * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
+* The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
 * One 21 April 2016 the Working Group also resolved to take on the following new proposals: @@to be completed@@
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API. The group has also begun to "translate" these flows into payment method specifications (e.g., for card payments and SEPA credit transfers); more should follow soon.
 
