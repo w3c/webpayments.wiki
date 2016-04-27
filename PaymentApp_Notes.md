@@ -2,10 +2,18 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Definitions
 
+## Types of Payment Apps
+
 * **browser-based payment app**: a payment application that runs in a browser. 
 * **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system. 
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
+
+## Payment app capabilities
+
+* **supported payment method**: a payment method a payment app can be configured to support.
+* **enabled payment method**: a payment method a payment app has been configured to support.
+* **unsupported payment method**: a payment method a payment app cannot be configured to support.
 
 # Scope of this document
 
@@ -15,7 +23,9 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Registration
 
-* The payment application must declare supported payment methods.
+* During registration, a payment app must provide the following information:
+  * Supported payment methods
+  * 
 
 
 ## Update
