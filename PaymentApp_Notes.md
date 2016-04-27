@@ -62,6 +62,7 @@ Data is likely to include (some optionally):
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism).
 * This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
+* This document assumes the user may select a single displayed payment app for payment. (The editor urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 * This document does not focus on issues of security, privacy, accessibility, or internationalization, all appropriate in future specifications.
@@ -101,7 +102,7 @@ When the browser displays payment apps for selection by the user during a transa
 
 # Payment App Invocation by the Browser
 
-* The browser must invoke the selected payment app with payment app input data.
+* The browser must invoke a selected payment app with payment app input data.
 
 ## Invocation approaches
 
