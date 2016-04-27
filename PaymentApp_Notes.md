@@ -4,6 +4,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 * The Web Payments Working Group is defining a suite of technologies to make payments on the Web. The suite will include the ability for users to register payment apps that they may use during checkout.
 * This document is part of an ongoing discussion within the Working Group about how the user registers payment apps, how the browser offers those apps to the user during checkout, how the user selects one to pay, how communications take place between payment app and browser, and so on.
+* One reason for the document was to prompt discussion about different methods for invoking payment apps.
 
 # Definitions
 
