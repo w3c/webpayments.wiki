@@ -90,7 +90,9 @@ When the browser displays payment apps for selection by the user during a transa
 * The user agent may display recommended payment apps.
 * The browser must distinguish for the user matching payment apps from recommended payment apps.
 * The browser should display any payee-recommended apps in the order specified by the payee.
-* The user agent may allow the user to configure the display of matching payment apps (e.g., the user may wish to list preferred payment apps "at the top of the list").
+* The user agent may allow the user to configure the display of matching payment apps 
+  * Example: The user agent might allow the user to display a preferred payment app "at the top of the list"
+  * Example: the user agent might allow the user to set a default payment app for a Web site and only display that payment app (until configured otherwise).
 
 # Payment App Selection by the User
 
