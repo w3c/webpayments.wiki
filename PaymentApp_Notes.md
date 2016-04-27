@@ -46,6 +46,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss the display of matching payment apps to the user.
 * This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
+* This document does not (yet) discuss exception handling (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 
 # Payment App Lifecycle
 
