@@ -54,6 +54,8 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Browser Invocation of Selected Payment App
 
+* The browser must invoke a selected payment app.
+
 ## Input requirements
 
 ## Output requirements
