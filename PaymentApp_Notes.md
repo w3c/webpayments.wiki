@@ -33,7 +33,7 @@ The following definitions are provided for comparison but are not used in this d
 * **matching payment app**: an enabled payment app that:
   * has at least one enabled payment method that the payee accepts.
   * is not an ignored payment app.
-* **recommended payment app**: an unregistered payment app recommended by the payee or browser.
+* **recommended payment app**: an unregistered payment app recommended by the payee or browser. See [issue 155](https://github.com/w3c/browser-payment-api/issues/155).
 * **displayed payment app**: a matching or recommended payment app displayed by the browser for user selection.
 * **selected payment app**: a displayed payment app selected by the user to make a payment for a given transaction.
 * **invoked payment app**: a selected payment app that has been run by the browser.
