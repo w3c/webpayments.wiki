@@ -57,7 +57,7 @@ Data is likely to include (some optionally):
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
-* This document does not discuss accessible requirements; the editor expects these to be addressed in subsequent specifications.
+* This document does not discuss security, privacy, accessibility, or internationalization; those should be addressed in a specification.
 
 # Payment App Lifecycle
 
