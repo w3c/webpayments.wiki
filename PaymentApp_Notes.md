@@ -18,6 +18,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps. 
+* This document does not discuss the computation of the intersection of payment methods accepted by the merchant and payment methods supported by the user's payment apps.
 
 # Payment App Lifecycle
 
