@@ -31,7 +31,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Payment App Lifecycle
 
-## Registration and update
+## Registration and update by the User
 
 * The user must be able to register or update a payment app with a browser.
 * During registration and update, a payment app:
@@ -40,11 +40,11 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
     * Enabled payment methods
   * **may** declare unsupported payment methods
 
-## Unregistration
+## Unregistration by the User
 
 * The user must be able to unregister a registered payment app (that is, turn it into an unregistered payment app).
 
-# Payment App Selection by the user
+# Payment App Selection by the User
 
 * The user agent must display all matching payment apps.
 
