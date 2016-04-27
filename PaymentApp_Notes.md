@@ -153,5 +153,6 @@ When the browser displays payment apps for selection by the user during a transa
 
 # Acknowledgments
 
+* Thanks to Zach Koch for the [Payment App Registration Explainer](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
 * Thanks to Adrian Hope-Bailie for drafting [Payment apps](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html).
 * Thanks to Dominique Hazael-Massieux for discussion of ways to invoke a payment app.
