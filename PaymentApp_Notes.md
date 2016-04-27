@@ -79,6 +79,8 @@ Data is likely to include (some optionally):
     * Enabled payment methods
     * [Invocation information](#browser-invocation-of-selected-payment-app)
   * **may** declare unsupported payment methods
+* During registration, a user agent 
+ * **should** maintain payment app origin information. This can be used later to improve the display of a payment app associated with the origin of the payee's Web application.
 
 ## Unregistration by the User
 
@@ -93,8 +95,9 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser must distinguish for the user matching payment apps from recommended payment apps.
 * The browser should display any payee-recommended apps in the order specified by the payee.
 * The user agent may allow the user to configure the display of matching payment apps 
-  * Example: The user agent might allow the user to display a preferred payment app "at the top of the list"
-  * Example: the user agent might allow the user to set a default payment app for a Web site and only display that payment app (until configured otherwise).
+  * Example: The user agent might allow the user to display a preferred payment app "at the top of the list."
+  * Example: The user agent might allow the user to set a default payment app for a Web site and only display that payment app (until configured otherwise).
+  * Example: the user agent might allow the user to affect the display of a payment app associated with the payee's Web application, for example by listing it "at the top of the list." See [issue 112](https://github.com/w3c/webpayments/issues/112).
 
 # Payment App Selection by the User
 
