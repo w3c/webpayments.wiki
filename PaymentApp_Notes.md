@@ -73,6 +73,7 @@ Data is likely to include (some optionally):
 ## Registration and Update by the User
 
 * The user must be able to register or update a payment app with a browser.
+  * See [issue 111](https://github.com/w3c/webpayments/issues/111).
 * During registration and update, a payment app:
   * **must** provide the following information:
     * Supported payment methods
