@@ -26,6 +26,13 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * is not an ignored payment app.
 * **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
 
+## Payment Data
+
+* **paymentRequest API input**: Data provided by the merchant's Web application to the browser via the paymentRequest API.
+* **paymentRequest API response**: Data provided to the merchant's Web application by the browser after completion of the paymentRequest API.
+* **payment app input**: Data provided to the selected payment app by the browser. This data **may** be a subset of the paymentRequest API input.
+* **payment app response**: Data provided by the selected payment app to the browser after user interaction.
+
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps. In the text below, the term **payment app** is therefore short-hand for **browser-based payment app**.
@@ -42,6 +49,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * **must** provide the following information:
     * Supported payment methods
     * Enabled payment methods
+    * Execution data (See below; the nature of this data will depend on the WG's chosen approach).
   * **may** declare unsupported payment methods
 
 ## Unregistration by the User
@@ -55,7 +63,29 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Browser Invocation of Selected Payment App
 
-* The browser must invoke a selected payment app.
+* The browser must invoke the selected payment app.
+
+## Invocation approaches
+
+### JavaScript encapsulation ##
+
+* This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+* Advantages:
+  * Flexible, as it does not require agreement on a single HTTP interface, which may make it easier to connect to existing systems. It also allows the payment app provider to manage client and server communications as they prefer.
+  * Capable of adhering to the Web security model (same-origin)
+* Disadvantages:
+  * A fairly new approach for interaction with Web applications
+
+
+### HTTP ##
+
+* This approach involves providing the browser with a URL to an HTTP server at registration time.
+some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+* Advantages:
+  * Flexible, as it does not require agreement on a single HTTP interface, which may make it easier to connect to existing systems. It also allows the payment app provider to manage client and server communications as they prefer.
+  * Capable of adhering to the Web security model (same-origin)
+* Disadvantages:
+  * A fairly new approach for interaction with Web applications
 
 ## Input requirements
 
@@ -67,3 +97,6 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 * [Payment apps](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html) unofficial draft by Adrian Hope-Bailie.
 
+# Acknowledgments
+
+* Thanks to Dominique Hazael-Massieux for discussion of ways to invoke a payment app.
