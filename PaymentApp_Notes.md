@@ -65,6 +65,7 @@ Data is likely to include (some optionally):
 * This document assumes the user may select a single displayed payment app for payment. (The editor urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
+  * See [issue 128](https://github.com/w3c/webpayments/issues/128)
 * This document does not focus on issues of security, privacy, accessibility, or internationalization, all appropriate in future specifications.
 
 # Payment App Lifecycle
