@@ -33,6 +33,8 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Unregistration
 
+# Payment App Selection
+
 # Payment App Invocation
 
 # See also
