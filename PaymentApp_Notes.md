@@ -61,7 +61,7 @@ Data is likely to include (some optionally):
 
 # Payment App Lifecycle
 
-## Registration and update by the User
+## Registration and Update by the User
 
 * The user must be able to register or update a payment app with a browser.
 * During registration and update, a payment app:
@@ -88,7 +88,7 @@ Data is likely to include (some optionally):
 * The user must be able to select any displayed payment app.
 * Selection of a recommended (but unregistered) payment app should lead to payment app registration before invocation.
 
-# Browser Invocation of Selected Payment App
+# Payment App Invocation by the Browser
 
 * The browser must invoke the selected payment app with payment app input data.
 
@@ -111,7 +111,7 @@ Data is likely to include (some optionally):
 * Disadvantages:
   * Less flexible than the other approach because it always requires HTTP support.
 
-# Browser Handling of Payment App response
+# Payment App Response Handling
 
 * The browser must provide the paymentRequest API response to the payee's Web application.
 
