@@ -5,7 +5,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **browser-based payment app**: a payment application that runs in a browser. 
 * **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system. 
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
-* ** hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
+* **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
 
 # Scope of this document
 
