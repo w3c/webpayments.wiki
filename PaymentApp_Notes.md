@@ -42,7 +42,7 @@ The following definitions are provided for comparison but are not used in this d
 
 * **paymentRequest API input**: Data provided by the payee's Web application to the browser via the paymentRequest API. 
 * **paymentRequest API response**: Data provided to the payee's Web application by the browser after completion of the paymentRequest API.
-* **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input.
+* **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input. See [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
 * **payment app response**: Data provided by the invoked payment app to the browser after user interaction.
 
 ### Note on data
