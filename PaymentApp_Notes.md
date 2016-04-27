@@ -50,6 +50,7 @@ Data is likely to include (some optionally):
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps.
+* This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss the display of matching payment apps to the user.
@@ -72,6 +73,10 @@ Data is likely to include (some optionally):
 ## Unregistration by the User
 
 * The user must be able to unregister a registered payment app (that is, turn it into an unregistered payment app).
+
+# Payment App Display by the Browser
+
+* The browser m
 
 # Payment App Selection by the User
 
