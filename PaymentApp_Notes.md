@@ -24,6 +24,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **matching payment app**: an enabled payment app that:
   * has at least one enabled payment method that the merchant accepts.
   * is not an ignored payment app.
+* **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
 
 # Scope of this document
 
