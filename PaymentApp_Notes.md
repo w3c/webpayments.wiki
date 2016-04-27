@@ -1,6 +1,6 @@
 Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
 
-I have included links to related group issues in the text. The document overall relates to [issue 12](https://github.com/w3c/browser-payment-api/issues/12).
+I have included links to relevant group issues in the text. The document overall relates to [issue 12](https://github.com/w3c/browser-payment-api/issues/12).
 
 # Purpose of this Document
 
