@@ -1,10 +1,15 @@
 Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group.
 
+# Purpose of this Document
+
+* The Web Payments Working Group is defining a suite of technologies to make payments on the Web. The suite will include the ability for users to register payment apps that they may use during checkout.
+* This document is part of an ongoing discussion within the Working Group about how the user registers payment apps, how the browser offers those apps to the user during checkout, how the user selects one to pay, how communications take place between payment app and browser, and so on.
+
 # Definitions
 
 ## Types of Payment Apps
 
-* **browser-based payment app**: a payment application that runs in a browser (or other Web-based user agent). **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
+* **browser-based payment app**: a payment application that runs in a browser. **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
 * **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system (e.g., FirefoxOS).
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
