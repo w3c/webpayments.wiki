@@ -27,14 +27,14 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **enabled payment app**: a registered payment app with at least one enabled payment method.
 * **ignored payment app**: a payment app that, per user configuration, the user agent does not display as matching and does not invoke for payment. A payment app may be ignored in some cases and not ignored in others. For instance, if a browser allows a user to configure a default payment app for a particular Web site, other payment apps are considered ignored for that site.
 * **matching payment app**: an enabled payment app that:
-  * has at least one enabled payment method that the merchant accepts.
+  * has at least one enabled payment method that the payee accepts.
   * is not an ignored payment app.
 * **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
 * **invoked payment app**: a selected payment app that has been run by the browser.
 
 ## Payment Data
 
-* **paymentRequest API input**: Data provided by the merchant's Web application to the browser via the paymentRequest API. * **paymentRequest API response**: Data provided to the merchant's Web application by the browser after completion of the paymentRequest API.
+* **paymentRequest API input**: Data provided by the payee's Web application to the browser via the paymentRequest API. * **paymentRequest API response**: Data provided to the payee's Web application by the browser after completion of the paymentRequest API.
 * **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input.
 * **payment app response**: Data provided by the invoked payment app to the browser after user interaction.
 
@@ -45,15 +45,15 @@ Data is likely to include (some optionally):
 * Transaction-specific information (e.g., amount, currency, etc.)
 * Supported payment method information (e.g., supported or unsupported payment methods)
 * Input and output data specific to a selected payment method
-* Instructions from the merchant (e.g., capture shipping address, where payment method data is optional whether the merchant requires it for a given transaction).
+* Instructions from the payee (e.g., capture shipping address, where payment method data is optional whether the payee requires it for a given transaction).
 
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps.
 * This document does not discuss the computation that determines a "matching payment app".
-  * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
+  * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss the display of matching payment apps to the user.
-* This document does not (yet) discuss handling of merchant-recommended or browser-recommended payment apps.
+* This document does not (yet) discuss handling of payee-recommended or browser-recommended payment apps.
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, and how the payment app response is converted to the paymentRequest API response.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 
@@ -103,7 +103,7 @@ Data is likely to include (some optionally):
 
 # Browser Handling of Payment App response
 
-* The browser must 
+* The browser must provide the payee's payment app input data.
 
 ## Invocation approaches
 
