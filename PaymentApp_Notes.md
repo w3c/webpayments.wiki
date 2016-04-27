@@ -4,7 +4,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Types of Payment Apps
 
-* **browser-based payment app**: a payment application that runs in a browser. 
+* **browser-based payment app**: a payment application that runs in a browser (or other Web-based user agent).
 * **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system (e.g., FirefoxOS).
 * **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
@@ -22,20 +22,22 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Payment App Lifecycle
 
-## Registration
+## Registration and update
 
-* During registration, a payment app must provide the following information:
+* During registration and update, a payment app must provide the following information:
   * Supported payment methods
-  * 
-
-
-## Update
+  * Enabled payment methods
+* The payment app may declare unsupported payment methods
 
 ## Unregistration
 
-# Payment App Selection
+# Payment App Selection by the user
 
-# Payment App Invocation
+# Payment App Invocation by the user agent
+
+## Input requirements
+
+## Output requirements
 
 # See also
 
