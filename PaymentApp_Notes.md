@@ -66,7 +66,7 @@ Data is likely to include (some optionally):
   * **must** provide the following information:
     * Supported payment methods
     * Enabled payment methods
-    * Invocation information (See below; the nature of this data will depend on the WG's chosen approach to invocation).
+    * [Invocation information](#browser-invocation-of-selected-payment-app)
   * **may** declare unsupported payment methods
 
 ## Unregistration by the User
