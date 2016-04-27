@@ -30,10 +30,11 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Registration and update
 
-* During registration and update, a payment app must provide the following information:
-  * Supported payment methods
-  * Enabled payment methods
-* A payment app may declare unsupported payment methods
+* During registration and update, a payment app:
+  * **must** provide the following information:
+    * Supported payment methods
+    * Enabled payment methods
+  * **may** declare unsupported payment methods
 * After registration:
   * The browser is able to present a matching payment app to the user as a payment option.
   * The user is able to update the payment app registration information.
