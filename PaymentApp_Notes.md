@@ -61,7 +61,7 @@ Data is likely to include (some optionally):
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism).
-* This document does not (yet) include registration information requirements related to payment app display.
+* This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 * This document does not focus on issues of security, privacy, accessibility, or internationalization, all appropriate in future specifications.
