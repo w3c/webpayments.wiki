@@ -29,6 +29,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **matching payment app**: an enabled payment app that:
   * has at least one enabled payment method that the payee accepts.
   * is not an ignored payment app.
+* **displayed payment app**: a payment app displayed by the browser for user selection.
 * **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
 * **invoked payment app**: a selected payment app that has been run by the browser.
 
@@ -57,6 +58,7 @@ Data is likely to include (some optionally):
 * This document does not (yet) discuss handling of payee-recommended or browser-recommended payment apps.
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
+* This document does not discuss accessible requirements; the editor expects these to be addressed in subsequent specifications.
 
 # Payment App Lifecycle
 
@@ -76,12 +78,13 @@ Data is likely to include (some optionally):
 
 # Payment App Display by the Browser
 
-* The browser m
+* The user agent must display all matching payment apps.
+* The browser must distinguish for the user matching payment apps from any other type of displayed payment app (e.g., payee-recommended or browser-recommended).
+* The browser should display any payee-recommended apps in the order specified by the payee.
 
 # Payment App Selection by the User
 
-* The user agent must display all matching payment apps.
-* The user must be able to select any matching payment app.
+* The user must be able to select any matching payment app or any other displayed payment app.
 
 # Browser Invocation of Selected Payment App
 
