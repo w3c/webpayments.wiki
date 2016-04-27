@@ -53,8 +53,9 @@ Data is likely to include (some optionally):
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss the display of matching payment apps to the user.
-* This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
-* This document does not (yet) discuss exception handling (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
+* This document does not (yet) discuss handling of merchant-recommended or browser-recommended payment apps.
+* This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, and how the payment app response is converted to the paymentRequest API response.
+* This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 
 # Payment App Lifecycle
 
@@ -100,11 +101,14 @@ Data is likely to include (some optionally):
 * Disadvantages:
   * Less flexible than the other approach because it always requires HTTP support.
 
-## Input requirements
-
-## Output requirements
-
 # Browser Handling of Payment App response
+
+* The browser must 
+
+## Invocation approaches
+
+### JavaScript encapsulation ##
+
 
 # Acknowledgments
 
