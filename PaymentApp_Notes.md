@@ -54,7 +54,7 @@ Data is likely to include (some optionally):
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
 * This document does not (yet) discuss the display of matching payment apps to the user.
 * This document does not (yet) discuss handling of payee-recommended or browser-recommended payment apps.
-* This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, and how the payment app response is converted to the paymentRequest API response.
+* This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
 
 # Payment App Lifecycle
@@ -103,12 +103,15 @@ Data is likely to include (some optionally):
 
 # Browser Handling of Payment App response
 
-* The browser must provide the payee's payment app input data.
+* The browser must provide the paymentRequest API response to the payee's Web application.
 
-## Invocation approaches
+## Response approaches
 
 ### JavaScript encapsulation ##
 
+* At some point (after authorized payment, cancellation, or other scenarios) a promise associated with the invocation of the payment app resolves.
+* The payment app response is converted to the paymentRequest API response.
+* The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
 # Acknowledgments
 
