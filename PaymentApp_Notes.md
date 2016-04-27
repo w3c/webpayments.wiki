@@ -16,9 +16,9 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Payment Method Support
 
-* **supported payment method**: a payment method a payment app can be configured to support.
-* **enabled payment method**: a payment method a payment app has been configured to support.
-* **unsupported payment method**: a payment method a payment app cannot be configured to support.
+* **supported payment method**: a payment method the user can configure the payment app to support.
+* **enabled payment method**: a payment method the user has configured the payment app to support.
+* **unsupported payment method**: a payment method the user cannot configure the payment app to support.
 
 ## Payment App Status
 
