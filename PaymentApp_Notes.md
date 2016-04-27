@@ -47,6 +47,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 # Payment App Selection by the User
 
 * The user agent must display all matching payment apps.
+* The user must be able to select any matching payment app.
 
 # Browser Invocation of Selected Payment App
 
