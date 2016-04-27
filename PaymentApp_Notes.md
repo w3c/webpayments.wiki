@@ -18,39 +18,35 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 ## Payment App Status
 
 * **registered payment app**: a payment app that the user has successfully registered with the browser.
+* **unregistered payment app**: a payment app that is unknown to the browser, either because it has never been registered, or it has been unregistered.
 * **enabled payment app**: a registered payment app with at least one enabled payment method.
-* **matching payment app**: an enabled payment app that matches a merchant-accepted payment method. 
+* **ignored payment app**: a payment app that, per user configuration, the user agent does not display as matching and does not invoke for payment. A payment app may be ignored in some cases and not ignored in others. For instance, if a browser allows a user to configure a default payment app for a particular Web site, other payment apps are considered ignored for that site.
+* **matching payment app**: an enabled payment app that matches a merchant-accepted payment method and is not an ignored payment app.
 
 # Scope of this document
 
-* This document is limited to discussion of browser-based payment apps. 
+* This document is limited to discussion of browser-based payment apps. In the text below, the term **payment app** is therefore short-hand for **browser-based payment app**.
 * This document does not discuss how a payment app is determined to be a matching payment app (e.g., after computation of the intersection of the merchant's accepted payment methods and the app's enabled payment methods).
+* This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
 
 # Payment App Lifecycle
 
 ## Registration and update
 
+* The user must be able to register or update a payment app with a browser.
 * During registration and update, a payment app:
   * **must** provide the following information:
     * Supported payment methods
     * Enabled payment methods
   * **may** declare unsupported payment methods
-* After registration:
-  * The browser is able to present a matching payment app to the user as a payment option.
-  * The user is able to update the payment app registration information.
-  * The user is able to unregister the payment app.
-  * Upon selection of the payment app by the user, the browser will invoke the app and handle the response.
 
 ## Unregistration
 
-* The user agent must enable the user to unregister a registered payment app.
-* After unregistration:
-  * The browser must 
-  * The user can update the payment app registration information or unregister the payment app.
-  * Upon selection of the payment app by the user, the browser can invoke the app and handle the response.
-
+* The user must be able to unregister a registered payment app (that is, turn it into an unregistered payment app).
 
 # Payment App Selection by the user
+
+* The user agent must display all matching payment apps.
 
 # Browser Invocation of Selected Payment App
 
