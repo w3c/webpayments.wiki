@@ -90,10 +90,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Browser Handling of Payment App response
 
-# See also
-
-* [Payment apps](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html) unofficial draft by Adrian Hope-Bailie.
-
 # Acknowledgments
 
+* Thanks to Adrian Hope-Bailie for drafting [Payment apps](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html).
 * Thanks to Dominique Hazael-Massieux for discussion of ways to invoke a payment app.
