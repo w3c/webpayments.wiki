@@ -49,7 +49,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * **must** provide the following information:
     * Supported payment methods
     * Enabled payment methods
-    * Execution data (See below; the nature of this data will depend on the WG's chosen approach).
+    * Invocation information (See below; the nature of this data will depend on the WG's chosen approach to invocation).
   * **may** declare unsupported payment methods
 
 ## Unregistration by the User
