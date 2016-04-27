@@ -70,7 +70,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Browser Invocation of Selected Payment App
 
-* The browser must invoke the selected payment app.
+* The browser must invoke the selected payment app with payment app input data.
 
 ## Invocation approaches
 
