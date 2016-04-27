@@ -36,8 +36,9 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps.
-* This document does not discuss the computation of "matching payment app".
+* This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of merchant-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
+* This document does not (yet) discuss the display of matching payment apps to the user.
 * This document does not (yet) discuss merchant-recommended or browser-recommended payment apps.
 
 # Payment App Lifecycle
