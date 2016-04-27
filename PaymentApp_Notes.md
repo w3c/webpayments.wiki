@@ -18,7 +18,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 ## Payment App Status
 
 * **registered payment app**: a payment app that the user has successfully registered with the browser.
-* **enabled payment app**: a payment app with at least one enabled payment method.
+* **enabled payment app**: a registered payment app with at least one enabled payment method.
 * **matching payment app**: an enabled payment app that matches a merchant-accepted payment method. 
 
 # Scope of this document
@@ -35,9 +35,10 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * Enabled payment methods
 * A payment app may declare unsupported payment methods
 * After registration:
-  * The browser can present a matching payment app to the user 
-  * The user can update the payment app registration information or unregister the payment app.
-  * Upon selection of the payment app by the user, the browser can invoke the app and handle the response.
+  * The browser is able to present a matching payment app to the user as a payment option.
+  * The user is able to update the payment app registration information.
+  * The user is able to unregister the payment app.
+  * Upon selection of the payment app by the user, the browser will invoke the app and handle the response.
 
 ## Unregistration
 
