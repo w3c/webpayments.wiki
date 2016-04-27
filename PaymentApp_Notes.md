@@ -110,7 +110,13 @@ Data is likely to include (some optionally):
 ### JavaScript encapsulation ##
 
 * At some point (after authorized payment, cancellation, or other scenarios) a promise associated with the invocation of the payment app resolves.
-* The payment app response is converted to the paymentRequest API response.
+* The browser converts the payment app response to the paymentRequest API response.
+* The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+
+### HTTP ##
+
+* The browser receives the payment app response via HTTP.
+* The browser converts the payment app response to the paymentRequest API response.
 * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
 # Acknowledgments
