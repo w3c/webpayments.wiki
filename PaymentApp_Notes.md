@@ -15,7 +15,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 The following definitions are provided for comparison but are not used in this document:
 
 * **Web technology-based payment app**: either a browser-based payment app or a payment app that runs in a Web-based operating system (e.g., FirefoxOS).
-* **native payment app**: a payment app built with the operating system default technology stack that uses non-Web technologies.
+* **native payment app**: a payment app built with the operating system default technology stack that uses non-Web technologies. See [issue 50](https://github.com/w3c/browser-payment-api/issues/50).
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
 
 ## Payment Method Support
