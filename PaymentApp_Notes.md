@@ -84,6 +84,8 @@ Data is likely to include (some optionally):
 
 # Payment App Display by the Browser
 
+When the browser displays payment apps for selection by the user during a transaction:
+
 * The user agent must display all matching payment apps.
 * The user agent may display recommended payment apps.
 * The browser must distinguish for the user matching payment apps from recommended payment apps.
