@@ -30,13 +30,14 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
   * has at least one enabled payment method that the merchant accepts.
   * is not an ignored payment app.
 * **selected payment app**: a matching payment app selected by the user to make a payment for a given transaction.
+* **invoked payment app**: a selected payment app that has been run by the browser.
 
 ## Payment Data
 
 * **paymentRequest API input**: Data provided by the merchant's Web application to the browser via the paymentRequest API.
 * **paymentRequest API response**: Data provided to the merchant's Web application by the browser after completion of the paymentRequest API.
-* **payment app input**: Data provided to the selected payment app by the browser. This data **may** be a subset of the paymentRequest API input.
-* **payment app response**: Data provided by the selected payment app to the browser after user interaction.
+* **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input.
+* **payment app response**: Data provided by the invoked payment app to the browser after user interaction.
 
 # Scope of this document
 
