@@ -9,9 +9,9 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 ## Types of Payment Apps
 
-* **browser-based payment app**: a payment application that runs in a browser. **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
-* **Web technology-based payment app**: either a browser-based payment app or a payment application that runs in a Web-based operating system (e.g., FirefoxOS).
-* **native payment app**: a payment application built with the operating system default technology stack that uses non-Web technologies.
+* **browser-based payment app**: a (browser-based) payment app that runs in a browser. **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
+* **Web technology-based payment app**: either a browser-based payment app or a payment app that runs in a Web-based operating system (e.g., FirefoxOS).
+* **native payment app**: a payment app built with the operating system default technology stack that uses non-Web technologies.
 * **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
 
 ## Payment Method Support
