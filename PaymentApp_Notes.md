@@ -14,11 +14,13 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * **supported payment method**: a payment method a payment app can be configured to support.
 * **enabled payment method**: a payment method a payment app has been configured to support.
 * **unsupported payment method**: a payment method a payment app cannot be configured to support.
+* **enabled payment app**: a payment app with at least one enabled payment method.
+* **matching payment app**: a payment app with at least one enabled payment method that matches a merchant-accepted payment method. 
 
 # Scope of this document
 
 * This document is limited to discussion of browser-based payment apps. 
-* This document does not discuss the computation of the intersection of payment methods accepted by the merchant and payment methods supported by the user's payment apps.
+* This document does not discuss how a payment app is determined to be a matching payment app (e.g., after computation of the intersection of the merchant's accepted payment methods and the app's enabled payment methods).
 
 # Payment App Lifecycle
 
@@ -27,17 +29,23 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * During registration and update, a payment app must provide the following information:
   * Supported payment methods
   * Enabled payment methods
-* The payment app may declare unsupported payment methods
+* A payment app may declare unsupported payment methods
+* After registration:
+  * The browser can present a matching payment app to the user 
+  * Upon selection of the payment app, the browser can invoke the app.
+  * The results of invocation
 
 ## Unregistration
 
 # Payment App Selection by the user
 
-# Payment App Invocation by the user agent
+# Browser Invocation of Selected Payment App
 
 ## Input requirements
 
 ## Output requirements
+
+# Browser Handling of Payment App response
 
 # See also
 
