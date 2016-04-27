@@ -7,7 +7,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 
 # Definitions
 
-## Types of Payment Apps
+## Payment App Source Technology
 
 * **browser-based payment app**: a (browser-based) payment app that runs in a browser. **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
 * **Web technology-based payment app**: either a browser-based payment app or a payment app that runs in a Web-based operating system (e.g., FirefoxOS).
