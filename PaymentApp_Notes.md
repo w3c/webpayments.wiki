@@ -113,6 +113,8 @@ When the browser displays payment apps for selection by the user during a transa
 
 ## Invocation approaches
 
+See [issue 39](https://github.com/w3c/browser-payment-api/issues/39).
+
 ### JavaScript encapsulation ##
 
 * This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
