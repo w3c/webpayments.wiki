@@ -82,7 +82,7 @@ Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well
 * Advantages:
   * Familiar Web technology
 * Disadvantages:
-  * Requires payment apps to support HTTP. This may 
+  * Less flexible than the other approach because it always requires HTTP support.
 
 ## Input requirements
 
