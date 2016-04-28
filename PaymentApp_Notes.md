@@ -94,6 +94,8 @@ Data is likely to include (some optionally):
 
 # Payment App Display by the Browser
 
+Note: In general, W3C does not define display requirements. In the case of payments, by moving payment app selection to the client-side, we create some new requirements derived from some merchant contractual obligations. Therefore, we anticipate some form of display requirements, but we still do not want to overspecify browser behavior.
+
 When the browser displays payment apps for selection by the user during a transaction:
 
 * The user agent must display all matching payment apps.
