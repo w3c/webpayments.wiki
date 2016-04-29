@@ -132,6 +132,7 @@ When the browser displays payment apps for selection by the user during a transa
 * This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
 * Advantages:
   * Familiar Web technology
+  * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
 * Disadvantages:
   * Less flexible than the other approach because it always requires HTTP support.
 
