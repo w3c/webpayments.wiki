@@ -171,7 +171,7 @@ There are multiple entities that might collect data from the user during the cou
   * The data is common to many payment methods.
   * The data is specific to this transaction.
   * The data affects the total price (e.g., shipping address, discount code).
-  * The data can be widely reused across payees and payment methods (e.g., shipping address)
+  * The data can be widely reused across payees and payment methods (e.g., shipping address).
 * Collect in Payment App when:
   * The data is very specific to a given payment method.
   * The data relates to the user's ongoing relationship with the distributor of the payment app.
