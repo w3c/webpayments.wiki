@@ -162,11 +162,13 @@ When the browser displays payment apps for selection by the user during a transa
 
 There are multiple entities that might collect data from the user during the course of a transaction, including the Web application, the browser/mediator, and the payment app. Here are some considerations in an attempt to inform discussion about what entity should (or could) collect what information.
 
-* Some data is best collected by the Web application before the user pushes the "buy button." Some of this data collection may take place via a user's ongoing relationship with a payee (e.g., the user's account with a merchant).
-* Useful to collect data via the mediator/browser when:
+* Collect in Web app when:
+  * The data relates exclusively to the user's ongoing relationship with the distributor of the payee (e.g., via the user's account with the payee).
+  * The data affect the purchase flow prior to payment.
+* Collect in browser/mediator when:
   * The data affects the choice of payment app.
   * The data affects the total price directly (e.g., shipping address).
-* Useful to collect data via the payment app when:
+* Collect in Payment App when:
   * The data is very specific to a given payment method (that is: it is not common to many payment methods).
   * The data relates to the user's ongoing relationship with the distributor of the payment app.
 
