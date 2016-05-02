@@ -165,6 +165,7 @@ There are multiple entities that might collect data from the user during the cou
 * Collect in Web app when:
   * The data relates exclusively to the user's ongoing relationship with the distributor of the payee (e.g., via the user's account with the payee).
   * The data affect the e-Commerce flow prior to payment.
+  * The data is required independent of selected payment method and the browser/mediator does not support its capture.
 * Collect in browser/mediator when:
   * The data has the potential to influence the choice of payment app.
   * The data is common to many payment methods.
