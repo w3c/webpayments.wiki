@@ -158,7 +158,17 @@ When the browser displays payment apps for selection by the user during a transa
   * (AdrianHB) If the user has setup rules in the payment app to automatically authorize certain payments (e.g., from certain merchants below certain values etc) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
   * (AdrianHB) It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
 
+# Data Collection
 
+There are multiple entities that might collect data from the user during the course of a transaction, including the Web application, the browser/mediator, and the payment app. Here are some considerations in an attempt to inform discussion about what entity should (or could) collect what information.
+
+* Some data is best collected by the Web application before the user pushes the "buy button." Some of this data collection may take place via a user's ongoing relationship with a payee (e.g., the user's account with a merchant).
+* Useful to collect data via the mediator/browser when:
+  * The data affects the choice of payment app.
+  * The data affects the total price directly (e.g., shipping address).
+* Useful to collect data via the payment app when:
+  * The data is very specific to a given payment method (that is: it is not common to many payment methods).
+  * The data relates to the user's ongoing relationship with the distributor of the payment app.
 
 # Acknowledgments
 
