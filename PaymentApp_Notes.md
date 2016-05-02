@@ -173,7 +173,7 @@ There are multiple entities that might collect data from the user during a trans
   * The data is common to many payment methods and across many payees.
   * The data affects the total price (e.g., shipping address, discount code).
   * The data can be widely reused across payees and payment methods (e.g., shipping address).
-  * The data is specific to this transaction.
+  * The data is specific to this transaction and independent of payment method.
 * Collect in Payment App when:
   * The data is very specific to a given payment method.
   * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser.
