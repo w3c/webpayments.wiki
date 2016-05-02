@@ -160,7 +160,7 @@ When the browser displays payment apps for selection by the user during a transa
 
 # Data Collection
 
-There are multiple entities that might collect data from the user during the course of a transaction, including the Web application, the browser/mediator, and the payment app. Here are some considerations for when an entity might be the right choice to collect data.
+There are multiple entities that might collect data from the user during a transaction. Here are some considerations for when an entity might be the right choice to collect data.
 
 * Collect in Web app when:
   * The data relates exclusively to the user's ongoing relationship with payee outside of this transaction.
