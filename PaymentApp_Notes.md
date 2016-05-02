@@ -160,21 +160,23 @@ When the browser displays payment apps for selection by the user during a transa
 
 # Data Collection
 
-There are multiple entities that might collect data from the user during the course of a transaction, including the Web application, the browser/mediator, and the payment app. Here are some considerations in an attempt to inform discussion about what entity should (or could) collect what information.
+There are multiple entities that might collect data from the user during the course of a transaction, including the Web application, the browser/mediator, and the payment app. Here are some considerations for when an entity might be the right choice to collect data.
 
 * Collect in Web app when:
-  * The data relates exclusively to the user's ongoing relationship with the distributor of the payee (e.g., via the user's account with the payee).
-  * The data affect the e-Commerce flow prior to payment.
+  * The data relates exclusively to the user's ongoing relationship with payee outside of this transaction.
   * The data is required independent of selected payment method and the browser/mediator does not support its capture.
-* Collect in browser/mediator when:
-  * The data has the potential to influence the choice of payment app.
-  * The data is common to many payment methods.
+  * The data affect the e-Commerce flow prior to payment.
+  * The data could influence the choice of payment app.
   * The data is specific to this transaction.
+* Collect in browser/mediator when:
+  * The data could influence the choice of payment app.
+  * The data is common to many payment methods and across many payees.
   * The data affects the total price (e.g., shipping address, discount code).
   * The data can be widely reused across payees and payment methods (e.g., shipping address).
+  * The data is specific to this transaction.
 * Collect in Payment App when:
   * The data is very specific to a given payment method.
-  * The data relates to the user's ongoing relationship with the distributor of the payment app.
+  * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser.
 
 # Acknowledgments
 
