@@ -11,7 +11,7 @@ Mailing list archives
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
-- [Plan to March 2016](https://github.com/w3c/webpayments/wiki/Work-Plan-for-March-2016-deliverables)
+- [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
 - [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
 
