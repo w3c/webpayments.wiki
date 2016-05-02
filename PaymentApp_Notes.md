@@ -153,6 +153,8 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser receives the payment app response via HTTP.
 * The browser converts the payment app response to the paymentRequest API response.
 * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+* Advantages:
+  * (AdrianHB) The payment app can tailor its response entirely using content-type negotiation and/or redirects.
 
 # Acknowledgments
 
