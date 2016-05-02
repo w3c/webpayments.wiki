@@ -154,7 +154,11 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser converts the payment app response to the paymentRequest API response.
 * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 * Advantages:
-  * (AdrianHB) The payment app can tailor its response entirely using content-type negotiation and/or redirects.
+  * (AdrianHB) The payment app can tailor its response entirely using content-type negotiation and/or redirects. In one instance it may possibly not even render UI. 
+  * (AdrianHB) If the user has setup rules in the payment app to automatically authorize certain payments (e.g., from certain merchants below certain values etc) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
+  * (AdrianHB) It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
+
+
 
 # Acknowledgments
 
