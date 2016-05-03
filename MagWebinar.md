@@ -21,3 +21,7 @@ In this Webinar we will discuss the goals of this standards effort, the emerging
 
 # Presentation
 * [template](http://www.w3.org/2016/03/mag.pptx)
+
+# Schedule
+* 17 June, noon ET: Run-through
+* 21 June, 1pm ET: Webinar
