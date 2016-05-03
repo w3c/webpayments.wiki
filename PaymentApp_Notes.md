@@ -107,6 +107,10 @@ When the browser displays payment apps for selection by the user during a transa
   * Example: The user agent might allow the user to set a default payment app for a Web site and only display that payment app (until configured otherwise).
   * Example: the user agent might allow the user to affect the display of a payment app associated with the payee's Web application, for example by listing it "at the top of the list." See [issue 112](https://github.com/w3c/webpayments/issues/112).
 
+## Payment Details Display by the Browser
+
+* If the browser displays payment details, it should do so in the order specified by the payee.
+
 # Payment App Selection by the User
 
 * The user must be able to select any displayed payment app.
@@ -179,6 +183,10 @@ There are multiple entities that might collect data from the user during a trans
   * The data is very specific to a given payment method.
   * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser. Example: the input payment data could include a callback URL so the Payment App can complete the entire payment processing flow and only return focus to the browser/mediator when it has confirmed the payment.
   * The Web Payments Working Group charter explicitly puts that data out of scope for the payment APIs.
+
+# Payment App Display of Payment Items
+
+* If the payment mediator exposes the displayItems to the user, it MUST expose all of them in the order in which they were supplied.
 
 # Acknowledgments
 
