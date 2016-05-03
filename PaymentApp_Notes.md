@@ -177,7 +177,7 @@ There are multiple entities that might collect data from the user during a trans
   * The data is specific to this transaction and independent of payment method (e.g., discount code).
 * Collect in Payment App when:
   * The data is very specific to a given payment method.
-  * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser.
+  * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser. Example: the input payment data could include a callback URL so the Payment App can complete the entire payment processing flow and only return focus to the browser/mediator when it has confirmed the payment.
   * The Web Payments Working Group charter explicitly puts that data out of scope for the payment APIs.
 
 # Acknowledgments
