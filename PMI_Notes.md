@@ -15,7 +15,7 @@ In this order:
 
 * Equivalence testing (required)
 * Dereferenceability (nice to have)
-
+  * Note: One cannot prevent people from trying to dereference a URL.
 
 # Design Goals
 
