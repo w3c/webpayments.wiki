@@ -14,6 +14,7 @@ These are proposed in the PMI specification:
 In this order:
 
 * Equivalence testing (required)
+  * IJ strongly urges the group to adopt a standard equivalence test for URLs
 * Dereferenceability (nice to have)
   * Note: One cannot prevent people from trying to dereference a URL.
 
