@@ -30,9 +30,6 @@ Improved interoperability between payer and payee systems will offer a number of
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) hold regular [[meetings|Meetings]], for which proceedings are public. The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[how the Working Group works|How-the-Working-Group-works]].
 
 ### Work Developed in Community Groups 
-Two Community Groups have been developing specifications, some of which may be taken up by the Working Group.
 
-* **Web Payments Community Group:**
- * [Web Payments HTTP API 1.0](http://web-payments.github.io/web-payments-http-api/)
 * **Web Incubator Community Group:**
  * [Payment App Registration](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
