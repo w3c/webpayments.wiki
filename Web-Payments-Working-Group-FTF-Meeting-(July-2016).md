@@ -1,5 +1,7 @@
 @@In development
 
+**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwgftf-201607/) open until 1 July 2016**.
+
 * When: 7-8 July 2016, hosted by Visa Europe
 * Where: 1 Sheldon Square, London W2 6TT
 
