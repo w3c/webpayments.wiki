@@ -12,9 +12,9 @@ Links to relevant group issues in the text. The document overall relates to [iss
 * This document is part of an ongoing discussion within the Working Group about how the user registers payment apps, how the browser offers those apps to the user during checkout, how the user selects one to pay, how communications take place between payment app and browser, and so on.
 * One reason for the document was to prompt discussion about different methods for invoking payment apps.
 
-# Scope?
+# Scope
 
-The group needs to make a decision about whether it is only interested in **browser-based payment apps** or any payment apps that can be interfaced with from a browser. For example, a payment app could consist of an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. In this case user interaction could be via mobile app, or the payment could be entirely automated. This is a valid use case for a payment app on the web but the payment app is not "browser-based".
+* **Question for group**. The group needs to make a decision about whether it is only interested in **browser-based payment apps**. For example, one could set up an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. Users could interact with this type of "non-browser-based" payment app via mobile app, or automatically through an IOT device.
 
 # Definitions
 
