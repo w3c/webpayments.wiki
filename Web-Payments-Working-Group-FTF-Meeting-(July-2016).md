@@ -5,6 +5,11 @@
 * When: 7-8 July 2016, hosted by Visa Europe
 * Where: 1 Sheldon Square, London W2 6TT
 
+Related meetings:
+
+* [Blockchains and the Web W3C Workshop](https://www.w3.org/2016/04/blockchain-workshop/), 29-30 June 2016 at MIT in Cambridge, MA, USA
+* [WPIG FTF meeting](https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Jul2016), 1 July 2016 at MIT in Cambridge, MA, USA
+
 # Accommodations
 
 * Novotel London Paddington - £190.00 (ask for Visa rate)
