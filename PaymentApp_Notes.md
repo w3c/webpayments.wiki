@@ -174,7 +174,14 @@ This approach involves providing the browser with a URL to an HTTP server at reg
 
 # Data Collection
 
-There are multiple entities that might collect data from the user during a transaction. Here are some considerations for when an entity might be the right choice to collect data.
+Collected data is likely to include (optionally in some cases):
+
+* Transaction-specific information (e.g., amount, currency, etc.)
+* Payment method information (e.g., supported or unsupported payment methods)
+* Input and output data specific to a selected payment method
+* Instructions from the payee (e.g., capture shipping address, where payment method data is optional whether it is mandatory for a given transaction; see [issue 97](https://github.com/w3c/browser-payment-api/issues/97)).
+
+There are multiple entities that might collect this data during a transaction. Here are some considerations for when an entity might be the right choice to collect data.
 
 * Collect in payee Web app when:
   * The data relates exclusively to the user's ongoing relationship with payee outside of this transaction.
