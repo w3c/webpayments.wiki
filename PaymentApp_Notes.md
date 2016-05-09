@@ -126,8 +126,8 @@ This approach (explored in the WebRTC specification) involves providing the brow
   * Capable of adhering to the Web security model (same-origin)
 * Disadvantages:
   * A fairly new approach for interaction between Web applications and other applications.
-  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser.
-  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript. 
+  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser. (IJ: I don't understand this point. They can wrap their HTTP call inside the JavaScript. Why does this imply more investment than having to change their HTTP interface to align with a new HTTP-based standard?)
+  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript. (IJ: But if the WG agrees that the right scope is "browser-based Web apps" this is not a problem.)
 
 ### HTTP ##
 
@@ -135,12 +135,9 @@ This approach involves providing the browser with a URL to an HTTP server at reg
 
 * Advantages:
   * Familiar Web technology
-  * Most payment gateways already accept payment requests via HTTP
-  * Client side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
+  * Most payment gateways already accept payment requests via HTTP (IJ: What is the cost of changing those gateways to handle a new standard?) 
+  * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
   * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
-
-* Disadvantages
-  * 
 
 # Payment App Response Handling
 
@@ -149,29 +146,21 @@ This approach involves providing the browser with a URL to an HTTP server at reg
 ## Response approaches
 
 ### JavaScript encapsulation ##
-(Only supported by browser-based payment apps)
 
-* At some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response.
-* The browser converts the payment app response to the paymentRequest API response.
-* The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+* At some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
 ### HTTP ##
 
-* The browser receives the payment app response via HTTP.
-* The browser converts the payment app response to the paymentRequest API response.
-* The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+* The browser receives the payment app response via HTTP. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
 ### Hybrid
 
-* The browser receives an HTTP response after sending the payment app input via HTTP POST
-* Using content-type negotiation and/or redirects it determines if there is a browser-based payment app UI it must display. 
-  * If the HTTP response is a valid payment app response (JSON encoded and matches a given schema) then the browser converts the payment app response to the paymentRequest API response.
-  * If the HTTP response is HTML the browser renders this as a browser-based payment app and at some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response.
-  * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+* The browser receives an HTTP response after sending the payment app input via HTTP POST. Using content-type negotiation and/or redirects it determines if there is a browser-based payment app UI it must display. If the HTTP response is a valid payment app response (JSON encoded and matches a given schema) then the browser converts the payment app response to the paymentRequest API response. If the HTTP response is HTML the browser renders this as a browser-based payment app and at some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
 #### Advantages
-  * If the user has setup rules in the payment app to automatically authorize certain payments (e.g., from certain merchants below certain values etc) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
-  * It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
+
+* If the user has setup rules in the payment app to  authorize certain payments automatically (e.g., from certain merchants below certain values, etc.) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
+* It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
 
 # Data Collection
 
