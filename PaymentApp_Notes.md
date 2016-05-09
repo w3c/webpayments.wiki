@@ -1,6 +1,10 @@
-Status: Notes initiated by Ian Jacobs. Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
+Status: 
+* Notes initiated by Ian Jacobs. 
+* Updates by Adrian Hope-Bailie on 9 May
 
-I have included links to relevant group issues in the text. The document overall relates to [issue 12](https://github.com/w3c/browser-payment-api/issues/12).
+Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
+
+Links to relevant group issues in the text. The document overall relates to [issue 12](https://github.com/w3c/browser-payment-api/issues/12).
 
 # Purpose of this Document
 
@@ -8,17 +12,18 @@ I have included links to relevant group issues in the text. The document overall
 * This document is part of an ongoing discussion within the Working Group about how the user registers payment apps, how the browser offers those apps to the user during checkout, how the user selects one to pay, how communications take place between payment app and browser, and so on.
 * One reason for the document was to prompt discussion about different methods for invoking payment apps.
 
+# Scope?
+
+The group needs to make a decision about whether it is only interested in **browser-based payment apps** or any payment apps that can be interfaced with from a browser. For example, a payment app could consist of an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. In this case user interaction could be via mobile app, or the payment could be entirely automated. This is a valid use case for a payment app on the web but the payment app is not "browser-based".
+
 # Definitions
 
 ## Payment App Source Technology
 
-* **browser-based payment app**: a (browser-based) payment app that runs in a browser. **Note:** In the body of this document **payment app** is used as a short-hand for **browser-based payment app**.
-
-The following definitions are provided for comparison but are not used in this document:
-
-* **Web technology-based payment app**: either a browser-based payment app or a payment app that runs in a Web-based operating system (e.g., FirefoxOS).
+* **browser-based payment app**: a (browser-based) payment app that runs in a browser.
+* **headless payment app**: a payment app that has no user interaction. This may be to support IoT use cases or cases where a user has either configured the app to automatically process the payment or the headless-app uses an out-of-band channel for user interaction (such as a mobile app).
+* **web-based payment app**: a payment app that runs on the web platform. This may be in the form of an app that communicates via HTTP, through JavaScript APIs or both. A browser-based payment app is a type of web-based payment app. A **headless payment app** could also be a web-based payment app if it is accessible via the web over HTTP.
 * **native payment app**: a payment app built with the operating system default technology stack that uses non-Web technologies. See [issue 50](https://github.com/w3c/browser-payment-api/issues/50).
-* **hybrid payment app**: a native payment app that is developed partly with client-side Web technologies.
 
 ## Payment Method Support
 
@@ -36,16 +41,16 @@ The following definitions are provided for comparison but are not used in this d
   * has at least one enabled payment method that the payee accepts.
   * is not an ignored payment app.
 * **recommended payment app**: an unregistered payment app recommended by the payee or browser. See [issue 155](https://github.com/w3c/browser-payment-api/issues/155).
-* **displayed payment app**: a matching or recommended payment app displayed by the browser for user selection.
-* **selected payment app**: a displayed payment app selected by the user to make a payment for a given transaction.
-* **invoked payment app**: a selected payment app that has been run by the browser.
+* **displayed payment app**: a matching or recommended payment app presented by the browser for user selection.
+* **selected payment app**: a displayed payment app selected by the user to process a payment request for a given transaction.
+* **invoked payment app**: a selected payment app that the browser has invoked by passing it a payment request.
 
 ## Payment Data
 
 * **paymentRequest API input**: Data provided by the payee's Web application to the browser via the paymentRequest API. 
 * **paymentRequest API response**: Data provided to the payee's Web application by the browser after completion of the paymentRequest API.
 * **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input. See [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
-* **payment app response**: Data provided by the invoked payment app to the browser after user interaction.
+* **payment app response**: Data provided by the invoked payment app to the browser.
 
 ### Note on data
 
@@ -58,7 +63,7 @@ Data is likely to include (some optionally):
 
 # Scope of this document
 
-* This document is limited to discussion of browser-based payment apps.
+* This document is limited to discussion of web-based payment apps.
   * See [issue 39](https://github.com/w3c/browser-payment-api/issues/39).
 * This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
@@ -66,7 +71,7 @@ Data is likely to include (some optionally):
   * See [issue 110](https://github.com/w3c/webpayments/issues/110).
 * This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism).
 * This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
-* This document assumes the user may select a single displayed payment app for payment. (The editor urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
+* This document assumes the user may select a single displayed payment app for payment. (@ianbjacobs urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
   * See [issue 146](https://github.com/w3c/browser-payment-api/issues/146), [issue 154](https://github.com/w3c/browser-payment-api/issues/154), [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
 * This document does not (yet) discuss handling of exceptions after payment app invocation (e.g., user cancellation of a transaction from within a payment app, authorization failure, or other scenarios).
@@ -94,13 +99,14 @@ Data is likely to include (some optionally):
 
 # Payment App Display by the Browser
 
-Note: In general, W3C does not define display requirements. In the case of payments, by moving payment app selection to the client-side, we create some new requirements derived from some merchant contractual obligations. Therefore, we anticipate some form of display requirements, but we still do not want to overspecify browser behavior.
+Note: In general, W3C does not define display requirements. In the case of payments, by moving payment app selection to the client-side, we create some new requirements derived from some merchant contractual obligations. Therefore, we anticipate some form of display requirements, but we still do not want to over-specify browser behavior.
 
 When the browser displays payment apps for selection by the user during a transaction:
 
 * The user agent must display all matching payment apps.
 * The user agent may display recommended payment apps.
 * The browser must distinguish for the user matching payment apps from recommended payment apps.
+* The browser should display matched payment apps in an order that corresponds with the order of supported payment methods supplied by the payee.
 * The browser should display any payee-recommended apps in the order specified by the payee.
 * The user agent may allow the user to configure the display of matching payment apps 
   * Example: The user agent might allow the user to display a preferred payment app "at the top of the list."
@@ -124,21 +130,28 @@ When the browser displays payment apps for selection by the user during a transa
 
 ### JavaScript encapsulation ##
 
-* This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+
 * Advantages:
-  * Flexible, as it does not require agreement on a single HTTP interface, which may make it easier to connect to existing systems. It also allows the payment app provider to manage client and server communications as they prefer.
+  * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer.
   * Capable of adhering to the Web security model (same-origin)
 * Disadvantages:
-  * A fairly new approach for interaction with Web applications
+  * A fairly new approach for interaction between Web applications and other applications.
+  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser.
+  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript. 
 
 ### HTTP ##
 
-* This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
+This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
+
 * Advantages:
   * Familiar Web technology
+  * Most payment gateways already accept payment requests via HTTP
+  * Client side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
   * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
-* Disadvantages:
-  * Less flexible than the other approach because it always requires HTTP support.
+
+* Disadvantages
+  * 
 
 # Payment App Response Handling
 
@@ -147,8 +160,9 @@ When the browser displays payment apps for selection by the user during a transa
 ## Response approaches
 
 ### JavaScript encapsulation ##
+(Only supported by browser-based payment apps)
 
-* At some point (after authorized payment, cancellation, or other scenarios) a promise associated with the invocation of the payment app resolves.
+* At some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response.
 * The browser converts the payment app response to the paymentRequest API response.
 * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
 
@@ -157,16 +171,24 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser receives the payment app response via HTTP.
 * The browser converts the payment app response to the paymentRequest API response.
 * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
-* Advantages:
-  * (AdrianHB) The payment app can tailor its response entirely using content-type negotiation and/or redirects. In one instance it may possibly not even render UI. 
-  * (AdrianHB) If the user has setup rules in the payment app to automatically authorize certain payments (e.g., from certain merchants below certain values etc) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
-  * (AdrianHB) It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
+
+### Hybrid
+
+* The browser receives an HTTP response after sending the payment app input via HTTP POST
+* Using content-type negotiation and/or redirects it determines if there is a browser-based payment app UI it must display. 
+  * If the HTTP response is a valid payment app response (JSON encoded and matches a given schema) then the browser converts the payment app response to the paymentRequest API response.
+  * If the HTTP response is HTML the browser renders this as a browser-based payment app and at some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response.
+  * The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+
+#### Advantages
+  * If the user has setup rules in the payment app to automatically authorize certain payments (e.g., from certain merchants below certain values etc) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
+  * It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
 
 # Data Collection
 
 There are multiple entities that might collect data from the user during a transaction. Here are some considerations for when an entity might be the right choice to collect data.
 
-* Collect in Web app when:
+* Collect in payee Web app when:
   * The data relates exclusively to the user's ongoing relationship with payee outside of this transaction.
   * The data is required independent of selected payment method and the browser/mediator does not support its capture.
   * The data affect the e-Commerce flow prior to payment.
@@ -177,10 +199,10 @@ There are multiple entities that might collect data from the user during a trans
   * The data could influence the choice of payment app.
   * The data is common to many payment methods and across many payees.
   * The data affects the total price (e.g., shipping address, discount code).
-  * The data can be widely reused across payees and payment methods (e.g., shipping address).
+  * The data can be widely reused across payees and payment methods (e.g., shipping address) and caching by the browser will improve the user experience.
   * The data is specific to this transaction and independent of payment method (e.g., discount code).
 * Collect in Payment App when:
-  * The data is very specific to a given payment method.
+  * The data is required by a given payment method.
   * The data relates to the user's ongoing relationship with the distributor of the Payment App. Note: If the payee and the distributor of the Payment App are one and the same, then the Payment App may be a way to refine the user experience for features not yet supported in the mediator/browser. Example: the input payment data could include a callback URL so the Payment App can complete the entire payment processing flow and only return focus to the browser/mediator when it has confirmed the payment.
   * The Web Payments Working Group charter explicitly puts that data out of scope for the payment APIs.
 
