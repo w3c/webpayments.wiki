@@ -17,8 +17,8 @@ Links to relevant group issues in the text. The document overall relates to [iss
 ## Payment App Source Technology
 
 * **browser-based payment app**: a payment app that runs in a browser.
-* **headless payment app**: a payment app that has no user interface. This may be to support IoT use cases or cases where a user has either configured the app to automatically process the payment or the headless-app uses an out-of-band channel for user interaction (such as a mobile app).
-* **web-based payment app**: a payment app built using Open Web Platform technology. This includes both browser-based payment apps and headless payment apps that communicate via HTTP.
+* **headless payment app**: a payment app that has no user interface but communicates using Web technology (such as HTTP). For example, one could set up an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. User experiences include using a native mobile app with out-of-band communication via HTTP, IOT payments, and configuration by the user to make payments automatically.
+* **web-based payment app**: a payment app built using Open Web Platform technology. This includes both browser-based payment apps and headless payment apps.
 * **native payment app**: a payment app built with the operating system default technology stack that uses non-Web technologies. See [issue 50](https://github.com/w3c/browser-payment-api/issues/50).
 
 ## Payment Method Support
