@@ -12,10 +12,6 @@ Links to relevant group issues in the text. The document overall relates to [iss
 * This document is part of an ongoing discussion within the Working Group about how the user registers payment apps, how the browser offers those apps to the user during checkout, how the user selects one to pay, how communications take place between payment app and browser, and so on.
 * One reason for the document was to prompt discussion about different methods for invoking payment apps.
 
-# Scope
-
-* **Question for group**. The group needs to make a decision about whether it is only interested in **browser-based payment apps**. For example, one could set up an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. Users could interact with this type of "non-browser-based" payment app via mobile app, or automatically through an IOT device.
-
 # Definitions
 
 ## Payment App Source Technology
@@ -64,6 +60,7 @@ Data is likely to include (some optionally):
 # Scope of this document
 
 * This document is limited to discussion of web-based payment apps.
+  * **Question for group**. The group needs to make a decision about whether it is only interested in **browser-based payment apps**. For example, one could set up an HTTP server that receives payment requests via an HTTP request and returns a response via HTTP. Users could interact with this type of "non-browser-based" payment app via mobile app, or automatically through an IOT device.
   * See [issue 39](https://github.com/w3c/browser-payment-api/issues/39).
 * This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
