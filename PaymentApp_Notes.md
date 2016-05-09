@@ -56,6 +56,7 @@ Links to relevant group issues in the text. The document overall relates to [iss
 * This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
+  * A system that allows specification of relationships among payment method identifiers (e.g., subclass relationships or set exclusion) will result in a more complex matching algorithm; see [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes).
   * See [issue 110](https://github.com/w3c/webpayments/issues/110).
 * This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism).
 * This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
