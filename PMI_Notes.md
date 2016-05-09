@@ -40,7 +40,11 @@ Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111]
 
 # Other considerations
 
-* URLs make it possible to associate useful resources with these identifiers (e.g., payment method specifications). However, there is a cost to servicing URLs. That cost may be high in practice if, for example, we start to see software dereferencing a URL on a significant scale, even though we may provide guidance to implementers against doing so.
+* Dereferencing
+  * If we use URLs there is an opportunity to suggest (but nor require) what a human being may find at the end of the URL.
+* Registries
+  * Our goal should not be a single registry. W3C can take responsibility for the information it publishes. In the end, the Web is the registry; people will discover payment methods through search engines and links.
+
 
 # Stories
 
