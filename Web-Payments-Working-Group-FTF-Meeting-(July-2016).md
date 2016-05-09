@@ -8,3 +8,6 @@
 * Novotel London Paddington - £190.00 (ask for Visa rate)
 * Hilton London Metropole - £259 (no Visa rate available on these dates)
 * Royal Park Hotel - £191 excl VAT (+20%) (ask for Visa rate)
+
+# Agenda
+@@TBD
