@@ -16,5 +16,6 @@ Related meetings:
 * Hilton London Metropole - £259 (no Visa rate available on these dates)
 * Royal Park Hotel - £191 excl VAT (+20%) (ask for Visa rate)
 
+# Meeting Goals
 # Agenda
-@@TBD
+# Candidate Topics
