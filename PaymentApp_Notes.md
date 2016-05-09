@@ -48,15 +48,6 @@ Links to relevant group issues in the text. The document overall relates to [iss
 * **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input. See [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
 * **payment app response**: Data provided by the invoked payment app to the browser.
 
-### Note on data
-
-Data is likely to include (some optionally):
-
-* Transaction-specific information (e.g., amount, currency, etc.)
-* Payment method information (e.g., supported or unsupported payment methods)
-* Input and output data specific to a selected payment method
-* Instructions from the payee (e.g., capture shipping address, where payment method data is optional whether it is mandatory for a given transaction; see [issue 97](https://github.com/w3c/browser-payment-api/issues/97)).
-
 # Scope of this document
 
 * This document is limited to discussion of web-based payment apps.
