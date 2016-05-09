@@ -19,3 +19,4 @@ Related meetings:
 # Meeting Goals
 # Agenda
 # Candidate Topics
+* Outcome of security review by Adam and Evgeny
