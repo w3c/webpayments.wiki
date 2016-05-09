@@ -36,17 +36,7 @@ In this order:
 * A more complex payment method system allows the definition of payment method groups. In this ecosystem, organizations publish payment method specifications that declare relationships such as "Payment method A includes payment methods X, Y, and Z." This is useful for several reasons: (1) it allows the merchant to specify support for A, and if the payment method supplier augments the definition, the merchant will not need to change code (2) it allows the merchant to send less data through the API since one PMI can represent a set of payment methods. However, merchants may also want to explicitly indicate lack of support for elements of a set of payment methods, leading to the idea that the merchant might declare both supported and unsupported payment methods.
 * A more complex payment method system allows subclass matching. Suppose Payment Method A includes methods X, Y, and Z. A merchant may wish to declare support for A, and a user may have a payment app that declares support for Y (but does not explicitly declare support for A). Ideally the standardized matching algorithm (used by the mediator) would recognize a match between "A is accepted by the merchant" and "User has Y."
 
-A "base" system does not support the specification of relationshiop between payment methods. In such a simple system
-
-groups or hierarchies, the primary action associated with PMIs will be to determine the intersection of two sets of PMIs: 
-
-
-# Groups and hierarchies
-
-  * There are related questions that are not addressed in this document (cf [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111)).
-* From the mediator implementation perspective, the easiest way to manage this for all PMIs to be independent, and sets are determined by equivalence testing.
-* We are aware of situations where there is a desire  to create hierarchies or groups (e.g., "visa" includes "visa credit" and "visa debit", etc.). This is useful for convenience, to reduce the amount of data in the payment request, to make it easier to maintain code over time as payment methods proliferate, etc.
-* IJ design goal: Do not support explicit grouping (e.g., databases that map identifiers to a set of identifiers), but recognize implicit grouping by supporting "not" (to enable explicit statements that will lead to a better user experience).
+Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
 
 # Other considerations
 
