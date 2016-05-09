@@ -28,6 +28,7 @@ In this order:
   * Do not require other forms of comparison beyond equivalence to determine the relationship between identifiers.
   * Other semantics are specified outside the identifiers. For example, if we include the ability for a merchant or payment application to indicate "do not support" a payment method, this information would be recorded outside of the identifiers.
 * Limit the need to access the network.
+* Don't create a central registry for all payment methods; W3C should manage the information that it publishes, and others should be able to publish their own payment methods and identifiers, discoverable via search engines and URLs.
 
 # Payment Method Relationships and Implication on Matching Algorithm
 
@@ -37,14 +38,6 @@ In this order:
 * A more complex payment method system allows subclass matching. Suppose Payment Method A includes methods X, Y, and Z. A merchant may wish to declare support for A, and a user may have a payment app that declares support for Y (but does not explicitly declare support for A). Ideally the standardized matching algorithm (used by the mediator) would recognize a match between "A is accepted by the merchant" and "User has Y."
 
 Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
-
-# Other considerations
-
-* Dereferencing
-  * If we use URLs there is an opportunity to suggest (but nor require) what a human being may find at the end of the URL.
-* Registries
-  * Our goal should not be a single registry. W3C can take responsibility for the information it publishes. In the end, the Web is the registry; people will discover payment methods through search engines and links.
-
 
 # Stories
 
