@@ -126,8 +126,8 @@ This approach (explored in the WebRTC specification) involves providing the brow
   * Capable of adhering to the Web security model (same-origin)
 * Disadvantages:
   * A fairly new approach for interaction between Web applications and other applications.
-  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser. (IJ: I don't understand this point. They can wrap their HTTP call inside the JavaScript. Why does this imply more investment than having to change their HTTP interface to align with a new HTTP-based standard?)
-  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript. (IJ: But if the WG agrees that the right scope is "browser-based Web apps" this is not a problem.)
+  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser.
+  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript.
 
 ### HTTP ##
 
@@ -135,7 +135,7 @@ This approach involves providing the browser with a URL to an HTTP server at reg
 
 * Advantages:
   * Familiar Web technology
-  * Most payment gateways already accept payment requests via HTTP (IJ: What is the cost of changing those gateways to handle a new standard?) 
+  * Most payment gateways already accept payment requests via HTTP
   * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
   * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
 
