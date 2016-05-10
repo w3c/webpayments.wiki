@@ -135,7 +135,7 @@ This approach (explored in the WebRTC specification) involves providing the brow
 This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
 
 * Advantages:
-  * Familiar Web technology
+  * Familiar Web technology. Favors the platform over a particular language environment. 
   * Most payment gateways already accept payment requests via HTTP. They can add a new HTTP endpoint to their existing HTTP API that accepts a payment request and transforms this into the format they receive on other end-points. For most gateways this is very familiar part of their operations and would dovetail into their existing systems much more easily than the JavaScript approach.
   * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
   * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
