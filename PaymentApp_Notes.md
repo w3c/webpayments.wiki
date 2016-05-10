@@ -123,7 +123,7 @@ This approach (explored in the WebRTC specification) involves providing the brow
 
 * Advantages:
   * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer. 
-  * Many payment providers already have JavaScript SDKs.
+  * Some (larger?) payment providers already have JavaScript SDKs.
   * Capable of adhering to the Web security model (same-origin)
 * Disadvantages:
   * A fairly new approach for interaction between Web applications and other applications.
