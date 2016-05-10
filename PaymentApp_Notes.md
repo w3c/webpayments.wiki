@@ -122,7 +122,8 @@ When the browser displays payment apps for selection by the user during a transa
 This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
 
 * Advantages:
-  * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer.
+  * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer. 
+  * Many payment providers already have JavaScript SDKs.
   * Capable of adhering to the Web security model (same-origin)
 * Disadvantages:
   * A fairly new approach for interaction between Web applications and other applications.
