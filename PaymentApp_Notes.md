@@ -45,7 +45,7 @@ Links to relevant group issues in the text. The document overall relates to [iss
 
 * **paymentRequest API input**: Data provided by the payee's Web application to the browser via the paymentRequest API. 
 * **paymentRequest API response**: Data provided to the payee's Web application by the browser after completion of the paymentRequest API.
-* **payment app input**: Data provided to the invoked payment app by the browser. This data **may** be a subset of the paymentRequest API input. See [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
+* **payment app input**: Data provided to the invoked payment app by the browser. This data **is likely** be a subset of the paymentRequest API input (e.g., payment method, payment method specific data, and transaction specific data). See [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
 * **payment app response**: Data provided by the invoked payment app to the browser.
 
 # Scope of this document
