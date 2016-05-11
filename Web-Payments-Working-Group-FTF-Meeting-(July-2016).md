@@ -20,4 +20,4 @@ Related meetings:
 # Agenda
 # Candidate Topics
 * Outcome of security review by Adam and Evgeny
-* Coupons and Loyalty (Ian and Linda)
+* [Coupons and Loyalty](https://www.w3.org/Payments/IG/wiki/Coupons2016) (Ian and Linda)
