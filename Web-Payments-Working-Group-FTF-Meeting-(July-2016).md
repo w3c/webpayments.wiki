@@ -20,3 +20,4 @@ Related meetings:
 # Agenda
 # Candidate Topics
 * Outcome of security review by Adam and Evgeny
+* Coupons and Loyalty (Ian and Linda)
