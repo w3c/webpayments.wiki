@@ -1,0 +1,24 @@
+Status: These are notes from Ian Jacobs on Web Payments WG spec organization. These are intended for discussion and do not represent group consensus.
+
+# Payment Request
+
+# Payment Apps
+
+* See [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+
+# Payment Method Identifiers
+
+## Requirements
+
+* Syntax (absolute URLs)
+* Matching Algorithm
+  * Rationale: This algorithm must be understood by both browsers/mediators and payment apps (who announce what they support).
+
+## Requirements Not Yet Decided
+
+* Grouping/Subclassing semantics
+* Short aliases
+
+## Good Practices
+
+* Dereferencing
