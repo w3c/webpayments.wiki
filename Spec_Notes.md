@@ -31,7 +31,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Requirements
 
-* Syntax (absolute URLs)
+* Syntax
+  * The group has decided to use absolute URLs
 * Matching Algorithm
   * Rationale: This algorithm must be understood by both browsers/mediators and payment apps (who announce what they support).
 
