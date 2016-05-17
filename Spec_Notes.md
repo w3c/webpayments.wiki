@@ -5,6 +5,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data
+* Security requirements
+  * Top-level or with "parent" consent
 
 ## Requirements Not Yet Decided
 
