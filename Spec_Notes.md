@@ -54,6 +54,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements Not Yet Decided
 
 * Mandatory data
+* Standard mechanism for payment apps to communicate with Web sites
 
 ## Good Practices
 
