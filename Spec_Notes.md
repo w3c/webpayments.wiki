@@ -21,7 +21,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Good practice
 
-* Secure data through encryption and signatures
+* Secure data through encryption and signatures ([issue 141](https://github.com/w3c/browser-payment-api/issues/141))
 
 # Payment Apps
 
