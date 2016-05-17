@@ -31,12 +31,14 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data ([Issue 157](https://github.com/w3c/browser-payment-api/issues/157))
-* Expression of supported and enabled payment methods
-* Information to enable invocation of payment app when selected
+* Formatting response for mediator
+* Capabilities
+  * Expression of supported and enabled payment methods
+  * Information to enable invocation of payment app when selected
 
 ## Requirements Not Yet Decided
 
-* Mandatory data
+* Mandatory data ([Issue 97](https://github.com/w3c/browser-payment-api/issues/97))
 * Explicit statement of unsupported payment methods
   * This is only useful if we support grouping/subclassing
 * Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
