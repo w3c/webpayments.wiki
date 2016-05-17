@@ -14,6 +14,10 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Requirements Not Yet Decided
 
+## Good practice
+
+* Secure data through encryption and signatures
+
 # Payment Apps
 
 * See [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
