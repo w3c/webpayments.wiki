@@ -31,10 +31,14 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data ([Issue 157](https://github.com/w3c/browser-payment-api/issues/157))
+* Expression of supported and enabled payment methods
+* Information to enable invocation of payment app when selected
 
 ## Requirements Not Yet Decided
 
 * Mandatory data
+* Explicit statement of unsupported payment methods
+  * This is only useful if we support grouping/subclassing
 * Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
 
 ## Good practice
@@ -46,7 +50,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Syntax
   * The group has decided to use absolute URLs
 * Matching Algorithm
-  * Rationale: This algorithm must be understood by both browsers/mediators and payment apps (who announce what they support).
+  * Rationale: This algorithm must be understood by both browsers/mediator developers and payment app developers (who announce what they support).
 
 ## Requirements Not Yet Decided
 
