@@ -5,8 +5,12 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data
+  * Payment method identifiers and payment method specific data
+  * Per payment method amounts
 * Security requirements
   * Top-level or with "parent" consent
+* Payment Mediator (browser)
+  * Small number of payment app display requirements (see Payment App Notes)
 
 ## Requirements Not Yet Decided
 
