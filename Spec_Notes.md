@@ -54,7 +54,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements Not Yet Decided
 
 * Mandatory data
-* Standard mechanism for payment apps to communicate with Web sites
+* Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
 
 ## Good Practices
 
