@@ -20,7 +20,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * Interaction with payment app (invocation, sending input data
   * Interaction with Web app (sending payment app reponse to Web app)
 
-## Requirements Not Yet Decided
+## Potential Requirements 
 
 ## Good practice
 
@@ -36,7 +36,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * Expression of supported and enabled payment methods
   * Information to enable invocation of payment app when selected
 
-## Requirements Not Yet Decided
+## Potential Requirements 
 
 * Mandatory data ([Issue 97](https://github.com/w3c/browser-payment-api/issues/97))
 * Explicit statement of unsupported payment methods
@@ -54,7 +54,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Matching Algorithm
   * Rationale: This algorithm must be understood by both browsers/mediator developers and payment app developers (who announce what they support).
 
-## Requirements Not Yet Decided
+## Potential Requirements 
 
 * Grouping/Subclassing semantics
 * Short aliases
@@ -69,6 +69,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Input data
 * Output data
+
+## Potential Requirements 
 
 ## Good Practices
 
