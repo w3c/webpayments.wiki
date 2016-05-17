@@ -1,4 +1,7 @@
-Status: These are notes from Ian Jacobs on Web Payments WG spec organization. These are intended for discussion and do not represent group consensus.
+Status: These are notes from Ian Jacobs on Web Payments WG spec organization. These are intended for discussion and do not represent group consensus. See also:
+
+* [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+* [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
 
 # Payment Request
 
@@ -25,7 +28,16 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 # Payment Apps
 
-* See [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+## Requirements
+
+* Input data ([Issue 157](https://github.com/w3c/browser-payment-api/issues/157))
+
+## Requirements Not Yet Decided
+
+* Mandatory data
+* Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
+
+## Good practice
 
 # Payment Method Identifiers
 
@@ -51,11 +63,6 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Input data
 * Output data
-
-## Requirements Not Yet Decided
-
-* Mandatory data
-* Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
 
 ## Good Practices
 
