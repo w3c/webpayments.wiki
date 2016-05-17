@@ -10,7 +10,12 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Security requirements
   * Top-level or with "parent" consent
 * Payment Mediator (browser)
-  * Small number of payment app display requirements (see Payment App Notes)
+  * Payment app registration and unregistration
+  * Payment app display 
+  * Data caching (shipping address, etc.)
+  * User selection of payment app
+  * Interaction with payment app (invocation, sending input data
+  * Interaction with Web app (sending payment app reponse to Web app)
 
 ## Requirements Not Yet Decided
 
