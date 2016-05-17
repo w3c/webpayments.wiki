@@ -8,8 +8,6 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Requirements Not Yet Decided
 
-* Mandatory data
-
 # Payment Apps
 
 * See [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
@@ -37,6 +35,10 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Input data
 * Output data
+
+## Requirements Not Yet Decided
+
+* Mandatory data
 
 ## Good Practices
 
