@@ -58,7 +58,7 @@ Links to relevant group issues in the text. The document overall relates to [iss
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
   * A system that allows specification of relationships among payment method identifiers (e.g., subclass relationships or set exclusion) will result in a more complex matching algorithm; see [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes).
   * See [issue 110](https://github.com/w3c/webpayments/issues/110).
-* This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism).
+* This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism). See [Issue 130](https://github.com/w3c/webpayments/issues/130).
 * This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
 * This document assumes the user may select a single displayed payment app for payment. (@ianbjacobs urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
@@ -72,7 +72,7 @@ Links to relevant group issues in the text. The document overall relates to [iss
 ## Registration and Update by the User
 
 * The user must be able to register or update a payment app with a browser.
-  * See [issue 111](https://github.com/w3c/webpayments/issues/111).
+  * See [issue 111](https://github.com/w3c/webpayments/issues/111)
 * During registration and update, a payment app:
   * **must** provide the following information:
     * Supported payment methods
@@ -114,6 +114,7 @@ When the browser displays payment apps for selection by the user during a transa
 # Payment App Invocation by the Browser
 
 * The browser must invoke a selected payment app with payment app input data.
+  * See [issue 130](https://github.com/w3c/webpayments/issues/130)
 
 ## Invocation approaches
 
