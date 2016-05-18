@@ -38,9 +38,9 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Input data ([Issue 157](https://github.com/w3c/browser-payment-api/issues/157))
 * Formatting response for mediator
-* Capabilities
-  * Make available information about supported, enabled payment methods
-  * Make available information about how to enable invocation of payment app when selected
+* Capability Declarations
+  * Supported, enabled payment methods
+  * How to enable invocation of payment app when selected
 
 ## Potential Requirements 
 
