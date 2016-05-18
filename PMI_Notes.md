@@ -4,6 +4,7 @@ See also:
 
 * [Spec Notes](https://github.com/w3c/webpayments/wiki/Spec_Notes)
 * [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+* [Extensibility Notes](https://github.com/w3c/webpayments/wiki/Extensibility_Notes)
 
 # Requirements
 
