@@ -22,7 +22,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Potential Requirements 
 
-* Unsupported payment methods
+* Unsupported payment methods as input data
   * This is only useful if we support grouping/subclassing
 
 ## Good practice
@@ -60,6 +60,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Potential Requirements 
 
 * Grouping/Subclassing semantics
+  * If we support those, consider explicit "Unsupported" semantics as well, including in matching algorithm.  
 * Short aliases
 
 ## Good Practices
