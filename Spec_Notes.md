@@ -82,7 +82,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Input data
 * Output data
 
-# Non-Specification Support
+# Other WG Deliverables
 
 ## How to write a Payment Method Spec
 
