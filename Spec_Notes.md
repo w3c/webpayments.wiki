@@ -66,15 +66,16 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Dereferencing
 
-# Payment Methods
+# Payment Method Specifications
 
 ## Requirements
 
 * Input data
 * Output data
 
-## Potential Requirements 
+# How to write a Payment Method Specification
 
 ## Good Practices
 
 * Mint identifiers in those specs?
+* Flow diagram?
