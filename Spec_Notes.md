@@ -4,6 +4,7 @@ See also:
 
 * [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
 * [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
+* [Extensibility Notes](https://github.com/w3c/webpayments/wiki/Extensibility_Notes)
 
 # Payment Request
 
