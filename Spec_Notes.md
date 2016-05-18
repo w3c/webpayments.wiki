@@ -19,7 +19,7 @@ See also:
   * API feature detection
 * Security
   * Top-level or with "parent" consent
-* Browser as Payment Mediator
+* Browser as Payment Method Mediator
   * Payment method display for selection
   * User selection of payment method
   * Interaction with Web app (sending payment method response data to Web app)
@@ -42,7 +42,10 @@ See also:
 * Capability Declarations
   * Supported, enabled payment methods
   * How to enable invocation of payment app when selected
-* Registration in the browser
+* Browser as Payment App Mediator
+  * Payment app registration, update, unregistration
+  * Payment app display for selection
+  * User selection of payment app
 
 ## Potential Requirements 
 
