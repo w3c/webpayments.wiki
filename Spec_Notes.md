@@ -13,18 +13,16 @@ See also:
 * Input data
   * Supported payment method identifiers 
   * Amounts (variable per payment method)
+  * Data caching (shipping address, etc.)
 * Extensibility
   * Payment method specific data  
   * API feature detection
 * Security
   * Top-level or with "parent" consent
 * Browser as Payment Mediator
-  * Payment app registration, updates, and unregistration
-  * Payment app display for selection
-  * Data caching (shipping address, etc.)
-  * User selection of payment app
-  * Interaction with payment app (invocation, sending input data
-  * Interaction with Web app (sending payment app reponse to Web app)
+  * Payment method display for selection
+  * User selection of payment method
+  * Interaction with Web app (sending payment method response data to Web app)
 
 ## Potential Requirements 
 
@@ -35,7 +33,7 @@ See also:
 
 * Secure data through encryption and signatures ([issue 141](https://github.com/w3c/browser-payment-api/issues/141))
 
-# Payment Apps
+# Payment Apps in the Browser
 
 ## Requirements
 
@@ -44,6 +42,7 @@ See also:
 * Capability Declarations
   * Supported, enabled payment methods
   * How to enable invocation of payment app when selected
+* Registration in the browser
 
 ## Potential Requirements 
 
