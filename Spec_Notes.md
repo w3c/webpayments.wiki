@@ -22,7 +22,7 @@ See also:
 * Browser as Payment Method Mediator
   * Payment method display for selection
   * User selection of payment method
-  * Interaction with Web app (sending payment method response data to Web app)
+  * Interaction with payee (sending payment method response data to Web app)
 
 ## Potential Requirements 
 
