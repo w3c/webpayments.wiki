@@ -11,7 +11,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * Supported payment method identifiers 
   * Amounts (variable per payment method)
 * Extensibility
-  * Payment method specific data
+  * Payment method specific data  
+  * API feature detection
 * Security
   * Top-level or with "parent" consent
 * Browser as Payment Mediator
@@ -21,8 +22,6 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * User selection of payment app
   * Interaction with payment app (invocation, sending input data
   * Interaction with Web app (sending payment app reponse to Web app)
-* Extensibility
-  * Feature detection
 
 ## Potential Requirements 
 
