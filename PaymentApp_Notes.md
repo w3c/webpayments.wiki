@@ -10,7 +10,7 @@ See also:
 
 * [Spec Notes](https://github.com/w3c/webpayments/wiki/Spec_Notes)
 * [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
-
+* [Extensibility Notes](https://github.com/w3c/webpayments/wiki/Extensibility_Notes)
 # Purpose of this Document
 
 * The Web Payments Working Group is defining a suite of technologies to make payments on the Web. The suite will include the ability for users to register payment apps that they may use during checkout.
