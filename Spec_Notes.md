@@ -8,8 +8,10 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data
-  * Supported payment method identifiers and payment method specific data
+  * Supported payment method identifiers 
   * Amounts (variable per payment method)
+* Extensibility
+  * Payment method specific data
 * Security
   * Top-level or with "parent" consent
 * Browser as Payment Mediator
@@ -50,12 +52,15 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Good practice
 
-* Payment apps provide app version information
+* Extensibility 
+  * Payment apps provide app version information
 
 # Payment Method Identifiers
 
 ## Requirements
 
+* Extensibility
+  * The group has decided to use absolute URLs
 * Identifier Syntax
   * The group has decided to use absolute URLs
 * Identifier Matching Algorithm
