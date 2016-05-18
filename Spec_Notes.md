@@ -1,4 +1,6 @@
-Status: These are notes from Ian Jacobs on Web Payments WG spec organization. These are intended for discussion and do not represent group consensus. See also:
+Status: These are notes from Ian Jacobs on Web Payments WG spec organization. These are intended for discussion and do not represent group consensus. 
+
+See also:
 
 * [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
 * [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
