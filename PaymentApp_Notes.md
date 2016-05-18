@@ -6,6 +6,11 @@ Edits by WG participants welcome, as well as comments by anyone to public-paymen
 
 Links to relevant group issues in the text. The document overall relates to [issue 12](https://github.com/w3c/browser-payment-api/issues/12).
 
+See also:
+
+* [Spec Notes](https://github.com/w3c/webpayments/wiki/Spec_Notes)
+* [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
+
 # Purpose of this Document
 
 * The Web Payments Working Group is defining a suite of technologies to make payments on the Web. The suite will include the ability for users to register payment apps that they may use during checkout.
