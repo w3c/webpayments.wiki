@@ -23,6 +23,7 @@ In this order:
 * The only computational requirement for identifiers is equivalence testing.
   * The definition of equivalence may vary in complexity, but the goal is to limit requirements for processing the identifiers themselves to that comparison.
   * Any short form identifier should be mappable into a "full form" identifier for equivalence testing.
+  * We need more than this if we have grouping or subclassing semantics.
 * Embed no semantics in the identifier
   * Do not use identifier syntax to create hierarchies.
   * Do not require other forms of comparison beyond equivalence to determine the relationship between identifiers.
