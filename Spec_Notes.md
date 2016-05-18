@@ -8,7 +8,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 ## Requirements
 
 * Input data
-  * Payment method identifiers and payment method specific data
+  * Supported payment method identifiers and payment method specific data
   * Per payment method amounts
 * Security
   * Top-level or with "parent" consent
@@ -21,6 +21,9 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * Interaction with Web app (sending payment app reponse to Web app)
 
 ## Potential Requirements 
+
+* Unsupported payment methods
+  * This is only useful if we support grouping/subclassing
 
 ## Good practice
 
