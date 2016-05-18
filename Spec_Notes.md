@@ -12,7 +12,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * Amounts (variable per payment method)
 * Security
   * Top-level or with "parent" consent
-* Payment Mediator (browser)
+* Browser as Payment Mediator
   * Payment app registration, updates, and unregistration
   * Payment app display for selection
   * Data caching (shipping address, etc.)
