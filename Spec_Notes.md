@@ -19,6 +19,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
   * User selection of payment app
   * Interaction with payment app (invocation, sending input data
   * Interaction with Web app (sending payment app reponse to Web app)
+* Extensibility
+  * Feature detection
 
 ## Potential Requirements 
 
@@ -47,6 +49,8 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
 
 ## Good practice
+
+* Payment apps provide app version information
 
 # Payment Method Identifiers
 
