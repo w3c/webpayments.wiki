@@ -41,7 +41,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 ## Potential Requirements 
 
-* Mandatory data ([Issue 97](https://github.com/w3c/browser-payment-api/issues/97))
+* Data required by the merchant (which may be a subset of all data specified by the payment method). ([Issue 97](https://github.com/w3c/browser-payment-api/issues/97))
 * Explicit statement of unsupported payment methods
   * This is only useful if we support grouping/subclassing
 * Standard mechanism for payment apps to communicate with Web sites ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
