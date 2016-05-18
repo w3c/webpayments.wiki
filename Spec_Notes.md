@@ -9,7 +9,7 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 
 * Input data
   * Supported payment method identifiers and payment method specific data
-  * Per payment method amounts
+  * Amounts (variable per payment method)
 * Security
   * Top-level or with "parent" consent
 * Payment Mediator (browser)
