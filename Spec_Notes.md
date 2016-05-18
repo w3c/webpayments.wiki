@@ -73,9 +73,9 @@ Status: These are notes from Ian Jacobs on Web Payments WG spec organization. Th
 * Input data
 * Output data
 
-# How to write a Payment Method Specification
+# Non-Specification Support
 
-## Good Practices
+## How to write a Payment Method Spec
 
 * Mint identifiers in those specs?
 * Flow diagram?
