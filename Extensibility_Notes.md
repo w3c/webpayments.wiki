@@ -1,5 +1,11 @@
 Status: This page has no Web Payments Working Group consensus. Ian Jacobs has started this page to gather notes on the topic of extensibility of the components in the Payments Request API set of specifications
 
+See also:
+
+* [Spec Notes](https://github.com/w3c/webpayments/wiki/Spec_Notes)
+* [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+* [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes)
+
 # Payment Message Extensibility [added by Manu]
 
 * a payment message (object), and the sub-objects in a payment message, should be able to be universally identified (via a UUID, URL, or other URI-based mechanism). For example, being able to uniquely identify a payment app, payment instrument, payment response, etc.
