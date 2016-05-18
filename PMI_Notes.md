@@ -1,5 +1,10 @@
 Status: These are notes from Ian Jacobs on Payment Method Identifiers. These are intended for discussion and do not represent group consensus.
 
+See also:
+
+* [Spec Notes](https://github.com/w3c/webpayments/wiki/Spec_Notes)
+* [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
+
 # Requirements
 
 These are proposed in the PMI specification:
