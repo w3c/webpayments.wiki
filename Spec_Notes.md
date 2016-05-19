@@ -53,6 +53,7 @@ See also:
 * Explicit statement of unsupported payment methods
   * This is only useful if we support grouping/subclassing
 * Standard mechanism for payment apps to communicate with Web services ([issue 109](https://github.com/w3c/browser-payment-api/issues/109))
+* Recommended payment apps (by merchant or browser)
 
 ## Good practice
 
