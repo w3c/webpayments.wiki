@@ -26,6 +26,7 @@ This schedule was based on participant responses [western](https://www.w3.org/20
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [19 May 2016](https://www.w3.org/2016/05/19-wpwg-minutes.html)
 * [12 May 2016](http://www.w3.org/2016/05/12-wpwg-minutes.html)
 * [5 May 2016](http://www.w3.org/2016/05/05-wpwg-minutes.html)
 * [28 Apr 2016](http://www.w3.org/2016/04/28-wpwg-minutes.html)
