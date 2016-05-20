@@ -22,7 +22,7 @@ Improved interoperability between payer and payee systems will offer a number of
   * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
 * The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
 * On 21 April, the group [resolved](https://www.w3.org/2016/04/21-wpwg-minutes#item03) to take on [Basic CT-DD Payment](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit) as a deliverable.
-* As of 29 April, the group's top priorities are "paymentRequest API" and "payment app registration".
+* As of [28 April](https://www.w3.org/2016/04/28-wpwg-minutes.html#item01), the group's top priorities are "paymentRequest API" and "payment app registration".
 * On 5 May 2016, the group [resolved](https://www.w3.org/2016/05/05-wpwg-minutes.html#item03) to adopt [HTTP API](https://github.com/w3c/webpayments-http-api) and [Core Messages](https://github.com/w3c/webpayments-core-messages) specifications as deliverables of the WPWG.
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API. The group has also begun to "translate" these flows into payment method specifications (e.g., for card payments and SEPA credit transfers); more should follow soon.
 
