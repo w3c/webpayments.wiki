@@ -24,3 +24,6 @@ Related meetings:
 # Agenda
 # Candidate Topics
 * Outcome of security review by Adam and Evgeny
+
+# Guests
+* Lauren Jones
