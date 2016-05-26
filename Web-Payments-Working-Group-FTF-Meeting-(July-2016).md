@@ -24,6 +24,7 @@ Related meetings:
 # Agenda
 # Candidate Topics
 * Outcome of security review by Adam and Evgeny
+* Web Payments HTTP API and Core Messages FPWDs
 
 # Guests
 * Lauren Jones
