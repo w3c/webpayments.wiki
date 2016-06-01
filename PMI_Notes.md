@@ -51,3 +51,4 @@ Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111]
 * At checkout on her favorite online store, Mary has an option to choose Visa. The merchant accepts both Visa Credit and Visa Debit.
 * At checkout on her favorite online store, Mary has an option to choose between Visa Credit and Visa Debit.
 * BigShop accepts many forms of Visa payment except one sub-brand (due to terms and conditions).
+* There is a surcharge if you choose a mobile OS wallet and then the instrument type of credit (cf UK train use case).
