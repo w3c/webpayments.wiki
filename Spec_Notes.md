@@ -94,7 +94,15 @@ See also:
 
 # Supporting Documents (not specs)
 
+## Big Picture
+
+* How the various pieces work together.
+
 ## How to write a Payment Method Spec
 
 * Mint identifiers in those specs?
 * Flow diagram?
+
+## How to write a Payment App
+
+* Should help people address common scenarios.
