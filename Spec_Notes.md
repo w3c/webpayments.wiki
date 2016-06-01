@@ -38,13 +38,13 @@ See also:
 * Capability Declarations
   * Supported, enabled payment methods
   * How to enable invocation of payment app when selected
-* Browser as Payment App Mediator
+* Browser as Payment App Mediator *
   * Payment app registration, update, unregistration
   * Payment app display for selection
   * User selection of payment app
   * Interaction with payee (sending payment method response data to Web app)
 
-Note: Ian prefers not to create a separate mediator spec at this time.
+* Note: Ian prefers not to create a separate mediator spec at this time.
 
 ## Potential Requirements 
 
