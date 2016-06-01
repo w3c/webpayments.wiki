@@ -44,7 +44,7 @@ See also:
   * User selection of payment app
   * Interaction with payee (sending payment method response data to Web app)
 
-* Note: Ian prefers not to create a separate mediator spec at this time.
+\* Note: Ian prefers not to create a separate mediator spec at this time.
 
 ## Potential Requirements 
 
