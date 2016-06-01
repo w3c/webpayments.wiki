@@ -19,10 +19,6 @@ See also:
   * API feature detection
 * Security
   * Top-level or with "parent" consent
-* Browser as Payment Method Mediator
-  * Payment method display for selection
-  * User selection of payment method
-  * Interaction with payee (sending payment method response data to Web app)
 
 ## Potential Requirements 
 
@@ -46,6 +42,9 @@ See also:
   * Payment app registration, update, unregistration
   * Payment app display for selection
   * User selection of payment app
+  * Interaction with payee (sending payment method response data to Web app)
+
+Note: Ian prefers not to create a separate mediator spec at this time.
 
 ## Potential Requirements 
 
@@ -75,12 +74,16 @@ See also:
 
 * Grouping/Subclassing semantics
   * If we support those, consider explicit "Unsupported" semantics as well, including in matching algorithm.  
-* Short aliases
-  * The WG has resolved not to include short aliases in V1
 
 ## Good Practices
 
 * Dereferencing
+
+## Non requirements
+
+* Short aliases
+  * The WG has resolved not to include short aliases in V1
+
 
 # Payment Method Specifications
 
