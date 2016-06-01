@@ -6,14 +6,43 @@ See also:
 * [Payment App Notes](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes)
 * [Extensibility Notes](https://github.com/w3c/webpayments/wiki/Extensibility_Notes)
 
-# Requirements
-
-These are proposed in the PMI specification:
+# Creation
 
 * It must be possible for the Working Group to mint a payment method identifier for any payment method.
+  * The WG has resolved to use URLs, satisfying this requirement.
 * It must be possible for the anyone to mint a payment method identifier for a payment method under their control.
+  * The WG has resolved to use URLs, satisfying this requirement.
+
+# Extensibility
+
 * It must be possible for someone minting a non-standard identifier to make it globally unique in a cost-effective manner.
-* It should be possible to use a standard short string to identify common payment methods.
+  * The WG has resolved to use URLs, satisfying this requirement.
+
+# Dereferencing
+
+* If PMIs are URLs, it is not a requirement that software deference these URLs.
+  * The WG has not yet resolved whether to provide guidance about what information one SHOULD provide for these URLs.
+
+# Short aliases
+
+* The WG has resolved not to define short aliases for PMIs in version 1.
+
+# Matching
+
+* Because PMIs are URLs, some aspect of matching will involve URL equivalence. For this, IJ strongly urges the group to adopt a standard algorithm for URL equivalence testing.
+* If we choose to support subclassing and grouping, we will need to define a more complex matching algorithm. One approach in discussion is:
+  * Treat subclassing and grouping as "constraints" on a payment method. So conceptually there are two pieces of information that both merchant and payment app would represent: payment method and constraints. How we encode the constraints (e.g., in a query string or in JSON) is an important question but secondary to the constraint language.
+  * The constraint language might look like this:
+      * A PMI is a pair: URL + optional constraints.
+      * When the mediator looks for matches, it processes each PMI separately. Thus, there is an implicit "OR" between all PMIs. This means that one can specify the same URL part of a PMI multiple times, with different constraints.
+      * Within a given PMI, the constrain is a list of name/value pairs. There is an implicit "AND" between all the pairs, so the more pairs you have, the more constraints you have. 
+      * A match occurs when:
+        - A name "N" appears in both sets of constraints.
+        - The value of N is the same in both sets of constraints, or
+          One value is a subclass of the other.
+      * A subclass is defined as a left string match of values. Proposed: use a "." as a separator for the purposes of readability.
+             
+Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
 
 # Priorities
 
@@ -23,28 +52,6 @@ In this order:
   * IJ strongly urges the group to adopt a standard equivalence test for URLs
 * Dereferenceability (nice to have)
   * Note: One cannot prevent people from trying to dereference a URL.
-
-# Design Goals
-
-* The only computational requirement for identifiers is equivalence testing.
-  * The definition of equivalence may vary in complexity, but the goal is to limit requirements for processing the identifiers themselves to that comparison.
-  * Any short form identifier should be mappable into a "full form" identifier for equivalence testing.
-  * We need more than this if we have grouping or subclassing semantics.
-* Embed no semantics in the identifier
-  * Do not use identifier syntax to create hierarchies.
-  * Do not require other forms of comparison beyond equivalence to determine the relationship between identifiers.
-  * Other semantics are specified outside the identifiers. For example, if we include the ability for a merchant or payment application to indicate "do not support" a payment method, this information would be recorded outside of the identifiers.
-* Limit the need to access the network.
-* Don't create a central registry for all payment methods; W3C should manage the information that it publishes, and others should be able to publish their own payment methods and identifiers, discoverable via search engines and URLs.
-
-# Payment Method Relationships and Implication on Matching Algorithm
-
-* A simple system of payment methods excludes any standard way to specify relationships among them. In a simple system, the "matching algorithm" is reduced to computing the intersection of two sets of payment methods: those supported by the merchant and those registered by the user. This can be done with payment method identifier equivalence testing. The complexity of the equivalence test depends on the nature of the identifiers (are they strings? URLs?).
-  * One implication of a simple system is that merchants who support many payment methods will have to send a lot of data through the API. 
-* A more complex payment method system allows the definition of payment method groups. In this ecosystem, organizations publish payment method specifications that declare relationships such as "Payment method A includes payment methods X, Y, and Z." This is useful for several reasons: (1) it allows the merchant to specify support for A, and if the payment method supplier augments the definition, the merchant will not need to change code (2) it allows the merchant to send less data through the API since one PMI can represent a set of payment methods. However, merchants may also want to explicitly indicate lack of support for elements of a set of payment methods, leading to the idea that the merchant might declare both supported and unsupported payment methods.
-* A more complex payment method system allows subclass matching. Suppose Payment Method A includes methods X, Y, and Z. A merchant may wish to declare support for A, and a user may have a payment app that declares support for Y (but does not explicitly declare support for A). Ideally the standardized matching algorithm (used by the mediator) would recognize a match between "A is accepted by the merchant" and "User has Y."
-
-Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
 
 # Stories
 
