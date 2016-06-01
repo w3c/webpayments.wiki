@@ -76,6 +76,7 @@ See also:
 * Grouping/Subclassing semantics
   * If we support those, consider explicit "Unsupported" semantics as well, including in matching algorithm.  
 * Short aliases
+  * The WG has resolved not to include short aliases in V1
 
 ## Good Practices
 
