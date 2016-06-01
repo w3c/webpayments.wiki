@@ -44,18 +44,12 @@ See also:
              
 Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
 
-# Priorities
-
-In this order:
-
-* Equivalence testing (required)
-  * IJ strongly urges the group to adopt a standard equivalence test for URLs
-* Dereferenceability (nice to have)
-  * Note: One cannot prevent people from trying to dereference a URL.
-
 # Stories
 
 * At checkout on her favorite online store, Mary has an option to choose Visa. The merchant accepts both Visa Credit and Visa Debit.
 * At checkout on her favorite online store, Mary has an option to choose between Visa Credit and Visa Debit.
+* The merchant accepts "all cards" and the payment app has MC and Visa.
+* The merchant accepts MC and Visa and the payment app supports "All cards".
 * BigShop accepts many forms of Visa payment except one sub-brand (due to terms and conditions).
 * There is a surcharge if you choose a mobile OS wallet and then the instrument type of credit (cf UK train use case).
+* New scheme is added to hte world. What happens to previous declarations?
