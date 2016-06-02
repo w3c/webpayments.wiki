@@ -1,6 +1,16 @@
 Status: 
 * Notes initiated by Ian Jacobs. 
-* Updates by Adrian Hope-Bailie on 9 May
+* A WG task force is turning these notes into a specification. The task force includes:
+  * Adrian Hope-Bailie (Ripple)
+  * Dongwoo Im (Samsung)
+  * Ian Jacobs (W3C)
+  * Mahesh Kulkarni (Samsung)
+  * Kepeng Li (Alibaba)
+  * Roy McElmurry (Facebook)
+  * Jason Normore (Shopify)  
+  * Adam Roach (Mozilla)
+  * Zephyr Tuan (Alibaba)
+ 
 
 Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
 
