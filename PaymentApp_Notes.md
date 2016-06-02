@@ -10,6 +10,7 @@ Status:
   * Jason Normore (Shopify)  
   * Adam Roach (Mozilla)
   * Zephyr Tuan (Alibaba)
+* Minutes: [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
  
 
 Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
