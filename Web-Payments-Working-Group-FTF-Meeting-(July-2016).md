@@ -25,7 +25,7 @@ Related meetings:
 # Candidate Topics
 * Outcome of security review by Adam and Evgeny
 * Payment Method Identifier Spec update
-* Payment App Spec for review and take up within the WG
+* Payment App Spec for review and take up within the WG as an Editor's Draft
 * Web Payments HTTP API and Core Messages FPWDs
 
 # Guests
