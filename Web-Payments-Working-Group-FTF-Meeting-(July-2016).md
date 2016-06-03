@@ -29,4 +29,5 @@ Related meetings:
 * Web Payments HTTP API and Core Messages FPWDs
 
 # Guests
-* Lauren Jones
+* Lauren Jones, ISO TC 68
+* Sebastien Seguin-Gagnon, Google
