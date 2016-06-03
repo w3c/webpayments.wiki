@@ -76,7 +76,7 @@ See also:
   * A system that allows specification of relationships among payment method identifiers (e.g., subclass relationships or set exclusion) will result in a more complex matching algorithm; see [Payment Method Identifier Notes](https://github.com/w3c/webpayments/wiki/PMI_Notes).
   * See [issue 110](https://github.com/w3c/webpayments/issues/110).
 * This document does not (yet) discuss how a payment app communicates registration information to the browser (e.g., via a manifest or some other mechanism). See [Issue 130](https://github.com/w3c/webpayments/issues/130).
-* This document does not (yet) include registration information requirements related to payment app display (e.g., for branding).
+* This document does not (yet) include registration information requirements related to payment app display (e.g., for branding). See [notes from AHB](https://github.com/w3c/browser-payment-api/issues/185#issuecomment-223296662) on sharing payment instrument information for mediator display.
 * This document assumes the user may select a single displayed payment app for payment. (@ianbjacobs urges the Working Group to postpone multi-tender payments to a future version of the API, along with coupons, loyalty points, etc.)
 * This document does not (yet) discuss how the paymentRequest API input is converted to the payment app input, or how the payment app response is converted to the paymentRequest API response. The description below should still be relevant whether or not conversion is required.
   * See [issue 146](https://github.com/w3c/browser-payment-api/issues/146), [issue 154](https://github.com/w3c/browser-payment-api/issues/154), [issue 157](https://github.com/w3c/browser-payment-api/issues/157).
