@@ -22,12 +22,11 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 
 # User Experience on Payment Method Change
 
-* As with Shipping Address, the idea is (via PaymentMethodsChange) to update the payment request with the payment method selected by the user.
-* The proposal does **not** imply that the merchant receives information about the selected payment app, just the payment method.
-* Instead, we imagine different user experiences:
-  * In the case where the user selects a payment app, we expect control to be handed to the payment app before the user has selected (a payment instrument for) a given payment method. In this case, we would not expect PaymentMethodsChange to fire.
- * In the case where the user selects (a payment instrument for) a given payment method directly --whether offered natively by the browser or via a third party payment app-- if the user's experience is to "immediately request authorization" then it does not make sense for PaymentMethodsChange to fire.
- * On the other hand, if the user's experience is to "select that payment instrument for further interaction" then it makes sense for PaymentMethodsChange to fire, and for the total to be updated prior to the request to authorize payment.
+* As with Shipping Address, the idea of PaymentMethodsChange is to update the payment request. The proposal does **not** imply that the merchant receives notification of payment app selection, just payment method selection.
+* Imagine different user experiences:
+  * In the case where the user selects a payment app, we anticipate control being handed to the payment app and thus PaymentMethodsChange would not fire. The next paymentRequest API activity would involve the payment response.
+ * In the case where the user instead selects (a payment instrument for) a given payment method directly --whether offered natively by the browser or via a third party payment app-- if the user's experience is to "immediately request authorization" upon selection of the instrument, then it does not make sense for PaymentMethodsChange to fire.
+ * On the other hand, if the user's experience is to "select that payment instrument for additional interaction" then it does make sense for PaymentMethodsChange to fire (to update the total) before the user authorizes payment.
 
 # Different ways to handle multicurrency
 
