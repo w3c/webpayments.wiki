@@ -28,7 +28,7 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
  * In the case where the user instead selects (a payment instrument for) a given payment method directly --whether offered natively by the browser or via a third party payment app-- if the user's experience is to "immediately request authorization" upon selection of the instrument, then it does not make sense for PaymentMethodsChange to fire.
  * On the other hand, if the user's experience is to "select that payment instrument for additional interaction" then it does make sense for PaymentMethodsChange to fire (to update the total) before the user authorizes payment.
 
-**For discussion**: What user experience do we anticipate or want to encourage?
+**For discussion**: What user experience do we anticipate or want to encourage regarding payment method/instrument selection?
 
 # Different ways to handle multicurrency
 
