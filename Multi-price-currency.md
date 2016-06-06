@@ -15,8 +15,10 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 ## Changes to (future) Payment App Spec
 * Add a statement that the payment app MAY display different totals when displaying payment method information.
 
-## Out of scope
-* Dynamic Currency Conversion (DCC). See the Background below for more explanation on forms of currency conversion that can be done.
+## Leave Out of Scope
+* API support for more than one total per payment method.
+* Dynamic Currency Conversion (DCC). 
+** See the Background below for more explanation on forms of currency conversion that can be done.
 
 # Different ways to handle multicurrency
 
@@ -27,4 +29,8 @@ In this scenario, the merchant typically only needs one merchant account with a 
 ## Dynamic Currency Conversion (DCC)
 With DCC, the currency conversion takes place a checkout time. The issuing bank/country of the cardholder is determined when the card number is provided. If the card currency differs from the merchant's preferred currency, the cardholder is presented with an option to pay in their native currency, or in the merchant's currency. In this situation, the price of the goods are converted from the merchant's settlement currency to the cardholder's native currency, with an fx markup that is typically shared between the merchant and the acquirer, and/or DCC provider.
 
-The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the shopper while browsing the site. The merchant creates the PaymentRequest with the total amount in that currency.
+## Observations about Support for these Options
+
+* The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the user while browsing. The merchant creates the PaymentRequest with the total amount in that currency.
+* DCC can be done by (third party) payment apps. 
+  * However, if third party payment apps do DCC, there is a question about what data to include in the payment response: the merchant's specified amount, the converted amount (and currency), or both? Given that the merchant may have a revenue share of the f/x, it can be assumed that there is already reporting in place between the merchant and the payment app for this, but for the sake of completeness, Payment Request should be able to include the details of the f/x that took place. 
