@@ -15,7 +15,7 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 ## Changes to (future) Payment App Spec
 * Add a statement that the payment app MAY display different totals when displaying payment method information.
 
-## Leave Out of Scope
+## Leave Out of Scope ("for v1")
 * API support for more than one total per payment method.
 * Dynamic Currency Conversion (DCC). 
 ** See the Background below for more explanation on forms of currency conversion that can be done.
