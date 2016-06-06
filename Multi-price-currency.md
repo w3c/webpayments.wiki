@@ -20,6 +20,15 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 * Dynamic Currency Conversion (DCC). 
 ** See the Background below for more explanation on forms of currency conversion that can be done.
 
+# User Experience on Payment Method Change
+
+* As with Shipping Address, the idea is (via PaymentMethodsChange) to update the payment request with the payment method selected by the user.
+* The proposal does **not** imply that the merchant receives information about the selected payment app, just the payment method.
+* Instead, we imagine different user experiences:
+  * In the case where the user selects a payment app, we expect control to be handed to the payment app before the user has selected (a payment instrument for) a given payment method. In this case, we would not expect PaymentMethodsChange to fire.
+ * In the case where the user selects (a payment instrument for) a given payment method directly --whether offered natively by the browser or via a third party payment app-- if the user's experience is to "immediately request authorization" then it does not make sense for PaymentMethodsChange to fire.
+ * On the other hand, if the user's experience is to "select that payment instrument for further interaction" then it makes sense for PaymentMethodsChange to fire, and for the total to be updated prior to the request to authorize payment.
+
 # Different ways to handle multicurrency
 
 ## "Standard" Multiple Currency Options
@@ -34,3 +43,4 @@ With DCC, the currency conversion takes place a checkout time. The issuing bank/
 * The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the user while browsing. The merchant creates the PaymentRequest with the total amount in that currency.
 * DCC can be done by (third party) payment apps. 
   * However, if third party payment apps do DCC, there is a question about what data to include in the payment response: the merchant's specified amount, the converted amount (and currency), or both? Given that the merchant may have a revenue share of the f/x, it can be assumed that there is already reporting in place between the merchant and the payment app for this, but for the sake of completeness, Payment Request should be able to include the details of the f/x that took place. 
+  * Also, there is a question about whether we should actually discourage DCC by payment apps. However, one answer to this is that if the merchant does not wish to support a converted currency, they can reject the payment response and relaunch dialog with the user.
