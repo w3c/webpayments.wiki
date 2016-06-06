@@ -6,14 +6,14 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 * Allow merchants, payment methods, and payment apps to handle most currency issues.
 
 # Proposal
-## Proposed changes to Payment Request API
+## Changes to Payment Request API
 * In addition to “total” in PaymentDetails, add [optional] “total” to PaymentMethodData.
 * Add an event “PaymentMethodsChange” so that the merchant can update the payment request based on user selection of payment method.
 * Add a statement that the mediator MAY display different totals when displaying payment method information.
 * Add a statement that the merchant SHOULD verify that the total in the payment response matches the merchant’s expectations.
-## Proposed points for future payment app specification
+## Changes to (future) Payment App Spec
 * Add a statement that the payment app MAY display different totals when displaying payment method information.
-## Do not address in version 1 of API
+## Out of scope
 * Dynamic Currency Conversion (DCC). See the Background below for more explanation on forms of currency conversion that can be done.
 
 # Different ways to handle multicurrency
