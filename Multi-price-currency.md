@@ -6,14 +6,23 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 * Allow merchants, payment methods, and payment apps to handle most currency issues.
 
 # Proposal
-
 ## Proposed changes to Payment Request API
-
 * In addition to “total” in PaymentDetails, add [optional] “total” to PaymentMethodData.
-* Add an event “paymentmethodchange” so that the merchant can update the payment request based on user selection of payment method.
+* Add an event “PaymentMethodsChange” so that the merchant can update the payment request based on user selection of payment method.
 * Add a statement that the mediator MAY display different totals when displaying payment method information.
 * Add a statement that the merchant SHOULD verify that the total in the payment response matches the merchant’s expectations.
-
 ## Proposed points for future payment app specification
-
 * Add a statement that the payment app MAY display different totals when displaying payment method information.
+## Do not address in version 1 of API
+* Dynamic Currency Conversion (DCC). See the Background below for more explanation on forms of currency conversion that can be done.
+
+# Different ways to handle multicurrency
+
+## "Standard" Multiple Currency Options
+The merchant operates separate merchant accounts for each currency. The list of currencies accepted by the merchant is limited based on the acquirer's ability to settle funds in these currencies.  A user typically pre-selects a preferred currency (or, sometimes, country) before starting to shop, or shops (after redirection) on the merchant's country-specific site. The transaction is authorized in the user's preferred currency, and settlement happens in the same currency. 
+## Multi-Currency Processing (MCP)
+In this scenario, the merchant typically only needs one merchant account with a PSP in their preferred settlement currency, and is provided with a feed or API of exchange rates which they can use to convert all their prices so that customers can shop in the user's preferred currency. As in the "standard" case, the user can select a preferred currency (or country). Unlike the "standard" case, the supported currency list can now be much more extensive and complete, rather than limited to a handful of merchant settlement currencies. At checkout time, the user is authorized and charged in the user's preferred currency, but the funds settle in the merchant's account in the merchant's preferred currency.
+## Dynamic Currency Conversion (DCC)
+With DCC, the currency conversion takes place a checkout time. The issuing bank/country of the cardholder is determined when the card number is provided. If the card currency differs from the merchant's preferred currency, the cardholder is presented with an option to pay in their native currency, or in the merchant's currency. In this situation, the price of the goods are converted from the merchant's settlement currency to the cardholder's native currency, with an fx markup that is typically shared between the merchant and the acquirer, and/or DCC provider.
+
+The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the shopper while browsing the site. The merchant creates the PaymentRequest with the total amount in that currency.
