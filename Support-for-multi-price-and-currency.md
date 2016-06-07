@@ -20,6 +20,8 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 * Dynamic Currency Conversion (DCC). 
   * See the Background below for more explanation on forms of currency conversion that can be done.
 
+**For discussion**: This proposal does not include firing PaymentMethodsChange when the user changes payment method in a third party payment app. Is that necessary? Is it desirable? Is it possible?
+
 # User Experience on Payment Method Change
 
 * As with Shipping Address, the idea of PaymentMethodsChange is to update the payment request. The proposal does **not** imply that the merchant receives notification of payment app selection, just payment method selection.
