@@ -18,7 +18,7 @@ These notes reflect discussion among Jason Normore, Andre Lyver, Rouslan Solomak
 ## Leave Out of Scope ("for v1")
 * API support for more than one total per payment method.
 * Dynamic Currency Conversion (DCC). 
-** See the Background below for more explanation on forms of currency conversion that can be done.
+  * See the Background below for more explanation on forms of currency conversion that can be done.
 
 # User Experience on Payment Method Change
 
