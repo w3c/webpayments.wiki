@@ -44,7 +44,8 @@ With DCC, the currency conversion takes place a checkout time. The issuing bank/
 
 ## Observations about Support for these Options
 
-* The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the user while browsing. The merchant creates the PaymentRequest with the total amount in that currency.
+* The Payment Request API supports the Standard and MCP options, since the currency was already preselected by the user while browsing. The merchant creates the PaymentRequest with the total amount in that currency.  
+  * Furthermore, payment apps and merchants can engage in back-channel discussions to confirm currency options.
 * DCC can be done by (third party) payment apps. 
   * If we want to call this out, we should address the issue of which data appears in the payment response: the merchant's specified amount/currency, the converted amount/currency, or both? Given that the merchant may have a revenue share of the f/x, it can be assumed that there is already reporting in place between the merchant and the payment app for this, but for the sake of completeness, Payment Request should be able to include the details of the f/x that took place. 
   * Note that if the merchant does not wish to support a converted currency, they can reject the payment response and relaunch dialog with the user.
