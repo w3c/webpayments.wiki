@@ -23,29 +23,29 @@ Related meetings:
 # Meeting Goals
 # Draft agenda 
 Day 1
-9.00-9.30 Agenda bash, administrivia
-9.30-10.30 Outcome of security review by Adam and Evgeny
-10.30-11.00 Break
-11.00-13.00 Payment App Spec for review and take up within the WG as an Editor's Draft
-13.00-14.00 Lunch
-14.00-15.30 Payment App Spec for review and take up within the WG as an Editor's Draft continued
-15.30-16.00 Break
-16.00-17.30 New payment method spec (e.g. SEPA credit transfer)
-17.30 Close and making sure everyone knows where we're going to dinner
-
-19.00 Dinner
-
-Day 2
-9.00-9.30 Agenda bash, administrivia
-9.30-10.30 Payment Request API/Basic Cards Spec Issues
-10.30-11.00 Break
-11.00-13.00 Payment Method Identifier Spec update
-13.00-14.00 Lunch
-14.00-15.30 Web Payments HTTP API and Core Messages FPWDs
-15.30-16.00 Break
-16.00-17.00 Actions and next steps
-17.00 Close 
-
+9.00-9.30 Agenda bash, administrivia  
+9.30-10.30 Outcome of security review by Adam and Evgeny  
+10.30-11.00 Break  
+11.00-13.00 Payment App Spec for review and take up within the WG as an Editor's Draft  
+13.00-14.00 Lunch  
+14.00-15.30 Payment App Spec for review and take up within the WG as an Editor's Draft continued  
+15.30-16.00 Break  
+16.00-17.30 New payment method spec (e.g. SEPA credit transfer)  
+17.30 Close and making sure everyone knows where we're going to dinner  
+  
+19.00 Dinner  
+  
+Day 2  
+9.00-9.30 Agenda bash, administrivia  
+9.30-10.30 Payment Request API/Basic Cards Spec Issues  
+10.30-11.00 Break 
+11.00-13.00 Payment Method Identifier Spec update  
+13.00-14.00 Lunch  
+14.00-15.30 Web Payments HTTP API and Core Messages FPWDs  
+15.30-16.00 Break  
+16.00-17.00 Actions and next steps  
+17.00 Close  
+  
 
 # Candidate Topic
 * Outcome of security review by Adam and Evgeny
