@@ -120,6 +120,7 @@ When the browser displays payment apps for selection by the user during a transa
   * Example: The user agent might allow the user to display a preferred payment app "at the top of the list."
   * Example: The user agent might allow the user to set a default payment app for a Web site and only display that payment app (until configured otherwise).
   * Example: the user agent might allow the user to affect the display of a payment app associated with the payee's Web application, for example by listing it "at the top of the list." See [issue 112](https://github.com/w3c/webpayments/issues/112).
+* If the browser is in incognito mode, it needs to make the user aware of the transition (or prevent it).
 
 ## Payment Details Display by the Browser
 
