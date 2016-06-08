@@ -98,8 +98,7 @@ See also:
     * [Invocation information](#browser-invocation-of-selected-payment-app)
   * **may** declare unsupported payment methods
   * **may** declare enabled payment instruments (to improve per-instrument information like pricing or list details).
-* During registration, a user agent 
- * **should** maintain payment app origin information. This can be used later to improve the display of a payment app associated with the origin of the payee's Web application.
+* Question: During registration, a user agent could maintain payment app origin information. This could be used later to improve the display of a payment app associated with the origin of the payee's Web application. However, this could also be used for spoofing.
 
 
 ## Unregistration by the User
