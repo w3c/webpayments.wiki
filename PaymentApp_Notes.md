@@ -70,6 +70,7 @@ See also:
 * This document is limited to discussion of web-based payment apps.
   * **Question for group**. The group needs to decide whether the scope of its initial work will be **web-based payment apps** or (the subset) **browser-based payment apps**. 
   * See [issue 39](https://github.com/w3c/browser-payment-api/issues/39) and [notes from Wayne Carr](https://github.com/w3c/browser-payment-api/issues/39#issuecomment-207889994).
+  * Note that we anticipate that there will be native payment apps, but we may not be able to establish a "cross-native-platform" way for browsers and native payment apps to communicate. That is why our initial **standardization effort** is focused on Web-based payment apps. 
 * This document assumes that the browser is fulfilling the role of [mediator](https://github.com/w3c/webpayments/wiki/Components#payment-mediator). If the mediator is distinct from the browser, it will be necessary to describe their communications.
 * This document does not discuss the computation that determines a "matching payment app".
   * We have discussed separately computing the intersection of payee-accepted payment methods and user enabled payment methods. The matching algorithm should be defined elsewhere.
