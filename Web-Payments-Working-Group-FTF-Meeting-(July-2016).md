@@ -22,7 +22,7 @@ Related meetings:
 
 # Meeting Goals
 # Draft agenda 
-Day 1
+## Day 1  
 9.00-9.30 Agenda bash, administrivia  
 9.30-10.30 Outcome of security review by Adam and Evgeny  
 10.30-11.00 Break  
@@ -35,7 +35,7 @@ Day 1
   
 19.00 Dinner  
   
-Day 2  
+## Day 2  
 9.00-9.30 Agenda bash, administrivia  
 9.30-10.30 Payment Request API/Basic Cards Spec Issues  
 10.30-11.00 Break 
