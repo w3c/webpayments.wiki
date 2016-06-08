@@ -1,5 +1,5 @@
 Status: 
-* Notes initiated by Ian Jacobs. 
+* Notes initiated by Ian Jacobs that are being migrated to the [Payment Applications and Browsers](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html) specification.
 * A WG task force is turning these notes into a specification. The task force includes:
   * Adrian Hope-Bailie (Ripple)
   * Dongwoo Im (Samsung)
