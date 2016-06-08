@@ -31,3 +31,4 @@ Related meetings:
 # Guests
 * Lauren Jones, ISO TC 68
 * Sebastien Seguin-Gagnon, Google
+* Florian Dold, INRIA
