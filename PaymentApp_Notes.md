@@ -184,6 +184,16 @@ The browser receives an HTTP response after sending the payment app input via HT
   * If the user has setup rules in the payment app to  authorize certain payments automatically (e.g., from certain merchants below certain values, etc.) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
   * It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
 
+## Questions about Failure Modes
+
+* Communication may fail at different times, for instance:
+** Between payment app and servers it talks to
+** Between browser and payment app
+** Between browser and merchant
+* How will we address different failure modes for payment apps? 
+* Will we differ in what we do or expect between Web-based and native?
+* Should we recommend asynchronous communication between payment app and servers it talks to? Between browser and payment apps? In the background between payment apps and merchants?
+
 # Data Collection
 
 Collected data is likely to include (optionally in some cases):
