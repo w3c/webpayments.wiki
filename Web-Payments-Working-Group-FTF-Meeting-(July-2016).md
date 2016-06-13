@@ -22,6 +22,9 @@ Related meetings:
 
 # Meeting Goals
 # Draft agenda 
+This is a **draft** that is likely to change.
+
+
 ## Day 1  
 9.00-9.30 Agenda bash, administrivia  
 9.30-10.30 Outcome of security review by Adam and Evgeny  
