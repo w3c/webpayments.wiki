@@ -61,4 +61,4 @@ This is a **draft** that is likely to change.
 * Lauren Jones (ISO TC 68)
 * Sebastien Seguin-Gagnon (Google)
 * Florian Dold (INRIA)
-* Robleh Ali, Simon @@ (Bank of England)
+* Robleh Ali, Simon Scorer (Bank of England)
