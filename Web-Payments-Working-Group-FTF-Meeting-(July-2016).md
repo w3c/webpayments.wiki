@@ -58,6 +58,7 @@ This is a **draft** that is likely to change.
 * New payments use cases including SEPA credit transfers
 
 # Guests
-* Lauren Jones, ISO TC 68
-* Sebastien Seguin-Gagnon, Google
-* Florian Dold, INRIA
+* Lauren Jones (ISO TC 68)
+* Sebastien Seguin-Gagnon (Google)
+* Florian Dold (INRIA)
+* Robleh Ali, Simon @@ (Bank of England)
