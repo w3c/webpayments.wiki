@@ -93,13 +93,12 @@ See also:
   * See [issue 111](https://github.com/w3c/webpayments/issues/111)
 * During registration and update, a payment app:
   * **must** provide the following information:
+    * Origin (URL) associated with the distributor of the payment apps (native or Web). This could be used later to improve the display of a payment app associated with the origin of the payee's Web application. However, this could also be used for spoofing.
     * Supported payment methods
     * Enabled payment methods
     * [Invocation information](#browser-invocation-of-selected-payment-app)
   * **may** declare unsupported payment methods
   * **may** declare enabled payment instruments (to improve per-instrument information like pricing or list details).
-* Question: During registration, a user agent could maintain payment app origin information. This could be used later to improve the display of a payment app associated with the origin of the payee's Web application. However, this could also be used for spoofing.
-
 
 ## Unregistration by the User
 
