@@ -31,10 +31,10 @@ This is a **draft** that is likely to change.
 10.30-11.00 Break  
 11.00-13.00 Payment App Spec for review and take up within the WG as an Editor's Draft  
 13.00-14.00 Lunch  
-14.00-15.30 Payment App Spec for review and take up within the WG as an Editor's Draft continued   
+14.00-15.30 Payment App Spec for review and take up within the WG as an Editor's Draft continued     
 15.30-16.00 Break  
 16.00-17:00 New payment method spec (e.g. SEPA credit transfer)  
-17:00-17.30 Testing Strategy
+17:00-17.30 Testing Strategy  
 17.30 Close and making sure everyone knows where we're going to dinner  
   
 19.00 Dinner  
@@ -46,8 +46,8 @@ This is a **draft** that is likely to change.
 11.30-12.00 Basic Cards Spec Issues  
 12.00-13.00 Payment Method Identifier Spec update  
 13.00-14.00 Lunch  
-14.00-15.00 Payment Method Identifier Spec update continued
-15:00-16:00 Web Payments HTTP API and Core Messages FPWDs  
+14.00-15.00 Payment Method Identifier Spec update continued  
+15:00-16:00 Web Payments HTTP API and Core Messages FPWDs   
 16:00-16:30 Break  
 16.30-17.00 Actions and next steps  
 17.00 Close  
