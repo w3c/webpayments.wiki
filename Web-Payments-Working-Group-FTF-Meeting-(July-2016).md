@@ -36,7 +36,6 @@ This is a **draft** that is likely to change.
 16.00-17:00 New payment method specs (e.g. SEPA credit transfer)  
 17:00-17.30 Testing Strategy  
 17.30 Close and making sure everyone knows where we're going to dinner  
-  
 19.00 Dinner  
   
 ## Day 2  
