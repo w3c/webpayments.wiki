@@ -45,7 +45,7 @@ This is a **draft** that is likely to change.
 11.30-12.00 Basic Cards Spec Issues  
 12.00-13.00 Payment Method Identifier Spec update  
 13.00-14.00 Lunch  
-14.00-15.00 Payment Method Identifier Spec update continued  
+14.00-15.00 Payment Method Identifier (continued)<br>
 15:00-16:00 Web Payments HTTP API and Core Messages FPWDs   
 16:00-16:30 Break  
 16.30-17.00 Actions and next steps  
