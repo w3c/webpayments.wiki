@@ -31,7 +31,7 @@ This is a **draft** that is likely to change.
 10.30-11.00 Break  
 11.00-13.00 Payment App Spec for review and take up within the WG as an ED draft.
 13.00-14.00 Lunch  
-14.00-15.30 Payment App Spec (continued)
+14.00-15.30 Payment App Spec (continued)<br>
 15.30-16.00 Break  
 16.00-17:00 New payment method specs (e.g. SEPA credit transfer)  
 17:00-17.30 Testing Strategy  
