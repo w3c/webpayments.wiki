@@ -27,13 +27,13 @@ This is a **draft** that is likely to change.
 
 ## Day 1  
 09.00-09.30 Agenda bash, administrivia  
-09.30-10.30 Outcome of security review by Adam and Evgeny  
+09.30-10.30 Outcome of security review by Adam and Evgeny  <br>
 10.30-11.00 Break  
-11.00-13.00 Payment App Spec for review and take up within the WG as an ED draft.
+11.00-13.00 Payment App Spec for review and take up within the WG as an ED draft.<br>
 13.00-14.00 Lunch  
 14.00-15.30 Payment App Spec (continued)<br>
 15.30-16.00 Break  
-16.00-17:00 New payment method specs (e.g. SEPA credit transfer)  
+16.00-17:00 New payment method specs (e.g. SEPA credit transfer)  <br>
 17:00-17.30 Testing Strategy  
 17.30 Close and making sure everyone knows where we're going to dinner  
 19.00 Dinner  
@@ -42,11 +42,11 @@ This is a **draft** that is likely to change.
 08.30-09.00 Agenda bash, administrivia  
 09.00-11.00 Payment request API <br>
 11.00-11.30 Break  <br>
-11.30-12.00 Basic Cards Spec Issues  
-12.00-13.00 Payment Method Identifier Spec update  
+11.30-12.00 Basic Cards Spec Issues  <br>
+12.00-13.00 Payment Method Identifier Spec update  <br>
 13.00-14.00 Lunch  
 14.00-15.00 Payment Method Identifier (continued)<br>
-15:00-16:00 Web Payments HTTP API and Core Messages FPWDs   
+15:00-16:00 Web Payments HTTP API and Core Messages FPWDs   <br>
 16:00-16:30 Break  
 16.30-17.00 Actions and next steps  
 17.00 Close  
