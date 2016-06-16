@@ -40,8 +40,8 @@ This is a **draft** that is likely to change.
   
 ## Day 2  
 08.30-09.00 Agenda bash, administrivia  
-09.00-11.00 Payment request API 
-11.00-11.30 Break 
+09.00-11.00 Payment request API <br>
+11.00-11.30 Break  <br>
 11.30-12.00 Basic Cards Spec Issues  
 12.00-13.00 Payment Method Identifier Spec update  
 13.00-14.00 Lunch  
