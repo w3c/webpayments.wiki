@@ -26,8 +26,8 @@ This is a **draft** that is likely to change.
 
 
 ## Day 1  
-9.00-9.30 Agenda bash, administrivia  
-9.30-10.30 Outcome of security review by Adam and Evgeny  
+09.00-09.30 Agenda bash, administrivia  
+09.30-10.30 Outcome of security review by Adam and Evgeny  
 10.30-11.00 Break  
 11.00-13.00 Payment App Spec for review and take up within the WG as an Editor's Draft  
 13.00-14.00 Lunch  
@@ -40,8 +40,8 @@ This is a **draft** that is likely to change.
 19.00 Dinner  
   
 ## Day 2  
-8.30-9.00 Agenda bash, administrivia  
-9.00-11.00 Payment request API
+08.30-09.00 Agenda bash, administrivia  
+09.00-11.00 Payment request API
 11.00-11.30 Break 
 11.30-12.00 Basic Cards Spec Issues  
 12.00-13.00 Payment Method Identifier Spec update  
