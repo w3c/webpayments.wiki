@@ -10,6 +10,7 @@ Status:
   * Jason Normore (Shopify)  
   * Adam Roach (Mozilla)
   * Zephyr Tuan (Alibaba)
+  * Laurent Castillo (Gemalto)
 * Minutes: [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
  
 
