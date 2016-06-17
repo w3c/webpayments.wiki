@@ -64,4 +64,5 @@ This is a **draft** that is likely to change.
 * Sebastien Seguin-Gagnon (Google)
 * Florian Dold (INRIA)
 * Robleh Ali, Simon Scorer (Bank of England)
-* Charlie Craven, Huw Bailey and Ben Smith (Amex)
+* Keshav Narsipur, Andras Ferenczi, Faraz Babar, Mukund Shankar (Amex technologies)
+* Charlie Craven, Huw Bailey, Ben Smith (Amex network)
