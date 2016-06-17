@@ -64,3 +64,4 @@ This is a **draft** that is likely to change.
 * Sebastien Seguin-Gagnon (Google)
 * Florian Dold (INRIA)
 * Robleh Ali, Simon Scorer (Bank of England)
+* Charlie Craven, Huw Bailey and Ben Smith (Amex)
