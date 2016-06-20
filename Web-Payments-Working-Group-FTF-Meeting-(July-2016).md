@@ -26,6 +26,7 @@ Related meetings:
 * Security review of those specifications
 * Payment Apps
 * Payment method specifications
+* Testing
 * HTTP API
 
 # Draft agenda 
