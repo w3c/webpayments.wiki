@@ -24,6 +24,8 @@ Related meetings:
 # Draft agenda 
 This is a **draft** that is likely to change.
 
+See the list of [Non-postponed, non-low-priority, open issues](https://github.com/w3c/browser-payment-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22Priority%3A+Postponed%22+-label%3A%22Priority%3A+Low%22+)
+
 
 ## Day 1  
 09.00-09.30 Agenda bash, administrivia  
