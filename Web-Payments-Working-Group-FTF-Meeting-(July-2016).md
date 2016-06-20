@@ -37,7 +37,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 
 ## Day 1  
 09.00-09.30 Agenda bash, administrivia  
-09.30-10.30 Outcome of security review by Adam and Evgeny  <br>. NOTE: Ian wants to move this to the afternoon to enable a colleague to participate.
+09.30-10.30 Outcome of security review by Adam and Evgeny. NOTE: Ian wants to move this to the afternoon to enable a colleague to participate.<br>
 10.30-11.00 Break  
 11.00-13.00 Payment App Spec for review and take up within the WG as an ED draft.<br>
 13.00-14.00 Lunch  
