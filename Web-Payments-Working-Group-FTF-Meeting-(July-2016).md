@@ -36,30 +36,30 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 
 
 ## Day 1  
-09.00-09.30 Agenda bash, administrivia  
-09.30-10.30 Outcome of security review by Adam and Evgeny. NOTE: Ian wants to move this to the afternoon to enable a colleague to participate.<br>
-10.30-11.00 Break  
-11.00-13.00 Payment App Spec for review and take up within the WG as an ED draft.<br>
-13.00-14.00 Lunch  
-14.00-15.30 Payment App Spec (continued)<br>
-15.30-16.00 Break  
-16.00-17:00 New payment method specs (e.g. SEPA credit transfer)  <br>
-17:00-17.30 Testing Strategy  
-17.30 Close and making sure everyone knows where we're going to dinner  
-19.00 Dinner  
+* 08.30-09:00 Agenda bash, administrivia
+* 09:00-10:30 Payment App Spec<br>
+* 10.30-11.00 Break<br>
+* 11:00-13:00 Payment Request API implementation experience<br>
+* 13:00-14:00 Lunch<br>
+* 14:00-15:00 Payment method specs. Review existing (card) and new (credit/debit transfer)<br>
+* 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
+* 15.30-16.00 Break<br>
+* 16.00-17:00 Security review based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/). Adam, Evgeny, and Ian have been discussing security topics raised by the specs.<br>
+* 17:00-17:30 Payment App Spec (continued). Focus on communication and registration.<br>
+* 19.00 Dinner
   
 ## Day 2  
-08.30-09.00 Agenda bash, administrivia  
-09.00-11.00 Payment request API <br>
-11.00-11.30 Break  <br>
-11.30-12.00 Basic Cards Spec Issues  <br>
-12.00-13.00 Payment Method Identifier Spec update  <br>
-13.00-14.00 Lunch  
-14.00-15.00 Payment Method Identifier (continued)<br>
-15:00-16:00 Web Payments HTTP API and Core Messages FPWDs   <br>
-16:00-16:30 Break  
-16.30-17.00 Actions and next steps  
-17.00 Close  
+* 08.30-09.00 Agenda bash, administrivia<br>
+* 09:00-10.00 Payment Method Identifier Spec<br>
+* 10.00-10.30 Break<br>
+* 10:30-11:30 Payment Request API (continued)<br>
+* 11.30-12.30 Payment Method Specs (continued)<br>
+* 12:30-13:00 Payment Apps (continued)
+* 13.00-14.00 Lunch<br>
+* 14.00-15.00 Priority issues that need more attention<br>
+* 15:00-15:30 Break<br>
+* 15:30-16:30 Web Payments HTTP API and Core Messages FPWDs<br>
+* 16.30-17.00 Actions and next steps
   
 
 # Candidate Topic
