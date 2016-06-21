@@ -60,14 +60,6 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 15:00-15:30 Break<br>
 * 15:30-16:30 Web Payments HTTP API and Core Messages FPWDs<br>
 * 16.30-17.00 Actions and next steps
-  
-
-# Candidate Topic
-* Outcome of security review by Adam and Evgeny
-* Payment Method Identifier Spec update
-* Payment App Spec for review and take up within the WG as an Editor's Draft
-* Web Payments HTTP API and Core Messages FPWDs
-* New payments use cases including SEPA credit transfers
 
 # Guests
 * Lauren Jones (ISO TC 68)
