@@ -39,7 +39,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 08.30-09:00 Agenda bash, administrivia
 * 09:00-10:30 Payment App Spec<br>
 * 10.30-11.00 Break<br>
-* 11:00-13:00 Payment Request API implementation experience<br>
+* 11:00-13:00 Payment Request API implementation experience. What have implementers encountered as issues?<br>
 * 13:00-14:00 Lunch<br>
 * 14:00-15:00 Payment method specs. Review existing (card) and new (credit/debit transfer)<br>
 * 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
