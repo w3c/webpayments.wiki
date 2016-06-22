@@ -41,7 +41,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 10.30-11.00 Break<br>
 * 11:00-13:00 Payment Request API implementation experience. What have implementers encountered as issues?<br>
 * 13:00-14:00 Lunch<br>
-* 14:00-15:00 Payment method specs. Review existing (card) and new (credit/debit transfer)<br>
+* 14:00-15:00 Payment method specs. Review existing (basic card) and new (e.g., credit/debit transfer)<br>
 * 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
 * 15.30-16.00 Break<br>
 * 16.00-17:00 Security review based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/). Adam, Evgeny, and Ian have been discussing security topics raised by the specs.<br>
