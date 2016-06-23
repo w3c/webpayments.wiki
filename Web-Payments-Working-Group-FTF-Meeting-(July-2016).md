@@ -60,6 +60,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 15:00-15:30 Break<br>
 * 15:30-16:30 Web Payments HTTP API and Core Messages FPWDs<br>
 * 16.30-17.00 Actions and next steps
+  * Weekly meeting schedule. Should we adjust time? Set up a second meeting that is friendlier to colleagues in Asia?
 
 # Guests
 * Lauren Jones (ISO TC 68)
