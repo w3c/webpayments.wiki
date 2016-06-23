@@ -4,7 +4,7 @@
 
 * When: 7-8 July 2016, hosted by Visa Europe
 * Where: 1 Sheldon Square, London W2 6TT
-* [http://www.w3.org/2016/07/wpwg-201607.ics Remote access information] Password required to access. Participants who do not have access to that information should contact Ian Jacobs.
+* [Remote access information](http://www.w3.org/2016/07/wpwg-201607.ics) Password required to access. Participants who do not have access to that information should contact Ian Jacobs.
 
 Related meetings:
 
