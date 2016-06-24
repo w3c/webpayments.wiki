@@ -69,8 +69,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Robleh Ali, Simon Scorer (Bank of England)
 * Keshav Narsipur, Andras Ferenczi, Faraz Babar, Mukund Shankar (Amex technologies)
 * Charlie Craven, Huw Bailey, Ben Smith (Amex network)
-* GSMA
-
-## By phone
-
-* Kit Brown-Watts (for coupons/loyalty)
+* GSMA (2 people)
