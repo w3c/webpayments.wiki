@@ -67,6 +67,6 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Sebastien Seguin-Gagnon (Google)
 * Florian Dold (INRIA)
 * Robleh Ali, Simon Scorer (Bank of England)
-* Keshav Narsipur, Andras Ferenczi, Faraz Babar, Mukund Shankar (Amex technologies)
+* Keshav Narsipur (V), Andras Ferenczi (V), Faraz Babar, Mukund Shankar (Amex technologies)
 * Charlie Craven, Huw Bailey, Ben Smith (Amex network)
 * GSMA (2 people)
