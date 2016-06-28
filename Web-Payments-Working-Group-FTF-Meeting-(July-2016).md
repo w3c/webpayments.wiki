@@ -70,3 +70,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Keshav Narsipur (V), Andras Ferenczi (V), Faraz Babar, Mukund Shankar (Amex technologies)
 * Charlie Craven, Huw Bailey, Ben Smith (Amex network)
 * GSMA (2 people)
+* Dapeng and Jiajia (Alibaba)
