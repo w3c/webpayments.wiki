@@ -72,4 +72,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * GSMA (2 people)
 * Dapeng and Jiajia (Alibaba)
 * Andrea Feinberg (BlueSnap)
-* Nicolas Ancot (Canton Consulting)
+* Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
