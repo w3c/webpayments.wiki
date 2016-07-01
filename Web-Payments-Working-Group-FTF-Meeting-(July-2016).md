@@ -73,3 +73,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Dapeng and Jiajia (Alibaba)
 * Andrea Feinberg (BlueSnap)
 * Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
+* David Birch (Consult Hyperion)
