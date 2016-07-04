@@ -37,7 +37,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 
 ## Day 1  
 * 08.30-09:00 Agenda bash, administrivia
-* 09:00-10:30 Payment App Specification. Introduction and primary issues.<br>
+* 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues.<br>
 * 10.30-11.00 Break<br>
 * 11:00-13:00 Payment Request API implementation experience. What have implementers encountered as issues?<br>
 * 13:00-14:00 Lunch<br>
