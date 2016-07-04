@@ -37,6 +37,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 
 ## Day 1  
 * 08.30-09:00 Agenda bash, administrivia
+  * [Web Payments Architecture Summary](http://w3c.github.io/webpayments/proposals/wparch/) ?
 * 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues.<br>
 * 10.30-11.00 Break<br>
 * 11:00-13:00 [Payment Request API](https://w3c.github.io/browser-payment-api/) implementation experience. What have implementers encountered as issues?<br>
