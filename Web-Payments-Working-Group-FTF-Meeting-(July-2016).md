@@ -39,7 +39,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 08.30-09:00 Agenda bash, administrivia
 * 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues.<br>
 * 10.30-11.00 Break<br>
-* 11:00-13:00 Payment Request API implementation experience. What have implementers encountered as issues?<br>
+* 11:00-13:00 [Payment Request API](https://w3c.github.io/browser-payment-api/) implementation experience. What have implementers encountered as issues?<br>
 * 13:00-14:00 Lunch<br>
 * 14:00-15:00 Payment method specs. Review existing ([basic card](http://w3c.github.io/webpayments-methods-card/)) and new (e.g., [basic ct-dd payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html))<br>
 * 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
@@ -50,7 +50,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
   
 ## Day 2  
 * 08.30-09.00 Agenda bash, administrivia<br>
-* 09:00-10.00 [Payment Method Identifier Spec(https://w3c.github.io/webpayments-method-identifiers/)<br>
+* 09:00-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)<br>
 * 10.00-10.30 Break<br>
 * 10:30-11:30 Payment Request API (continued)<br>
 * 11.30-12.30 Payment Method Specs (continued)<br>
