@@ -50,7 +50,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
   
 ## Day 2  
 * 08.30-09.00 Agenda bash, administrivia<br>
-* 09:00-10.00 Payment Method Identifier Spec<br>
+* 09:00-10.00 [Payment Method Identifier Spec(https://w3c.github.io/webpayments-method-identifiers/)<br>
 * 10.00-10.30 Break<br>
 * 10:30-11:30 Payment Request API (continued)<br>
 * 11.30-12.30 Payment Method Specs (continued)<br>
@@ -58,7 +58,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 13.00-14.00 Lunch<br>
 * 14.00-15.00 Priority issues that need more attention<br>
 * 15:00-15:30 Break<br>
-* 15:30-16:30 Web Payments HTTP API and Core Messages FPWDs<br>
+* 15:30-16:30 [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/) and [Core Messages](http://w3c.github.io/webpayments-core-messages/)<br>
 * 16.30-17.00 Actions and next steps
   * Weekly meeting schedule. Should we adjust time? Set up a second meeting that is friendlier to colleagues in Asia?
 
