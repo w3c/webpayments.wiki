@@ -69,7 +69,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Robleh Ali, Simon Scorer (Bank of England)
 * Faraz Babar (Amex technologies)
 * Charlie Craven, Huw Bailey, Ben Smith (Amex network)
-* GSMA (2 people)
+* Suki Chana and Ajay Rambocus (GSMA)
 * Dapeng and Jiajia (Alibaba)
 * Andrea Feinberg (BlueSnap)
 * Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
