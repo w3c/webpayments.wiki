@@ -44,7 +44,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 14:00-15:00 Payment method specs. Review existing ([basic card](http://w3c.github.io/webpayments-methods-card/)) and new (e.g., [basic ct-dd payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html))<br>
 * 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
 * 15.30-16.00 Break<br>
-* 16.00-17:00 [Security review](https://docs.google.com/document/d/1w7ginyzNg-xZUmITK4vzcGUKB4gbMOAvlkWWaRtX14k/edit?pli=1#) based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/).<br>
+* 16.00-17:00 [Security review](https://docs.google.com/document/d/1w7ginyzNg-xZUmITK4vzcGUKB4gbMOAvlkWWaRtX14k/edit?pli=1#) (or [PDF](https://lists.w3.org/Archives/Public/public-payments-wg/2016Jul/att-0013/WebpaymentsAPISecurityandPrivacyChecklist.pdf)) based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/).<br>
 * 17:00-17:30 Payment App Spec (continued). Focus on communication and registration.<br>
 * 19.00 Dinner
   
