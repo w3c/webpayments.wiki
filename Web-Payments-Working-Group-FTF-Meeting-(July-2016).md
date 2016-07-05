@@ -76,4 +76,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Andrea Feinberg (BlueSnap)
 * Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
 * David Birch (Consult Hyperion)
-* Susan Davies, Leslie Carr (W3C UK Office)
+* Fawad Nisar (Discover) 
