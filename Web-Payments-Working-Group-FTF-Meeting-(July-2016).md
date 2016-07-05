@@ -52,6 +52,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 ## Day 2  
 * 08.30-09.00 Agenda bash, administrivia<br>
 * 09:00-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)<br>
+  * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
 * 10.00-10.30 Break<br>
 * 10:30-11:30 Payment Request API (continued)<br>
 * 11.30-12.30 Payment Method Specs (continued)<br>
