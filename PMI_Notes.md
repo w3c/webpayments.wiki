@@ -82,16 +82,6 @@ Cons:
 
 ## Matching Notes 
 * Because PMIs are URLs, some aspect of matching will involve URL equivalence. For this, IJ strongly urges the group to adopt a standard algorithm for URL equivalence testing.
-* If we choose to support subclassing and grouping, we will need to define a more complex matching algorithm. One approach in discussion is:
-  * Treat subclassing and grouping as "constraints" on a payment method. So conceptually there are two pieces of information that both merchant and payment app would represent: payment method and constraints. How we encode the constraints (e.g., in a query string or in JSON) is an important question but secondary to the constraint language.
-  * The constraint language might look like this:
-      * A PMI is a pair: URL + optional constraints.
-      * When the mediator looks for matches, it processes each PMI separately. Thus, there is an implicit "OR" between all PMIs. This means that one can specify the same URL part of a PMI multiple times, with different constraints.
-      * Within a given PMI, the constrain is a list of name/value pairs. There is an implicit "AND" between all the pairs, so the more pairs you have, the more constraints you have. 
-      * A match occurs when:
-        - A name "N" appears in both sets of constraints.
-        - The value of N is the same in both sets of constraints, or
-          One value is a subclass of the other.
-      * A subclass is defined as a left string match of values. Proposed: use a "." as a separator for the purposes of readability.
+* If we choose to support subclassing and grouping, we will need to define a more complex matching algorithm. One approach in discussion [constraint-based](https://github.com/w3c/webpayments-method-identifiers/issues/5#issuecomment-225665121).
              
 Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
