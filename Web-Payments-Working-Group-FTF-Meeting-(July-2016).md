@@ -77,3 +77,4 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
 * David Birch (Consult Hyperion)
 * Fawad Nisar (Discover) 
+* Stefan Thomas, Evan Schwartz (Ripple)
