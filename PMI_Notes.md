@@ -85,3 +85,7 @@ Cons:
 * If we choose to support subclassing and grouping, we will need to define a more complex matching algorithm. One approach in discussion [constraint-based](https://github.com/w3c/webpayments-method-identifiers/issues/5#issuecomment-225665121).
              
 Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111](https://github.com/w3c/webpayments/issues/111).
+
+## Design notes
+* Subclassing data is sticky and it is costly to re-express it for each transaction. 
+  * Allow merchant to reference a cacheable registry (e.g., define a property in the PMI spec that allows merchant to refer to a list of registries). The PMI spec could also define terms for the registry, e.g., "superclass" that takes a list of PMIs.
