@@ -57,7 +57,7 @@ Cons:
 
 Pros:
 * Common differential charging is supported (Credit Surcharge)
-* Common declines types would be supported
+* Common decline types would be supported
 
 Cons:
 * Each specific type needs calling out in the API, so for Credit surcharges, you would need to specify [Visa-Credit, MC-Credit, Amex-Credit etc.] so this doesn’t allow easy extension of the ecosystem
