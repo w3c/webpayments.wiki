@@ -43,32 +43,43 @@ See also:
 ## Options
 
 ### Simple scheme PMIs, [Visa, MC, Amex etc.]
+
 Pros:
 * Simple, meets challenges 1 & 2
 * Easy to define and implement
+
 Cons:
 * Where merchant want to charge extra for specific types or sub-schemes (e.g. Surcharge for Credit), this is not supported
 * Where merchant want to decline a sub-type (e.g. Amex Corporate) , this is only supported by returning an error to the authorisation request, the mediation matching that occurs prior to authorisation cannot spot this and so the user experience suffers
+
 ### Complex PMIs, [Visa-Debit-Corporate etc.]
+
 Pros:
 * Common differential charging is supported (Credit Surcharge)
 * Common declines types would be supported
+
 Cons:
 * Each specific type needs calling out in the API, so for Credit surcharges, you would need to specify [Visa-Credit, MC-Credit, Amex-Credit etc.] so this doesn’t allow easy extension of the ecosystem
 * How do we go about defining all the PMIs needed to bootstrap the system
+
 ### Hierarchical matching
+
 Pros:
 * Reduced API call complexity for simple use cases (“Visa” acceptance  matches “Visa-Debit” presentation)
+
 Cons:
 * Doesn’t support common cross brand types (so Visa-Debit and MasterCard-Debit and Maestro need calling out separately to add a surcharge to
-#### Category matching
+
+### Category matching
+
 Pros:
 * Meets all functional use cases with an elegant API call
+
 Cons:
 * Complex implementation, potentially difficult to understand for web developers
 * Difficulty agreeing/aligning categories across brands
 
-### Matching Notes 
+## Matching Notes 
 * Because PMIs are URLs, some aspect of matching will involve URL equivalence. For this, IJ strongly urges the group to adopt a standard algorithm for URL equivalence testing.
 * If we choose to support subclassing and grouping, we will need to define a more complex matching algorithm. One approach in discussion is:
   * Treat subclassing and grouping as "constraints" on a payment method. So conceptually there are two pieces of information that both merchant and payment app would represent: payment method and constraints. How we encode the constraints (e.g., in a query string or in JSON) is an important question but secondary to the constraint language.
