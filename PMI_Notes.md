@@ -65,6 +65,8 @@ Cons:
 
 ### Hierarchical matching
 
+Note: This could be augmented with "not" functionality at payment request API level.
+
 Pros:
 * Reduced API call complexity for simple use cases (“Visa” acceptance  matches “Visa-Debit” presentation)
 
