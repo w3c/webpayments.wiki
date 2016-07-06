@@ -35,7 +35,11 @@ There are also documents which are editors' drafts (so more current) of specific
 Ther are a further two specifications which remain proposals until being abandoned or adopted as editor's drafts by the WG.
 
 * Payment Apps - https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html
-* Alipay Payment Method - https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html
+* Alipay Payment Method - https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html  
+
+#### Proposed explainer text  
+
+There is also a helpful ["explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) which is still a proposal at time of writing - nevertheless, new participants might find it instructive.
 
 
 # Admin
