@@ -1,19 +1,35 @@
-@@In development
+# Introduction  
 
-**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwgftf-201607/) open until 1 July 2016**.
+The Web Payments Working Group will meet Face to Face in London 7-8 July 2016. This page describes the logistics of the meeting and lays out an agenda for both days.
+
+## Primer for new participants and guests  
+
+New participants to the group and guests for the face-to-face meeting might find it useful to have a summary of work-to-date and links to the working set of documents. 
+
+You can find a history of the group on the main page of our [wiki](https://github.com/w3c/webpayments/wiki) and the scope of our activity laid out in our [charter](http://www.w3.org/Payments/WG/charter-201510.html). We arrive at the face to face meeting with published working drafts of three specifications:  
+  * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user.
+  * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
+  * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
+
+
+
+
+
+
+# Admin
+
+* Need name, email company of each participant 1 week in advance.
+
+**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwgftf-201607/) has now closed
 
 * When: 7-8 July 2016, hosted by Visa Europe
 * Where: 1 Sheldon Square, London W2 6TT
 * [Remote access information](http://www.w3.org/2016/07/wpwg-201607.ics) Password required to access. Participants who do not have access to that information should contact Ian Jacobs.
 
-Related meetings:
+## Related meetings:
 
 * [Blockchains and the Web W3C Workshop](https://www.w3.org/2016/04/blockchain-workshop/), 29-30 June 2016 at MIT in Cambridge, MA, USA
 * [WPIG FTF meeting](https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Jul2016), 1 July 2016 at MIT in Cambridge, MA, USA
-
-# Admin
-
-* Need name, email company of each participant 1 week in advance.
 
 # Accommodations
 
