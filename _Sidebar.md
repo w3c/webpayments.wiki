@@ -1,23 +1,49 @@
-[[Home|Home]]
+Face to face table of contents
+[[Introduction|#Introduction]]
 
-[[How we work|How-the-Working-Group-works]]
+## Primer for new participants and guests  
 
-Mailing list archives
-- [Public Mailing List](https://lists.w3.org/Archives/Public/public-payments-wg/)
-- [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
-[[Meetings]]
-- [30 June meeting agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160630)
-- [7-8 July FTF in London](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-FTF-Meeting-%28July-2016%29)
-- [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
+### Published working drafts
 
-Current Work
-- [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
-- [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
-- [[Registration Types|RegistrationTypes]]
+### Editors' drafts
 
-Issues
-- [General](https://github.com/w3c/webpayments/issues)
-- [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
-- [Flows](https://github.com/w3c/webpayments-flows/wiki)
-- [Dashboard](https://waffle.io/w3c/webpayments/)
+#### Payment Method Specifications
+
+#### Proposed Specifications
+
+  
+
+#### Proposed explainer text  
+
+
+
+
+# Admin
+
+* Need name, email company of each participant 1 week in advance.
+
+**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwgftf-201607/) has now closed
+
+
+
+## Related meetings:
+
+
+
+# Accommodations
+
+
+# Meeting Priorities
+
+
+# Draft agenda 
+
+
+
+## Day 1  
+
+## Day 2  
+
+# Guests
+
