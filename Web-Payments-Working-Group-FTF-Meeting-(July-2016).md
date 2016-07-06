@@ -72,13 +72,14 @@ There is also a helpful ["explainer" text](https://w3c.github.io/webpayments/pro
 * Testing
 * HTTP API
 
-# Draft agenda 
+# Agenda
 
 See the list of [Non-postponed, non-low-priority, open issues](https://github.com/w3c/browser-payment-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22Priority%3A+Postponed%22+-label%3A%22Priority%3A+Low%22+)
 
 
 ## Day 1  
 * 08.30-09:00 Agenda bash, administrivia
+  * Firming up evening meal plans
   * Bootstrapping the ecosystem
   * [Web Payments Architecture Summary](http://w3c.github.io/webpayments/proposals/wparch/) ?
 * 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues.<br>
