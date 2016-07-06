@@ -18,6 +18,24 @@ We arrive at the face to face meeting with published working drafts of three spe
 
 ### Editors' drafts
 There are also documents which are editors' drafts (so more current) of specifications, but which have not gone through the W3C's publication process and so are less 'stable' but reflect the most up-to-date conversations in the group.
+#### Specifications
+
+* Payment Method Identifiers - https://github.com/w3c/webpayments-method-identifiers
+* Payment Request API - https://github.com/w3c/browser-payment-api/
+* HTTP API - https://github.com/w3c/webpayments-http-api
+* Payments Core Messages - https://github.com/w3c/webpayments-core-messages
+
+#### Payment Method Specifications
+
+* Card - https://github.com/w3c/webpayments-methods-card
+* Credit Transfer and Direct Debit - https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit
+
+#### Proposed Specifications
+
+Ther are a further two specifications which remain proposals until being abandoned or adopted as editor's drafts by the WG.
+
+* Payment Apps - https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html
+* Alipay Payment Method - https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html
 
 
 # Admin
