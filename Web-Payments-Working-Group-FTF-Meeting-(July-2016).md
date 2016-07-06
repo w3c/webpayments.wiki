@@ -1,6 +1,3 @@
-# Contents  
-[[test|Web-Payments-Working-Group-FTF-Meeting-%28July-2016%29#Introduction]]
-
 # Introduction  
 
 The Web Payments Working Group will meet Face to Face in London 7-8 July 2016. This page describes the logistics of the meeting and lays out an agenda for both days.
