@@ -91,3 +91,24 @@ Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111]
 ## Design notes
 * Subclassing data is sticky and it is costly to re-express it for each transaction. 
   * Allow merchant to reference a cacheable registry (e.g., define a property in the PMI spec that allows merchant to refer to a list of registries). The PMI spec could also define terms for the registry, e.g., "superclass" that takes a list of PMIs.
+
+## Proposal
+* The PMI specification defines matching as URL equivalence, but indicates that implementations MAY augment matching by taking into account payment-method specific constraints.
+* In the payment request API specification, the PaymentMethodData dictionary is augmented to include a new optional field called "constraints" (of type "data").
+* The basic card payment specification defines the following terms and values that are used to specify constraints:
+  * network: visa, mastecard, amex, discover, maestro, diners, jcb, unionpay
+  * type: credit, debit
+* The basic card payment spec also says that these constraints are specified in the "constraints" field of PaymentMethodData as a "constraint list" of network/type pairs.
+* The basic card payment spec also defines matching as follows:
+  * If either (or both) constraint list is empty, there is a match.
+  * Otherwise, there is a match if at least one network/type pair from one constraint list matches one network/type pair from the other. Two network/type's match if there is at least one common network AND at least one common type. String matching is case-insensitive.
+
+### Rationale and Variants
+
+* "network" and "type" are suggested names for discussion but there may be better term names.
+* Another way to specify alternative constraints for the same payment method could be to allow duplicate payment method identifiers in methodData. Each payment method identifier could be accompanied by a new set of constraints. However, this is explicitly called an error in payment request API: "If a payment method identifier appears more than once in the methodData or details.modifiers sequences, then throw a TypeError."
+* One could specify the constraints within the "data" section of methodData rather than as a peer of "data". However, by
+keeping it outside of "data" it helps avoid conflicts with fields that might be used inside of "data". 
+* Notice that the matching algorithm is defined in the basic card payment spec. It would not be hard to abstract the matching algorithm (e.g., "OR" between constraint list items, "AND" between terms, "OR" between values) and define it in the payment method identifier spec. This would make it easier for other payment methods to adopt this approach, and make it more predictable for browsers. However, it may be premature to add this to the payment method identifier spec since we have only heard real-world needs for basic cards at this point.
+* Another constraint term that might be interesting for basic card payments is "purpose" (or some other appropriate name) that could have values personal, business, commercial, purchase.
+* This proposal calls for enumerations rather than open-ended lists. It has been argued that open-ended lists create security issues. An enumeration in the spec has the disadvantage that we would need to revise the specification to augment the list. An alternative is to define an enumeration by reference to a (Working Group managed) registry. This would have the benefit that we could update the registry without updating the spec, and we would move proprietary names out of the specification. If the registry is on the Web, browsers could cache it and only reload it periodically. Note that even with an enumeration, it is possible to create and identify another payment method that behaves like "basic card" and to match on PMIs for that payment method.
