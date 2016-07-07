@@ -11,6 +11,7 @@ Status:
   * Adam Roach (Mozilla)
   * Zephyr Tuan (Alibaba)
   * Laurent Castillo (Gemalto)
+  * Conor Hackett (Worldpay)
 * Minutes: [16 June](https://www.w3.org/2016/06/16-wpwg-minutes.html), [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
  
 
