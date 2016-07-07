@@ -103,9 +103,8 @@ Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111]
   * If either (or both) constraint list is empty, there is a match.
   * Otherwise, there is a match if at least one network/type pair from one constraint list matches one network/type pair from the other. Two network/type's match if there is at least one common network AND at least one common type. String matching is case-insensitive.
 
-### Rationale and Variants
+### Rationale, Variations, and Limitations
 
-* "network" and "type" are suggested names for discussion but there may be better term names.
 * This proposal does address the differential pricing use case. That is because there is no mechanism for specifying a new total in the presence of constraints. One way to achieve this is to allow duplication of payment method identifiers (since they might have different constraints). That would mean removing this statement (or modifying it appropriately): "If a payment method identifier appears more than once in the methodData or details.modifiers sequences, then throw a TypeError." Assuming that both "total" and "additionalDisplayItems" may be constraint-sensitive, it seems most straightforward to allow PMI duplication, or to restrict the error to the case where there are duplicate PMIs that also have duplicate constraints.
 * One could specify the constraints within the "data" section of methodData. However, by keeping it outside of "data" it helps avoid conflicts with fields that might be used inside of "data". 
 * Notice that the matching algorithm is defined in the basic card payment spec. It would not be hard to abstract the matching algorithm (e.g., "OR" between constraint list items, "AND" between terms, "OR" between values) and define it in the payment method identifier spec. This would make it easier for other payment methods to adopt this approach, and make it more predictable for browsers. However, it may be premature to add this to the payment method identifier spec since we have only heard real-world needs for basic cards at this point.
@@ -115,3 +114,4 @@ Related issues: [#110](https://github.com/w3c/webpayments/issues/110) and [#111]
 * Would it be possible to allow for more flexible value matching while still minimizing security risks by constraining what information one can provide in a list, for example: 
    * Characters limited to ascii 26 letters and 10 digits
    * List length limitation.
+* "network" and "type" are suggested names for discussion but there may be better term names.
