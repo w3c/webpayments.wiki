@@ -80,8 +80,7 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 ## Day 1  
 * 08.30-09:00 Agenda bash, administrivia
   * Firming up evening meal plans
-  * Bootstrapping the ecosystem
-  * [Web Payments Architecture Summary](http://w3c.github.io/webpayments/proposals/wparch/) ?
+  * Introductions
 * 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues. How do users interact with these when not doing a payment?<br>
 * 10.30-11.00 Break<br>
 * 11:00-13:00 [Payment Request API](https://w3c.github.io/browser-payment-api/) implementation experience. What have implementers encountered as issues?<br>
@@ -97,12 +96,14 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 08.30-09.00 Agenda bash, administrivia<br>
 * 09:00-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)<br>
   * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
+  * Bootstrapping the ecosystem
 * 10.00-10.30 Break<br>
 * 10:30-11:30 Payment Request API (continued)<br>
 * 11.30-12.30 Payment Method Specs (continued)<br>
 * 12:30-13:00 Payment Apps (continued)
 * 13.00-14.00 Lunch<br>
 * 14.00-15.00 Priority issues that need more attention<br>
+  * [Web Payments Architecture Summary](http://w3c.github.io/webpayments/proposals/wparch/) ?
 * 15:00-15:30 Break<br>
 * 15:30-16:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)<br>
   * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)
