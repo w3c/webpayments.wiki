@@ -115,6 +115,8 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
   * What issues need to be addressed to get payment request API to CR?
 * 15:30-16:00 Break
 * 16:00-17:00 Actions and next steps
+
+
 # Guests
 * Lauren Jones (ISO TC 68)
 * Sebastien Seguin-Gagnon (Google)
