@@ -12,7 +12,8 @@ Things to put back in
   * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)
 * 10:30-11:00 Break
 * 11:00-11:30 Testing Strategy
-* 11:30-13:00 Breakouts (payment request, PMI, specific payment methods, 
+* 11:30-12:00 Payment app specification - can we take up as a WG editors' draft
+* 12:00-13:00 Breakouts (possible groups: payment request, PMI, specific payment methods, payment apps, implementation strategy, HTTP API, communications, testing?) 
 * 13:00-14:00 Lunch
 * 14:00-14:30 Breakout plenary
 * 14:30-15:30 Reserved for emerging issues
