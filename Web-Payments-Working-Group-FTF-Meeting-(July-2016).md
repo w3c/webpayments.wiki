@@ -2,6 +2,45 @@
 * [7 July](https://www.w3.org/2016/07/07-wpwg-minutes)
 * [8 July](https://www.w3.org/2016/07/08-wpwg-minutes)
 
+# Agenda
+
+## Day 1  
+* 08.30-09:00 Agenda bash, administrivia
+  * Firming up evening meal plans
+  * Introductions
+* 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues. How do users interact with these when not doing a payment?<br>
+* 10.30-11.00 Break<br>
+* 11:00-13:00 [Payment Request API](https://w3c.github.io/browser-payment-api/) implementation experience. What have implementers encountered as issues?<br>
+* 13:00-14:00 Lunch<br>
+* 14:00-15:00 Payment method specs. Review existing ([basic card](http://w3c.github.io/webpayments-methods-card/)) and new (e.g., [basic ct-dd payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html))<br>
+* 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
+* 15.30-16.00 Break<br>
+* 16.00-17:00 [Security review](https://docs.google.com/document/d/1w7ginyzNg-xZUmITK4vzcGUKB4gbMOAvlkWWaRtX14k/edit?pli=1#) (or [PDF](https://lists.w3.org/Archives/Public/public-payments-wg/2016Jul/att-0013/WebpaymentsAPISecurityandPrivacyChecklist.pdf)) based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/).<br>
+* 17:00-17:30 Payment App Spec (continued). Focus on communication and registration.<br>
+* 19.00 Dinner
+  
+## Day 2  
+* 08.30-09.00 Agenda bash, administrivia, breakouts
+* 09:00-09:20 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
+* 09:20-09:45 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
+  * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
+  * Bootstrapping the ecosystem
+* 09:45-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
+  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)  
+  * Move to FPWD?
+* 10:30-11:00 Break
+* 11:00-11:30 Testing Strategy
+* 11:30-12:00 Payment app specification - can we take up as a WG editors' draft
+* 12:00-13:00 Breakouts: Payment Apps, Payment Methods, Payment Method Identifiers)
+* 13:00-14:00 Lunch
+* 14:00-14:30 Breakout plenary
+* 14:30-15:30 Reserved for emerging issues
+  * What issues need to be addressed to get payment request API to CR?
+* 15:30-16:00 Break
+* 16:00-17:00 Actions and next steps
+
+See the list of [Non-postponed, non-low-priority, open issues](https://github.com/w3c/browser-payment-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22Priority%3A+Postponed%22+-label%3A%22Priority%3A+Low%22+)
+
 # Introduction  
 
 The Web Payments Working Group will meet Face to Face in London 7-8 July 2016. This page describes the logistics of the meeting and lays out an agenda for both days.
@@ -75,47 +114,6 @@ There is also a helpful ["explainer" text](https://w3c.github.io/webpayments/pro
 * Payment method specifications
 * Testing
 * HTTP API
-
-# Agenda
-
-See the list of [Non-postponed, non-low-priority, open issues](https://github.com/w3c/browser-payment-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22Priority%3A+Postponed%22+-label%3A%22Priority%3A+Low%22+)
-
-
-## Day 1  
-* 08.30-09:00 Agenda bash, administrivia
-  * Firming up evening meal plans
-  * Introductions
-* 09:00-10:30 [Payment App Specification](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html). Introduction and primary issues. How do users interact with these when not doing a payment?<br>
-* 10.30-11.00 Break<br>
-* 11:00-13:00 [Payment Request API](https://w3c.github.io/browser-payment-api/) implementation experience. What have implementers encountered as issues?<br>
-* 13:00-14:00 Lunch<br>
-* 14:00-15:00 Payment method specs. Review existing ([basic card](http://w3c.github.io/webpayments-methods-card/)) and new (e.g., [basic ct-dd payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html))<br>
-* 15:00-15:30 Testing Strategy. Reintroduce topic so plan can be developed after FTF meeting<br>
-* 15.30-16.00 Break<br>
-* 16.00-17:00 [Security review](https://docs.google.com/document/d/1w7ginyzNg-xZUmITK4vzcGUKB4gbMOAvlkWWaRtX14k/edit?pli=1#) (or [PDF](https://lists.w3.org/Archives/Public/public-payments-wg/2016Jul/att-0013/WebpaymentsAPISecurityandPrivacyChecklist.pdf)) based on [TAG self-review checklist](https://www.w3.org/TR/security-privacy-questionnaire/).<br>
-* 17:00-17:30 Payment App Spec (continued). Focus on communication and registration.<br>
-* 19.00 Dinner
-  
-## Day 2  
-* 08.30-09.00 Agenda bash, administrivia, breakouts
-* 09:00-09:20 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
-* 09:20-09:45 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
-  * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
-  * Bootstrapping the ecosystem
-* 09:45-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
-  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)  
-  * Move to FPWD?
-* 10:30-11:00 Break
-* 11:00-11:30 Testing Strategy
-* 11:30-12:00 Payment app specification - can we take up as a WG editors' draft
-* 12:00-13:00 Breakouts: Payment Apps, Payment Methods, Payment Method Identifiers)
-* 13:00-14:00 Lunch
-* 14:00-14:30 Breakout plenary
-* 14:30-15:30 Reserved for emerging issues
-  * What issues need to be addressed to get payment request API to CR?
-* 15:30-16:00 Break
-* 16:00-17:00 Actions and next steps
-
 
 # Guests
 * Lauren Jones (ISO TC 68)
