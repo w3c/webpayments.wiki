@@ -17,7 +17,9 @@ Things to put back in
 * 14:00-14:30 Breakout plenary
 * 14:30-15:30 Reserved for emerging issues
 * 15:30-16:00 Break
-* 16:00-17:00
+* 16:00-17:00 Actions and next steps
+
+--
 
 * 10.00-10.30 Break
 * 10:30-11:30 Payment Request API (continued)
