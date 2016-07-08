@@ -1,6 +1,7 @@
 # Minutes
 * [7 July](https://www.w3.org/2016/07/07-wpwg-minutes)
 * [8 July](https://www.w3.org/2016/07/08-wpwg-minutes)
+
 # Introduction  
 
 The Web Payments Working Group will meet Face to Face in London 7-8 July 2016. This page describes the logistics of the meeting and lays out an agenda for both days.
