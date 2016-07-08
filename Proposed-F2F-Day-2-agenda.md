@@ -3,12 +3,12 @@ Things to put back in
 * Payment app spec
 
 ## Day 2  
-* 08.30-09.00 Agenda bash, administrivia
-* 09:00-09:10 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
-* 09:10-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
+* 08.30-09.00 Agenda bash, administrivia, breakouts
+* 09:00-09:20 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
+* 09:20-09:45 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
   * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
   * Bootstrapping the ecosystem
-* 10:00-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
+* 09:45-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
   * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)
 * 10:30-11:00 Break
 * 11:00-11:30 Testing Strategy
