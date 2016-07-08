@@ -15,6 +15,7 @@ Current Work
 - [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
 - [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
+- [[Security/Privacy Considerations|SecurityConsiderations]]
 
 Issues
 - [General](https://github.com/w3c/webpayments/issues)
