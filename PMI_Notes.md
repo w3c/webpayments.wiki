@@ -51,7 +51,7 @@ Pros:
 Cons:
 * Where merchant want to charge extra for specific types or sub-schemes (e.g. Surcharge for Credit), this is not supported
   * IAN: This would be supported by identifiers for types or sub-schemes.
-* Where merchant want to decline a sub-type (e.g. Corporate) , this is only supported by returning an error to the authorisation request, the mediation matching that occurs prior to authorisation cannot spot this and so the user experience suffers
+* Where merchant want to decline a sub-type (e.g. Corporate Credit) , this is only supported by returning an error to the authorisation request, the mediation matching that occurs prior to authorisation cannot spot this and so the user experience suffers
 
 ### Complex PMIs, [Visa-Debit-Corporate etc.]
 
