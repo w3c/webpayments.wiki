@@ -4,7 +4,7 @@ Things to put back in
 
 ## Day 2  
 * 08.30-09.00 Agenda bash, administrivia
-* 09:00-09:10 Explainer text take-up
+* 09:00-09:10 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
 * 09:10-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
   * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
   * Bootstrapping the ecosystem
