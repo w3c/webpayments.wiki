@@ -1,7 +1,6 @@
 Things to put back in 
 * Testing
-* Payment app spec? 
-
+* Payment app spec
 
 ## Day 2  
 * 08.30-09.00 Agenda bash, administrivia
