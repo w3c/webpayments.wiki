@@ -97,23 +97,24 @@ See the list of [Non-postponed, non-low-priority, open issues](https://github.co
 * 19.00 Dinner
   
 ## Day 2  
-* 08.30-09.00 Agenda bash, administrivia<br>
-* 09:00-10.00 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)<br>
+* 08.30-09.00 Agenda bash, administrivia, breakouts
+* 09:00-09:20 ["Explainer" text](https://w3c.github.io/webpayments/proposals/wparch/) take-up
+* 09:20-09:45 [Payment Method Identifier Spec](https://w3c.github.io/webpayments-method-identifiers/)
   * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
   * Bootstrapping the ecosystem
-* 10.00-10.30 Break<br>
-* 10:30-11:30 Payment Request API (continued)<br>
-* 11.30-12.30 Payment Method Specs (continued)<br>
-* 12:30-13:00 Payment Apps (continued)
-* 13.00-14.00 Lunch<br>
-* 14.00-15.00 Priority issues that need more attention<br>
-  * [Web Payments Architecture Summary](http://w3c.github.io/webpayments/proposals/wparch/) ?
-* 15:00-15:30 Break<br>
-* 15:30-16:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)<br>
-  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)
-* 16.30-17.00 Actions and next steps
-  * Weekly meeting schedule. Should we adjust time? Set up a second meeting that is friendlier to colleagues in Asia?
-
+* 09:45-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
+  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)  
+  * Move to FPWD?
+* 10:30-11:00 Break
+* 11:00-11:30 Testing Strategy
+* 11:30-12:00 Payment app specification - can we take up as a WG editors' draft
+* 12:00-13:00 Breakouts: Payment Apps, Payment Methods, Payment Method Identifiers)
+* 13:00-14:00 Lunch
+* 14:00-14:30 Breakout plenary
+* 14:30-15:30 Reserved for emerging issues
+  * What issues need to be addressed to get payment request API to CR?
+* 15:30-16:00 Break
+* 16:00-17:00 Actions and next steps
 # Guests
 * Lauren Jones (ISO TC 68)
 * Sebastien Seguin-Gagnon (Google)
