@@ -8,6 +8,12 @@ Attack Vector: Browser extension or compromised Javascript code
 
 Attacker installs code to listen to PaymentRequestUpdateEvents and report contents of PaymentDetails to attacker website.
 
+Motivation: Merchant wants to know exactly which payment methods are available for a given consumer
+
+Attack Vector: repeated calls to PaymentRequest interface with a single payment method per request; monitoring those which succeed and which fail
+
+Attacker dispatches multiple PaymentRequest calls, capturing when a request fails immediately (which would be an indication the payment method is not supported) and otherwise aborting the PaymentRequest if it does not fail immediately.  Collect the results and then through business logic decide which payment methods to offer to this customer.  Remember the information via a cookie for future use.  Offer new payment methods to the consumer because the merchant knows they do not yet have those methods registered and the merchant prefers those methods (e.g., private card, card with loyalty points, card with better terms for the merchant).
+
 # Password Sniffing
 
 No known password sniffing attacks
