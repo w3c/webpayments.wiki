@@ -9,7 +9,8 @@ Things to put back in
   * Review [PMI use cases](https://github.com/w3c/webpayments/wiki/PMI_Notes#use-cases)
   * Bootstrapping the ecosystem
 * 09:45-10:30 [Web Payments Core Messages](http://w3c.github.io/webpayments-core-messages/) and [Web Payments HTTP API](http://w3c.github.io/webpayments-http-api/)
-  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)
+  * [Presentation on Core Messages and HTTP API](https://docs.google.com/presentation/d/1a3oiG8H4DMTwhC37BnkA-1OJ90NB2WcZQb12VphqVOo/edit?usp=sharing)  
+  * Move to FPWD?
 * 10:30-11:00 Break
 * 11:00-11:30 Testing Strategy
 * 11:30-12:00 Payment app specification - can we take up as a WG editors' draft
