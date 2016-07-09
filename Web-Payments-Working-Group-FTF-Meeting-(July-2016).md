@@ -128,4 +128,4 @@ There is also a helpful ["explainer" text](https://w3c.github.io/webpayments/pro
 * Nicolas Ancot, Pirouz Habibi (replacing FM) (Canton Consulting)
 * David Birch (Consult Hyperion)
 * Fawad Nisar (Discover) 
-* Stefan Thomas, Evan Schwartz (Ripple)
+* Evan Schwartz (Ripple)
