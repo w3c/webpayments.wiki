@@ -1,6 +1,6 @@
 The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web. See the [charter](http://www.w3.org/Payments/WG/charter-201510.html) for more information.
 
-## Goals
+# Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
 
 1. a set of messages that can be used to accomplish a payment,
@@ -14,7 +14,7 @@ Improved interoperability between payer and payee systems will offer a number of
 * Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
 * Added value through machine-readable digital payment requests and payment responses.
 
-## Deliverables
+# Deliverables
 
 * A (draft) [overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
 * The Working Group has formally published three specifications; the first two are intended to become W3C Recommendations.
@@ -30,6 +30,6 @@ Improved interoperability between payer and payee systems will offer a number of
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API. The group has also begun to "translate" these flows into payment method specifications (e.g., for card payments and SEPA credit transfers); more should follow soon.
 * The Working Group expects to develop test suites; see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
 
-##[[How the Working Group Works|How-the-Working-Group-works]]
+#[[How the Working Group Works|How-the-Working-Group-works]]
 
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) hold regular [[meetings|Meetings]], for which proceedings are public. The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[how the Working Group works|How-the-Working-Group-works]].
