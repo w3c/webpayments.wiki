@@ -26,6 +26,7 @@ This schedule was based on participant responses [western](https://www.w3.org/20
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* 7-8 July FTF meeting in London ([7 July minutes](https://www.w3.org/2016/07/07-wpwg-minutes), [8 July minutes](https://www.w3.org/2016/07/09-wpwg-minutes))
 * [23 June 2016](https://www.w3.org/2016/06/23-wpwg-minutes.html)
 * [16 June 2016](https://www.w3.org/2016/06/16-wpwg-minutes.html)
 * [9 June 2016](https://www.w3.org/2016/06/09-wpwg-minutes.html)
