@@ -1,4 +1,4 @@
-Attacks that the Web Payments API is susceptible to:
+This page documents some security topics for consideration by the Web Payments Working Group. See also the WG's [Security review using the TAG checklist](https://docs.google.com/document/d/1w7ginyzNg-xZUmITK4vzcGUKB4gbMOAvlkWWaRtX14k/edit?pli=1#heading=h.bg7aq2hlgys0).
 
 # Confidentiality Violations
 
