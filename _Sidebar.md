@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- 28 July teleconference
+- [28 July teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20160728)
 - [WG FTF meeting at TPAC 2016: 19-20 September](https://www.w3.org/2016/09/TPAC/)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
