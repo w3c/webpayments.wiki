@@ -14,16 +14,19 @@ Improved interoperability between payer and payee systems will offer a number of
 * Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
 * Added value through machine-readable digital payment requests and payment responses.
 
-### Current Status
+## Specifications:
 
-* On 21 April the Working Group published [three First Public Working Drafts](https://www.w3.org/blog/wpwg/2016/04/21/first-public-working-drafts-of-payment-request-api/):
-  * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user.
+* A (draft) [overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
+* The Working Group has formally published three specifications; the first two are intended to become W3C Recommendations.
+  * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user. The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
   * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
   * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
-* The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
-* On 21 April, the group [resolved](https://www.w3.org/2016/04/21-wpwg-minutes#item03) to take on [Basic CT-DD Payment](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit) as a deliverable.
-* As of [28 April](https://www.w3.org/2016/04/28-wpwg-minutes.html#item01), the group's top priorities are "paymentRequest API" and "payment app registration".
-* On 5 May 2016, the group [resolved](https://www.w3.org/2016/05/05-wpwg-minutes.html#item03) to adopt [HTTP API](https://github.com/w3c/webpayments-http-api) and [Core Messages](https://github.com/w3c/webpayments-core-messages) specifications as deliverables of the WPWG.
+* The Working Group has taken up additional work but not yet published these formally:
+  * [Payment App API](https://w3c.github.io/webpayments/proposals/paymentapps/payment-apps.html): This specification third party payment apps to the Payment Request API ecosystem. It defines how users register payment apps with user agents, how user agents support the display of information about payment options the user can select to handle the payment request, how the user selects a payment app, and how communication takes place between user agents and payment apps to fulfill the requirements of the underlying Payment Request API.
+  * [SEPA Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): The SEPA Credit Transfer specification describes the data formats used by the Payment Request API to support payment by SEPA Credit Transfers
+  * [HTTP API](https://github.com/w3c/webpayments-http-api) and [Payments Core Messages](https://github.com/w3c/webpayments-core-messages) which describe how to initiate payments outside of a browser.
+* In addition:
+  * The Working Group anticipates payment method documentation about using [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html) and Samsung Pay with Payment Request API.
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API. The group has also begun to "translate" these flows into payment method specifications (e.g., for card payments and SEPA credit transfers); more should follow soon.
 
 ##[[How the Working Group Works|How-the-Working-Group-works]]
