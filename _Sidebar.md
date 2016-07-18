@@ -7,8 +7,8 @@ Mailing list archives
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [30 June meeting agenda](https://github.com/w3c/webpayments/wiki/Agenda-20160630)
-- [7-8 July FTF in London](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-FTF-Meeting-%28July-2016%29)
+- 28 July
+- [TPAC 2016: 19-20 September](https://www.w3.org/2016/09/TPAC/) WG FTF meeting
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
