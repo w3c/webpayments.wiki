@@ -16,6 +16,7 @@ Current Work
 - [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
 - [Security/Privacy Considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
+
 Issues
 - [General](https://github.com/w3c/webpayments/issues)
 - [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
