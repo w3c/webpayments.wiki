@@ -14,7 +14,7 @@ Improved interoperability between payer and payee systems will offer a number of
 * Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
 * Added value through machine-readable digital payment requests and payment responses.
 
-## Specifications:
+## Deliverables
 
 * A (draft) [overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
 * The Working Group has formally published three specifications; the first two are intended to become W3C Recommendations.
