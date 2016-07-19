@@ -8,6 +8,7 @@ Status:
   * Kepeng Li (Alibaba)
   * Roy McElmurry (Facebook)
   * Jason Normore (Shopify)  
+  * Andre Lyver (Shopify)
   * Adam Roach (Mozilla)
   * Zephyr Tuan (Alibaba)
   * Laurent Castillo (Gemalto)
