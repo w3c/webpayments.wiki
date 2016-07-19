@@ -13,6 +13,7 @@ Status:
   * Laurent Castillo (Gemalto)
   * Conor Hackett (Worldpay)
 * Minutes: [16 June](https://www.w3.org/2016/06/16-wpwg-minutes.html), [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
+* The task force meets weekly on Wednesdays at 9am ET
  
 
 Edits by WG participants welcome, as well as comments by anyone to public-payments-wg@w3.org. These notes are for discussion and do not represent the consensus of the Web Payments Working Group. 
