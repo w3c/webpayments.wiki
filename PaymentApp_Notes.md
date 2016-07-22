@@ -248,7 +248,7 @@ There are multiple entities that might collect this data during a transaction. H
  * Filter matching payment apps (in the case of accepted payment apps)
  * Display matching payment apps (according to merchant preferred payment method order)
  * Display recommended payment apps (according to merchant recommended payment app order)
-
+* The system should minimize user interaction for payment app registration, payment app selection, and payment credentials selection. At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
 # Acknowledgments
 
 * Thanks to Zach Koch for the [Payment App Registration Explainer](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
