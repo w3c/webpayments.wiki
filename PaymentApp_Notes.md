@@ -231,6 +231,22 @@ There are multiple entities that might collect this data during a transaction. H
 
 * If the payment mediator exposes the displayItems to the user, it MUST expose all of them in the order in which they were supplied.
 
+# Design Considerations
+
+* A goal of this system is to decouple the payment methods used to pay from the software (payment apps) that implement those payment methods. By decoupling, merchants (and their payment service providers) can lower the cost of creating a checkout experience, users can have more choice in the software they use to pay, and payment app providers can innovate without imposing an integration burden on merchants.
+* Users may choose to use "open" or "proprietary" payment methods, so the payment app ecosystem must support both. We expect the user to have greater choice of third party payment apps for open payment methods than for proprietary payment methods. Examples of open payment methods include card payment and SEPA credit transfer. 
+* For privacy, the system should share as little information as possible about the user's environment with the merchant unless the user consents to share that information. That includes which payment apps the user has registered. For open payment methods, the merchant should not receive information about which payment app the user selected to pay unless the user consents to share that information.
+* Although decoupling relieves merchants of implementing some aspects of the checkout experience, one consequence is that they give up some degree of control. This was already the case for proprietary payment methods, but for open payment methods such as cards, merchants (or their PSPs) will be entrusting some portion of data collection to third party payment apps, without knowing which app the user will select.
+* We recognize, therefore, a tension between user preferences (e.g., registered payment apps, ordering of display of payment apps, etc.) and merchant preferences (e.g., ordering of payment apps, presence of merchant's own payment app, etc.).
+* We propose to address this tension by allowing the merchant to express the following preferences (ordered lists):
+** Recommended payment apps
+** Trusted payment apps
+** Recommended payment method
+* The browser uses this information to:
+** Filter matching payment apps (in the case of "trusted" data)
+** Display matching payment apps (according to preferred method order)
+** Display recommended payment apps (in merchant preferred order)
+
 # Acknowledgments
 
 * Thanks to Zach Koch for the [Payment App Registration Explainer](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
