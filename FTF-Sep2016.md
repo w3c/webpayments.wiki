@@ -2,6 +2,10 @@ The Web Payments Working Group meets 19-20 September 2016 during [TPAC 2016](htt
 
 [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2016/?login) is open until 2 September 2016. [Member-visible list of who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2016/registrants#WebPayWG).
 
+See also:
+
+* [WPIG meeting page for 22-23 September](https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Sep2016).
+
 Coming soon:
 
 * Agenda
