@@ -1,6 +1,6 @@
 ## Schedule
 
-* Every Thursday at 16:00 UTC (noon ET). (Previously we met every other week.)
+* Every Thursday at Noon ET, which is 16:00 UTC or 17:00 UTC depending on daylight savings time.
 * We also plan to have a meeting that is friendlier to participants in Asia every other week (alternating with the other meeting), but we need five people to commit to attend before we schedule it.
 
 This schedule was based on participant responses [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/).
