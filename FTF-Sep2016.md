@@ -6,6 +6,8 @@ See also:
 
 * [WPIG meeting page for 22-23 September](https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Sep2016).
 
-Coming soon:
+# Goals
+Participants welcome to add their goals (please indicate your name).
 
-* Agenda
+# Agenda
+Coming soon.
