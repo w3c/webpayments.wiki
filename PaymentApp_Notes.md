@@ -248,7 +248,13 @@ There are multiple entities that might collect this data during a transaction. H
  * Filter matching payment apps (in the case of accepted payment apps)
  * Display matching payment apps (according to merchant preferred payment method order)
  * Display recommended payment apps (according to merchant recommended payment app order)
-* The system should minimize user interaction for payment app registration, payment app selection, and payment credentials selection. At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
+* The system should minimize user interaction for payment app registration, payment app selection, and payment credentials selection. 
+* We expect registrations will happen at various times (e.g., outside and inside of checkout): Here are some examples:
+  * When the merchant recommends a payment app and the user selects it, registration can happen in that moment without additional user action.
+  * When the browser recommends a payment app and the user selects it, registration can happen in that moment without additional user action. (There is an expectation that the display of browser-recommended apps will differ from the display of merchant-recommended apps).
+  * When the user installs native payment app, registration can happen as part of the app installation process.
+  * Users visiting a Web site (e.g., merchant or bank) may wish to explicitly register payment apps.
+* At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
 * @@Add here on communication between browser and payment app
 
 # Acknowledgments
