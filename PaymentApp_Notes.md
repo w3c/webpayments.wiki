@@ -262,27 +262,27 @@ There are multiple entities that might collect this data during a transaction. H
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |----------------|-------------|---------------|-------------|-----------|------------|--------|
 |0|0|0|0|0|0|false|
-||||||||
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |0|0|1|0|0|0|false|
 |0|0|1|1|0|0|false|
 |0|0|1|1|1|0|false|
 |0|0|1|1|1|1|browser SHOULD launch payment app automatically|
-||||||||
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |0|0|2|0|0|0|false|
 |0|0|2|1 (in one)|0|0|false|
 |0|0|2|1 (in one)|1|0|false|
 |0|0|2|1 (in one)|1|1|browser SHOULD launch payment app automatically|
-||||||||
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |0|0|2|0|0|0|false|
 |0|0|2|1 (in both)|0|0|false|
 |0|0|2|1 (in both)|1|0|false|
 |0|0|2|1 (in both)|1|1|browser MUST display both for selection|
-||||||||
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |0|0|2|0|0|0|false|
 |0|0|2|2 (1 in each)|0|0|false|
 |0|0|2|2 (1 in each)|2|0|false|
 |0|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
-||||||||
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |1|0|1|0|0|0|browser SHOULD display recommended app, registered on selection|
 |1|0|1|1|1|1|browser MUST display matching app, SHOULD display recommended app differently|
 
