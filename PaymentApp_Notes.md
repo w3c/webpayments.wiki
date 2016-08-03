@@ -259,7 +259,7 @@ There are multiple entities that might collect this data during a transaction. H
 
 # User Experience Descriptions
 
-|Recommended apps|Accepted apps|Registered apps|Supported m's|Enabled m's|Matching m's|Behavior|
+|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |----------------|-------------|---------------|-------------|-----------|------------|--------|
 |0|0|0|0|0|0|payment request API returns false|
 |0|0|1|0|0|0|payment request API returns false|
