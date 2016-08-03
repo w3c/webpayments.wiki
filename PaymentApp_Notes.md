@@ -285,12 +285,13 @@ There are multiple entities that might collect this data during a transaction. H
 |0|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |1|0|0|0|0|0|browser SHOULD display recommended app, registered on selection|
-|1|0|1|0|0|0|browser SHOULD display recommended app, registered on selection|
-|1|0|1|1|0|0|browser SHOULD display user's registered app with indication that it is recommended for this merchant but needs to be enabled|
-|1|0|1|1|1|0|browser SHOULD display user's registered app with indication that it is recommended for this merchant but user has not yet enabled it for the payment methods accepted for this transaction |
-|1|0|1|1|1|1|browser MUST display matching app, SHOULD display recommended app differently|
-|1|0|2|1|1|1|browser MUST display matching app, SHOULD display recommended app differently|
-|1|0|2|2 (1 in each)|2|2|browser MUST display both matching apps, SHOULD display recommended app differently|
+|1|0|1 (same as merchant)|N|0|0|browser SHOULD display recommended app with indication that it is recommended for this merchant but needs to be enabled|
+|1|0|1 (same as merchant)|N > 1|0|0|browser MAY display user's app with indication that merchant recommends but needs to be enabled|
+|1|0|1 (same as merchant)|N > 1|M > 1|R > 1|browser MUST display matching app|
+|1|0|1 (not same as merchant)|0|0|0|browser SHOULD display recommended app, registered on selection|
+|1|0|1 (not same as merchant)|1|1|1|browser MUST display matching app, SHOULD display recommended app and differently|
+|1|0|2|1|1|1|browser MUST display matching app, SHOULD display (non-matching) recommended app and differently|
+|1|0|2|2 (1 in each)|2|2|browser MUST display both matching apps, SHOULD display non-matching) recommended app and differently|
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |0|1|1|0|0|0|browser SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
 |0|1|1|1|1|1|browser MUST display matching app if same as accepted; MUST NOT display user's matching app if different than accepted. In latter case, SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
