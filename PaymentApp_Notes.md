@@ -296,6 +296,7 @@ There are multiple entities that might collect this data during a transaction. H
 
 ## Notes
 
+* Recommended means "merchant likes these but user can use others that match on payment method." Accepted means "merchant only accepts these when the payment method matches."
 * If the system supports browser-recommended apps, those must be identified separately from merchant-recommended apps.
 
 # Acknowledgments
