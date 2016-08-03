@@ -298,6 +298,10 @@ There are multiple entities that might collect this data during a transaction. H
 
 * Recommended means "merchant likes these but user can use others that match on payment method." Accepted means "merchant only accepts these when the payment method matches."
 * If the system supports browser-recommended apps, those must be identified separately from merchant-recommended apps.
+* Browsers MAY display details about payment instruments to enable direct selection from the browser's display. However:
+  * Information about payment instruments MUST NOT be shared with merchant
+  * Selection of payment instrument in browser display SHOULD launch payment app with (standardized) indication of which instrument was selected, which allows the payment app to optimize response behavior.
+* We need to call out in the spec the need to get user consent to confirm payment (as a configurable option, for example)
 
 # Acknowledgments
 
