@@ -298,6 +298,7 @@ There are multiple entities that might collect this data during a transaction. H
 
 ## Notes
 
+* "False" means "no display and no user interaction; payment request API returns false."
 * Recommended means "merchant likes these but user can use others that match on payment method." Accepted means "merchant only accepts these when the payment method matches."
 * If the system supports browser-recommended apps, those must be identified separately from merchant-recommended apps.
 * Browsers MAY display details about payment instruments to enable direct selection from the browser's display. However:
