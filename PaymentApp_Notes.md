@@ -284,6 +284,7 @@ There are multiple entities that might collect this data during a transaction. H
 |0|0|2|2 (1 in each)|2|1|browser MUST display one for selection|
 |0|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|1|0|0|0|0|0|browser SHOULD display recommended app, registered on selection|
 |1|0|1|0|0|0|browser SHOULD display recommended app, registered on selection|
 |1|0|1|1|0|0|browser SHOULD display user's registered app with indication that it is recommended for this merchant but needs to be enabled|
 |1|0|1|1|1|0|browser SHOULD display user's registered app with indication that it is recommended for this merchant but user has not yet enabled it for the payment methods accepted for this transaction |
