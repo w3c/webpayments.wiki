@@ -261,22 +261,27 @@ There are multiple entities that might collect this data during a transaction. H
 
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
 |----------------|-------------|---------------|-------------|-----------|------------|--------|
-|0|0|0|0|0|0|payment request API returns false|
+|0|0|0|0|0|0|false|
 ||||||||
-|0|0|1|0|0|0|payment request API returns false|
-|0|0|1|1|0|0|payment request API returns false|
-|0|0|1|1|1|0|payment request API returns false|
+|0|0|1|0|0|0|false|
+|0|0|1|1|0|0|false|
+|0|0|1|1|1|0|false|
 |0|0|1|1|1|1|browser SHOULD launch payment app automatically|
 ||||||||
-|0|0|2|0|0|0|payment request API returns false|
-|0|0|2|1 (in one app)|0|0|payment request API returns false|
-|0|0|2|1 (in one app)|1|0|payment request API returns false|
-|0|0|2|1 (in one app)|1|1|browser SHOULD launch payment app automatically|
+|0|0|2|0|0|0|false|
+|0|0|2|1 (in one)|0|0|false|
+|0|0|2|1 (in one)|1|0|false|
+|0|0|2|1 (in one)|1|1|browser SHOULD launch payment app automatically|
 ||||||||
-|0|0|2|0|0|0|payment request API returns false|
-|0|0|2|1 (in one app)|0|0|payment request API returns false|
-|0|0|2|1 (in one app)|1|0|payment request API returns false|
-|0|0|2|1 (in one app)|1|1|browser SHOULD launch payment app automatically|
+|0|0|2|0|0|0|false|
+|0|0|2|1 (in both)|0|0|false|
+|0|0|2|1 (in both)|1|0|false|
+|0|0|2|1 (in both)|1|1|browser MUST display both for selection|
+||||||||
+|0|0|2|0|0|0|false|
+|0|0|2|2 (1 in each)|0|0|false|
+|0|0|2|2 (1 in each)|2|0|false|
+|0|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
 
 # Acknowledgments
 
