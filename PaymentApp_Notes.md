@@ -259,34 +259,13 @@ There are multiple entities that might collect this data during a transaction. H
 
 # User Experience Descriptions
 
-## Zero Recommended Apps
-
-###No apps installed
-
-###One app installed, no matching payment method
-
-###One app installed, one matching payment method, app not enabled
-
-###One app installed, one matching payment method, app enabled
-
-###One app installed, more than one matching payment method, app not enabled
-
-###One app installed, more than one matching payment method, app enabled
-
-## One or More Recommended Apps
-
-###No apps installed
-
-###One app installed, no supported payment method
-
-###One app installed, one matching payment method, app not enabled
-
-###One app installed, one matching payment method, app enabled
-
-###One app installed, more than one matching payment method, app not enabled
-
-###One app installed, more than one matching payment method, app enabled
-
+|Recommended apps|Accepted apps|Registered apps|Supported m's|Enabled m's|Matching m's|Behavior|
+|----------------|-------------|---------------|-------------|-----------|------------|--------|
+|0|0|0|0|0|0|payment request API returns false|
+|0|0|1|0|0|0|payment request API returns false|
+|0|0|1|1|0|0|payment request API returns false|
+|0|0|1|1|1|0|payment request API returns false|
+|0|0|1|1|1|1|browser launches payment app automatically|
 
 # Acknowledgments
 
