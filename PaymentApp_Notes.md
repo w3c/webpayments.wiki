@@ -289,8 +289,12 @@ There are multiple entities that might collect this data during a transaction. H
 |1|0|2|1|1|1|browser MUST display matching app, SHOULD display recommended app differently|
 |1|0|2|2 (1 in each)|2|2|browser MUST display both matching apps, SHOULD display recommended app differently|
 |Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|1|1|0|0|0|browser SHOULD display accepted app, registered on selection|
-|0|1|1|1|1|1|browser MUST display matching app if same as accepted; MUST NOT display matching app if different than accepted and in this case SHOULD display accepted app as recommended|
+|0|1|1|0|0|0|browser SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
+|0|1|1|1|1|1|browser MUST display matching app if same as accepted; MUST NOT display user's matching app if different than accepted. In latter case, SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
+
+## Notes
+
+* If the system supports browser-recommended apps, those must be identified separately from merchant-recommended apps.
 
 # Acknowledgments
 
