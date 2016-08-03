@@ -257,6 +257,37 @@ There are multiple entities that might collect this data during a transaction. H
 * At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
 * @@Add here on communication between browser and payment app
 
+# User Experience Descriptions
+
+## Zero Recommended Apps
+
+###No apps installed
+
+###One app installed, no matching payment method
+
+###One app installed, one matching payment method, app not enabled
+
+###One app installed, one matching payment method, app enabled
+
+###One app installed, more than one matching payment method, app not enabled
+
+###One app installed, more than one matching payment method, app enabled
+
+## One or More Recommended Apps
+
+###No apps installed
+
+###One app installed, no supported payment method
+
+###One app installed, one matching payment method, app not enabled
+
+###One app installed, one matching payment method, app enabled
+
+###One app installed, more than one matching payment method, app not enabled
+
+###One app installed, more than one matching payment method, app enabled
+
+
 # Acknowledgments
 
 * Thanks to Zach Koch for the [Payment App Registration Explainer](https://github.com/WICG/paymentrequest/blob/gh-pages/docs/registration.md)
