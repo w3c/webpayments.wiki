@@ -11,3 +11,6 @@ Participants welcome to add their goals (please indicate your name).
 
 # Agenda
 Coming soon.
+
+# Candidate topics
+* Security considerations
