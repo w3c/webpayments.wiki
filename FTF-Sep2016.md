@@ -13,4 +13,4 @@ Participants welcome to add their goals (please indicate your name).
 Coming soon.
 
 # Candidate topics
-* Security considerations
+* [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
