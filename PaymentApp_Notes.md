@@ -253,9 +253,11 @@ There are multiple entities that might collect this data during a transaction. H
 
 ## Payment App Identification
 
-* For both "recommended" and "accepted" payment apps, we will need to identify apps.
-* The identifier should include origin information.
-* The identifier should allow for granularity (e.g., app versioning) and therefore URLs to identify payment apps should be considered.
+* For both "recommended" and "accepted" payment apps, we will need payment app identifiers (PAIs).
+* A PAI should include origin information. This origin information may be used in a variety of ways:
+  * The origin information could enable browsers to provide the user with useful services when the user is browsing a site with the same origin (e.g., putting that payment app at the top of a list or otherwise highlighted).
+  * For a "proprietary" payment method with an associated origin, the browser can do some (security) checks by comparing the origin of the payment method and the payment app.
+* A PAI should allow for granularity (e.g., payment app versioning); we should consider URLs.
 
 ## User experience 
 
