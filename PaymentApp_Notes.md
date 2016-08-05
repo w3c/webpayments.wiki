@@ -233,6 +233,8 @@ There are multiple entities that might collect this data during a transaction. H
 
 # Design Considerations
 
+## Decoupling and trust
+
 * A goal of this system is to decouple the payment methods used to pay from the software (payment apps) that implement those payment methods. By decoupling, merchants (and their payment service providers) can lower the cost of creating a checkout experience, users can have more choice in the software they use to pay, and payment app providers can innovate without imposing an integration burden on merchants.
 * Users may choose to use "open" or "proprietary" payment methods, so the payment app ecosystem must support both. Users must be able to register payment apps of their choosing. We expect the user to have greater choice of third party payment apps for open payment methods than for proprietary payment methods. Examples of open payment methods include card payment and SEPA credit transfer. 
 * For privacy, the design should limit information about the user's environment available to merchant without user consent. That includes which payment apps the user has registered. For open payment methods, the merchant should not receive information about which payment app the user selected to pay unless the user consents to share that information.
@@ -248,14 +250,22 @@ There are multiple entities that might collect this data during a transaction. H
  * Filter matching payment apps (in the case of accepted payment apps)
  * Display matching payment apps (according to merchant preferred payment method order)
  * Display recommended payment apps (according to merchant recommended payment app order)
+
+## User experience 
+
 * The system should minimize user interaction for payment app registration, payment app selection, and payment credentials selection. 
+
+## Registration
+
 * We expect registrations will happen at various times (e.g., outside and inside of checkout): Here are some examples:
   * When the merchant recommends a payment app and the user selects it, registration can happen in that moment without additional user action.
   * When the browser recommends a payment app and the user selects it, registration can happen in that moment without additional user action. (There is an expectation that the display of browser-recommended apps will differ from the display of merchant-recommended apps).
   * When the user installs native payment app, registration can happen as part of the app installation process.
   * Users visiting a Web site (e.g., merchant or bank) may wish to explicitly register payment apps.
 * At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
-* @@Add here on communication between browser and payment app
+
+## Payment app / browser communication
+* @@Add here on communication between browser and payment app, and where we think we should address communication failures
 
 # User Experience Descriptions
 
