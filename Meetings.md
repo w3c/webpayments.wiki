@@ -1,7 +1,7 @@
 ## Schedule
 
 * Every Thursday at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
-   * This schedule began 11 August 2016 based on WPWG participant feedback.
+   * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
 
 ## Teleconference details
 * [WebEx details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) (Member-only)
