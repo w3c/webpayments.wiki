@@ -176,17 +176,6 @@ There are multiple entities that might collect this data during a transaction. H
 
 * If the payment mediator exposes the displayItems to the user, it MUST expose all of them in the order in which they were supplied.
 
-# Questions about Failure Modes
-
-* Communication may fail at different times, for instance:
-** Between payment app and servers it talks to
-** Between browser and payment app
-** Between browser and merchant
-* How will we address different failure modes for payment apps? 
-* Will we differ in what we do or expect between Web-based and native?
-* Should we recommend asynchronous communication between payment app and servers it talks to? Between browser and payment apps? In the background between payment apps and merchants?
-
-
 # Design Considerations
 
 ## Decoupling and trust
@@ -229,7 +218,15 @@ There are multiple entities that might collect this data during a transaction. H
 * At the same time, the system should not modify the user's environment or share user data without the user's consent. Consent may be provided in a number of ways that can be streamlined (e.g., registration of a native payment app can happen when the native app is installed; when only one payment app matches merchant-accepted data, the browser can launch the app directly instead of requiring additional user selection; etc.)
 
 ## Payment app / browser communication
-* @@Add here on communication between browser and payment app, and where we think we should address communication failures
+
+* Communication may fail at different times, for instance:
+** Between payment app and servers it talks to
+** Between browser and payment app
+** Between browser and merchant
+* How will we address different failure modes for payment apps? 
+* Will we differ in what we do or expect between Web-based and native?
+* Should we recommend asynchronous communication between payment app and servers it talks to? Between browser and payment apps? In the background between payment apps and merchants?
+
 
 ## Invocation approaches
 
