@@ -139,6 +139,10 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser must invoke a selected payment app with payment app input data.
   * See [issue 130](https://github.com/w3c/webpayments/issues/130)
 
+# Payment App Response Handling
+
+* The browser must provide the paymentRequest API response to the payee's Web application.
+
 # Data Collection
 
 Collected data is likely to include (optionally in some cases):
@@ -242,10 +246,6 @@ This approach involves providing the browser with a URL to an HTTP server at reg
   * Most payment gateways already accept payment requests via HTTP. They can add a new HTTP endpoint to their existing HTTP API that accepts a payment request and transforms this into the format they receive on other end-points. For most gateways this is very familiar part of their operations and would dovetail into their existing systems much more easily than the JavaScript approach.
   * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
   * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
-
-# Payment App Response Handling
-
-* The browser must provide the paymentRequest API response to the payee's Web application.
 
 ## Response approaches
 
