@@ -139,65 +139,6 @@ When the browser displays payment apps for selection by the user during a transa
 * The browser must invoke a selected payment app with payment app input data.
   * See [issue 130](https://github.com/w3c/webpayments/issues/130)
 
-## Invocation approaches
-
-### JavaScript encapsulation ##
-
-This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
-
-Adam Roach wrote: "At a high level: the URL pointing to the payment app would be expected to contain javascript. This JS is loaded into a windowless context. If it needs to display information to the user, it can use window.open() and load its UX into that window. The payment request would be provided by the mediator via some a javascript affordance -- e.g., using window.postMessage() -- which could then be used to provide a response from the script."
-
-* Advantages:
-  * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer. 
-  * Some (larger?) payment providers already have JavaScript SDKs.
-  * Capable of adhering to the Web security model (same-origin)
-* Disadvantages:
-  * A fairly new approach for interaction between Web applications and other applications.
-  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser.
-  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript.
-
-### HTTP ##
-
-This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
-
-* Advantages:
-  * Familiar Web technology. Favors the platform over a particular language environment. 
-  * Most payment gateways already accept payment requests via HTTP. They can add a new HTTP endpoint to their existing HTTP API that accepts a payment request and transforms this into the format they receive on other end-points. For most gateways this is very familiar part of their operations and would dovetail into their existing systems much more easily than the JavaScript approach.
-  * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
-  * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
-
-# Payment App Response Handling
-
-* The browser must provide the paymentRequest API response to the payee's Web application.
-
-## Response approaches
-
-### JavaScript encapsulation ##
-
-At some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
-
-### HTTP ##
-
-The browser receives the payment app response via HTTP. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
-
-### Hybrid
-
-The browser receives an HTTP response after sending the payment app input via HTTP POST. Using content-type negotiation and/or redirects it determines if there is a browser-based payment app UI it must display. If the HTTP response is a valid payment app response (JSON encoded and matches a given schema) then the browser converts the payment app response to the paymentRequest API response. If the HTTP response is HTML the browser renders this as a browser-based payment app and at some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
-
-* Advantages
-  * If the user has setup rules in the payment app to  authorize certain payments automatically (e.g., from certain merchants below certain values, etc.) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
-  * It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
-
-## Questions about Failure Modes
-
-* Communication may fail at different times, for instance:
-** Between payment app and servers it talks to
-** Between browser and payment app
-** Between browser and merchant
-* How will we address different failure modes for payment apps? 
-* Will we differ in what we do or expect between Web-based and native?
-* Should we recommend asynchronous communication between payment app and servers it talks to? Between browser and payment apps? In the background between payment apps and merchants?
-
 # Data Collection
 
 Collected data is likely to include (optionally in some cases):
@@ -274,6 +215,66 @@ There are multiple entities that might collect this data during a transaction. H
 
 ## Payment app / browser communication
 * @@Add here on communication between browser and payment app, and where we think we should address communication failures
+
+## Invocation approaches
+
+### JavaScript encapsulation ##
+
+This approach (explored in the WebRTC specification) involves providing the browser with some JavaScript at registration time. Invoking the payment app means executing the JavaScript with payment app input data. The JavaScript may do any number of things, including HTTP calls to a server or client-side operations.
+
+Adam Roach wrote: "At a high level: the URL pointing to the payment app would be expected to contain javascript. This JS is loaded into a windowless context. If it needs to display information to the user, it can use window.open() and load its UX into that window. The payment request would be provided by the mediator via some a javascript affordance -- e.g., using window.postMessage() -- which could then be used to provide a response from the script."
+
+* Advantages:
+  * Flexible, as it does not require agreement on a single HTTP interface. It also allows the payment app provider to manage client and server communications as they prefer. 
+  * Some (larger?) payment providers already have JavaScript SDKs.
+  * Capable of adhering to the Web security model (same-origin)
+* Disadvantages:
+  * A fairly new approach for interaction between Web applications and other applications.
+  * Most existing payment gateways process HTTP requests so this will require all of these to make significant investment in new technology to accept payment requests from the browser.
+  * Defines a standard for cross application integration at the language level as opposed to at the protocol level. This forces all payment apps (or at least part of them) to be written in JavaScript.
+
+### HTTP ##
+
+This approach involves providing the browser with a URL to an HTTP server at registration time. Invoking the payment app means using HTTP POST to send it payment app input data.
+
+* Advantages:
+  * Familiar Web technology. Favors the platform over a particular language environment. 
+  * Most payment gateways already accept payment requests via HTTP. They can add a new HTTP endpoint to their existing HTTP API that accepts a payment request and transforms this into the format they receive on other end-points. For most gateways this is very familiar part of their operations and would dovetail into their existing systems much more easily than the JavaScript approach.
+  * Client-side only payment apps can be implemented using ServiceWorkers that intercept the POST and handle it locally using respondWith().
+  * It is conceivable that defining communication with payment apps via HTTP will fulfill the part of the WG charter that talks about HTTP-initiated payments.
+
+# Payment App Response Handling
+
+* The browser must provide the paymentRequest API response to the payee's Web application.
+
+## Response approaches
+
+### JavaScript encapsulation ##
+
+At some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+
+### HTTP ##
+
+The browser receives the payment app response via HTTP. The browser converts the payment app response to the paymentRequest API response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+
+### Hybrid
+
+The browser receives an HTTP response after sending the payment app input via HTTP POST. Using content-type negotiation and/or redirects it determines if there is a browser-based payment app UI it must display. If the HTTP response is a valid payment app response (JSON encoded and matches a given schema) then the browser converts the payment app response to the paymentRequest API response. If the HTTP response is HTML the browser renders this as a browser-based payment app and at some point (after authorized payment, cancellation, or other scenarios) the browser-based payment app calls a browser API submitting the payment app response. The promise associated with the invocation of the paymentRequest API resolves with the paymentRequest API response.
+
+* Advantages
+  * If the user has setup rules in the payment app to  authorize certain payments automatically (e.g., from certain merchants below certain values, etc.) the payment app could simply respond with a JSON-encoded payment response and the browser would never need to render any payment app UI. 
+  * It supports the case where the payment app wants to redirect the request to native app. This can easily be supported by doing a redirect to a URL with a custom URL protocol.
+
+## Questions about Failure Modes
+
+* Communication may fail at different times, for instance:
+** Between payment app and servers it talks to
+** Between browser and payment app
+** Between browser and merchant
+* How will we address different failure modes for payment apps? 
+* Will we differ in what we do or expect between Web-based and native?
+* Should we recommend asynchronous communication between payment app and servers it talks to? Between browser and payment apps? In the background between payment apps and merchants?
+
 
 # User Experience Descriptions
 
