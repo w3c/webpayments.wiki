@@ -1,9 +1,7 @@
 ## Schedule
 
-* Every Thursday at Noon ET, which is 16:00 UTC or 17:00 UTC depending on daylight savings time.
-* We also plan to have a meeting that is friendlier to participants in Asia every other week (alternating with the other meeting), but we need five people to commit to attend before we schedule it.
-
-This schedule was based on participant responses [western](https://www.w3.org/2002/09/wbs/83744/WGconfschedule/), [eastern](https://www.w3.org/2002/09/wbs/83744/WGconfschedule_eastern/).
+* Every Thursday at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
+** This schedule began 11 August 2016 based on WPWG participant feedback.
 
 ## Teleconference details
 * [WebEx details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) (Member-only)
