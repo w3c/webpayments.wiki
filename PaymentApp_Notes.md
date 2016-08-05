@@ -240,10 +240,10 @@ There are multiple entities that might collect this data during a transaction. H
 * We recognize, therefore, a tension between user preferences (e.g., registered payment apps, ordering of display of payment apps, etc.) and merchant preferences (e.g., control of the user experience previously implemented in a Web page, ordering of payment apps, presence of merchant's own payment app, etc.).
 * The design should address this tension by enabling the merchant to express preferences for both payment methods and payment apps. The design should not constrain how browsers make us of these preferences, only provide guidance to browser vendors about taking into account both merchant and user preferences.
 * Here are preferences the system might support:
- * Accepted payment methods (payment methods the merchant prefers, and no others may be used; part of payment request API)
+ * Accepted payment methods (payment methods the merchant accepts, and no others may be used; part of payment request API)
  * Preferred payment methods (merchant-specified order part of payment request API)
  * Recommended payment apps (payment apps the merchant prefers, but others may be used) 
- * Accepted payment apps (payment apps the merchant prefers, and no others may be used)
+ * Accepted payment apps (payment apps the merchant accepts, and no others may be used). Note that this is the status quo since merchants either accept card information through UI that they control, or they redirect users to payment service providers with whom they have existing relationships.
 * The browser uses this information in conjunction with user preferences to:
  * Filter matching payment apps (in the case of accepted payment apps)
  * Display matching payment apps (according to merchant preferred payment method order)
