@@ -251,6 +251,12 @@ There are multiple entities that might collect this data during a transaction. H
  * Display matching payment apps (according to merchant preferred payment method order)
  * Display recommended payment apps (according to merchant recommended payment app order)
 
+## Payment App Identification
+
+* For both "recommended" and "accepted" payment apps, we will need to identify apps.
+* The identifier should include origin information.
+* The identifier should allow for granularity (e.g., app versioning) and therefore URLs to identify payment apps should be considered.
+
 ## User experience 
 
 * The system should minimize user interaction for payment app registration, payment app selection, and payment credentials selection. 
