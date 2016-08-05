@@ -190,7 +190,7 @@ There are multiple entities that might collect this data during a transaction. H
  * Accepted payment methods (payment methods the merchant accepts, and no others may be used; part of payment request API)
  * Preferred payment methods (merchant-specified order part of payment request API)
  * Recommended payment apps (payment apps the merchant prefers, but others may be used) 
- * Accepted payment apps (payment apps the merchant accepts, and no others may be used). Note that this is the status quo since merchants either accept card information through UI that they control, or they redirect users to payment service providers with whom they have existing relationships.
+ * Accepted payment apps (payment apps the merchant accepts, and no others may be used). Note that this is the status quo since merchants either accept card information through UI that they control, or they redirect users to payment service providers with whom they have existing relationships. Note that if we allow merchants to restrict payment apps that might end up requiring the customer to install multiple payment apps for the same payment method, which would complicate the user experience for the same payment method.
 * The browser uses this information in conjunction with user preferences to:
  * Filter matching payment apps (in the case of accepted payment apps)
  * Display matching payment apps (according to merchant preferred payment method order)
