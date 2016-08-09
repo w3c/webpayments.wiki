@@ -12,6 +12,7 @@ Status:
   * Adam Roach (Mozilla)
   * Laurent Castillo (Gemalto)
   * Conor Hackett (Worldpay)
+  * Ken Mealey, Huw Bailey, Faraz Babar (Amex)
 * Minutes: [20 July](https://www.w3.org/2016/07/20-apps-minutes), [16 June](https://www.w3.org/2016/06/16-wpwg-minutes.html), [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
 * The task force meets weekly on Wednesdays at 9am ET
  
