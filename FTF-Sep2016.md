@@ -14,3 +14,5 @@ Coming soon.
 
 # Candidate topics
 * [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
+* Implementation experience
+  * China
