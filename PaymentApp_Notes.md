@@ -277,47 +277,47 @@ The browser receives an HTTP response after sending the payment app input via HT
 
 # User Experience Descriptions
 
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|----------------|-------------|---------------|-------------|-----------|------------|--------|
-|0|0|0|0|0|0|false|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|0|1|0|0|0|false|
-|0|0|1|1|0|0|false|
-|0|0|1|1|1|0|false|
-|0|0|1|1|1|1|browser SHOULD launch payment app automatically|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|0|2|0|0|0|false|
-|0|0|2|1 (in one)|0|0|false|
-|0|0|2|1 (in one)|1|0|false|
-|0|0|2|1 (in one)|1|1|browser SHOULD launch payment app automatically|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|0|2|0|0|0|false|
-|0|0|2|1 (in both)|0|0|false|
-|0|0|2|1 (in both)|1|0|false|
-|0|0|2|1 (in both)|1|1|browser MUST display both for selection|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|0|2|0|0|0|false|
-|0|0|2|2 (1 in each)|0|0|false|
-|0|0|2|2 (1 in each)|2|0|false|
-|0|0|2|2 (1 in each)|2|1|browser SHOULD launch payment app automatically|
-|0|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|1|0|0|0|0|0|browser SHOULD display recommended app, registered on selection|
-|1|0|1 (same as merchant)|N|0|0|browser SHOULD display recommended app with indication that it is recommended for this merchant but needs to be enabled|
-|1|0|1 (same as merchant)|N > 1|0|0|browser MAY display user's app with indication that merchant recommends but needs to be enabled|
-|1|0|1 (same as merchant)|N > 1|M > 1|R > 1|browser MUST display matching app|
-|1|0|1 (not same as merchant)|0|0|0|browser SHOULD display recommended app, registered on selection|
-|1|0|1 (not same as merchant)|1|1|1|browser MUST display matching app, SHOULD display recommended app and differently|
-|1|0|2|1|1|1|browser MUST display matching app, SHOULD display (non-matching) recommended app and differently|
-|1|0|2|2 (1 in each)|2|2|browser MUST display both matching apps, SHOULD display non-matching) recommended app and differently|
-|Rcmnd apps|Acpt apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
-|0|1|1|0|0|0|browser SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
-|0|1|1|1|1|1|browser MUST display matching app if same as accepted; MUST NOT display user's matching app if different than accepted. In latter case, SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|----------------|---------------|-------------|-----------|------------|--------|
+|0|0|0|0|0|false|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|0|1|0|0|0|false|
+|0|1|1|0|0|false|
+|0|1|1|1|0|false|
+|0|1|1|1|1|browser SHOULD launch payment app automatically|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|0|2|0|0|0|false|
+|0|2|1 (in one)|0|0|false|
+|0|2|1 (in one)|1|0|false|
+|0|2|1 (in one)|1|1|browser SHOULD launch payment app automatically|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|0|2|0|0|0|false|
+|0|2|1 (in both)|0|0|false|
+|0|2|1 (in both)|1|0|false|
+|0|2|1 (in both)|1|1|browser MUST display both for selection|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|0|2|0|0|0|false|
+|0|2|2 (1 in each)|0|0|false|
+|0|2|2 (1 in each)|2|0|false|
+|0|2|2 (1 in each)|2|1|browser SHOULD launch payment app automatically|
+|0|2|2 (1 in each)|2|2|browser MUST display both for selection|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|1|0|0|0|0|browser SHOULD display recommended app, registered on selection|
+|1|1 (same as merchant)|N|0|0|browser SHOULD display recommended app with indication that it is recommended for this merchant but needs to be enabled|
+|1|1 (same as merchant)|N > 1|0|0|browser MAY display user's app with indication that merchant recommends but needs to be enabled|
+|1|1 (same as merchant)|N > 1|M > 1|R > 1|browser MUST display matching app|
+|1|1 (not same as merchant)|0|0|0|browser SHOULD display recommended app, registered on selection|
+|1|1 (not same as merchant)|1|1|1|browser MUST display matching app, SHOULD display recommended app and differently|
+|1|2|1|1|1|browser MUST display matching app, SHOULD display (non-matching) recommended app and differently|
+|1|2|2 (1 in each)|2|2|browser MUST display both matching apps, SHOULD display non-matching) recommended app and differently|
+|Rcmnd apps|Reg apps|Sup m's|Enbl m's|Match m's|Behavior|
+|0|1|0|0|0|browser SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
+|0|1|1|1|1|browser MUST display matching app if same as accepted; MUST NOT display user's matching app if different than accepted. In latter case, SHOULD display accepted app with indication that merchant only accepts this app, app is registered on selection|
 
 ## Notes
 
 * "False" means "no display and no user interaction; payment request API returns false."
-* Recommended means "merchant likes these but user can use others that match on payment method." Accepted means "merchant only accepts these when the payment method matches."
+* Recommended means "merchant likes these but user can use others that match on payment method." 
 * If the system supports browser-recommended apps, those must be identified separately from merchant-recommended apps.
 * Browsers MAY display details about payment instruments to enable direct selection from the browser's display. However:
   * Information about payment instruments MUST NOT be shared with merchant
