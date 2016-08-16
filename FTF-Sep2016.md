@@ -17,3 +17,4 @@ Coming soon.
 * [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
 * Implementation experience
   * China
+* Testing (following discussion of plan in August)
