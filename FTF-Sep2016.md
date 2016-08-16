@@ -13,6 +13,7 @@ Participants welcome to add their goals (please indicate your name).
 Coming soon.
 
 # Candidate topics
+* Day 2 may be largely breakouts
 * [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
 * Implementation experience
   * China
