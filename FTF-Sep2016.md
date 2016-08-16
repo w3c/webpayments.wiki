@@ -18,3 +18,9 @@ Coming soon.
 * Implementation experience
   * China
 * Testing (following discussion of plan in August)
+
+## Breakout session ideas
+* @@Please add your ideas here
+
+# Conflicts
+* AC meeting: Tuesday, Thursday 3-6pm
