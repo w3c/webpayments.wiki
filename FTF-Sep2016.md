@@ -16,6 +16,7 @@ Notes:
 
 * Breakouts on day 2
 * Avoid key issue discussion after 3pm on Tuesday due to overlap with AC meeting (both chairs will step away as well as others).
+* For breakout sessions, there may not be available rooms but we should be able to find informal space.
 
 ## 19 September
 
@@ -23,7 +24,7 @@ Notes:
 * 09:15-09:45 Editor report on payment request API and payment method identifiers status
 * 09:45-10:30 Editor report on payment apps
 * 10:30-11:00 Break
-* 11:00-12:30 Implementation experience and demos. (Includes from Chinese implementers)
+* 11:00-12:30 Payment request API implementation experience and demos. (Includes from Chinese implementers)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Key issues
 * 15:00-15:30 Break
