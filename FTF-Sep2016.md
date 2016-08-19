@@ -10,7 +10,31 @@ See also:
 Participants welcome to add their goals (please indicate your name).
 
 # Agenda
-Coming soon.
+
+## 19 September
+
+* 09:00-09:15 Welcome, agenda review
+* 09:15-09:45 Editor report on payment request API and payment method identifiers status
+* 09:45-10:30 Editor report on payment apps
+* 10:30-11:00 Break
+* 11:00-12:30 Implementation experience and demos. (Includes from Chinese implementers)
+* 12:30-13:30 Lunch
+* 13:30-15:00 Key issues
+* 15:00-15:30 Break
+* 15:30-16:30 Payment methods
+* 16:30-17:30 Key issues
+
+## 20 September
+
+* 09:00-09:15 Breakout planning
+* 09:15-10:30 Breakout session 1
+* 10:30-11:00 Break
+* 11:00-12:30 Breakout session 2
+* 12:30-13:30 Lunch
+* 13:30-15:00 Breakout reporting and key issue discussion
+* 15:00-15:30 Break (also AC meeting starts)
+* 15:30-16:30 Testing
+* 16:30-17:30 Open discussion
 
 # Candidate topics
 * Day 2 may be largely breakouts
