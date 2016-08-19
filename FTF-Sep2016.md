@@ -12,7 +12,7 @@ Participants welcome to add their goals (please indicate your name).
 # Agenda
 DRAFT
 
-Goals of this arrangement:
+Notes:
 
 * Breakouts on day 2
 * Avoid key issue discussion after 3pm on Tuesday due to overlap with AC meeting (both chairs will step away as well as others).
