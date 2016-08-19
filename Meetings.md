@@ -29,7 +29,7 @@
 * [11 August 2016](https://www.w3.org/2016/08/11-wpwg-minutes.html)
 * [4 August 2016](https://www.w3.org/2016/08/04-wpwg-minutes.html)
 * [28 July 2016](https://www.w3.org/2016/07/28-wpwg-minutes.html)
-* 7-8 July FTF meeting in London ([7 July minutes](https://www.w3.org/2016/07/07-wpwg-minutes), [8 July minutes](https://www.w3.org/2016/07/08-wpwg-minutes))
+* [7-8 July FTF meeting](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-FTF-Meeting-%28July-2016%29) in London ([7 July minutes](https://www.w3.org/2016/07/07-wpwg-minutes), [8 July minutes](https://www.w3.org/2016/07/08-wpwg-minutes))
 * [23 June 2016](https://www.w3.org/2016/06/23-wpwg-minutes.html)
 * [16 June 2016](https://www.w3.org/2016/06/16-wpwg-minutes.html)
 * [9 June 2016](https://www.w3.org/2016/06/09-wpwg-minutes.html)
