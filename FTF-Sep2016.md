@@ -9,6 +9,9 @@ See also:
 # Goals
 Participants welcome to add their goals (please indicate your name).
 
+* Ian Jacobs: Prepare for CFC to advance payment apps to FPWD.
+* Ian Jacobs: Determine how to get Payment Request API, PMI, and Basic Card to CR.
+
 # Agenda
 DRAFT
 
