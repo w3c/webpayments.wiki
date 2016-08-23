@@ -29,7 +29,8 @@ Notes:
 * 13:30-15:00 Key issues
 * 15:00-15:30 Break
 * 15:30-16:30 Payment methods
-* 16:30-17:30 Key issues
+* 16:30-17:00 HTTP API plan
+* 17:00-17:30 Open time / key issues
 
 ## 20 September
 
