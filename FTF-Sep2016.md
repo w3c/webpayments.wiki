@@ -49,7 +49,7 @@ Notes:
 * 16:30-17:30 Open discussion
 
 # Candidate topics
-* Day 2 may be largely breakouts
+* Status of Overview doc?
 * [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
 * Implementation experience
   * China
