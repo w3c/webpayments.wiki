@@ -54,6 +54,7 @@ Notes:
 * Implementation experience
   * China
 * Testing (following discussion of plan in August)
+* What would an "advanced card" spec look like? E.g., more security, more filtering options.
 
 ## Breakout session ideas
 * @@Please add your ideas here
