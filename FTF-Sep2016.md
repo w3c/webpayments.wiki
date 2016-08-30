@@ -36,7 +36,7 @@ Notes:
 * 17:00-17:30 WG process
   * Weekly call schedule
 * 17:30-17:45 Recurring / micropayments. 
-  * AdrianHB: While at TPAC want to start conversation on this (e.g., extend WG meeting, Weds breakout session, Thursday IG session)
+  * AdrianHB: While at TPAC want to start conversation on this (e.g., extend WG meeting? Weds breakout session? Thursday IG session?)
 
 ## 20 September
 
