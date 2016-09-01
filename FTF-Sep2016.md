@@ -24,10 +24,14 @@ Notes:
 ## 19 September
 
 * 09:00-09:15 Welcome, agenda review
-* 09:15-09:45 Editor report on payment request API and payment method identifiers status
-* 09:45-10:30 Editor report on payment apps
+* 09:15-09:45 Editor report on payment request API and payment method identifiers status (Zach)
+* 09:45-10:30 Editor report on payment apps (Ian)
 * 10:30-11:00 Break
-* 11:00-12:30 Payment request API implementation experience and demos. (Includes from Chinese implementers, and also changes resulting from early testing.)
+* 11:00-12:30 Payment request API implementation experience and demos. 
+  * Includes from Chinese implementers
+  * Samsung demo
+  * Hold for other demos
+  * Early testing feedback (Mike5)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Key issues
 * 15:00-15:30 Break
