@@ -38,6 +38,7 @@ Notes:
 * 15:00-15:30 Break
 * 15:30-16:30 Payment methods
   * Payment method good practice draft (Max)
+  * Updates to basic card
 * 16:30-17:00 HTTP API plan
 * 17:00-17:30 WG process
   * Weekly call schedule
