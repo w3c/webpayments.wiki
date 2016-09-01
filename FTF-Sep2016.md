@@ -11,6 +11,7 @@ Participants welcome to add their goals (please indicate your name).
 
 * Ian Jacobs: Prepare for CFC to advance payment apps to FPWD.
 * Ian Jacobs: Determine how to get Payment Request API, PMI, and Basic Card to CR.
+* Zach: Leave TPAC with consensus on all the points we need to get to CR
 
 # Agenda
 DRAFT
@@ -34,7 +35,7 @@ Notes:
   * Hold for other demos
   * Early testing feedback (Mike5)
 * 12:30-13:30 Lunch
-* 13:30-15:00 Key issues
+* 13:30-15:00 Key payment request API issues
 * 15:00-15:30 Break
 * 15:30-16:30 Payment methods
   * Payment method good practice draft (Max)
