@@ -25,6 +25,8 @@
 
 ## Previous meetings
 
+* [1 Sep 2016](https://www.w3.org/2016/09/01-wpwg-minutes)
+* [25 August 2016](https://www.w3.org/2016/08/25-wpwg-minutes.html)
 * [18 August 2016](https://www.w3.org/2016/08/18-wpwg-minutes.html)
 * [11 August 2016](https://www.w3.org/2016/08/11-wpwg-minutes.html)
 * [4 August 2016](https://www.w3.org/2016/08/04-wpwg-minutes.html)
