@@ -30,6 +30,7 @@ Notes:
   * Include Max proposal for invoking apps
 * 10:30-11:00 Break
 * 11:00-12:30 Payment request API implementation experience and demos. (Rouslan)
+  * Google demo (Rouslan)
   * Includes from Chinese implementers (Max)
   * Samsung demo (Dongwoo)
   * Hold for other demos
