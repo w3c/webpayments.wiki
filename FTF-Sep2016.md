@@ -53,6 +53,7 @@ Notes:
 * 09:15-10:30 Breakout session 1
 * 10:30-11:00 Break
 * 11:00-12:30 Breakout session 2 (which may include discussion of key issues)
+  * Candidate: Browser vendor walk-through of implementation (Rouslan)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Breakout reporting and key issue discussion
 * 15:00-15:30 Break (also AC meeting starts)
