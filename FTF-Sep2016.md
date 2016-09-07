@@ -36,6 +36,7 @@ Notes:
   * Samsung demo (Dongwoo)
   * Hold for other demos
   * Early testing feedback (Shane/Mike5)
+  * What's necessary to converge with Apple API?
 * 12:30-13:30 Lunch
 * 13:30-15:00 Key payment request API issues
 * 15:00-15:30 Break
