@@ -38,7 +38,7 @@ Notes:
 * 13:30-15:00 Key payment request API issues
 * 15:00-15:30 Break
 * 15:30-16:30 Payment methods
-  * Payment method good practice draft (Max)
+  * [Payment method good practice draft](https://w3c.github.io/webpayments/proposals/method-practice/) (Max)
   * Updates to basic card
 * 16:30-17:00 HTTP API plan (Manu?)
 * 17:00-17:30 WG process
