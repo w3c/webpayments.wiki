@@ -28,6 +28,7 @@ Notes:
 * 09:15-09:45 Editor report on payment request API and payment method identifiers status (Zach)
 * 09:45-10:30 Editor report on payment apps (Ian)
   * Include Max proposal for invoking apps
+  * Payment apps discussion on merchant control of display order?
 * 10:30-11:00 Break
 * 11:00-12:30 Payment request API implementation experience and demos. (Rouslan)
   * Google demo (Rouslan)
