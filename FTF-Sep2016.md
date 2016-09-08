@@ -43,7 +43,7 @@ Notes:
 * 15:30-16:30 Payment methods
   * [Payment method good practice draft](https://w3c.github.io/webpayments/proposals/method-practice/) (Max)
   * Updates to basic card
-* 16:30-17:00 HTTP API plan (Manu?)
+* 16:30-17:00 HTTP + Core API plan (Manu)
 * 17:00-17:30 WG process
   * Weekly call schedule
 * 17:30-17:45 Recurring / micropayments. 
