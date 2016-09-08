@@ -25,7 +25,7 @@ Notes:
 ## 19 September
 
 * 09:00-09:15 Welcome, agenda review
-* 09:15-09:45 Editor report on payment request API and payment method identifiers status (Zach)
+* 09:15-09:45 Editor report on payment request API and payment method identifiers /manifest status (Zach)
 * 09:45-10:30 Editor report on payment apps (Ian)
   * Include Max proposal for invoking apps
   * Payment apps discussion on merchant control of display order?
@@ -43,6 +43,8 @@ Notes:
 * 15:30-16:30 Payment methods (optionally: move push breakout here)
   * [Payment method good practice draft](https://w3c.github.io/webpayments/proposals/method-practice/) (Max)
   * Updates to basic card
+  * Cash on delivery (new)
+  * Invoice (new)
 * 16:30-17:00 HTTP + Core API plan (Manu)
 * 17:00-17:30 WG process
   * Weekly call schedule
