@@ -60,7 +60,7 @@ Notes:
 * 12:30-13:30 Lunch
 * 13:30-15:00 Breakout reporting and key issue discussion
 * 15:00-15:30 Break (also AC meeting starts)
-* 15:30-16:30 Testing
+* 15:30-16:30 Testing (Shane)
 * 16:30-17:30 Open discussion
 
 # Candidate topics
