@@ -53,6 +53,7 @@ Notes:
 
 * 09:00-09:15 Breakout planning
 * 09:15-10:30 Breakout session 1
+  * Candidate: [SEPA spec](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/)
 * 10:30-11:00 Break
 * 11:00-12:30 Breakout session 2 (which may include discussion of key issues)
   * Candidate: Browser vendor walk-through of implementation (Rouslan)
