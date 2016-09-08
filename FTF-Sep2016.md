@@ -31,7 +31,7 @@ Notes:
   * Payment apps discussion on merchant control of display order?
 * 10:30-11:00 Break
 * 11:00-12:30 Payment request API implementation experience and demos. (Rouslan)
-  * Google demo (Rouslan)
+  * Demo of PaymentRequest in Chrome on Android: what's released to the public and what's planned. (Rouslan)
   * Includes from Chinese implementers (Max)
   * Samsung demo (Dongwoo)
   * Hold for other demos
