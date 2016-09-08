@@ -38,7 +38,7 @@ Notes:
   * Early testing feedback (Shane/Mike5)
   * What's necessary to converge with Apple API?
 * 12:30-13:30 Lunch
-* 13:30-15:00 Key payment request API issues
+* 13:30-15:00 Key payment request API issues (Zach)
 * 15:00-15:30 Break
 * 15:30-16:30 Payment methods (optionally: move push breakout here)
   * [Payment method good practice draft](https://w3c.github.io/webpayments/proposals/method-practice/) (Max)
