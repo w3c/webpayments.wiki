@@ -47,6 +47,7 @@ Notes:
   * Invoice (new)
 * 16:30-17:00 Web Payments HTTP API(Manu)
   * [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit)
+  * User interaction is expected to be different for automated payments. Why is there a mediator in this model?
 * 17:00-17:30 WG process
   * Weekly call schedule
 * 17:30-17:45 Recurring / micropayments. 
