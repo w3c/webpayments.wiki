@@ -26,7 +26,8 @@ Notes:
 
 * 09:00-09:15 Welcome, agenda review
 * 09:15-09:45 Editor report on payment request API and payment method identifiers /manifest status (Zach)
-* 09:45-10:30 Editor report on [Payment Apps API](https://w3c.github.io/webpayments-payment-apps-api/) (Ian)
+* 09:45-10:30 Payment App Task Force Update (Ian)
+  * [Payment Apps API](https://w3c.github.io/webpayments-payment-apps-api/)
 * 10:30-11:00 Break
 * 11:00-12:30 Payment request API implementation experience and demos. (Rouslan)
   * Demo of PaymentRequest in Chrome on Android: what's released to the public and what's planned. (Rouslan)
