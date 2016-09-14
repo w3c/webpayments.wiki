@@ -19,6 +19,8 @@ Current Work
 
 Issues
 - [General](https://github.com/w3c/webpayments/issues)
-- [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
+- [Payment Request Suite](https://github.com/w3c/browser-payment-api/issues)
+- [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
+- [Payment Apps API](https://github.com/w3c/webpayments-payment-apps-api/issues)
 - [Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [Dashboard](https://waffle.io/w3c/webpayments/)
