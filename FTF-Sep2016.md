@@ -27,6 +27,8 @@ Notes:
 * 09:00-09:15 Welcome, agenda review
 * 09:15-09:45 Editor report on payment request API and payment method identifiers /manifest status (Zach)
 * 09:45-10:30 Editor report on [Payment Apps API](https://w3c.github.io/webpayments-payment-apps-api/) (Ian)
+  * PMI, payment app id, and their usage
+  * Push payments
   * Include Max proposal for invoking apps
   * Payment apps discussion on merchant control of display order?
 * 10:30-11:00 Break
