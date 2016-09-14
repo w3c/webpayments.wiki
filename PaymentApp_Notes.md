@@ -14,7 +14,7 @@ Status:
   * Conor Hackett (Worldpay)
   * Ken Mealey, Huw Bailey, Faraz Babar, Ben Smith (Amex)
   * Rouslan Solomakhin (Google)
-* Minutes: [31 Aug](https://www.w3.org/2016/08/31-apps-minutes), [24 Aug](http://www.w3.org/2016/08/24-apps-minutes.html), [17 Aug](http://www.w3.org/2016/08/17-apps-minutes.html),[10 Aug](https://lists.w3.org/Archives/Public/public-payments-wg/2016Aug/0060.html), [3 Aug](https://lists.w3.org/Archives/Public/public-payments-wg/2016Aug/0033.html), [27 July](https://lists.w3.org/Archives/Public/public-payments-wg/2016Jul/0198.html), [20 July](https://www.w3.org/2016/07/20-apps-minutes), [16 June](https://www.w3.org/2016/06/16-wpwg-minutes.html), [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
+* Minutes: [14 Sep](https://www.w3.org/2016/09/14-apps-minutes), [31 Aug](https://www.w3.org/2016/08/31-apps-minutes), [24 Aug](http://www.w3.org/2016/08/24-apps-minutes.html), [17 Aug](http://www.w3.org/2016/08/17-apps-minutes.html),[10 Aug](https://lists.w3.org/Archives/Public/public-payments-wg/2016Aug/0060.html), [3 Aug](https://lists.w3.org/Archives/Public/public-payments-wg/2016Aug/0033.html), [27 July](https://lists.w3.org/Archives/Public/public-payments-wg/2016Jul/0198.html), [20 July](https://www.w3.org/2016/07/20-apps-minutes), [16 June](https://www.w3.org/2016/06/16-wpwg-minutes.html), [2 June](http://www.w3.org/2016/06/02-apps-minutes.html)
 * The task force meets weekly on Wednesdays at 9am ET. [WebEx info](https://www.w3.org/2016/08/payment-apps-tf.ics).
  
 
