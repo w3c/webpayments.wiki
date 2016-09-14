@@ -30,6 +30,7 @@ Notes:
   * PMI, payment app id, and their usage
   * Push payments
   * Native payment apps
+  * [UI consistency](https://github.com/w3c/webpayments/wiki/PaymentApp_Notes#user-experience-descriptions)
   * Include [Max proposal](https://github.com/w3c/webpayments/blob/gh-pages/proposals/payment_app_id_identification.markdown) for determining authenticity of apps
   * Continue [discussion on display order](https://www.w3.org/2016/09/08-wpwg-minutes.html#item02)
 * 10:30-11:00 Break
