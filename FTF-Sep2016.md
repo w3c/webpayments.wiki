@@ -29,8 +29,9 @@ Notes:
 * 09:45-10:30 Editor report on [Payment Apps API](https://w3c.github.io/webpayments-payment-apps-api/) (Ian)
   * PMI, payment app id, and their usage
   * Push payments
-  * Include Max proposal for invoking apps
-  * Payment apps discussion on merchant control of display order?
+  * Native payment apps
+  * Include [Max proposal](https://github.com/w3c/webpayments/blob/gh-pages/proposals/payment_app_id_identification.markdown) for determining authenticity of apps
+  * Continue [discussion on display order](https://www.w3.org/2016/09/08-wpwg-minutes.html#item02)
 * 10:30-11:00 Break
 * 11:00-12:30 Payment request API implementation experience and demos. (Rouslan)
   * Demo of PaymentRequest in Chrome on Android: what's released to the public and what's planned. (Rouslan)
