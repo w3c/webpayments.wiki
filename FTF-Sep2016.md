@@ -58,7 +58,10 @@ Notes:
 
 * 09:00-09:15 Breakout planning
 * 09:15-10:30 Breakout session 1
-  * Candidate: [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA spec](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay (Roy). See [Failure handling](https://github.com/w3c/browser-payment-api/blob/gh-pages/failure-handling.md) from Roy.
+  * Candidate: [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA spec](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay (Roy). 
+    * For background, see [Failure handling](https://github.com/w3c/browser-payment-api/blob/gh-pages/failure-handling.md) from Roy.
+    * See also a [pull request from Roy for discussion](https://github.com/w3c/browser-payment-api/pull/223)
+    * See also [comments from AHB](https://lists.w3.org/Archives/Public/public-payments-wg/2016Sep/0074.html) with some ideas for a standard way for merchants to track payment status.
 * 10:30-11:00 Break
 * 11:00-12:30 Breakout session 2 (which may include discussion of key issues)
   * Candidate: Browser vendor walk-through of implementation (Rouslan)
