@@ -65,11 +65,11 @@ Notes:
     * See also [comments from AHB](https://lists.w3.org/Archives/Public/public-payments-wg/2016Sep/0074.html) with some ideas for a standard way for merchants to track payment status.
   * Candidate: More on payment methods (e.g., tokenization)
 * 10:30-11:00 Break
-* 11:00-12:30 Breakout session 2 (which may include discussion of key issues)
+* 11:00-13:00 Breakout session 2 (which may include discussion of key issues)
   * Candidate: Browser vendor walk-through of implementation (Rouslan)
-* 12:30-13:30 Lunch
-* 13:30-13:45 [Overview doc](https://w3c.github.io/webpayments-overview/). Start a CFC?
-* 13:45-15:00 Breakout reporting and key issue discussion
+* 13:00-14:00 Lunch
+* 14:00-14:15 [Overview doc](https://w3c.github.io/webpayments-overview/). Start a CFC?
+* 14:15-15:00 Breakout reporting and key issue discussion
 * 15:00-15:30 Break (also AC meeting starts)
 * 15:30-16:30 Testing (Shane)
 * 16:30-17:30 Open discussion
