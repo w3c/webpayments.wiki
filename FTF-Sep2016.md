@@ -45,6 +45,7 @@ Notes:
   * Updates to basic card
   * Cash on delivery (new)
   * Invoice (new)
+  * Samsung Pay (new)
   * 360Pay (new from Qihoo 360)
   * Tokenized payment specification (Facebook)
 * 16:30-17:00 Web Payments HTTP API(Manu)
