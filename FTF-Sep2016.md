@@ -52,6 +52,7 @@ Notes:
 
 * 09:00-09:15 WG process
   * Weekly call schedule
+  * Group photo?
 * 09:15-09:45 [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit) (Manu)
 * 09:45-10:45 [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay, Bitcoin etc (Roy). 
     * For background, see [Failure handling](https://github.com/w3c/browser-payment-api/blob/gh-pages/failure-handling.md) from Roy.
