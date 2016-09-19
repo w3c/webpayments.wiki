@@ -67,6 +67,7 @@ Notes:
   * Candidate: More on payment methods (e.g., tokenization)
 * 10:30-11:00 Break
 * 11:00-13:00 Breakout session 2 (which may include discussion of key issues)
+  * Candidate: PMIs (Zach)
   * Candidate: Browser vendor walk-through of implementation (Rouslan)
 * 13:00-14:00 Lunch
 * 14:00-14:15 [Overview doc](https://w3c.github.io/webpayments-overview/). Start a CFC?
