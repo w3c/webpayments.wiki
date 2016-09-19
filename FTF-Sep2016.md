@@ -50,44 +50,21 @@ Notes:
 
 ## 20 September
 
-To re-allocate:
-* Web Payments HTTP API(Manu)
-  * [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit)
-  * User interaction is expected to be different for automated payments. Why is there a mediator in this model?
-* WG process
+* 09:00-09:15 WG process
   * Weekly call schedule
-* Recurring / micropayments. 
-  * AdrianHB: While at TPAC want to start conversation on this (e.g., extend WG meeting? Weds breakout session? Thursday IG session?)
-
-Original agenda before day one changes:
-* 09:00-09:15 Breakout planning
-* 09:15-10:30 Breakout session 1
-  * Candidate: [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA spec](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay (Roy). 
+* 09:15-09:45 [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit) (Manu)
+* 09:45-10:45 Payment Method Identifiers & Payment Apps (the payment method manifest)(Zach)
+* 10:45-11:15 Break
+* 11:15-13:00 [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay, Bitcoin etc (Roy). 
     * For background, see [Failure handling](https://github.com/w3c/browser-payment-api/blob/gh-pages/failure-handling.md) from Roy.
     * See also a [pull request from Roy for discussion](https://github.com/w3c/browser-payment-api/pull/223)
     * See also [comments from AHB](https://lists.w3.org/Archives/Public/public-payments-wg/2016Sep/0074.html) with some ideas for a standard way for merchants to track payment status.
-  * Candidate: More on payment methods (e.g., tokenization)
-* 10:30-11:00 Break
-* 11:00-13:00 Breakout session 2 (which may include discussion of key issues)
-  * Candidate: PMIs (Zach)
-  * Candidate: Browser vendor walk-through of implementation (Rouslan)
 * 13:00-14:00 Lunch
 * 14:00-14:15 [Overview doc](https://w3c.github.io/webpayments-overview/). Start a CFC?
-* 14:15-15:00 Breakout reporting and key issue discussion
+* 14:15-15:00 Open discussion (close anything still pending from morning before AC meeting)
 * 15:00-15:30 Break (also AC meeting starts)
 * 15:30-16:30 Testing (Shane)
 * 16:30-17:30 Open discussion
-
-# Candidate topics
-* Status of Overview doc?
-* [Security considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
-* Implementation experience
-  * China
-* Testing (following discussion of plan in August)
-* What would an "advanced card" spec look like? E.g., more security, more filtering options.
-
-## Breakout session ideas
-* @@Please add your ideas here
 
 # Conflicts
 * AC meeting: Tuesday, Thursday 3-6pm
