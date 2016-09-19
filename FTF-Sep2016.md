@@ -33,9 +33,8 @@ Notes:
   * Demo of PaymentRequest in Chrome on Android: what's released to the public and what's planned. (Rouslan)
   * Includes from Chinese implementers (Max) (which implements [proposal from Max](https://github.com/w3c/webpayments/tree/gh-pages/proposals/secure-invoke).
   * Samsung demo (Dongwoo)
-  * Hold for other demos
-  * Early testing feedback (Shane/Mike5)
   * What's necessary to converge with Apple API?
+  * Early testing feedback (Shane/Mike5)
 * 12:30-13:00 Key payment request API issues (Zach)
 * 13:00-14:00 Lunch
 * 14:00-15:00 Key payment request API issues continued (Zach)
