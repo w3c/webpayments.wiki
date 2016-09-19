@@ -46,7 +46,7 @@ Notes:
   * Invoice (new)
   * [Samsung Pay](https://maheshkk.github.io/webpayments/proposals/SamsungPay-payment-method.html)(new)
   * 360Pay (new from Qihoo 360)
-  * Tokenized payment specification (Facebook)
+  * [Tokenized payment specification](https://github.com/w3c/webpayments/blob/gh-pages/proposals/tokenized_cards.html) (Facebook)
 * 16:30-17:00 Web Payments HTTP API(Manu)
   * [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit)
   * User interaction is expected to be different for automated payments. Why is there a mediator in this model?
