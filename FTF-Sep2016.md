@@ -39,7 +39,7 @@ Notes:
 * 13:00-14:00 Lunch
 * 14:00-15:00 Key payment request API issues continued (Zach)
 * 15:00-15:30 Break
-* 15:30-16:30 Payment methods (optionally: move push breakout here)
+* 15:30-17:45 Payment methods (optionally: move push breakout here)
   * [Payment method good practice draft](https://w3c.github.io/webpayments/proposals/method-practice/) (Max)
   * Updates to basic card
   * Cash on delivery (new)
