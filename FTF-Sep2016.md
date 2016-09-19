@@ -15,7 +15,6 @@ Participants welcome to add their goals (please indicate your name).
 * Adrian: Tokenized Card Payment Method (at least issuer tokenization)
 
 # Agenda
-DRAFT
 
 Notes:
 
