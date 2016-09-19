@@ -46,17 +46,20 @@ Notes:
   * Invoice (new)
   * [Samsung Pay](https://maheshkk.github.io/webpayments/proposals/SamsungPay-payment-method.html)(new)
   * 360Pay (new from Qihoo 360)
-  * [Tokenized payment specification](https://github.com/w3c/webpayments/blob/gh-pages/proposals/tokenized_cards.html) (Facebook)
-* 16:30-17:00 Web Payments HTTP API(Manu)
-  * [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit)
-  * User interaction is expected to be different for automated payments. Why is there a mediator in this model?
-* 17:00-17:30 WG process
-  * Weekly call schedule
-* 17:30-17:45 Recurring / micropayments. 
-  * AdrianHB: While at TPAC want to start conversation on this (e.g., extend WG meeting? Weds breakout session? Thursday IG session?)
+  * [Tokenized payment specification](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) (Facebook)
 
 ## 20 September
 
+To re-allocate:
+* Web Payments HTTP API(Manu)
+  * [Web Payments HTTP API Next Steps](https://docs.google.com/presentation/d/1MobW3X6vH0MP9SpTE37tDlOnM5hgx3-DgQT1xDWs40U/edit)
+  * User interaction is expected to be different for automated payments. Why is there a mediator in this model?
+* WG process
+  * Weekly call schedule
+* Recurring / micropayments. 
+  * AdrianHB: While at TPAC want to start conversation on this (e.g., extend WG meeting? Weds breakout session? Thursday IG session?)
+
+Original agenda before day one changes:
 * 09:00-09:15 Breakout planning
 * 09:15-10:30 Breakout session 1
   * Candidate: [Push payments](https://github.com/w3c/browser-payment-api/issues/224), including [SEPA spec](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/), Alipay (Roy). 
