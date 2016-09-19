@@ -25,7 +25,7 @@ Notes:
 ## 19 September
 
 * 09:00-09:15 Welcome, agenda review, Amex request
-* 09:15-09:45 Editor report on payment request API and payment method identifiers /manifest status (Zach)
+* 09:15-09:45 [Editor report](https://drive.google.com/file/d/0B6Su47MQXuKZbHpJRjc4VS1LY0E/view?usp=sharing) on payment request API and payment method identifiers /manifest status (Zach)
 * 09:45-10:30 [Payment App Task Force Update](https://www.w3.org/2016/Talks/ij_tpac2016_apps/) (Ian)
   * [Payment Apps API](https://w3c.github.io/webpayments-payment-apps-api/)
 * 10:30-11:00 Break
