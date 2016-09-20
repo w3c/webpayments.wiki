@@ -71,7 +71,7 @@ Notes:
 * 14:00-14:15 [Overview doc](https://w3c.github.io/webpayments-overview/). Start a CFC?
 * 14:15-15:00 Open discussion (close anything still pending from morning before AC meeting)
 * 15:00-15:30 Break (also AC meeting starts)
-* 15:30-16:30 Testing (Shane)
+* 15:30-16:30 [Update on Testing]( https://docs.google.com/presentation/d/1tAlj0FbGxEWo-wpmO8PIMRlC7BeLQqcnRwgk-s3wapc/edit?usp=sharing) (Shane)
 * 16:30-17:30 Open discussion
 
 # Conflicts
