@@ -8,6 +8,7 @@ See also:
 
 # Minutes
 * [19 September](https://www.w3.org/2016/09/19-wpwg-minutes.html)
+
 # Goals
 Participants welcome to add their goals (please indicate your name).
 
