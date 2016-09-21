@@ -49,7 +49,7 @@ Notes:
   * Cash on delivery (new)
   * Invoice (new)
   * [Samsung Pay](https://maheshkk.github.io/webpayments/proposals/SamsungPay-payment-method.html)(new)
-  * 360Pay (new from Qihoo 360)
+  * [360Pay](https://github.com/cncuckoo/w3c/blob/master/360Pay-Payment-Method.md) (new from Qihoo 360)
   * [Tokenized payment specification](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) (Facebook)
 
 ## 20 September
