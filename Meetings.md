@@ -1,7 +1,3 @@
-## Minutes
-
-* [19 September](https://www.w3.org/2016/09/19-wpwg-minutes.html)
-
 ## Schedule
 
 * Every Thursday at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
