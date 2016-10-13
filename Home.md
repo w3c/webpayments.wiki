@@ -16,7 +16,7 @@ Improved interoperability between payer and payee systems will offer a number of
 
 # Deliverables
 
-* A (draft) [overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
+* A [Web Payments Overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
 * The Working Group has formally published three specifications; the first two are intended to become W3C Recommendations.
   * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user. The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
   * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
