@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [20 October teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20161020)
+- [27 October teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20161027)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Current Work
