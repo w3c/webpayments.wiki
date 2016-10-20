@@ -25,6 +25,7 @@
 
 ## Previous meetings
 
+* [20 October](http://www.w3.org/2016/10/20-wpwg-minutes.html)
 * [6 October](https://www.w3.org/2016/10/06-wpwg-minutes.html)
 * [19-20 September FTF meeting](https://github.com/w3c/webpayments/wiki/FTF-Sep2016) in Lisbon ([19 Sep](https://www.w3.org/2016/09/19-wpwg-minutes), [20 Sep](https://www.w3.org/2016/09/20-wpwg-minutes))
 * [15 Sep 2016](https://www.w3.org/2016/09/15-wpwg-minutes)
