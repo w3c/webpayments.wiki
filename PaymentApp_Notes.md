@@ -2,9 +2,8 @@ Status:
 * Notes initiated by Ian Jacobs that are being migrated to the [Payment App API](https://w3c.github.io/webpayments-payment-apps-api/) specification.
 * A WG task force is turning these notes into a specification. The task force includes:
   * Adrian Hope-Bailie (Ripple)
-  * Dongwoo Im (Samsung)
   * Ian Jacobs (W3C)
-  * Mahesh Kulkarni, Alan Marshall (Samsung)
+  * Mahesh Kulkarni, Alan Marshall, Dongwoo Im (Samsung)
   * Kepeng Li (Alibaba)
   * Roy McElmurry (Facebook)
   * Jason Normore (Shopify)  
