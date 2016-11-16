@@ -4,7 +4,7 @@ Status:
   * Adrian Hope-Bailie (Ripple)
   * Dongwoo Im (Samsung)
   * Ian Jacobs (W3C)
-  * Mahesh Kulkarni (Samsung)
+  * Mahesh Kulkarni, Alan Marshall (Samsung)
   * Kepeng Li (Alibaba)
   * Roy McElmurry (Facebook)
   * Jason Normore (Shopify)  
