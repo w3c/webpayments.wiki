@@ -1,4 +1,4 @@
-# Proposal for WPWG meetings
+# Proposal for WPWG Teleconferences
 
 ## Background
 
