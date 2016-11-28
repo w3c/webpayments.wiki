@@ -1,6 +1,6 @@
 # Proposal for WPWG meetings
 
-Currently, the WPWG conducts most of its work asynchronously via GitHub and email. The WPWG also holds a weekly teleconference and meets FTF 3-4 times per year. Task forces within the WPWG meet periodically by phone as needed.
+Currently, the WPWG conducts most of its work asynchronously via GitHub and email. The WPWG also holds a weekly teleconference and meets FTF 3-4 times per year. Task forces within the WPWG also meet periodically by phone as needed.
 
 While many of us value occasional teleconferences, there are some limitations:
 
