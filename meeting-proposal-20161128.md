@@ -18,6 +18,4 @@ This is a new proposal that attempts to foster participation and contributions i
 * We maintain the currently weekly call, Thursdays at 10am ET
 * In addition, we organize a 1-hour call every three weeks at 9:00 UTC (11am Cape Town, 5pm Beijing, 6pm Tokyo and Seoul, 8pm Melbourne). We don't yet know the preferred day of the week of the group. Both chairs (and we hope one team contact) would be present at this meeting. This call would have equal standing with the Thursday call. Please note that, per the [Working Group Charter](https://www.w3.org/Payments/WG/charter-201510.html#decisions), that decisions taken during a call are provisional, allowing others to comment asynchronously or at a subsequent call.
 * In addition, we organize a non-technical meeting every two months where we summarize recent discussions, gather requirement-level feedback and questions, and discuss topics such as communications, strategies to encourage adoption of the standard, industry awareness and participation, etc.
-
-
-
+* Task forces continue to meet according to their own schedules as needed.
