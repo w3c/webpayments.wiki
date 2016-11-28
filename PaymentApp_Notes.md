@@ -8,7 +8,7 @@ Status:
   * Roy McElmurry (Facebook)
   * Andre Lyver, Jason Normore (Shopify)
   * Adam Roach (Mozilla)
-  * Laurent Castillo (Gemalto)
+  * Pascal Bazin, Laurent Castillo (Gemalto)
   * Conor Hackett (Worldpay)
   * Ken Mealey, Huw Bailey, Faraz Babar, Ben Smith (Amex)
   * Rouslan Solomakhin (Google)
