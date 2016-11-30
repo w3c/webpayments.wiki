@@ -33,7 +33,7 @@ Improved interoperability between payer and payee systems will offer a number of
 
 # Experimentation and Implementation
 
-* Stay tuned for possible information on early browser implementations and payment app pilots
+* Stay tuned for possible information on early browser implementations and payment app pilots!
 
 #[[How the Working Group Works|How-the-Working-Group-works]]
 
