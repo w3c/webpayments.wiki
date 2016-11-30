@@ -17,9 +17,9 @@ Issues
 - [Basic Card Payment](https://github.com/w3c/webpayments-methods-card/issues)
 - [Payment Apps API](https://github.com/w3c/webpayments-payment-apps-api/issues)
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
-- [Flows](https://github.com/w3c/webpayments-flows/wiki)
 
 Previous Topics
+- [Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
 - [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
