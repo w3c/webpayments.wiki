@@ -19,9 +19,8 @@ Issues
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 
 Previous Topics
-- [Flows](https://github.com/w3c/webpayments-flows/wiki)
+- [Payment Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
-- [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [[Registration Types|RegistrationTypes]]
 - [Security/Privacy Considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
 
