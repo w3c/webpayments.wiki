@@ -33,7 +33,7 @@ Improved interoperability between payer and payee systems will offer a number of
 
 # Experimentation and Implementation
 
-* [https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/ Google Payment Request API: an Integration Guide]
+* [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
 * Stay tuned for possible information on early browser implementations and payment app pilots!
 
 #[[How the Working Group Works|How-the-Working-Group-works]]
