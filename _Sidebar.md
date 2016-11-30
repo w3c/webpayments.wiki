@@ -10,12 +10,6 @@ Mailing list archives
 - [1 December teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20161201)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
-Current Work
-- [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
-- [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
-- [[Registration Types|RegistrationTypes]]
-- [Security/Privacy Considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
-
 Issues
 - [General](https://github.com/w3c/webpayments/issues)
 - [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
@@ -24,4 +18,11 @@ Issues
 - [Payment Apps API](https://github.com/w3c/webpayments-payment-apps-api/issues)
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 - [Flows](https://github.com/w3c/webpayments-flows/wiki)
-- [Dashboard](https://waffle.io/w3c/webpayments/)
+
+Previous Topics
+- [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
+- [Documenting Flows](https://github.com/w3c/webpayments-flows/wiki)
+- [[Registration Types|RegistrationTypes]]
+- [Security/Privacy Considerations](https://github.com/w3c/webpayments/wiki/Security-and-Privacy-Considerations)
+
+
