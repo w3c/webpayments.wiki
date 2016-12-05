@@ -20,7 +20,7 @@ Issues
 
 Tests
 - [Test suite](https://w3c-test.org/submissions/3441/payment-request/)
-
+- [Web Platform Test Documentation](http://testthewebforward.org/docs/)
 Previous Topics
 - [Payment Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
