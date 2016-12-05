@@ -29,7 +29,7 @@ Improved interoperability between payer and payee systems will offer a number of
 * In addition:
   * The Working Group anticipates payment method documentation about using [Alipay](https://w3c.github.io/webpayments/proposals/Alipay-payment-method.html) and Samsung Pay with Payment Request API.
 * The Working Group is documenting [payment flows](https://github.com/w3c/webpayments-flows/wiki) to evaluate the API and begin the work of creating documentation to help developers understand how to use the API. The group has also begun to "translate" these flows into payment method specifications (e.g., for card payments and SEPA credit transfers); more should follow soon.
-* The Working Group expects to develop test suites; see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
+* The Working Group is developing a [test suite](https://w3c-test.org/submissions/3441/payment-request/); see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
 
 # Experimentation and Implementation
 
