@@ -31,7 +31,7 @@ See also:
 * [Extensibility Notes](https://github.com/w3c/webpayments/wiki/Extensibility_Notes)
 
 Platform integration documentation:
-* [Android payment app integration into Android web browsers](https://docs.google.com/document/d/1izV4uC-tiRJG3JLooqY3YRLU22tYOsLTNq0P_InPJeE/edit#)
+* [Android payment app integration into Android web browsers](https://docs.google.com/document/d/1izV4uC-tiRJG3JLooqY3YRLU22tYOsLTNq0P_InPJeE/)
 
 
 # Purpose of this Document
