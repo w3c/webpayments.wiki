@@ -17,10 +17,11 @@ Improved interoperability between payer and payee systems will offer a number of
 # Deliverables
 
 * A [Web Payments Overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
-* The Working Group has formally published three specifications for in-browser payments; the first two are intended to become W3C Recommendations.
+* The Working Group has formally published a Recommendation-track document for in-browser payments:
   * [Payment Request API](https://w3c.github.io/browser-payment-api/): This specification describes a web API to allow merchants (i.e., web sites selling physical or digital goods) to easily accept payments from different payment methods with minimal integration. User agents (e.g. browsers) will facilitate the payment flow between merchant and user. The Working Group also published a [Payment Request API FAQ](https://github.com/w3c/webpayments/wiki/PaymentRequestFAQ).
-  * [Payment Method Identifiers](https://w3c.github.io/webpayments-method-identifiers/): This document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
-  * [Basic Card Payment](https://w3c.github.io/webpayments-methods-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards.
+* The Working Group has also published these supporting specifications:
+  * [Payment Method Identifiers](https://w3c.github.io/webpayments-method-identifiers/): This Recommendation-track document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
+  * [Basic Card Payment](https://w3c.github.io/webpayments-methods-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards. The Working Group intends for this specification to become a W3C Note.
 * The Working Group has also formally published two specifications for out-of-browser payments:
   * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://www.w3.org/TR/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
 * The Working Group has taken up additional work but not yet published these formally:
