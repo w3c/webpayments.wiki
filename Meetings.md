@@ -26,8 +26,9 @@
 
 ## Previous meetings
 
-* [8 December](https://www.w3.org/2016/12/08-wpwg-minutes)
-* [1 December](https://www.w3.org/2016/12/01-wpwg-minutes)
+* [15 December](https://www.w3.org/2016/12/15-wpwg-minutes.html)
+* [8 December](https://www.w3.org/2016/12/08-wpwg-minutes.html)
+* [1 December](https://www.w3.org/2016/12/01-wpwg-minutes.html)
 * [17 November](https://www.w3.org/2016/11/17-wpwg-minutes.html)
 * [10 November](https://www.w3.org/2016/11/10-wpwg-minutes.html)
 * [27 October](http://www.w3.org/2016/10/27-wpwg-minutes.html)
