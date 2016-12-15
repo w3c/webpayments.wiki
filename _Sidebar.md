@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [15 December teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20161215)
+- [23-24 March 2017 FTF](https://github.com/w3c/webpayments/wiki/FTF-March2017)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
