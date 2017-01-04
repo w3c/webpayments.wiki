@@ -4,8 +4,10 @@ This page is for information about Web Payments Working Group ideas and strategi
 
 * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). Meet on irc.w3.org, #wpwg.
 * Agenda
-  * Review goals, audience
-  * Deliverables / budget
+  * Introductions, purpose of this collaboration
+  * Establish outreach audience and goals
+  * Review outreach efforts, what they suggest would be useful, whether we can help amplify
+  * Brainstorm about deliverables
   * Next meeting
 
 #Goals
