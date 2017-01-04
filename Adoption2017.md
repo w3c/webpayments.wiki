@@ -1,46 +1,46 @@
 This page is for information about Web Payments Working Group ideas and strategies to encourage adoption of the group's deliverables. Questions? public-payments-wg@w3.org.
 
-=20 January 2017 Meeting=
+#20 January 2017 Meeting
 
 * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). Meet on irc.w3.org, #wpwg.
 
-= Preparation =
+#Preparation 
 
-== Goals ==
-*  Raise awareness about Payment Request API and encourage merchant adoption.
+##Goals
+* Raise awareness about Payment Request API and encourage merchant adoption.
 
-== Audience ==
+##Audience
 
-== Strategies ==
+##Strategies
 * Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
 
-= Developer outreach =
+##Developer outreach
 
-== Conferences ==
+##Conferences
 
-== Webinars ==
+##Webinars
 
-== Tools ==
+##Tools
 
-== Documentation ==
+##Documentation
 
-= Strategies =
+#Strategies
 
-== WPWG Membership ==
+##WPWG Membership
 * Developer networks
 
-== Data ==
+##Data
 
-= Communications =
+#Communications
 
-== Messages == 
+##Messages
 
-== Video ==
+##Video
 
-== Logo ==
+##Logo
 
-== Dissemination ==
+##Dissemination
 
-=== Press ===
+###Press
 
-=== Analysts ===
+###Analysts
