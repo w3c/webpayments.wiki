@@ -3,6 +3,9 @@ This page is for information about Web Payments Working Group ideas and strategi
 #20 January 2017 Meeting
 
 * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). Meet on irc.w3.org, #wpwg.
+* Agenda
+  * Review goals, audience
+* 
 
 #Preparation 
 
@@ -14,33 +17,22 @@ This page is for information about Web Payments Working Group ideas and strategi
 ##Strategies
 * Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
 
-##Developer outreach
+#Developer outreach
+* Demo site?
+* Logo?
+* Video?
+* Role of WPWG developer channels?
+* Conferences?
+* Tools?
 
-##Conferences
-
-##Webinars
-
-##Tools
-
-##Documentation
-
-#Strategies
-
-##WPWG Membership
-* Developer networks
-
-##Data
+#Merchant outreach
+* Data about increased conversions?
+* Demo site>?
+* Video?
+* Conferences?
+* Webinar?
 
 #Communications
-
-##Messages
-
-##Video
-
-##Logo
-
-##Dissemination
-
-###Press
-
-###Analysts
+* Messages
+* Press
+* Analysts
