@@ -8,15 +8,13 @@ This page is for information about Web Payments Working Group ideas and strategi
   * Deliverables / budget
   * Next meeting
 
-#Preparation 
-
-##Goals
+#Goals
 * Raise awareness about Payment Request API and encourage merchant adoption.
 
-##Audience
+#Audience
 * Business and technology leaders within medium and large merchants and payment service providers.
 
-##Strategies
+#Strategies
 * Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
 
 #Developer outreach
