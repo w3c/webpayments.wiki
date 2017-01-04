@@ -40,3 +40,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Messages
 * Press
 * Analysts
+
+# History
+
+* [Introduction of this topic to the WPWG](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0034.html)
