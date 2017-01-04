@@ -1,6 +1,6 @@
 This page is for information about Web Payments Working Group ideas and strategies to encourage adoption of the group's deliverables. Questions? public-payments-wg@w3.org.
 
-= 20 January 2017 Meeting =
+=20 January 2017 Meeting=
 
 * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). Meet on irc.w3.org, #wpwg.
 
