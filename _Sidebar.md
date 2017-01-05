@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [5 January teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20170105)
+- [12 January teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20170112)
 - [23-24 March 2017 FTF](https://github.com/w3c/webpayments/wiki/FTF-March2017)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
