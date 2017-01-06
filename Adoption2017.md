@@ -42,9 +42,9 @@ This page is for information about Web Payments Working Group ideas and strategi
 
 ###Messages
 * Different messages for different size merchants?
-* Conversions
+* Increase Conversions
 * Simpler, more secure
-* Third party app development (and native, Web app)
+* Third party app development (native, Web app) for merchant apps
 
 ###Press and Analysts
 
