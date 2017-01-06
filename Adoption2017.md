@@ -46,8 +46,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Simpler, more secure
 * Third party app development (and native, Web app)
 
-* Press
-* Analysts
+###Press and Analysts
 
 # History
 
