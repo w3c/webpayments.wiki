@@ -33,7 +33,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 
 ##Merchant outreach
 * Data about increased conversions?
-* Demo site>?
+* Demo site?
 * Video?
 * Conferences?
 * Webinar?
