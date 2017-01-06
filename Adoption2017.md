@@ -39,7 +39,9 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Webinar?
 
 ##Communications
+
 ###Messages
+* Different messages for different size merchants?
 * Conversions
 * Simpler, more secure
 * Third party app development (and native, Web app)
