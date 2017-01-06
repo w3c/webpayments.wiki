@@ -39,7 +39,11 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Webinar?
 
 ##Communications
-* Messages
+###Messages
+* Conversions
+* Simpler, more secure
+* Third party app development (and native, Web app)
+
 * Press
 * Analysts
 
