@@ -44,6 +44,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Different messages for different size merchants?
 * Increase Conversions
 * Simpler, more secure
+* Control (and various benefits that go with simpler checkout)
 * Third party app development (native, Web app) for merchant apps
 
 ###Press and Analysts
