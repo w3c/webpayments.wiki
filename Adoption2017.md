@@ -9,6 +9,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * Introductions, purpose of this collaboration
   * Establish outreach audience and goals
   * Review outreach efforts, what they suggest would be useful, whether we can help amplify
+  * March FTF meeting is an opportunity to meet with people
   * Brainstorm about deliverables
   * Next meeting
 
