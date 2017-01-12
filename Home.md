@@ -36,6 +36,8 @@ Improved interoperability between payer and payee systems will offer a number of
   * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
 * Facebook
   * [Mediator and Payment App announcement](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html)
+* Microsoft 
+  * [Payment Request API in Edge](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/)
 * Opera 
   * [A platform for testing Service Worker based Payment Apps](https://lists.w3.org/Archives/Public/public-payments-wg/2017Jan/0010.html )
 
