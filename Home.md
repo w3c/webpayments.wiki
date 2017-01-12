@@ -39,7 +39,7 @@ Improved interoperability between payer and payee systems will offer a number of
   * [Intent to implement: Android payment apps](https://groups.google.com/a/chromium.org/forum/#!msg/chromium-dev/fsslHD1Gf88/K2KpikS6BwAJ)
   * [Bringing Easy and Fast Checkout with Payment Request API](https://developers.google.com/web/updates/2016/07/payment-request)
 * Facebook
-  * [Mediator and Payment App announcement](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html)
+  * [Mediator and Payment App announcement](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html) (experimental)
 * Microsoft 
   * [Payment Request API in Edge](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/)
 * Opera 
