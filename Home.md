@@ -34,6 +34,9 @@ Improved interoperability between payer and payee systems will offer a number of
 
 * Google
   * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
+  * [Integrating Android Pay into Payment Request](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/android-pay)
+  * [PaymentRequest Samples](https://googlechrome.github.io/samples/paymentrequest/)
+  * [Intent to implement: Android payment apps](https://groups.google.com/a/chromium.org/forum/#!msg/chromium-dev/fsslHD1Gf88/K2KpikS6BwAJ)
 * Facebook
   * [Mediator and Payment App announcement](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html)
 * Microsoft 
