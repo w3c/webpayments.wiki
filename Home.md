@@ -32,8 +32,12 @@ Improved interoperability between payer and payee systems will offer a number of
 
 # Experimentation and Implementation
 
-* [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
-* Stay tuned for possible information on early browser implementations and payment app pilots!
+* Google
+  * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
+* Facebook
+  * [https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html Mediator and Payment App]
+* Opera 
+  * [https://lists.w3.org/Archives/Public/public-payments-wg/2017Jan/0010.html A platform for testing Service Worker based Payment Apps]
 
 #[[How the Working Group Works|How-the-Working-Group-works]]
 
