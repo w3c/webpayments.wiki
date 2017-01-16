@@ -1,18 +1,4 @@
-The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web. See the [charter](http://www.w3.org/Payments/WG/charter-201510.html) for more information.
-
-# Goals
-The Web Payments WG is committed to deliver technical specifications that cover three main areas:
-
-1. a set of messages that can be used to accomplish a payment,
-2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
-3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
-
-Improved interoperability between payer and payee systems will offer a number of benefits:
-
-* A better checkout experience for users, particularly on mobile devices. The standards should facilitate automation, one approach to improving the user experience.
-* Streamlined payment flow, which is expected to reduce the percentage of transactions abandoned prior to completion ("shopping cart abandonment").
-* Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
-* Added value through machine-readable digital payment requests and payment responses.
+The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web. See the goals below and the [charter](http://www.w3.org/Payments/WG/charter-201510.html) for more information.
 
 # Deliverables
 
@@ -44,6 +30,21 @@ Improved interoperability between payer and payee systems will offer a number of
   * [Payment Request API in Edge](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/)
 * Opera 
   * [A platform for testing Service Worker based Payment Apps](https://lists.w3.org/Archives/Public/public-payments-wg/2017Jan/0010.html )
+
+# Goals
+The Web Payments WG is committed to deliver technical specifications that cover three main areas:
+
+1. a set of messages that can be used to accomplish a payment,
+2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
+3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
+
+Improved interoperability between payer and payee systems will offer a number of benefits:
+
+* A better checkout experience for users, particularly on mobile devices. The standards should facilitate automation, one approach to improving the user experience.
+* Streamlined payment flow, which is expected to reduce the percentage of transactions abandoned prior to completion ("shopping cart abandonment").
+* Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
+* Added value through machine-readable digital payment requests and payment responses.
+
 
 #[[How the Working Group Works|How-the-Working-Group-works]]
 
