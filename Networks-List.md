@@ -16,6 +16,8 @@ Non-editorial changes to this document must be approved through a decision of th
 
 # Requests to add to this list
 
+It is expected that this list will grow as user agents and other software implement support for more network identifiers.
+
 Please send requests to add to this list to public-payments-wg@w3.org. In your request, please include a recommended network identifier (that is, a short string) and a link to information about the entity that owns the network.
 
 # Approved Network Identifiers
