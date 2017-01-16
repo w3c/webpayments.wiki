@@ -4,7 +4,7 @@
 This is a draft for Working Group consideration.
 
 Questions:
-* Can we move this to w3.org? Rationale: (1) that would give us a persistent URL (2) wide editing not a requirement.
+* Can we move this to w3.org? Rationale: (1) that would give us a persistent URL (2) wide editing not a requirement. If so, proposed URL: <code>https://www.w3.org/Payments/card-network-ids</code>.
 * Is there any issue with strings that may be trademarked names? We are investigating this question.
 * Has W3C management committed to long-term maintenance. In discussion!
 
