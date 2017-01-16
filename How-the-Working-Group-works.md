@@ -21,13 +21,7 @@ We encourage participants to contribute and there are many ways to do so, includ
 
 # GitHub
 
-The Working Group manages issues and specifications on GitHub in multiple repositories:
-* [General](https://github.com/w3c/webpayments/issues): For general issues and the group's main wiki.
-   * Track events from this repo at [public-payments-wg@w3.org](https://lists.w3.org/Archives/Public/public-payments-wg/)
-* [Payment Request API](https://github.com/w3c/browser-payment-api/issues): For issues specific to the suite of specifications around Payment Request API
-   * Track events from this repo at [public-webpayments-specs@w3.org](https://lists.w3.org/Archives/Public/public-webpayments-specs/)
-* [Flows](https://github.com/w3c/webpayments-flows/issues): For flow work.
-   * Track events from this repo at [public-webpayments-flows@w3.org](https://lists.w3.org/Archives/Public/public-webpayments-flows/)
+The Working Group manages issues and specifications on GitHub in multiple repositories (listed in the right navigation of this page).
 
 To learn more about using GitHub:
 
