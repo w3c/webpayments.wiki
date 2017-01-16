@@ -24,3 +24,7 @@ Please send requests to add to this list to public-payments-wg@w3.org. In your r
 * unionpay
 * visa
 
+# Maintenance
+
+* The Web Payments Working Group will maintain this list.
+* If for any reason the Web Payments Working Group can no longer maintain the list, W3C will address the maintenance and change policy for this list.
