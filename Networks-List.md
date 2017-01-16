@@ -3,6 +3,10 @@
 # Status
 This is a draft for Working Group consideration.
 
+Questions:
+* Can we move this to w3.org? Rationale: (1) that would give us a persistent URL (2) wide editing not a requirement.
+* Is there any issue with strings that may be trademarked names? We are investigating this question.
+
 # Change Policy
 
 Please do not edit this document unless authorized by the Web Payments Working Group Chairs or Team Contact.
