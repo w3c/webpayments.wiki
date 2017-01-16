@@ -31,4 +31,4 @@ Please send requests to add to this list to public-payments-wg@w3.org. In your r
 # Maintenance
 
 * The Web Payments Working Group will maintain this list.
-* If for any reason the Web Payments Working Group can no longer maintain the list, W3C management will address the maintenance and change policy for this list.
+* If the Web Payments Working Group can no longer maintain the list, W3C management will address the maintenance and change policy of this resource.
