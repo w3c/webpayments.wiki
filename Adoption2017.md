@@ -19,6 +19,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Chicken and egg problem: merchants want to know users will provide improved user experience; users want a lot of merchants to have adopted the API to make it worthwhile
 * Initially users will not have stored credentials or registered payment apps
 * Not all browsers will support the API initially on all platforms. We need to communicate clearly how to manage the transition.
+* We lack clear support materials to explain how it all fits together (or will moving forward).
 
 ##Goals
 * Raise awareness about Payment Request API and encourage merchant adoption.
