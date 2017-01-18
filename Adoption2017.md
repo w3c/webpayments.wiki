@@ -32,6 +32,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 ##Strategies
 * Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
 * Reach organizations that provide scale (e.g., they build lots of checkout sites)?
+* Get data to back up the ROI message
 
 ##Developer outreach
 * Demo site?
@@ -52,9 +53,10 @@ This page is for information about Web Payments Working Group ideas and strategi
 
 ###Messages
 * Different messages for different size merchants?
-* Increasing Conversions
-* Simplicity, security
-* Control (and various benefits that go with simpler checkout)
+* What's the ROI?
+  * Increasing Conversions
+  * Simplicity, security
+  * Control (and various benefits that go with simpler checkout)
 * Third party app development (native, Web app) for merchant apps
 
 ###Press and Analysts
