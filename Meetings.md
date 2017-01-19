@@ -25,6 +25,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [19 January 2017](https://www.w3.org/2017/01/19-wpwg-minutes)
 * [12 January 2017](https://www.w3.org/2017/01/12-wpwg-minutes)
 * [5 January 2017](https://www.w3.org/2017/01/05-wpwg-minutes)
 * [15 December](https://www.w3.org/2016/12/15-wpwg-minutes.html)
