@@ -43,7 +43,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 * Tools?
 
 ##Merchant outreach
-* Data about increased conversions?
+* Data about increased conversions (that people have so far, or that we might collect in some experiments)?
 * Demo site?
 * Video?
 * Conferences?
