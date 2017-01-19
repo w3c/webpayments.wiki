@@ -9,6 +9,7 @@
 * Advancing specs to CR (and relation to payment app FPWD).
 * Charter expires 31 December; start considering charter updates; extension
 * We expect to have updated anti-trust guidance to read at the start of the meeting.
+* GSMA Mobile Money API?
 
 # Guests
 * Mathieu Perreault
