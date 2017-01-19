@@ -12,3 +12,4 @@
 
 # Guests
 * Mathieu Perreault
+* Dick Hardt
