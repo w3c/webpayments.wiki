@@ -1,17 +1,26 @@
 This page is for information about Web Payments Working Group ideas and strategies to encourage adoption of the group's deliverables. Questions? public-payments-strategy@w3.org (<a href="https://lists.w3.org/Archives/Public/public-payments-strategy/">archive</a>).
 
-#20 January 2017 Meeting
-* Logistics
-  * Noon-1pm ET
-  * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). 
-  * Meet on irc.w3.org, #wpwg.
-* Agenda
-  * Introductions, purpose of this collaboration, find a scribe
-  * Review problem statement
-  * Review audience and goals
-  * Review outreach efforts, what they suggest would be useful, whether we can help amplify
-  * March FTF meeting is an opportunity to meet with people
-  * Next steps (deliverables, timetable, next meeting)
+# Meetings
+* Next meeting: 3 February at noon ET (logistics forthcoming)
+* Previous meetings: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
+
+# Plan
+This is a draft plan based on the 20 January call.
+
+* Create a GitHub repository for people to contribute information that will help adoption, including:
+  * implementation status information (current and planned, devices and platforms, payment method support)
+  * answers to common questions (e.g., how to use coupon codes)
+  * information about user experience patterns
+  * code examples
+  * guidance on "branding"
+* Develop the identity of this new system
+  * Marketing friendly name is fundamental
+  * Subsequently we can consider visual identity, a domain for resources related to this identity, etc.
+* Events
+  * once we arrive at a key implementation moment, organize an event to highlight interoperability
+  * organize a panel at a conference
+* Seek and promote adoption by one or more prominent merchants 
+
 
 # Initial Notes
 
