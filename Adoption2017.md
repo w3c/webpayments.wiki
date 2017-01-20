@@ -29,7 +29,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 
 ##Audience
 * Business and technology leaders within merchants and payment service providers.
-** What size merchant? All? Medium? Medium and large?
+  * What size merchant? All? Medium? Medium and large?
 
 ##Strategies
 * Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
