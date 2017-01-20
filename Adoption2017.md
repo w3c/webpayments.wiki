@@ -7,7 +7,7 @@ This page is for information about Web Payments Working Group ideas and strategi
 # Plan
 This is a draft plan based on the 20 January call.
 
-* Create a GitHub repository for people to contribute information that will help adoption, including:
+* Create a site (e.g., a GitHub repo) with information that will help adoption, including:
   * implementation status information (current and planned, devices and platforms, payment method support)
   * answers to common questions (e.g., how to use coupon codes)
   * information about user experience patterns
