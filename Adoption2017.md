@@ -7,11 +7,11 @@ This page is for information about Web Payments Working Group ideas and strategi
   * Meet on irc.w3.org, #wpwg.
 * Agenda
   * Introductions, purpose of this collaboration
-  * Establish outreach audience and goals
+  * Review problem statement
+  * Review audience and goals
   * Review outreach efforts, what they suggest would be useful, whether we can help amplify
   * March FTF meeting is an opportunity to meet with people
-  * Brainstorm about deliverables
-  * Next meeting
+  * Next steps (deliverables, timetable, next meeting)
 
 # Initial Notes
 
