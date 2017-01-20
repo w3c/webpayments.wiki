@@ -1,7 +1,7 @@
 This page is for information about Web Payments Working Group ideas and strategies to encourage adoption of the group's deliverables. Questions? public-payments-strategy@w3.org (<a href="https://lists.w3.org/Archives/Public/public-payments-strategy/">archive</a>).
 
 # Meetings
-* Next meeting: 3 February at noon ET (logistics forthcoming)
+* Next meeting: 3 February at noon ET ([WebEx information](https://www.w3.org/2017/02/03-merchant.ics))
 * Previous meetings: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
