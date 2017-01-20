@@ -28,9 +28,15 @@ This is a draft plan based on the 20 January call.
   * organize a panel at a conference
 * Seek and promote adoption by one or more prominent merchants 
 
-# Messages
+## Messages
 
-* 
+These are draft messages based on discussion.
+
+* Improved user experience will increase conversions. The improved user experience across the Web will accentuate the improvement.
+* It will be simpler to provide a good checkout experience
+* There will also be security benefits, especially as more secure payment methods become part of the Web thanks to this standard.
+* This is an investment that will continue to bear fruit moving forward as it will be easier to integrate more payment methods into the checkout experience.
+* This standardization effort is backed by industry.
 
 # Background
 
