@@ -5,7 +5,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * Name?
   * Setting up a repo for resources
   * Gathering data on implementation status
-* Previous meetings: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
+* Previous meeting minutes: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
 This is a draft plan based on the 20 January call.
