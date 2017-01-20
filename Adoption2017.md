@@ -3,8 +3,9 @@ This page is for information about Web Payments Working Group ideas and strategi
 # Meetings
 * Next meeting: 3 February at noon ET ([WebEx information](https://www.w3.org/2017/02/03-merchant.ics)). Meet on irc.w3.org, #wpwg. Agenda notes:
   * Name?
-  * Setting up a repo for resources
-  * Gathering data on implementation status
+  * Setting up a repo for resources. What are the priority resources (e.g., status info? code examples?)
+  * Messaging
+  * High profile implementation?
 * Previous meeting minutes: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
