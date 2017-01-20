@@ -6,6 +6,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * Setting up a repo for resources. What are the priority resources (e.g., status info? code examples?)
   * Messaging
   * High profile implementation?
+  * Milestones and timeline
 * Previous meeting minutes: [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
