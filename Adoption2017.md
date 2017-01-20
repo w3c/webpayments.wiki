@@ -7,60 +7,59 @@ This page is for information about Web Payments Working Group ideas and strategi
 # Plan
 This is a draft plan based on the 20 January call.
 
+## Audience
+
+* CMOs and product owners at larger merchants
+
+## Deliverables
+
 * Create a site (e.g., a GitHub repo) with information that will help adoption, including:
   * implementation status information (current and planned, devices and platforms, payment method support)
   * answers to common questions (e.g., how to use coupon codes)
   * information about user experience patterns
   * code examples
   * guidance on "branding"
+  * adoption data (e.g., increases in conversions)
 * Develop the identity of this new system
-  * Marketing friendly name is fundamental
+  * Find a marketing friendly name so that users gain confidence in using the standard APIs to initiate payments.
   * Subsequently we can consider visual identity, a domain for resources related to this identity, etc.
 * Events
   * once we arrive at a key implementation moment, organize an event to highlight interoperability
   * organize a panel at a conference
 * Seek and promote adoption by one or more prominent merchants 
 
+# Messages
 
-# Initial Notes
+* 
+
+# Background
 
 ## Problem statement
 * Chicken and egg 
   * Users want lots of merchants to support in order to justify storing credentials.
   * Merchants want lots of users with stored credentials ready to go. 
   * Initially users will not have stored credentials or registered payment apps
+* This is a new system and some user education will be required; there is no familiar identity to this system (a brand problem)
 * Not all browsers will support the API initially on all platforms. We need to communicate clearly how to manage the transition.
 * We lack clear support materials to explain how it all fits together (or will moving forward), including third party payment apps.
 
 ##Goals
 * Raise awareness about Payment Request API and encourage merchant adoption.
-* Gauge interest in merchant payment apps
+* Gauge interest in merchant payment apps as part of the full ecosystem we are creating.
 
-##Audience
-* Business and technology leaders within merchants and payment service providers.
-  * What size merchant? All? Medium? Medium and large?
-
-##Strategies
-* Develop a Web payments brand so that users gain confidence in using the standard APIs to initiate payments.
-* Reach organizations that provide scale (e.g., they build lots of checkout sites)?
-* Get data to back up the ROI message. E.g., work with small number of merchants to gather data. Then take to larger community.
-
-##Developer outreach
-* Demo site?
-* Logo?
+##Ideas for deliverables
+* Demo site
+* Brand components (name, visual identity)
 * Video?
-* Role of WPWG developer channels?
-* Conferences?
-* Tools?
-
-##Merchant outreach
-* Data about increased conversions (that people have so far, or that we might collect in some experiments)?
-* Demo site?
-* Video?
-* Conferences?
-* Webinar?
+* Conference participation
+* Tools
+* Data (e.g., about conversions)
 
 ##Communications
+
+###Venues
+
+* WPWG Member developer channels
 
 ###Messages
 * Different messages for different size merchants?
