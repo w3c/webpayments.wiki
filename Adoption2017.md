@@ -6,7 +6,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * [WebEx info](http://www.w3.org/2017/01/merchant_adoption-20170120.ics). 
   * Meet on irc.w3.org, #wpwg.
 * Agenda
-  * Introductions, purpose of this collaboration
+  * Introductions, purpose of this collaboration, find a scribe
   * Review problem statement
   * Review audience and goals
   * Review outreach efforts, what they suggest would be useful, whether we can help amplify
