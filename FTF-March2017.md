@@ -10,6 +10,8 @@
 * Charter expires 31 December; start considering charter updates; extension
 * We expect to have updated anti-trust guidance to read at the start of the meeting.
 * GSMA Mobile Money API?
+* Updated Credit Transfer Spec
+* Updated Tokenization Spec
 
 # Guests
 * Mathieu Perreault
