@@ -12,6 +12,7 @@
 * GSMA Mobile Money API?
 * Updated Credit Transfer Spec
 * Updated Tokenization Spec
+* Updated payment apps API
 
 # Guests
 * Mathieu Perreault
