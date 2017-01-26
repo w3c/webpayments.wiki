@@ -19,6 +19,7 @@
 * Updated Credit Transfer Spec
 * Updated Tokenization Spec
 * Updated payment apps API
+* W3C and EMVCo
 
 # Guests
 * Mathieu Perreault
