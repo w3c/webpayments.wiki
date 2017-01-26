@@ -20,6 +20,7 @@
 * Updated Tokenization Spec
 * Updated payment apps API
 * W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
+* Next FTF meeting in mid 2017?
 
 # Guests
 * Mathieu Perreault
