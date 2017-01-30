@@ -18,6 +18,8 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 # Experimentation and Implementation
 
+* Mozilla
+ * [Gecko implementation of Payment Request API](https://github.com/mozilla-payments)
 * Google
   * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
   * [Integrating Android Pay into Payment Request](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/android-pay)
