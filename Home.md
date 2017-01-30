@@ -32,6 +32,8 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
   * [Payment Request API in Edge](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/)
 * Opera 
   * [A platform for testing Service Worker based Payment Apps](https://lists.w3.org/Archives/Public/public-payments-wg/2017Jan/0010.html )
+* Samsung 
+  * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f#.h391mhjge )
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
