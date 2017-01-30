@@ -20,7 +20,7 @@
 * Updated Credit Transfer Spec
 * Updated Tokenization Spec
 * Updated payment apps API
-* Progress on payment app manifest
+* Progress on payment method manifest
 * W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
 * Next FTF meeting in mid 2017?
 * Merchant adoption task force deliverables
