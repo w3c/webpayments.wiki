@@ -16,13 +16,7 @@ This is a draft plan based on the 20 January call.
 
 ## Deliverables
 
-* [Developer site](https://github.com/w3c/payment-request-info) for:
-  * implementation status information (current and planned, devices and platforms, payment method support)
-  * answers to common questions (e.g., how to use coupon codes)
-  * information about user experience patterns
-  * code examples
-  * guidance on "branding"
-  * adoption data (e.g., increases in conversions)
+* [Developer site](https://github.com/w3c/payment-request-info) 
 * Develop the identity of this new system
   * Find a marketing friendly name so that users gain confidence in using the standard APIs to initiate payments.
   * Subsequently we can consider visual identity, a domain for resources related to this identity, etc.
