@@ -5,7 +5,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * First two activities: developer resources, brand
   * Who wishes to get involved in each project? 
   * Development of a plan / timeline.
-* Previous meeting minutes: 3 Feb, [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
+* Previous meeting minutes: [3 Feb](https://lists.w3.org/Archives/Public/public-payments-strategy/2017Feb/0001.html), [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
 This is a draft plan based on the 20 January call.
