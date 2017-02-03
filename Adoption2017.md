@@ -16,7 +16,7 @@ This is a draft plan based on the 20 January call.
 
 ## Deliverables
 
-* Create a site (e.g., a GitHub repo) with information that will help adoption, including:
+* [Developer site](https://github.com/w3c/payment-request-info) for:
   * implementation status information (current and planned, devices and platforms, payment method support)
   * answers to common questions (e.g., how to use coupon codes)
   * information about user experience patterns
