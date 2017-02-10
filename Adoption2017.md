@@ -25,7 +25,14 @@ This is a draft plan based on the 20 January call.
   * organize a panel at a conference
 * Seek and promote adoption by one or more prominent merchants 
 
-## Messages
+# Value proposition
+
+## Questions we are hearing
+
+
+* Cf 10 Feb 2017 call
+
+## Messages from previous discussion
 
 These are draft messages based on discussion.
 
@@ -34,6 +41,7 @@ These are draft messages based on discussion.
 * There will also be security benefits, especially as more secure payment methods become part of the Web thanks to this standard.
 * This is an investment that will continue to bear fruit moving forward as it will be easier to integrate more payment methods into the checkout experience.
 * This standardization effort is backed by industry.
+
 
 # Background
 
