@@ -5,7 +5,7 @@ This page is for information about Web Payments Working Group ideas and strategi
   * First two activities: developer resources, brand
   * Who wishes to get involved in each project? 
   * Development of a plan / timeline.
-* [http://www.w3.org/2017/01/merchant_adoption-20170120.ics WebEx for recurring meeting]
+* [WebEx for recurring meeting](http://www.w3.org/2017/01/merchant_adoption-20170120.ics)
 * Previous meeting minutes: [10 Feb](http://www.w3.org/2017/02/10-wpwg-minutes.html), [3 Feb](https://lists.w3.org/Archives/Public/public-payments-strategy/2017Feb/0001.html), [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
