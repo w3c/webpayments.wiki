@@ -23,6 +23,9 @@ Tests
 - [Test suite](https://w3c-test.org/submissions/3441/payment-request/)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
 
+Web Developers
+- [Information for Web Developers](https://github.com/w3c/payment-request-info)
+
 Adoption
 - [Adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017)
 
