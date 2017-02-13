@@ -18,22 +18,7 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 # Experimentation and Implementation
 
-* Mozilla
- * [Gecko implementation of Payment Request API](https://github.com/mozilla-payments)
-* Google
-  * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
-  * [Integrating Android Pay into Payment Request](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/android-pay)
-  * [PaymentRequest Samples](https://googlechrome.github.io/samples/paymentrequest/)
-  * [Intent to implement: Android payment apps](https://groups.google.com/a/chromium.org/forum/#!msg/chromium-dev/fsslHD1Gf88/K2KpikS6BwAJ)
-  * [Bringing Easy and Fast Checkout with Payment Request API](https://developers.google.com/web/updates/2016/07/payment-request)
-* Facebook
-  * [Mediator and Payment App](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0054.html) (experimental)
-* Microsoft 
-  * [Payment Request API in Edge](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/)
-* Opera 
-  * [A platform for testing Service Worker based Payment Apps](https://lists.w3.org/Archives/Public/public-payments-wg/2017Jan/0010.html )
-* Samsung 
-  * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f#.h391mhjge )
+* See [Developer Information for Payment Request API](https://github.com/w3c/payment-request-info)
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
