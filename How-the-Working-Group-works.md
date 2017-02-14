@@ -130,3 +130,9 @@ From [Chair email about issue markers](https://lists.w3.org/Archives/Public/publ
 * When an issue is relevant to a specification and there is corresponding text in the specification, we will include an issue marker only for the purpose of drawing attention to a specific part of the text. We will not include an issue marker using general text with a comments or question about potential alternatives. (Discussion should continue on the GitHub issues list until there are concrete proposals.)
 * When an issue is not relevant to a specification, we will not  include an issue marker in that specification.
 * Whether or not an issue is relevant to a specification, when there are concerns that the topic is out of scope for the Working Group, we will not include an issue marker in a specification until the Working Group has made a decision on the scope. This is to reduce the breadth of organizations' patent policy reviews until there is a decision from the Working Group.
+
+# Communications 
+
+## IRC
+
+* The group's primary channel is #wpwg on irc.w3.org
