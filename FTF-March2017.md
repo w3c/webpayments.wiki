@@ -21,6 +21,7 @@
 * Updated Credit Transfer Spec
 * Updated Tokenization Spec
 * Updated payment apps API
+  * Impact on PR API? (1) Filters/capabilities (2) recommended apps
 * Progress on payment method manifest
 * W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
 * Next FTF meeting in mid 2017?
