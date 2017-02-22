@@ -15,6 +15,7 @@
 * Advancing specs to CR (and relation to payment app FPWD).
   * See [PR API Editors' suggestions](https://lists.w3.org/Archives/Public/public-payments-wg/2017Feb/0045.html)
   * [Question about paymentRequestId](https://github.com/w3c/browser-payment-api/pull/413#discussion_r102351152)
+  * Zach: "the first half of the first day plus some wiggle room in the afternoon should be enough time for us"
 * Demos
   * Volunteers? Ripple
   *  Payment apps?
