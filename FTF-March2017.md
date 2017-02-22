@@ -13,10 +13,11 @@
 
 # Agenda Notes
 * Advancing specs to CR (and relation to payment app FPWD).
+  * See [PR API Editors' suggestions](https://lists.w3.org/Archives/Public/public-payments-wg/2017Feb/0045.html)
+  * [Question about paymentRequestId](https://github.com/w3c/browser-payment-api/pull/413#discussion_r102351152)
 * Demos
   * Volunteers? Ripple
   *  Payment apps?
-* Charter expires 31 December; start considering charter updates; extension
 * We expect to have updated anti-trust guidance to read at the start of the meeting.
 * Updated Credit Transfer Spec
 * Updated Tokenization Spec
@@ -26,6 +27,7 @@
 * W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
 * Next FTF meeting in mid 2017?
 * Merchant adoption task force deliverables
+* Charter expires 31 December; start considering charter updates; extension
 
 # Guests
 * Mathieu Perreault
