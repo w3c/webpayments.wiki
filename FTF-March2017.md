@@ -36,3 +36,23 @@
 * Guy Berg. And maybe Todd Albers
 * Mike McCarthy
 * Nat Sakimura
+
+# Proposed Agenda (times are local)
+## Day 1
+* 08:30-09:00 Welcome, administrivia, introductions, anti-trust 
+* 09:00-10:00 Update from Payment Request Editors
+** Progress
+** Issues
+** Discussion
+* 10:00-10:30 Update from Payment Request implementers (who?)
+* 10:30-11:00 Coffee
+* 11:00-11:30 Payment request testing progress
+* 11:30-12:30 Path to CR (decision to follow update on other specs)
+* 12:30-13:30 Lunch
+* 13:30-14:30 Demos
+* 14:30-15:00 Payment App update from the Editors
+* 15:00-15:30 Coffee break
+* 15:30-16:00 Payment App discussion
+* 16:00-16:30 EMVCO update (NTR)
+* 16:30-17:00 Wiggle room
+## Day 2
