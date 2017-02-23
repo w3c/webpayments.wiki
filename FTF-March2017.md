@@ -41,9 +41,9 @@
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, anti-trust 
 * 09:00-10:00 Update from Payment Request Editors
-** Progress
-** Issues
-** Discussion
+    * Progress
+    * Issues
+    * Discussion
 * 10:00-10:30 Update from Payment Request implementers (who?)
 * 10:30-11:00 Coffee
 * 11:00-11:30 Payment request testing progress
