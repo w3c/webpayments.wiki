@@ -55,4 +55,5 @@
 * 15:30-16:00 Payment App discussion
 * 16:00-16:30 EMVCO update (NTR)
 * 16:30-17:00 Wiggle room
+
 ## Day 2
