@@ -17,7 +17,7 @@
   * [Question about paymentRequestId](https://github.com/w3c/browser-payment-api/pull/413#discussion_r102351152)
   * Zach: "the first half of the first day plus some wiggle room in the afternoon should be enough time for us"
 * Demos
-  * Volunteers? Ripple (integrating payment app with interledger). Facebook? Worldpay?
+  * Volunteers? Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?
   *  Payment apps?
 * We expect to have updated anti-trust guidance to read at the start of the meeting.
 * Updated Credit Transfer Spec
