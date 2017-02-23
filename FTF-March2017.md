@@ -36,6 +36,7 @@
 * Guy Berg. And maybe Todd Albers
 * Mike McCarthy
 * Nat Sakimura
+* Jeff Jaffe
 
 # Proposed Agenda (times are local)
 ## Day 1
