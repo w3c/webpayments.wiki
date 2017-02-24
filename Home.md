@@ -19,6 +19,7 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 # Experimentation and Implementation
 
 * See [Developer Information for Payment Request API](https://github.com/w3c/payment-request-info)
+* Ecommerce website demo and source code [VeggieShop](https://github.com/pjbazin/wpwg-demo)
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
