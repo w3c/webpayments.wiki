@@ -48,8 +48,7 @@
     * Issues
     * Discussion
 * 10:30-11:00 Coffee
-* 11:00-12:00 Update from Payment Request implementers (who?)
-* 12:00-12:30 Payment request testing progress
+* 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan?)
 * 12:30-13:30 Lunch
 * 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?)
 * 14:30-15:00 EMVCO update (NTR)
@@ -70,7 +69,7 @@
 * 12:30-13:30 Lunch
 * 13:30-15:00 Advancing the specifications __(for decision)__
     * Payment Request, Payment Method Identifiers, Basic Card to CR
-    * Tokenisation, Payment App, credit transfer to FPWD
+    * Payment App, Tokenization, Credit transfer to FPWD
 * 15:00-15:30 Coffee break
 * 15:30-16:00 Merchant adoption task force deliverables
 * 16:00-16:30 Charter renewal
