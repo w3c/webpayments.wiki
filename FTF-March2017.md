@@ -42,20 +42,32 @@
 # Proposed Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, anti-trust 
-* 09:00-10:00 Update from Payment Request Editors
+* 09:00-10:30 Update from Payment Request Editors
     * Progress
     * Issues
     * Discussion
-* 10:00-10:30 Update from Payment Request implementers (who?)
 * 10:30-11:00 Coffee
-* 11:00-11:30 Payment request testing progress
-* 11:30-12:30 Path to CR (decision to follow update on other specs)
+* 11:00-12:00 Update from Payment Request implementers (who?)
+* 12:00-12:30 Payment request testing progress
 * 12:30-13:30 Lunch
-* 13:30-14:30 Demos
-* 14:30-15:00 Payment App update from the Editors
+* 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?)
+* 14:30-15:00 EMVCO update (NTR)
 * 15:00-15:30 Coffee break
-* 15:30-16:00 Payment App discussion
-* 16:00-16:30 EMVCO update (NTR)
-* 16:30-17:00 Wiggle room
-
+* 15:30-16:30 Payment App update from the Editors
+* 16:30-17:00 Session summary and contingency
 ## Day 2
+* 08:30-09:00 Welcome, administrivia, agenda bash
+* 09:00-10:30 Payment App issue discussion
+    * To include impact on PR API? (1) Filters/capabilities (2) recommended apps
+* 10:30-11:00 Coffee
+* 11:00-11:30 Update Credit Transfer Spec from the editors and discussion
+* 11:30-12:00 Updated Tokenization Spec from the editors and discussion
+* 12:00-12:30 Progress on payment method manifest and identifiers
+* 12:30-13:30 Lunch
+* 13:30-15:00 Advancing the specifications for decision
+    * Payment Request, Payment Method Identifiers, Basic Card to CR
+    * Tokenisation, Payment App, credit transfer to FPWD
+* 15:00-15:30 Coffee break
+* 15:30-16:00 Merchant adoption task force deliverables
+* 16:00-16:30 Charter renewal
+* 16:30-17:00 Next steps and suggestions for next F2F
