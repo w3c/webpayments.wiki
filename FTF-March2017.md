@@ -67,7 +67,7 @@
 * 11:30-12:00 Updated Tokenization Spec from the editors and discussion
 * 12:00-12:30 Progress on payment method manifest and identifiers
 * 12:30-13:30 Lunch
-* 13:30-15:00 Advancing the specifications for decision
+* 13:30-15:00 Advancing the specifications __(for decision)__
     * Payment Request, Payment Method Identifiers, Basic Card to CR
     * Tokenisation, Payment App, credit transfer to FPWD
 * 15:00-15:30 Coffee break
