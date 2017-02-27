@@ -38,6 +38,7 @@
 * Mike McCarthy
 * Nat Sakimura
 * Jeff Jaffe
+* Michiel de Jong
 
 # Proposed Agenda (times are local)
 ## Day 1
