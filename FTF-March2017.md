@@ -67,7 +67,7 @@
 * 11:30-12:00 Updated Tokenization Spec from the editors and discussion (Roy?)
 * 12:00-12:30 Progress on payment method manifest and identifiers (Dapeng?)
 * 12:30-13:30 Lunch
-* 13:30-15:00 Advancing the specifications
+* 13:30-15:00 Advancing the specifications (NickTR)
     * This is preparation for issuing a call for consensus shortly after the FTF meeting to advance Payment Request API, Payment Method Identifiers, Basic Card to Candidate Recommendation
     * Similarly, for advancing Payment App API, Tokenization, and Credit Transfer to FPWD
 * 15:00-15:30 Coffee break
