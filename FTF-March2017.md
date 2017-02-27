@@ -43,7 +43,7 @@
 # Proposed Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, anti-trust 
-* 09:00-10:30 Update from Payment Request Editors
+* 09:00-10:30 Update from Payment Request Editors (Zach?)
     * Progress
     * Issues
     * Discussion
@@ -54,7 +54,7 @@
 * 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?)
 * 14:30-15:00 EMVCO update (NTR)
 * 15:00-15:30 Coffee break
-* 15:30-16:30 Payment App update from the Editors
+* 15:30-16:30 Payment App update from the Editors (AdamR?)
 * 16:30-17:00 Session summary and contingency
 * 17:00-18:30 Break
 * 18:30-late  Dinner (insert logistics here)
