@@ -48,7 +48,7 @@
     * Issues
     * Discussion
 * 10:30-11:00 Coffee
-* 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan?)
+* 11:00-12:30 Update from Payment Request implementers (Roy? and Rouslan)
 * 12:30-13:30 Lunch
 * 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?)
 * 14:30-15:00 EMVCO update (NickTR)
