@@ -55,6 +55,9 @@
 * 15:00-15:30 Coffee break
 * 15:30-16:30 Payment App update from the Editors
 * 16:30-17:00 Session summary and contingency
+* 17:00-18:30 Break
+* 18:30-late  Dinner (insert logistics here)
+
 ## Day 2
 * 08:30-09:00 Welcome, administrivia, agenda bash
 * 09:00-10:30 Payment App issue discussion
