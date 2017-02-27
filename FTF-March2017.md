@@ -43,7 +43,7 @@
 # Proposed Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, anti-trust (NickTR)
-* 09:00-10:30 Update from Payment Request Editors (Zach?)
+* 09:00-10:30 Update from Payment Request Editors (Zach)
     * Progress
     * Issues
     * Discussion
