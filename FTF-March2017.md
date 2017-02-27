@@ -42,7 +42,7 @@
 
 # Proposed Agenda (times are local)
 ## Day 1
-* 08:30-09:00 Welcome, administrivia, introductions, anti-trust 
+* 08:30-09:00 Welcome, administrivia, introductions, anti-trust (NickTR)
 * 09:00-10:30 Update from Payment Request Editors (Zach?)
     * Progress
     * Issues
@@ -54,23 +54,22 @@
 * 14:30-15:00 EMVCO update (NTR)
 * 15:00-15:30 Coffee break
 * 15:30-16:30 Payment App update from the Editors (AdamR?)
-* 16:30-17:00 Session summary and contingency
+* 16:30-17:00 Session summary and contingency (AdrianHB)
 * 17:00-18:30 Break
-* 18:30-late  Dinner (insert logistics here)
+* 18:30-late  Dinner
 
 ## Day 2
-* 08:30-09:00 Welcome, administrivia, agenda bash
-* 09:00-10:30 Payment App issue discussion
+* 08:30-09:00 Welcome, administrivia, agenda bash (Nick)
+* 09:00-10:30 Payment App issue discussion (Ian)
     * To include impact on PR API? (1) Filters/capabilities (2) recommended apps
 * 10:30-11:00 Coffee
-* 11:00-11:30 Update Credit Transfer Spec from the editors and discussion
-* 11:30-12:00 Updated Tokenization Spec from the editors and discussion
-* 12:00-12:30 Progress on payment method manifest and identifiers
+* 11:00-11:30 Update Credit Transfer Spec from the editors and discussion (Vincent?)
+* 11:30-12:00 Updated Tokenization Spec from the editors and discussion (Roy?)
+* 12:00-12:30 Progress on payment method manifest and identifiers (Dapeng?)
 * 12:30-13:30 Lunch
-* 13:30-15:00 Advancing the specifications __(for decision)__
-    * Payment Request, Payment Method Identifiers, Basic Card to CR
-    * Payment App, Tokenization, Credit transfer to FPWD
+* 13:30-15:00 Advancing the specifications
+    * This is preparation for issuing a call for consensus shortly after the FTF meeting to advance Payment Request API, Payment Method Identifiers, Basic Card to Candidate Recommendation
+    * Similarly, for advancing Payment App API, Tokenization, and Credit Transfer to FPWD
 * 15:00-15:30 Coffee break
-* 15:30-16:00 Merchant adoption task force deliverables
-* 16:00-16:30 Charter renewal
-* 16:30-17:00 Next steps and suggestions for next F2F
+* 15:30-16:00 Merchant adoption strategy task force report (Ian)
+* 16:00-17:00 Next steps for the Working Group: Next FTF? Charter renewal? Any other operations adjustments?
