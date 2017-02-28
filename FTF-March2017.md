@@ -35,7 +35,7 @@
 * Mathieu Perreault
 * Dick Hardt
 * Guy Berg. And maybe Todd Albers
-* Mike McCarthy
+* Mike McCarthy, Manash Bhattacharjee
 * Nat Sakimura
 * Jeff Jaffe
 * Michiel de Jong
