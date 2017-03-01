@@ -43,7 +43,7 @@
     * Similarly, for advancing Payment App API, Tokenization, and Credit Transfer to FPWD
 * 15:00-15:30 Coffee break
 * 15:30-16:00 Merchant adoption strategy task force report (Ian)
-* 16:00-17:00 Next steps for the Working Group: Next FTF? Charter renewal plan? Any other operations adjustments? (NickTR)
+* 16:00-17:00 Next steps for the Working Group: Next FTF? Charter renewal plan? Any other operations adjustments? PAG Update (NickTR)
 
 
 # Agenda Notes
