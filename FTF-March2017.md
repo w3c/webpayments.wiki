@@ -11,36 +11,7 @@
 * There will be a WG dinner the evening of 23 March (starting at 6:30pm)
 * Contact Ian for remote participation information
 
-
-# Agenda Notes
-* Advancing specs to CR (and relation to payment app FPWD).
-  * See [PR API Editors' suggestions](https://lists.w3.org/Archives/Public/public-payments-wg/2017Feb/0045.html)
-  * [Question about paymentRequestId](https://github.com/w3c/browser-payment-api/pull/413#discussion_r102351152)
-  * Zach: "the first half of the first day plus some wiggle room in the afternoon should be enough time for us"
-* Demos
-  * Volunteers? Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?
-  *  Payment apps?
-* We expect to have updated anti-trust guidance to read at the start of the meeting.
-* Updated Credit Transfer Spec
-* Updated Tokenization Spec
-* Updated payment apps API
-  * Impact on PR API? (1) Filters/capabilities (2) recommended apps
-* Progress on payment method manifest
-* W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
-* Next FTF meeting in mid 2017?
-* Merchant adoption task force deliverables
-* Charter expires 31 December; start considering charter updates; extension
-
-# Guests
-* Mathieu Perreault
-* Dick Hardt
-* Guy Berg. And maybe Todd Albers
-* Mike McCarthy, Manash Bhattacharjee
-* Nat Sakimura
-* Jeff Jaffe
-* Marcos Caceres
-
-# Proposed Agenda (times are local)
+#  Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, [New anti-trust paragraph](https://www.w3.org/Consortium/Legal/antitrust-guidance) (NickTR)
 * 09:00-10:30 Update from Payment Request Editors (Zach)
@@ -73,3 +44,32 @@
 * 15:00-15:30 Coffee break
 * 15:30-16:00 Merchant adoption strategy task force report (Ian)
 * 16:00-17:00 Next steps for the Working Group: Next FTF? Charter renewal plan? Any other operations adjustments? (NickTR)
+
+
+# Agenda Notes
+* Advancing specs to CR (and relation to payment app FPWD).
+  * See [PR API Editors' suggestions](https://lists.w3.org/Archives/Public/public-payments-wg/2017Feb/0045.html)
+  * [Question about paymentRequestId](https://github.com/w3c/browser-payment-api/pull/413#discussion_r102351152)
+  * Zach: "the first half of the first day plus some wiggle room in the afternoon should be enough time for us"
+* Demos
+  * Volunteers? Ripple (integrating payment app with interledger). Facebook? Worldpay? Microsoft?
+  *  Payment apps?
+* We expect to have updated anti-trust guidance to read at the start of the meeting.
+* Updated Credit Transfer Spec
+* Updated Tokenization Spec
+* Updated payment apps API
+  * Impact on PR API? (1) Filters/capabilities (2) recommended apps
+* Progress on payment method manifest
+* W3C and EMVCo (e.g., update from EMVCo meeting that will have just happened)
+* Next FTF meeting in mid 2017?
+* Merchant adoption task force deliverables
+* Charter expires 31 December; start considering charter updates; extension
+
+# Guests
+* Mathieu Perreault
+* Dick Hardt
+* Guy Berg. And maybe Todd Albers
+* Mike McCarthy, Manash Bhattacharjee
+* Nat Sakimura
+* Jeff Jaffe
+* Marcos Caceres
