@@ -42,7 +42,7 @@
 
 # Proposed Agenda (times are local)
 ## Day 1
-* 08:30-09:00 Welcome, administrivia, introductions, anti-trust (NickTR)
+* 08:30-09:00 Welcome, administrivia, introductions, [New anti-trust paragraph](https://www.w3.org/Consortium/Legal/antitrust-guidance) (NickTR)
 * 09:00-10:30 Update from Payment Request Editors (Zach)
     * Progress
     * Issues
