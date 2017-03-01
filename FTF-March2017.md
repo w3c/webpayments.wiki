@@ -39,6 +39,7 @@
 * Nat Sakimura
 * Jeff Jaffe
 * Michiel de Jong
+* Marcos Caceres
 
 # Proposed Agenda (times are local)
 ## Day 1
