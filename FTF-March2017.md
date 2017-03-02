@@ -16,7 +16,7 @@
 * 08:30-09:00 Welcome, administrivia, introductions, [New anti-trust paragraph](https://www.w3.org/Consortium/Legal/antitrust-guidance) (NickTR)
 * 09:00-10:30 Update from Payment Request Editors (Zach)
     * Progress
-    * Issues
+    * Issues. VAT collection (PR 409)
     * Discussion
 * 10:30-11:00 Coffee
 * 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan)
