@@ -1,4 +1,6 @@
-**Status**: This FAQ was created to accompany the First Public Working Draft (on 21 April 2016) of several specifications related to the Payment Request API from the [Web Payments Working Group](http://www.w3.org/Payments/WG/). Questions? Please write to public-webpayments-wg@w3.org. See also the previous [Web Payments Working Group Charter FAQ](https://www.w3.org/Payments/IG/wiki/Web_Payments_WG_Charter_FAQ).
+**Status**: This FAQ is **no longer maintained** and **may no longer be accurate**. Please instead visit the [FAQ on the Payment Request API developer portal](https://github.com/w3c/payment-request-info/wiki/FAQ).
+
+This (now historical) FAQ was created to accompany the First Public Working Draft (on 21 April 2016) of several specifications related to the Payment Request API from the [Web Payments Working Group](http://www.w3.org/Payments/WG/). Questions? Please write to public-webpayments-wg@w3.org. See also the previous [Web Payments Working Group Charter FAQ](https://www.w3.org/Payments/IG/wiki/Web_Payments_WG_Charter_FAQ).
 
 # Questions about Payment Request API
 
