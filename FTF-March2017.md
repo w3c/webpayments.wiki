@@ -14,7 +14,7 @@
 #  Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions, [New anti-trust paragraph](https://www.w3.org/Consortium/Legal/antitrust-guidance) (NickTR)
-* 09:00-10:30 Update from Payment Request Editors (Zach)
+* 09:00-10:30 Update from [Payment Request API](https://w3c.github.io/browser-payment-api/) editors (Zach)
     * Progress
     * Issues. VAT collection (PR 409)
     * Discussion
