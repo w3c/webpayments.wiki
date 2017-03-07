@@ -35,7 +35,7 @@
     * To include impact on PR API? (1) Filters/capabilities (2) recommended apps
 * 10:30-11:00 Coffee
 * 11:00-11:30 Update Credit Transfer Spec from the editors and discussion (Vincent)
-* 11:30-12:00 Updated Tokenization Spec from the editors and discussion (Roy)
+* 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
 * 12:00-12:30 Progress on payment method manifest and identifiers (Dapeng)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Advancing the specifications (NickTR)
