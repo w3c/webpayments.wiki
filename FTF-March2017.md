@@ -36,7 +36,7 @@
 * 10:30-11:00 Coffee
 * 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent)
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
-* 12:00-12:30 Progress on payment method manifest and identifiers (Dapeng)
+* 12:00-12:30 Updated [Payment Method Manifest](https://w3c.github.io/webpayments/proposals/Payment-Manifest-Proposal.html) specification and identifiers (Dapeng)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Advancing the specifications (NickTR)
     * This is preparation for issuing a call for consensus shortly after the FTF meeting to advance Payment Request API, Payment Method Identifiers, Basic Card to Candidate Recommendation
