@@ -3,6 +3,7 @@
 * [Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-201703/) is open until early March 2017.
 * Where [1871](https://1871.com/) (within Chicago's "Merchandise Mart")
 * Organized the week before [IETF 98 in Chicago](https://www.ietf.org/meeting/98/). See their [hotel list](https://www.ietf.org/meeting/98/hotel.html) for examples of hotels; W3C does not have a special rate.
+* See also the [IG FTF meeting on 22 March](https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Mar2017)
 * [Announced 15 Dec 2016](https://lists.w3.org/Archives/Public/public-payments-wg/2016Dec/0042.html)
 
 # Logistics
