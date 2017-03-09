@@ -1,12 +1,9 @@
 This page is for information about Web Payments Working Group ideas and strategies to encourage adoption of the group's deliverables. Questions? public-payments-strategy@w3.org (<a href="https://lists.w3.org/Archives/Public/public-payments-strategy/">archive</a>).
 
 # Meetings
-* Next meeting: 10 March at noon ET. Meet on irc.w3.org, #wpwg. Agenda notes:
-  * First two activities: developer resources, brand
-  * Who wishes to get involved in each project? 
-  * Development of a plan / timeline.
+* Next meeting: 10 March at noon ET. Meet on irc.w3.org, #wpwg. 
 * [WebEx for recurring meeting](http://www.w3.org/2017/01/merchant_adoption-20170120.ics)
-* Previous meeting minutes: [10 Feb](http://www.w3.org/2017/02/10-wpwg-minutes.html), [3 Feb](https://lists.w3.org/Archives/Public/public-payments-strategy/2017Feb/0001.html), [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
+* Previous meeting minutes: [24 Feb](https://www.w3.org/2017/02/24-wpwg-minutes), [10 Feb](http://www.w3.org/2017/02/10-wpwg-minutes.html), [3 Feb](https://lists.w3.org/Archives/Public/public-payments-strategy/2017Feb/0001.html), [20 Jan](https://www.w3.org/2017/01/20-wpwg-minutes)
 
 # Plan
 This is a draft plan based on the 20 January call.
