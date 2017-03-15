@@ -25,7 +25,7 @@
 * 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook (Stoyan Stefanov). Worldpay? Microsoft (Molly and Matt), Alibaba (Max), [Gemalto?](https://github.com/pjbazin/wapp-examples) (Pascal)
 * 14:30-15:00 EMVCO update (NickTR)
 * 15:00-15:30 Coffee break
-* 15:30-16:30 Payment App update from the Editors (AdamR)
+* 15:30-16:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) update from the Editors (AdamR)
 * 16:30-17:00 Session summary and contingency (AdrianHB)
 * 17:00-18:30 Break
 * 18:30-late  Dinner
