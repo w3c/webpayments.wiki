@@ -17,7 +17,7 @@
 * 08:30-09:00 Welcome, administrivia, introductions, [New anti-trust paragraph](https://www.w3.org/Consortium/Legal/antitrust-guidance) (NickTR)
 * 09:00-10:30 Update from [Payment Request API](https://w3c.github.io/browser-payment-api/) editors (Zach)
     * Progress
-    * Issues. VAT collection (PR 409)
+    * [Issues](https://github.com/w3c/browser-payment-api/milestone/8). [VAT collection (PR 409)](https://github.com/w3c/browser-payment-api/pull/409)
     * Discussion
 * 10:30-11:00 Coffee
 * 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan)
