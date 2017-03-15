@@ -4,7 +4,7 @@
 
 Mailing list archives
 - [Public Mailing List](https://lists.w3.org/Archives/Public/public-payments-wg/)
-- [Members-only Mailing List] (https://lists.w3.org/Archives/Member/member-payments-wg/)
+- [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
 - [16 March teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20170316)
