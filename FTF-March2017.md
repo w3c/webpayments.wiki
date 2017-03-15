@@ -20,7 +20,7 @@
     * [Issues](https://github.com/w3c/browser-payment-api/milestone/8). [VAT collection (PR 409)](https://github.com/w3c/browser-payment-api/pull/409)
     * Discussion about PR API, [Payment Method Identifiers](https://w3c.github.io/webpayments-method-identifiers/), [Basic Card](https://w3c.github.io/webpayments-methods-card/)
 * 10:30-11:00 Coffee
-* 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan)
+* 11:00-12:30 Update from Payment Request API implementers (Roy and Rouslan)
 * 12:30-13:30 Lunch
 * 13:30-14:30 Demos (Ripple (integrating payment app with interledger). Facebook (Stoyan Stefanov). Worldpay? Microsoft (Molly and Matt), Alibaba (Max), [Gemalto?](https://github.com/pjbazin/wapp-examples) (Pascal)
 * 14:30-15:00 EMVCO update (NickTR)
@@ -32,7 +32,7 @@
 
 ## Day 2
 * 08:30-09:00 Welcome, administrivia, agenda bash (NickTR)
-* 09:00-10:30 Payment Handler Specification issue discussion (Ian) ([slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
+* 09:00-10:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) issue discussion (Ian) ([slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
 * 10:30-11:00 Coffee
 * 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent)
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
