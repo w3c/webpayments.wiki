@@ -32,8 +32,7 @@
 
 ## Day 2
 * 08:30-09:00 Welcome, administrivia, agenda bash (NickTR)
-* 09:00-10:30 Payment App issue discussion (Ian)
-    * To include impact on PR API? (1) Filters/capabilities (2) recommended apps
+* 09:00-10:30 Payment Handler Specification issue discussion (Ian) ([slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
 * 10:30-11:00 Coffee
 * 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent)
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
