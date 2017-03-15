@@ -43,7 +43,7 @@
     * Similarly, for advancing Payment App API, Tokenization, and Credit Transfer to FPWD
     * Mention [test suite](https://w3c-test.org/submissions/3441/payment-request/) and resources (IJ)
 * 15:00-15:30 Coffee break
-* 15:30-16:00 [Merchant adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017) task force report (Ian). [Slides](http://www.w3.org/2017/Talks/ij_adoption_201703/adoption-201703.pdf)
+* 15:30-16:00 [Merchant adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017) task force report (Ian). ([Slides](http://www.w3.org/2017/Talks/ij_adoption_201703/adoption-201703.pdf) and [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ))
 * 16:00-17:00 Next steps for the Working Group: Next FTF? Charter renewal plan? Any other operations adjustments? PAG Update (NickTR)
 
 
