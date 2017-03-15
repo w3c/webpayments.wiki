@@ -18,7 +18,7 @@
 * 09:00-10:30 Update from [Payment Request API](https://w3c.github.io/browser-payment-api/) editors (Zach)
     * Progress
     * [Issues](https://github.com/w3c/browser-payment-api/milestone/8). [VAT collection (PR 409)](https://github.com/w3c/browser-payment-api/pull/409)
-    * Discussion
+    * Discussion about PR API, [Payment Method Identifiers](https://w3c.github.io/webpayments-method-identifiers/), [Basic Card](https://w3c.github.io/webpayments-methods-card/)
 * 10:30-11:00 Coffee
 * 11:00-12:30 Update from Payment Request implementers (Roy and Rouslan)
 * 12:30-13:30 Lunch
