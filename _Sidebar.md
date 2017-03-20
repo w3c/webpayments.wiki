@@ -19,7 +19,7 @@ Issues
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 
 Tests
-- [Test suite](https://w3c-test.org/submissions/3441/payment-request/)
+- [Test suite](https://w3c-test.org/payment-request/)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
 
 Adoption
