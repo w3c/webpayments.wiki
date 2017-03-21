@@ -20,6 +20,7 @@ Issues
 
 Tests
 - [Test suite](https://w3c-test.org/payment-request/)
+- [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
 
 Adoption
