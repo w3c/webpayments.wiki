@@ -37,7 +37,7 @@
 * 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent)
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
   * [last4 issue 211](https://github.com/w3c/webpayments/issues/211)
-* 12:00-12:30 Updated [Payment Method Manifest](https://w3c.github.io/webpayments/proposals/Payment-Manifest-Proposal.html) specification and identifiers (Dapeng)
+* 12:00-12:30 Updated [Payment Method Manifest](https://github.com/zkoch/zkoch.github.io/blob/master/pmi-v2.md) specification and identifiers (Dapeng)
   * [Question about relation to PR API matching](https://github.com/w3c/browser-payment-api/issues/464#issuecomment-287751848)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Advancing the specifications (NickTR)
