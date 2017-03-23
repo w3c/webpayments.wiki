@@ -15,7 +15,7 @@
 #  Agenda (times are local)
 ## Day 1
 * 08:30-09:00 Welcome, administrivia, introductions (NickTR)
-* 09:00-10:30 Update from [Payment Request API](https://w3c.github.io/browser-payment-api/) editors (Zach)
+* 09:00-10:30 Update from [Payment Request API](https://w3c.github.io/browser-payment-api/) editors (Zach). ([Zach slides](http://www.w3.org/2017/Talks/ij_apps_201703/zk-prapi-20170323.pdf))
     * Progress
     * [Issues](https://github.com/w3c/browser-payment-api/milestone/8). [VAT collection (PR 409)](https://github.com/w3c/browser-payment-api/pull/409)
     * Discussion about PR API, [Payment Method Identifiers](https://w3c.github.io/webpayments-method-identifiers/), [Basic Card](https://w3c.github.io/webpayments-methods-card/)
