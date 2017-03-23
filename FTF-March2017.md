@@ -25,7 +25,7 @@
 * 13:30-14:30 Demos. Facebook (Stoyan Stefanov). Worldpay (NickTR) Microsoft (Molly and Matt), Alibaba (Max), [Gemalto?](https://github.com/pjbazin/wpwg-demo) (Pascal)
 * 14:30-15:00 EMVCO update (NickTR). PCI/DSS update (Ian)
 * 15:00-15:30 Coffee break
-* 15:30-16:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) update from the Editors (AdamR)
+* 15:30-16:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) update from the Editors (AdamR) ([Adam slides](http://www.w3.org/2017/Talks/ij_apps_201703/adamr-20170323.pdf))
 * 16:30-17:00 Session summary and contingency (AdrianHB)
 * 17:00-18:30 Break
 * 18:30-late  Dinner
