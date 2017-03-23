@@ -39,6 +39,7 @@
   * [last4 issue 211](https://github.com/w3c/webpayments/issues/211)
 * 12:00-12:30 Updated [Payment Method Manifest](https://github.com/zkoch/zkoch.github.io/blob/master/pmi-v2.md) specification and identifiers (Dapeng)
   * [Question about relation to PR API matching](https://github.com/w3c/browser-payment-api/issues/464#issuecomment-287751848)
+  * Recommend payment apps for trusted payment methods
 * 12:30-13:30 Lunch
 * 13:30-15:00 Advancing the specifications (NickTR)
     * This is preparation for issuing a call for consensus shortly after the FTF meeting to advance Payment Request API, Payment Method Identifiers, Basic Card to Candidate Recommendation
