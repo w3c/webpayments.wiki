@@ -35,7 +35,7 @@
 * 08:30-09:00 Welcome, administrivia, agenda bash (NickTR)
 * 09:00-10:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) issue discussion (Ian) ([slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
 * 10:30-11:00 Coffee
-* 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent)
+* 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent) ([Slides](http://www.w3.org/2017/Talks/credittransfer-201703.pdf))
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
   * [last4 issue 211](https://github.com/w3c/webpayments/issues/211)
 * 12:00-12:30 Updated [Payment Method Manifest](https://github.com/zkoch/zkoch.github.io/blob/master/pmi-v2.md) specification and identifiers (Dapeng) ([Slides](https://www.w3.org/2017/Talks/manifest-201703.pdf))
