@@ -33,12 +33,12 @@
 
 ## Day 2
 * 08:30-09:00 Welcome, administrivia, agenda bash (NickTR)
-* 09:00-10:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) issue discussion (Ian) ([slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
+* 09:00-10:30 [Payment Handler Specification](https://w3c.github.io/webpayments-payment-apps-api/) issue discussion (Ian) ([Ian slides](https://www.w3.org/2017/Talks/ij_apps_201703/ij-apps-wpwg-201703.pdf))
 * 10:30-11:00 Coffee
-* 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent) ([Slides](http://www.w3.org/2017/Talks/credittransfer-201703.pdf))
+* 11:00-11:30 Updated [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) specification from the editors and discussion (Vincent) ([Vincent slides](http://www.w3.org/2017/Talks/credittransfer-201703.pdf))
 * 11:30-12:00 Updated [Tokenized Card Payment](https://w3c.github.io/webpayments/proposals/tokenized_cards.html) specification from the editors and discussion (Roy)
   * [last4 issue 211](https://github.com/w3c/webpayments/issues/211)
-* 12:00-12:30 Updated [Payment Method Manifest](https://github.com/zkoch/zkoch.github.io/blob/master/pmi-v2.md) specification and identifiers (Dapeng) ([Slides](https://www.w3.org/2017/Talks/manifest-201703.pdf))
+* 12:00-12:30 Updated [Payment Method Manifest](https://github.com/zkoch/zkoch.github.io/blob/master/pmi-v2.md) specification and identifiers (Dapeng) ([Max slides](https://www.w3.org/2017/Talks/manifest-201703.pdf))
   * [Question about relation to PR API matching](https://github.com/w3c/browser-payment-api/issues/464#issuecomment-287751848)
   * Recommend payment apps for trusted payment methods
 * 12:30-13:30 Lunch
@@ -48,7 +48,7 @@
     * [Presentation on requirements for CR](http://www.w3.org/2017/Talks/ij_cr_20170324/ij_cr_20170324.pdf) (Ian)
     * Mention [test suite](https://w3c-test.org/payment-request/) and resources (IJ)
 * 15:00-15:30 Coffee break
-* 15:30-16:00 [Merchant adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017) task force report (Ian). ([Slides](http://www.w3.org/2017/Talks/ij_adoption_201703/adoption-201703.pdf) and [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ))
+* 15:30-16:00 [Merchant adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017) task force report (Ian). ([Ian slides](http://www.w3.org/2017/Talks/ij_adoption_201703/adoption-201703.pdf) and [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ))
 * 16:00-17:00  Communications plan if decision to go to CR. Next call (next week or break?) Next steps for the Working Group: Next FTF (e.g., Paris in July)? TPAC 2017. [Charter](http://www.w3.org/Payments/WG/charter-201510.html) renewal plan? Any other operations adjustments?  (NickTR)
 
 
