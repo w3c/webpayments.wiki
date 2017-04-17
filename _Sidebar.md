@@ -15,7 +15,7 @@ Issues
 - [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
 - [Payment Method Identifiers](https://github.com/w3c/webpayments-method-identifiers/issues)
 - [Basic Card Payment](https://github.com/w3c/webpayments-methods-card/issues)
-- [Payment Handler API](https://github.com/w3c/webpayments-payment-apps-api/issues)
+- [Payment Handler API](https://w3c.github.io/webpayments-payment-handler/issues)
 - [Tokenization](https://github.com/w3c/webpayments-methods-tokenization/issues)
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 
