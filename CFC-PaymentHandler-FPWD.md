@@ -63,23 +63,23 @@ REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
   is complete or represents Working Group consensus.
 
 * In case of a decision to publish, the Chairs will request approval
- to publish a First Public Working Draft. In this case, if you wish your LACK
- of support to publish to be conveyed to the W3C Director and
- reviewed, please include the phrase "FORMAL OBJECTION" [2] in your
- response and be sure to include substantive arguments or rationale.
+  to publish a First Public Working Draft. In this case, if you wish your LACK
+  of support to publish to be conveyed to the W3C Director and
+  reviewed, please include the phrase "FORMAL OBJECTION" [2] in your
+  response and be sure to include substantive arguments or rationale.
 
 * Silence will be taken to mean there is no Formal Objection [2].
 
 * The W3C Director takes Formal Objections seriously, and therefore
- they typically require significant time and effort to
- address. Therefore, please limit any Formal Objections to issues
- related to the scope of these documents rather than technical
- content where the Working Group has not yet made a decision.
+  they typically require significant time and effort to
+  address. Therefore, please limit any Formal Objections to issues
+  related to the scope of these documents rather than technical
+  content where the Working Group has not yet made a decision.
 
 * If there are Formal Objections, the Chairs plan to contact the
- individual(s) who made the Formal Objection to see whether there are
- changes that would address the concern and increase consensus to
- publish.
+  individual(s) who made the Formal Objection to see whether there are
+  changes that would address the concern and increase consensus to
+  publish.
 
 [2] https://www.w3.org/2015/Process-20150901/#Consensus
 </pre>
