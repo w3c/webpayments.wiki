@@ -9,61 +9,61 @@
 <pre>
 Dear Web Payments Working Group Participants,
 
-At the F2F in Lisbon there was support [1] for issuing a Call for
-Consensus (CfC) to publish the following as a Working Group Note:
+At the Chicago face-to-face meeting there was support [1] for issuing a Call for
+Consensus (CfC) to publish Payment Handler API as a First Public Working Draft.
 
- Web Payments Overview 1.0
- https://w3c.github.io/webpayments-overview/NOTE/2016-09-30/
+This is a Call for Consensus to publish:
+
+ Payment Handler API
+ https://github.com/w3c/webpayments-payment-handler/tree/fpwd_20170502
+
+ Readable view:
+ https://rawgit.com/w3c/webpayments-payment-handler/fpwd_20170502/index.html?specStatus=FPWD
 
 We would like to thank the editors for preparing this document.
 
-This is a Call for Consensus to publish it as a Working Group Note.
-
-PLEASE RESPOND to the proposal by 7 October 2016 (1pm ET).
+PLEASE RESPOND to the proposal by 11 May 2017 (10am ET).
 
 For the co-Chairs,
 Ian Jacobs
 
-[1] https://www.w3.org/2016/09/20-wpwg-minutes#item06
+[1] https://www.w3.org/2017/03/24-wpwg-minutes#item05
 
 =========
 PROPOSAL
 
-Request that the W3C Director approve the following for publication
-as a Working Group Note:
-
- Web Payments Overview 1.0
- https://w3c.github.io/webpayments-overview/NOTE/2016-09-30/
+Request that the W3C Director approve the above specification
+as a First Public Working Draft.
 
 Please indicate one of the following in your response:
 
  1. Support the proposal.
 
  2. Request some changes, but support the proposal even
-     if suggested changes are not taken into account.
+    if suggested changes are not taken into account.
 
  3. Request some changes, and do not support the proposal
-     unless the changes are taken into account.
+    unless the changes are taken into account.
 
  4. Do not support the proposal (please provide rationale).
 
- 5. Support the consensus of the WPWG.
+ 5. Support the consensus of the Web Payments Working Group.
 
  6. Abstain.
 
 We invite you to include rationale in your response.
 
-If there is strong consensus by 7 October 2016 (1pm ET) for the
+If there is strong consensus by 11 May 2017 (10am ET) for the
 proposal, it will carry.
 
 ====================
 REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
 
-* Publication as a Working Group Note does NOT indicate that a document
+* Publication as a First Public Working Draft does NOT indicate that a document
   is complete or represents Working Group consensus.
 
 * In case of a decision to publish, the Chairs will request approval
- to publish a Working Group Note. In this case, if you wish your LACK
+ to publish a First Public Working Draft. In this case, if you wish your LACK
  of support to publish to be conveyed to the W3C Director and
  reviewed, please include the phrase "FORMAL OBJECTION" [2] in your
  response and be sure to include substantive arguments or rationale.
