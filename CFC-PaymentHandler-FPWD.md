@@ -9,7 +9,7 @@
 <pre>
 Dear Web Payments Working Group Participants,
 
-At the Chicago face-to-face meeting there was support [1] for issuing a Call for Consensus (CfC) to publish Payment Handler API as a First Public Working Draft.
+At the Chicago face-to-face meeting there was support [1] for issuing a Call for Consensus (CfC) to publish Payment Handler API as a First Public Working Draft. Since the meeting the editors have worked to resolve several issues and include issue markers in the text.
 
 This is a Call for Consensus to publish:
 
