@@ -81,5 +81,5 @@ REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
   changes that would address the concern and increase consensus to
   publish.
 
-[2] https://www.w3.org/2015/Process-20150901/#Consensus
+[2] https://www.w3.org/2017/Process-20170301/#Consensus
 </pre>
