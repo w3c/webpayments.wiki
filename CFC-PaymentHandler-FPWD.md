@@ -9,8 +9,7 @@
 <pre>
 Dear Web Payments Working Group Participants,
 
-At the Chicago face-to-face meeting there was support [1] for issuing a Call for
-Consensus (CfC) to publish Payment Handler API as a First Public Working Draft.
+At the Chicago face-to-face meeting there was support [1] for issuing a Call for Consensus (CfC) to publish Payment Handler API as a First Public Working Draft.
 
 This is a Call for Consensus to publish:
 
@@ -32,18 +31,18 @@ Ian Jacobs
 =========
 PROPOSAL
 
-Request that the W3C Director approve the above specification
-as a First Public Working Draft.
+That the Web Payments Working Group request that the W3C Director approve the 
+above specification as a First Public Working Draft.
 
 Please indicate one of the following in your response:
 
  1. Support the proposal.
 
  2. Request some changes, but support the proposal even
-    if suggested changes are not taken into account.
+     if suggested changes are not taken into account.
 
  3. Request some changes, and do not support the proposal
-    unless the changes are taken into account.
+     unless the changes are taken into account.
 
  4. Do not support the proposal (please provide rationale).
 
@@ -53,8 +52,7 @@ Please indicate one of the following in your response:
 
 We invite you to include rationale in your response.
 
-If there is strong consensus by 11 May 2017 (10am ET) for the
-proposal, it will carry.
+If there is strong consensus by 11 May 2017 (10am ET) for the proposal, it will carry.
 
 ====================
 REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
@@ -62,11 +60,11 @@ REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
 * Publication as a First Public Working Draft does NOT indicate that a document
   is complete or represents Working Group consensus.
 
-* In case of a decision to publish, the Chairs will request approval
-  to publish a First Public Working Draft. In this case, if you wish your LACK
-  of support to publish to be conveyed to the W3C Director and
-  reviewed, please include the phrase "FORMAL OBJECTION" [2] in your
-  response and be sure to include substantive arguments or rationale.
+* In case of a decision to publish, the Chairs will request approval from the W3C
+  Director to publish a First Public Working Draft. In this case, if you wish your LACK
+  of support to publish to be conveyed to the Director and reviewed, please include 
+  the phrase "FORMAL OBJECTION" [2] in your response and be sure to include
+  substantive arguments or rationale.
 
 * Silence will be taken to mean there is no Formal Objection [2].
 
@@ -77,9 +75,8 @@ REMINDERS ABOUT NOTES, CONSENSUS, AND FORMAL OBJECTIONS
   content where the Working Group has not yet made a decision.
 
 * If there are Formal Objections, the Chairs plan to contact the
-  individual(s) who made the Formal Objection to see whether there are
-  changes that would address the concern and increase consensus to
-  publish.
+  individual(s) who made them to see whether there are changes that 
+  would address the concern and increase consensus to publish.
 
 [2] https://www.w3.org/2017/Process-20170301/#Consensus
 </pre>
