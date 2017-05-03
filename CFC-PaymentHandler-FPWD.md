@@ -32,7 +32,7 @@ Ian Jacobs
 PROPOSAL
 
 That the Web Payments Working Group request that the W3C Director approve the 
-above specification as a First Public Working Draft.
+above specification as a First Public Working Draft on the Recommendation Track.
 
 Please indicate one of the following in your response:
 
