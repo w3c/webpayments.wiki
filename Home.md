@@ -14,7 +14,7 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
   * [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
   * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. 
 * The Working Group has also formally published two specifications for out-of-browser payments (currently not prioritized):
-  * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://www.w3.org/TR/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
+  * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
  * See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 * The Working Group is developing a [test suite](https://w3c-test.org/submissions/3441/payment-request/); see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
 
