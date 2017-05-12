@@ -52,11 +52,11 @@ These are draft messages based on discussion.
 * Not all browsers will support the API initially on all platforms. We need to communicate clearly how to manage the transition.
 * We lack clear support materials to explain how it all fits together (or will moving forward), including third party payment apps.
 
-##Goals
+## Goals
 * Raise awareness about Payment Request API and encourage merchant adoption.
 * Gauge interest in merchant payment apps as part of the full ecosystem we are creating.
 
-##Ideas for deliverables
+## Ideas for deliverables
 * Demo site
 * Brand components (name, visual identity)
 * Video?
@@ -64,13 +64,13 @@ These are draft messages based on discussion.
 * Tools
 * Data (e.g., about conversions)
 
-##Communications
+## Communications
 
-###Venues
+### Venues
 
 * WPWG Member developer channels
 
-###Messages
+### Messages
 * Different messages for different size merchants?
 * What's the ROI?
   * Increasing Conversions
@@ -78,7 +78,7 @@ These are draft messages based on discussion.
   * Control (and various benefits that go with simpler checkout)
 * Third party app development (native, Web app) for merchant apps
 
-###Press and Analysts
+### Press and Analysts
 
 # History
 
