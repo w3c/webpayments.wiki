@@ -26,6 +26,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [8 June](https://www.w3.org/2017/06/08-wpwg-minutes)
 * [25 May](https://www.w3.org/2017/05/25-wpwg-minutes.html), [11 May](https://www.w3.org/2017/05/11-wpwg-minutes.html), [4 May](https://www.w3.org/2017/05/04-wpwg-minutes)
 * [6 April](https://www.w3.org/2017/04/06-wpwg-minutes), [13 April](https://www.w3.org/2017/04/13-wpwg-minutes)
 * [Face-to-face in Chicago](https://github.com/w3c/webpayments/wiki/FTF-March2017): [23 March](https://www.w3.org/2017/03/23-wpwg-minutes), [24 March](https://www.w3.org/2017/03/24-wpwg-minutes)
