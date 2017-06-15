@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [15 June 2017](https://github.com/w3c/webpayments/wiki/Agenda-20170615)
+- [22 June 2017](https://github.com/w3c/webpayments/wiki/Agenda-20170622)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
