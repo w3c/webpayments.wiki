@@ -1,19 +1,16 @@
-The W3C master test suite is maintained in 
-https://github.com/w3c/web-platform-tests/ and we rely in use of git as
-our version-control mechanism, so we seek contributors who ideally have
-some general familiarity/experience in working with git (but that’s not a
-hard requirement—contributors can learn git as they go)
-
-The existing tests for the Payment Request API are at
 https://github.com/w3c/web-platform-tests/tree/master/payment-request
+has existing tests for the Payment Request API.
 
-The contents of the W3C master test repo are mirrored at
-https://w3c-test.org/.
-So the tests for the Payment Request API are mirrored at
-https://w3c-test.org/payment-request
+https://w3c-test.org/payment-request is a Web mirror of those tests.
 
 You run the Payment Request API tests in a browser to check whether the browser
 passes the tests. So the tests are essentially browser tests—browser-conformance tests.
+
+The Payment Request API tests are part of the W3C master test suite
+maintained in https://github.com/w3c/web-platform-tests/ and we rely on `git` as
+our version-control mechanism, so we seek contributors who ideally have
+some general familiarity/experience in working with `git` (but that’s not a
+hard requirement—contributors can learn `git` as they go)
 
 The core of the W3C test infrastructure is a JavaScript-based test harness
 that we created, called _`testharness.js`_. The documentation for `testharness.js`
