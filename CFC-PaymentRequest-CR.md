@@ -2,7 +2,7 @@
 
 # Subject
 
-* Call for Consensus to Publish Payment Request API, Payment Method Identifiers as CRs - RESPONSE REQUESTED
+* Call for Consensus to Publish Payment Two Candidate Recommendations and a Note - RESPONSE REQUESTED
 
 # Body
 
