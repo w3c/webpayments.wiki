@@ -102,7 +102,7 @@ from the W3C Director to publish Candidate Recommendations
 (including review of any Formal Objections).
 
 * A transition request of Basic Card to Working Group Note is not expected
-to be controversial.
+to be controversial and is simpler than for a Candidate Recommendation.
 
 * A Candidate Recommendation transition request to the Director will provide information
 required by the W3C Process:
