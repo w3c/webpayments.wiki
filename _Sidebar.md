@@ -21,6 +21,7 @@ Issues
 - [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 
 Tests
+- [Testing the Payment Request API](https://github.com/w3c/webpayments/wiki/Testing-the-Payment-Request-API)
 - [Test suite](https://w3c-test.org/payment-request/)
 - [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
