@@ -19,7 +19,7 @@ is at http://web-platform-tests.org/writing-tests/testharness-api.html
 For contributors, understanding how `testharness.js` works and how to write
 tests using it is the most important requirement.
 
-The general how-to docs for W3C test contributors is at
+The general how-to docs for W3C test contributors are at
 http://web-platform-tests.org/ and
 https://github.com/w3c/web-platform-tests/blob/master/README.md has
 some other high-level getting-started info.
