@@ -10,7 +10,7 @@ The Payment Request API tests are part of the W3C master test suite
 maintained in https://github.com/w3c/web-platform-tests/ and we rely on `git` as
 our version-control mechanism, so we seek contributors who ideally have
 some general familiarity/experience in working with `git` (but that’s not a
-hard requirement—contributors can learn `git` as they go)
+hard requirement—you can learn `git` as you go).
 
 The core of the W3C test infrastructure is a JavaScript-based test harness
 that we created, called _`testharness.js`_. The documentation for `testharness.js`
