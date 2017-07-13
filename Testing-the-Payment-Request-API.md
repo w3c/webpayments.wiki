@@ -12,9 +12,9 @@ our version-control mechanism, so we seek contributors who ideally have
 some general familiarity/experience in working with `git` (but that’s not a
 hard requirement—you can learn `git` as you go).
 
-The core of the W3C test infrastructure is a JavaScript-based test harness
-that we created, called _`testharness.js`_. The documentation for `testharness.js`
-is at http://web-platform-tests.org/writing-tests/testharness-api.html
+The core of the W3C test infrastructure is a JavaScript-based test harness called
+ _`testharness.js`_. The documentation for `testharness.js` is at
+http://web-platform-tests.org/writing-tests/testharness-api.html
 
 For contributors, understanding how `testharness.js` works and how to write
 tests using it is the most important requirement.
