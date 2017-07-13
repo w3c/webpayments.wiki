@@ -17,6 +17,11 @@ https://rawgit.com/w3c/browser-payment-api/a7e1bdab27ec6ae78d56c32ec0d20ba3df03f
 Payment Method Identifiers
 https://rawgit.com/w3c/webpayments-method-identifiers/cbaf864de1d46d93ce60e34b7b3cd643073243ae/index.html?specStatus=CR&crEnd=2017-10-31&implementationReportURI=https://w3.org/tbc
 
+and the following specification as a Working Group Note:
+
+Basic Card Payment
+@@Add URL here@@
+
 We would like to thank the editors for preparing these documents.
 
 PLEASE RESPOND to the proposal by 26 July 2017 (10am ET).
@@ -28,8 +33,9 @@ Ian Jacobs
 PROPOSAL
 
 That the Web Payments Working Group request that the W3C Director
-approve the above specifications as Candidate Recommendations on
-the Recommendation Track.
+approve publication of Payment Request API and Payment Method Identifiers
+as Candidate Recommendations, and Basic Card Payment as a Working
+Group Note.
 
 Please indicate one of the following in your response:
 
@@ -59,8 +65,8 @@ About Candidate Rec Status
 Working Group's technical requirements, and has already received
 wide review. W3C publishes a Candidate Recommendation to:
 
-- signal to the wider community that it is time to do a final
-- gather implementation experience
+- signal to the wider community that it is time to do a final review.
+- gather implementation experience.
 - begin formal review by the Advisory Committee, who may recommend
   that the document be published as a W3C Recommendation, returned to
   the Working Group for further work, or abandoned.
@@ -95,7 +101,10 @@ Transition Request Following a Working Group Decision to Publish
 from the W3C Director to publish Candidate Recommendations
 (including review of any Formal Objections).
 
-* The transition request to the Director will provide information
+* A transition request of Basic Card to Working Group Note is not expected
+to be controversial.
+
+* A Candidate Recommendation transition request to the Director will provide information
 required by the W3C Process:
 https://www.w3.org/2017/Process-20170301/#candidate-rec
 
