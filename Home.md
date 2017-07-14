@@ -16,7 +16,7 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 * The Working Group has also formally published two specifications for out-of-browser payments (currently not prioritized):
   * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
  * See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
-* The Working Group is developing a [test suite](https://w3c-test.org/submissions/3441/payment-request/); for details about how you can contribute to it, see [Testing the Payment Request API](https://github.com/w3c/webpayments/wiki/Testing-the-Payment-Request-API) and see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
+* The Working Group is developing a [test suite](https://w3c-test.org/submissions/3441/payment-request/); for details about how you can contribute to it, see [the test plan for the Payment Request API](https://github.com/w3c/browser-payment-api/blob/gh-pages/test-plan.md#test-plan--payment-request-api) and see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
 
 # Experimentation and Implementation
 
