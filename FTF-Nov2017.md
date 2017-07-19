@@ -1,0 +1,6 @@
+# WPWG Face-to-Face meeting during TPAC 2017, 6-7 November
+## Logistics
+* [TPAC home](https://www.w3.org/2017/11/TPAC/)
+* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). Register before 6 October 2017.
+* [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
+## Candidate Agenda Items
