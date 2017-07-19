@@ -8,7 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [20 July 2017](https://github.com/w3c/webpayments/wiki/Agenda-20170720)
-- 6-7 November face-to-face during [TPAC 2017](https://www.w3.org/2017/11/TPAC/)
+- [6-7 Nov FTF at TPAC](https://github.com/w3c/webpayments/wiki/FTF-Nov2017)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
