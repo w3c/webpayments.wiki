@@ -29,7 +29,8 @@ Tests
 
 Adoption
 - [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ)
-- [Information for Web Developers](https://github.com/w3c/payment-request-info)
+- [For Web Developers](https://github.com/w3c/payment-request-info)
+- [For Payment Method Owners](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice) 
 - [Adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017)
 
 Previous Topics
