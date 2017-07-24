@@ -13,7 +13,7 @@ Mailing list archives
 
 Issues
 - [General](https://github.com/w3c/webpayments/issues)
-- [Payment Request API](https://github.com/w3c/browser-payment-api/issues)
+- [Payment Request API](https://github.com/w3c/payment-request/issues)
 - [Payment Method Identifiers](https://w3c.github.io/payment-method-id/issues)
 - [Basic Card Payment](https://github.com/w3c/webpayments-methods-card/issues)
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
