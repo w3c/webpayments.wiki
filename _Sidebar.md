@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [27 July 2017](https://github.com/w3c/webpayments/wiki/Agenda-20170727)
+- [10 August 2017](https://github.com/w3c/webpayments/wiki/Agenda-20170810/)
 - [6-7 Nov FTF at TPAC](https://github.com/w3c/webpayments/wiki/FTF-Nov2017)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
