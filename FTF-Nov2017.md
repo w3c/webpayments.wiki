@@ -4,3 +4,9 @@
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). Register before 6 October 2017.
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
 ## Candidate Agenda Items
+* Status of Payment Request API implementation and any feedback affecting the specification
+* Next charter
+* Payment Apps
+* Tokenized card payment method 
+* Credit transfer payment method
+* Merchant adoption strategy and resources
