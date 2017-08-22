@@ -1,1 +1,1 @@
-Test
+Notes for discussion about visual identity associated with Web payments. Questions? Contact Ian Jacobs <ij@w3.org>.
