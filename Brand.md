@@ -11,6 +11,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 * Efficiency / Speed
 * Simplicity / Convenience
 * Payment / Money
+* Security / Trust
 
 # Requirements
 * Flexible enough to work with a wide range of merchant site styles
