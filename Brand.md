@@ -5,7 +5,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 # Challenges
 * Merchant sites look different.
-* The user experience on each platform will look slightly different. Contrast this with strongly and consistently branded proprietary payment experiences.
+* The user experience on each platform (Google, Samsung, Microsoft, Mozilla, Opera, etc.) will look slightly different. Contrast this with strongly and consistently branded proprietary payment experiences.
 
 # Brand themes
 * Efficiency / Speed
