@@ -10,7 +10,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 # Brand themes
 * Efficiency / Speed
 * Simplicity / Convenience
-* Payment / money. 
+* Payment / Money
 
 # Requirements
 * Flexible enough to work with a wide range of merchant site styles
