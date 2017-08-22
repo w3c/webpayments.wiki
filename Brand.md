@@ -38,3 +38,4 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 # Other Notes
 * Start by experimenting with visual identity alone. Determine later depth of usage guidance.
+* Apparently there is a [universal currency symbol](https://en.wikipedia.org/wiki/Currency_sign_(typography))
