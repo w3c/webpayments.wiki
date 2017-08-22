@@ -32,5 +32,9 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 * PNG, SVG, and EPS.
 
+# Licensing
+
+* Available under CC-BY
+
 # Other Notes
 * Start by experimenting with visual identity alone. Determine later depth of usage guidance.
