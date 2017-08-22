@@ -40,3 +40,4 @@ Notes for discussion about visual identity associated with Web payments. Questio
 # Other Notes
 * Start by experimenting with visual identity alone. Determine later depth of usage guidance.
 * Apparently there is a [universal currency symbol](https://en.wikipedia.org/wiki/Currency_sign_(typography))
+* Ian's previous blog post [Idea for a Web Payments Visual Identity](https://www.w3.org/blog/2015/04/idea-for-a-web-payments-visual-identity/)
