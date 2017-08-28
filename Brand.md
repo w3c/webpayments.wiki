@@ -21,8 +21,8 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 # Deliverables
 
-* Visual identity(to signify payment using the standard)
-* Button, featuring visual identity and text. We anticipate the need to say something like "Pay with X" (where X may be "payment request" or some other more user-friendly term). We will need to make the text available in multiple languages.
+* Visual identity (to signify payment using the standard)
+* Button that combines visual identity with text, and that is flexible enough for different text (e.g., Buy Now or Checkout Now).
 
 # Color notes
 
