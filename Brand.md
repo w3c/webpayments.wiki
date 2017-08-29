@@ -2,6 +2,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 # Goal
 * Create a trusted visual identity for the Payment Request API user experience.
+  * Examples to draw from: RSS logo, Wifi logo, [https://www.w3.org/html/logo/ HTML5 logo]
 
 ## Non-goals
 * Create a full-on "payments brand". We are focused instead on creating a recognized mark for a feature of the Web.
@@ -46,7 +47,6 @@ Notes for discussion about visual identity associated with Web payments. Questio
 * Available under CC-BY
 
 # Other Notes
-* [https://www.w3.org/html/logo/ HTML5 logo]
 * Start by experimenting with visual identity alone. Determine later depth of usage guidance.
 * Apparently there is a [universal currency symbol](https://en.wikipedia.org/wiki/Currency_sign_(typography))
 * Ian's previous blog post [Idea for a Web Payments Visual Identity](https://www.w3.org/blog/2015/04/idea-for-a-web-payments-visual-identity/)
