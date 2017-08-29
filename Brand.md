@@ -25,7 +25,9 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 ## Second round deliverables
 
-* Design / usage guidelines
+* Landing page 
+* Design guidelines
+* Ready-made assets for common cases
 
 # Color notes
 
