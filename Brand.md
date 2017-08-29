@@ -4,7 +4,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 * Create a trusted visual identity for the Payment Request API user experience.
 
 # Challenges
-* Merchant sites look different. For example, we may want to avoid strong color choices.
+* Merchant sites look different. Does this, for example, mean we should avoid strong color choices?
 * The user experience on each platform (Google, Samsung, Microsoft, Mozilla, Opera, etc.) will look slightly different. Contrast this with strongly and consistently branded proprietary payment experiences.
 
 # Brand themes
