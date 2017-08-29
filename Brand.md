@@ -3,6 +3,9 @@ Notes for discussion about visual identity associated with Web payments. Questio
 # Goal
 * Create a trusted visual identity for the Payment Request API user experience.
 
+## Non-goals
+* Create a full-on "payments brand". We are focused instead on creating a recognized mark for a feature of the Web.
+
 # Challenges
 * Merchant sites look different. Does this, for example, mean we should avoid strong color choices?
 * The user experience on each platform (Google, Samsung, Microsoft, Mozilla, Opera, etc.) will look slightly different. Contrast this with strongly and consistently branded proprietary payment experiences.
