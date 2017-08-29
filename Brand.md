@@ -27,7 +27,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 * Landing page 
 * Design guidelines
-* Ready-made assets for common use cases
+* Ready-made assets for common use cases (code, buttons)
 
 # Color notes
 
