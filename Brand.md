@@ -23,6 +23,10 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 * Visual identity (to signify payment using the standard)
 
+## Second round deliverables
+
+* Design / usage guidelines
+
 # Color notes
 
 * Do we want to choose a standard color but promote changes to colors for easier integration into merchant sites?
