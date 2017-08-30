@@ -12,3 +12,7 @@
 * Merchant adoption strategy and resources
 * Relationship of 3DS 2.0 and PR API
 * Test Fest / CR status
+
+#Guests
+
+* Aiki Matsushita, DDS
