@@ -10,6 +10,7 @@
 * Payment Apps
 * Tokenized card payment method 
 * Credit transfer payment method
+* Interledger payment method
 * Merchant adoption strategy and resources
 * Relationship of 3DS 2.0 and PR API (Manash). Ian: And WebAuthN
 * Test Fest / CR status
