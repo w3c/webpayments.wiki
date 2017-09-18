@@ -6,6 +6,7 @@
 ## Candidate Agenda Items
 * Status of Payment Request API implementation and any feedback affecting the specification
 * Discussion of concrete v2 use cases that will determine in part the WG's next charter scope.
+* Discussion of [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
 * Payment Apps
 * Tokenized card payment method 
 * Credit transfer payment method
