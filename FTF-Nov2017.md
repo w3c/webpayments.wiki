@@ -5,7 +5,7 @@
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
 ## Candidate Agenda Items
 * Status of Payment Request API implementation and any feedback affecting the specification
-* Next charter
+* Discussion of concrete v2 use cases that will determine in part the WG's next charter scope.
 * Payment Apps
 * Tokenized card payment method 
 * Credit transfer payment method
