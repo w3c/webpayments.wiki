@@ -2,7 +2,6 @@
 
 * Every Thursday at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
-* The Payment Apps Task Force meets weekly; for details see the [Payment Apps Task Force page](https://github.com/w3c/payment-handler/wiki). The task force meets on #apps on irc.w3.org.
 * The Tokenization Task Force meets weekly; see the [tokenization task force call information](https://www.w3.org/2017/04/tokenization-tf.ics). The task force meets on #wpwg on irc.w3.org.
 
 ## Teleconference details
