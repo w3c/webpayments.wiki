@@ -7,6 +7,7 @@
 * Status of Payment Request API implementation and any feedback affecting the specification
 * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
 * Discussion of concrete new use cases that will determine in part the WG's next charter scope.
+* Discuss potential [new features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22) to Payment Request API.
 * Discussion of [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
 * Payment Apps
 * Tokenized card payment method 
