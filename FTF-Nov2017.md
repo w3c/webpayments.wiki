@@ -11,6 +11,8 @@
 * Discussion of [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
 * Payment Apps
 * Tokenized card payment method 
+  * Olivier will present Encrypted Card
+  * Mastercard on tokenization experiment?
 * Credit transfer payment method
 * Interledger payment method
 * Merchant adoption strategy and resources
