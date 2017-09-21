@@ -25,7 +25,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
-* [7 September](https://www.w3.org/2017/09/07-wpwg-minutes.html)
+* [21 September](https://www.w3.org/2017/09/21-wpwg-minutes), [7 September](https://www.w3.org/2017/09/07-wpwg-minutes.html)
 * [31 August](https://www.w3.org/2017/08/31-wpwg-minutes), [24 August](https://www.w3.org/2017/08/24-wpwg-minutes), [10 August](http://www.w3.org/2017/08/10-wpwg-minutes.html)
 * [27 July](https://www.w3.org/2017/07/27-wpwg-minutes.html), [20 July](https://www.w3.org/2017/07/20-wpwg-minutes.html)
 * [15 June](https://www.w3.org/2017/06/15-wpwg-minutes.html), [8 June](https://www.w3.org/2017/06/08-wpwg-minutes)
