@@ -18,7 +18,6 @@
 * Merchant adoption strategy and resources
 * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash).
 * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
-* [Standard test environment / defaults](https://github.com/w3c/payment-method-basic-card/issues/41)
 * Test Fest / CR status?
 
 
