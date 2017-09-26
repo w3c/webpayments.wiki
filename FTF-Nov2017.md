@@ -19,9 +19,9 @@
     * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash).
   * Credit transfer payment method
   * Interledger payment method
-* Merchant adoption strategy and resources
-* [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
-
+* Good practices
+  * Merchant adoption strategy and resources
+  * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
 
 ## Joint meetings?
 * WebAuthN?
