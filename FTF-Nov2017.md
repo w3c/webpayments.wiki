@@ -14,6 +14,7 @@
   * Recurring payments (Matt de Ganon)
   * Discount codes (Andre Lyver)
 * Payment Apps
+  * Rouslan will do a demo.
 * Payment Methods
   * Tokenized card payment method 
     * Olivier will present Encrypted Card
