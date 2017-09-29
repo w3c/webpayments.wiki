@@ -19,7 +19,7 @@
   * Tokenized card payment method 
     * Olivier will present Encrypted Card
     * Mastercard on tokenization experiment?
-    * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash has requested 1 hour on Tuesday).
+    * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash has requested 1 hour on Tuesday. May continue at IG meeting).
   * Credit transfer payment method
   * Interledger payment method (AdrianHB)
 * Good practices
