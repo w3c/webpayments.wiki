@@ -43,7 +43,7 @@
 * 12:30-13:30 Lunch
 * 13:30-15:00 Address issues that have come up
   * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
-* 15:00-15:30 Coffee break
+* 15:00-15:30 Coffee break and **start of AC meeting for AC reps**
 * 15:30-16:30 Merchant adoption
   * Merchant adoption strategy and resources
 * 16:30-17:00 Wrap-up
