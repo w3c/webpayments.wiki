@@ -36,8 +36,6 @@
   * Credit transfer payment method (Ian or Cyril)
   * Interledger payment method (AdrianHB)
   * Encrypted Card (Olivier)
-
-
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization
     * Demo (Manash/Sachin) and report on experience with network tokenization spec.
