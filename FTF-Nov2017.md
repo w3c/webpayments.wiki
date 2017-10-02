@@ -31,29 +31,24 @@
 * 18:30-late  Dinner?
 
 ## Day 2
-* 08:30-09:00
-* 09:00-10:30
-* 10:30-11:00 Coffee
-* 11:00-11:30 
-* 11:30-12:00 
-* 12:00-12:30 
-* 12:30-13:30 Lunch
-* 13:30-15:00 
-* 15:00-15:30 Coffee break
-* 15:30-16:00 
-* 16:00-17:00
-
-## Candidate Agenda Items
-* Payment Methods
-  * Tokenized card payment method 
-    * Olivier will present Encrypted Card
-    * Network Tokenization (Manash/Sachin; may have demo)
-    * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash has requested 1 hour on Tuesday. May continue at IG meeting).
-  * Credit transfer payment method
+* 08:30-09:00 Get settled
+* 09:00-10:30 Payment Methods
+  * Credit transfer payment method (Ian or Cyril)
   * Interledger payment method (AdrianHB)
-* Good practices
-  * Merchant adoption strategy and resources
+  * Encrypted Card (Olivier)
+
+
+* 10:30-11:00 Coffee
+* 11:00-12:30 Network tokenization
+    * Demo (Manash/Sachin) and report on experience with network tokenization spec.
+    * Relationship of 3DS 2.0, Web Authentication, and PR API (Manash).
+* 12:30-13:30 Lunch
+* 13:30-15:00 Address issues that have come up
   * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
+* 15:00-15:30 Coffee break
+* 15:30-16:30 Merchant adoption
+  * Merchant adoption strategy and resources
+* 16:30-17:00 Wrap-up
 
 ## Joint meetings?
 * WebAuthN?
