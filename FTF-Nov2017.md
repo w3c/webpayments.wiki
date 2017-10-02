@@ -3,6 +3,35 @@
 * [TPAC home](https://www.w3.org/2017/11/TPAC/)
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). Register before 6 October 2017.
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
+
+##  Agenda (times are local)
+### Day 1
+* 08:30-09:00 
+* 09:00-10:30 
+* 10:30-11:00 Coffee
+* 11:00-12:30 
+* 12:30-13:30 Lunch
+* 13:30-14:30 
+* 14:30-15:00 
+* 15:00-15:30 Coffee
+* 15:30-16:30 
+* 16:30-17:00 Adjourn?
+* 17:00-18:30 Break
+* 18:30-late  Dinner?
+
+## Day 2
+* 08:30-09:00
+* 09:00-10:30
+* 10:30-11:00 Coffee
+* 11:00-11:30 
+* 11:30-12:00 
+* 12:00-12:30 
+* 12:30-13:30 Lunch
+* 13:30-15:00 
+* 15:00-15:30 Coffee break
+* 15:30-16:00 
+* 16:00-17:00
+
 ## Candidate Agenda Items
 * Status of Payment Request API implementation and any feedback affecting the specification
   * Test Fest / CR status?
