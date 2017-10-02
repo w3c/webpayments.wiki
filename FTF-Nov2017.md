@@ -42,6 +42,7 @@
   * Discussion of [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
   * Recurring payments (Matt de Ganon)
   * Discount codes (Andre Lyver)
+  * Rechartering process review. (Include a WG decision to request W3M put forth a revised charter.)
 * Payment Apps
   * Rouslan will do a demo.
 * Payment Methods
