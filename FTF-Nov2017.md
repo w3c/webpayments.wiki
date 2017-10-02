@@ -39,7 +39,8 @@
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
     * Demo (Manash/Sachin) and report on experience with network tokenization spec.
-    * Relationship of 3DS 2.0, Web Authentication, and PR API
+    * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members
+    * How can 3DS 2.0 scale through PR API
 * 12:30-13:30 Lunch
 * 13:30-15:00 Address issues that have come up
   * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
