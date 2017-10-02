@@ -25,9 +25,8 @@
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
-* 15:30-16:30 
-* 16:30-17:00 Adjourn?
-* 17:00-18:30 Break
+* 15:30-17:00 Payment apps
+   * Rouslan will do a demo.
 * 18:30-late  Dinner?
 
 ## Day 2
@@ -44,18 +43,6 @@
 * 16:00-17:00
 
 ## Candidate Agenda Items
-* Status of Payment Request API implementation and any feedback affecting the specification
-  * Test Fest / CR status?
-* Rechartering ([draft charter](https://w3c.github.io/webpayments/proposals/charter-2017))
-  * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
-  * Discussion of concrete new use cases that will determine in part the WG's next charter scope.
-  * Discuss potential [new features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22) to Payment Request API.
-  * Discussion of [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
-  * Recurring payments (Matt de Ganon)
-  * Discount codes (Andre Lyver)
-  * Rechartering process review. (Include a WG decision to request W3M put forth a revised charter.)
-* Payment Apps
-  * Rouslan will do a demo.
 * Payment Methods
   * Tokenized card payment method 
     * Olivier will present Encrypted Card
