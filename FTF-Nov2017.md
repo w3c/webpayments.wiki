@@ -6,13 +6,24 @@
 
 ##  Agenda (times are local)
 ### Day 1
-* 08:30-09:00 
-* 09:00-10:30 
+* 08:30-09:00 Get settled
+* 09:00-09:15 Introductions
+* 09:15-10:30 Payment Request API
+  * Implementation status report (Zach?)
+  * Test suite status report (Marcos?)
 * 10:30-11:00 Coffee
-* 11:00-12:30 
+* 11:00-11:30 Rechartering
+  * Comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
+  * Review of rechartering process and group decision expectation
+  * Relation to discussion of next features
+  * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
+* 11:30-12:30 Payment Request API next steps
+  * Review [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
+  * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
+  * Recurring payments (Matt de Ganon)
+  * Discount codes (Andre Lyver)
 * 12:30-13:30 Lunch
-* 13:30-14:30 
-* 14:30-15:00 
+* 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
 * 15:30-16:30 
 * 16:30-17:00 Adjourn?
