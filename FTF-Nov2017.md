@@ -39,6 +39,7 @@
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
     * Demo (Manash/Sachin) and report on experience with network tokenization spec.
+    * What are the adoption interests from merchants, gateways, and payment app providers?
     * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members
     * How can 3DS 2.0 scale through PR API
 * 12:30-13:30 Lunch
