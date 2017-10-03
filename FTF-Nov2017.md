@@ -42,6 +42,7 @@
     * What are the adoption interests from merchants, gateways, and payment app providers?
     * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members
     * How can 3DS 2.0 scale through PR API
+    * Also mention: Dynamic Basic Card Payment Method idea
 * 12:30-13:30 Lunch
 * 13:30-15:00 Address issues that have come up
   * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
