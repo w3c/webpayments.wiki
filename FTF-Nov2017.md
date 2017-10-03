@@ -26,7 +26,7 @@
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
-   * Web-based payment app demo (Rouslan)
+   * Web-based payment app demo (Rouslan). Manu to show payment apps working with other browsers via polyfill.
    * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian)
 * 18:30-late  Dinner?
 
