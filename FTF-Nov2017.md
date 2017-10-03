@@ -44,8 +44,9 @@
     * How can 3DS 2.0 scale through PR API
     * Also mention: Dynamic Basic Card Payment Method idea
 * 12:30-13:30 Lunch
-* 13:30-15:00 Address issues that have come up
+* 13:30-14:30 Address issues that have come up
   * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
+* 14:30-15:00 Enumerate list of "new topics" for revised charter
 * 15:00-15:30 Coffee break and **start of AC meeting for AC reps**
 * 15:30-16:30 Merchant adoption
   * Merchant adoption strategy and resources
