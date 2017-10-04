@@ -22,6 +22,9 @@
   * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
   * Recurring payments (Matt de Ganon)
   * Discount codes (Andre Lyver)
+  * Webkit implementation topics (Andy Estes)
+    * Custom events for payment methods
+    * Fine-grained error reporting
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
