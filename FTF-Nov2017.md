@@ -10,7 +10,7 @@
 * 09:00-09:15 Introductions
 * 09:15-10:30 Payment Request API
   * Implementation status report (Zach?)
-  * Test suite status report (Marcos?)
+  * Test suite status report (Marcos)
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
   * Comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
