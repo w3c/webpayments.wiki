@@ -17,7 +17,7 @@
   * Review of rechartering process and group decision expectation
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
-* 11:30-12:30 Payment Request API next steps (AdrianHB?)
+* 11:30-12:30 Payment Request API next steps (AdrianHB)
   * Review [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
   * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
   * Recurring payments (Matt de Ganon)
