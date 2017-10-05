@@ -31,6 +31,7 @@
 * 15:30-17:00 Payment apps
    * Web-based payment app demo (Rouslan). Manu to show payment apps working with other browsers via polyfill.
    * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian)
+* 17:00-17:15 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30-late  Dinner?
 
 ## Day 2
