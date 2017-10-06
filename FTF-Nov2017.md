@@ -10,6 +10,7 @@
 * 09:00-09:15 Introductions
 * 09:15-10:30 Payment Request API
   * Implementation status report (Zach?)
+  * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
   * Test suite status report (Marcos)
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
