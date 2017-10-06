@@ -25,6 +25,7 @@
   * Webkit implementation topics (Andy Estes)
     * Custom events for payment methods
     * Fine-grained error reporting
+  * [Possible to update total and displayItems before show?](https://github.com/w3c/payment-request/issues/639)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
