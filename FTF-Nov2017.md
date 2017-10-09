@@ -21,7 +21,7 @@
   * Test suite status report (Marcos)
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
-  * Comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
+  * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
   * Review of rechartering process and group decision expectation
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
