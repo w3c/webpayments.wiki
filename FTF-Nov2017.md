@@ -22,7 +22,7 @@
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
   * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
-  * Discuss rechartering process and group decision timing
+  * Discuss rechartering process and group decision (see [milestones](https://github.com/w3c/webpayments/wiki/FTF-Nov2017#rechartering-milestones-proposed))
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
 * 11:30-12:30 Payment Request API next steps (AdrianHB)
