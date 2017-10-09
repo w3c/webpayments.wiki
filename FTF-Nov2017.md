@@ -75,7 +75,7 @@
 
 # Rechartering milestones (proposed)
 * 6-7 November: Working Group discusses new charter
-* 16 November: Call for Consensus in WG regarding new charter
+* 16 November: Call for Consensus in WG regarding new charter; announce "charter in development" to AC
 * 27 November: Working Group decision recorded 
 * 29 November: W3M discussion of new charter
 * 4 December: Start AC review of new charter until 15 January, extending WG through March 2018.
