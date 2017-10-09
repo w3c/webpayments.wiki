@@ -47,7 +47,7 @@
     * Demo (Manash/Sachin) and report on experience with network tokenization spec.
     * What are the adoption interests from merchants, gateways, and payment app providers?
     * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members
-    * How can 3DS 2.0 scale through PR API
+    * How can 3DS 2.0 scale through PR API. Note: We plan to continue this session as a [Wednesday breakout](https://www.w3.org/wiki/TPAC/2017/SessionIdeas#3DS_2.0.2C_Web_Authentication.2C_and_Payment_Request)
     * Also mention: Dynamic Basic Card Payment Method idea
 * 12:30-13:30 Lunch
 * 13:30-14:30 Address issues that have come up
