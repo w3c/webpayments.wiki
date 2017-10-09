@@ -22,7 +22,7 @@
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
   * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
-  * Review of rechartering process and group decision expectation
+  * Discuss rechartering process and group decision timing
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
 * 11:30-12:30 Payment Request API next steps (AdrianHB)
@@ -68,7 +68,15 @@
 
 ## Joint meetings?
 * WebAuthN?
-# Guests
 
+# Guests
 * Aiki Matsushita, DDS
 * Andrew Olson
+
+# Rechartering milestones (proposed)
+* 6-7 November: Working Group discusses new charter
+* 16 November: Call for Consensus in WG regarding new charter
+* 27 November: Working Group decision recorded 
+* 29 November: W3M discussion of new charter
+* 4 December: Start AC review of new charter until 15 January, extending WG through March 2018.
+* Late January or early February: Relaunch WG
