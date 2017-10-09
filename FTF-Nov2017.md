@@ -7,6 +7,7 @@
 ##  Goals
 
 * Communicate progress (on a variety of specifications)
+* Ensure shared understanding of roadmap for current deliverables
 * Identify and prioritize new topics in scope for the next Working Group charter
 * Share early adoption experience, feedback from merchants
 
