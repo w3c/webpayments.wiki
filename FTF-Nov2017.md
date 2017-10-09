@@ -4,10 +4,16 @@
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). Register before 6 October 2017.
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
 
+##  Goals
+
+* Communicate progress (on a variety of specifications)
+* Identify and prioritize new topics in scope for the next Working Group charter
+* Share early adoption experience, feedback from merchants, deployment data
+
 ##  Agenda (times are local)
 ### Monday
 * 08:30-09:00 Get settled
-* 09:00-09:15 Introductions (Names around the room)
+* 09:00-09:15 Review Goals, Quick Introductions (Names around the room)
 * 09:15-10:30 Payment Request API
   * Implementation status report (Zach?)
   * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
