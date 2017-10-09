@@ -5,7 +5,7 @@
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
 
 ##  Agenda (times are local)
-### Day 1
+### Monday
 * 08:30-09:00 Get settled
 * 09:00-09:15 Introductions
 * 09:15-10:30 Payment Request API
@@ -36,7 +36,7 @@
 * 17:00-17:15 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30-late  Dinner?
 
-## Day 2
+## Tuesday
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
   * Credit transfer payment method (Ian or Cyril)
