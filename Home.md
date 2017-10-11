@@ -37,6 +37,6 @@ Improved interoperability between payer and payee systems will offer a number of
 * Added value through machine-readable digital payment requests and payment responses.
 
 
-#[[How the Working Group Works|How-the-Working-Group-works]]
+# [[How the Working Group Works|How-the-Working-Group-works]]
 
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) hold regular [[meetings|Meetings]], for which proceedings are public. The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[how the Working Group works|How-the-Working-Group-works]].
