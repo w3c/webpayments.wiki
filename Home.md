@@ -23,6 +23,16 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
   * Issues lists for [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
 
+# Milestones
+
+The group anticipates the following:
+
+* Payment Request API: Recommendation by end of Q2 2018.
+* Payment Method Identifiers: Recommendation by end of Q2 2018.
+* Basic Card Payment: Finalized Group Note by Q1 2018.
+* Payment Handler API: Candidate Recommendation by Q3 2018
+* Payment Method Manifest: First Public Working Draft by Q4 2017
+
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
 
