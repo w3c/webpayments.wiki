@@ -13,8 +13,6 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
   * [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/), which payment method owners publish to describe the software ecosystem for a payment method.
   * [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
   * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. 
-* The Working Group has also formally published two specifications for out-of-browser payments (currently not prioritized):
-  * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
  * See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 * The Working Group is developing a [test suite](https://w3c-test.org/submissions/3441/payment-request/); for details about how you can contribute to it, see [the test plan for the Payment Request API](https://github.com/w3c/payment-request/blob/gh-pages/test-plan.md#test-plan--payment-request-api) and see the [July 2016 presentation](https://docs.google.com/presentation/d/1zxqJfXcJR6hH74wYlBTzwNMSoQFUFYmqqeKlFec4LNM/pub?start=false&loop=false&delayms=3000#slide=id.p) on testing strategy.
 
@@ -40,3 +38,9 @@ Improved interoperability between payer and payee systems will offer a number of
 # [[How the Working Group Works|How-the-Working-Group-works]]
 
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) hold regular [[meetings|Meetings]], for which proceedings are public. The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[how the Working Group works|How-the-Working-Group-works]].
+
+# Parked Deliverables
+
+These documents are no longer in active development:
+
+* [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
