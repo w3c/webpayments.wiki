@@ -32,6 +32,10 @@ The group anticipates the following:
 * Basic Card Payment: Finalized Group Note by Q1 2018.
 * Payment Handler API: Candidate Recommendation by Q3 2018
 * Payment Method Manifest: First Public Working Draft by Q4 2017
+* Credit Transfer: to be determined during TPAC 2017
+* Tokenized Card Payment: to be determined during TPAC 2017
+* Encrypted Card Payment: to be determined during TPAC 2017
+* Interledger Payment: to be determined during TPAC 2017
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
