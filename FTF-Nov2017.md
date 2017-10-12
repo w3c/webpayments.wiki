@@ -31,7 +31,7 @@
   * Recurring payments (Matt de Ganon)
   * Discount codes (Andre Lyver)
   * Webkit implementation topics (Andy Estes)
-    * Custom events for payment methods
+    * Custom events for payment methods (see [proposal from Rouslan](https://lists.w3.org/Archives/Public/public-payments-wg/2017Oct/0013.html))
     * Fine-grained error reporting
   * [Possible to update total and displayItems before show?](https://github.com/w3c/payment-request/issues/639)
 * 12:30-13:30 Lunch
