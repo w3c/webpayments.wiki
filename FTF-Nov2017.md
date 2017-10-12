@@ -39,7 +39,7 @@
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
    * Web-based payment app demo (Rouslan). Manu to show payment apps working with other browsers via polyfill.
-   * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian)
+   * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
    * Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. (Zach)
 * 17:00-17:15 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30-late  Dinner?
