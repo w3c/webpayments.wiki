@@ -50,7 +50,7 @@
 * 09:00-10:30 Payment Methods
   * Credit transfer payment method (Ian or Cyril)
   * Interledger payment method (AdrianHB)
-  * Encrypted Card (Olivier)
+  * [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
     * Demo (Manash/Sachin) and report on experience with [network tokenization spec](https://w3c.github.io/webpayments-methods-tokenization/index.html).
