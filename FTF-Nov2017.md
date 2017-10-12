@@ -49,7 +49,7 @@
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
   * Credit transfer payment method (Ian or Cyril)
-  * Interledger payment method (AdrianHB)
+  * [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
   * [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
