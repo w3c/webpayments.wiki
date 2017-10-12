@@ -48,7 +48,7 @@
 ## Tuesday
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
-  * Credit transfer payment method (Ian or Cyril)
+  * Credit transfer payment method (Cyril and Ian). See [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) and the [PISP Credit Payment](https://w3c.github.io/payment-method-pisp-credit/).
   * [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
   * [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
 * 10:30-11:00 Coffee
