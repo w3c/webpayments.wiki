@@ -34,6 +34,7 @@
     * Custom events for payment methods (see [proposal from Rouslan](https://lists.w3.org/Archives/Public/public-payments-wg/2017Oct/0013.html))
     * Fine-grained error reporting
   * [Possible to update total and displayItems before show?](https://github.com/w3c/payment-request/issues/639)
+  * [PR API support for billing address?](https://github.com/w3c/payment-request/issues/27#issuecomment-337064813)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
