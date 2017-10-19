@@ -77,6 +77,7 @@
 * Aiki Matsushita, DDS
 * Andrew Olson
 * Ryan Watkins (MC)
+* Etienne Bomcke
 
 # Rechartering milestones (proposed)
 * 6-7 November: Working Group discusses new charter
