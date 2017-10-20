@@ -18,7 +18,7 @@
 * 09:15-10:30 Payment Request API
   * Implementation status report (Zach?)
   * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
-  * Test suite status report (Marcos)
+  * Test suite status report (Marcos). How are manual tests being handled? Do we have guidance for users of the API on testing their code?
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
   * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
