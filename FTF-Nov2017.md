@@ -1,7 +1,7 @@
 # WPWG Face-to-Face meeting during TPAC 2017, 6-7 November
 ## Logistics
 * [TPAC home](https://www.w3.org/2017/11/TPAC/)
-* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). ([Who registered](https://github.com/w3c/payment-request-info/wiki/FAQ#how-do-merchants-know-which-payment-apps-the-user-has))
+* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). ([Who registered](https://www.w3.org/2002/09/wbs/35125/TPAC2017/registrants))
 * [Hotel information](https://www.w3.org/2017/11/TPAC/#venue)
 
 ##  Goals
