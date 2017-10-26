@@ -59,10 +59,9 @@
     * How can 3DS 2.0 scale through PR API. Note: We plan to continue this session as a [Wednesday breakout](https://www.w3.org/wiki/TPAC/2017/SessionIdeas#3DS_2.0.2C_Web_Authentication.2C_and_Payment_Request)
     * Also mention: Dynamic Basic Card Payment Method idea
 * 12:30-13:30 Lunch
-* 13:30-14:30 Address issues that have come up
-  * Data privacy; see [issue 641](https://github.com/w3c/payment-request/issues/641) and [issue 629](https://github.com/w3c/payment-request/issues/629) and [issue 632](https://github.com/w3c/payment-request/issues/632).
-
-[Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
+* 13:30-14:30 Address issues that have come up. 
+    * Data privacy; see [issue 641](https://github.com/w3c/payment-request/issues/641) and [issue 629](https://github.com/w3c/payment-request/issues/629) and [issue 632](https://github.com/w3c/payment-request/issues/632).
+    * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
 * 14:30-15:00 Enumerate list of "new topics" for revised charter
 * 15:00-15:30 Coffee break and **start of AC meeting for AC reps**
 * 15:30-16:30 Merchant adoption
