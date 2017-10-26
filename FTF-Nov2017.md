@@ -69,7 +69,9 @@
 * 15:00-15:30 Coffee break and **start of AC meeting for AC reps**
 * 15:30-16:30 Merchant adoption
   * Merchant adoption strategy and resources
-* 16:30-16:45: Next face-to-face meeting. TPAC 2018 is in Lyon 22-26 October 2018.
+* 16:30-16:45: Next face-to-face meetings. 
+  * Asia between Q2/Q3 2018?
+  * TPAC 2018 is in Lyon 22-26 October 2018.
 * 16:45-17:00 Wrap-up
 
 ## Joint meetings?
