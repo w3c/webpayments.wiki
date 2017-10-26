@@ -16,7 +16,7 @@
 * 08:30-09:00 Get settled
 * 09:00-09:15 Review Goals, Quick Introductions (Names around the room)
 * 09:15-10:30 Payment Request API
-  * Implementation status report (Zach?)
+  * Implementation status report
   * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
   * Test suite status report (Marcos). How are manual tests being handled? Do we have guidance for users of the API on testing their code?
 * 10:30-11:00 Coffee
@@ -44,7 +44,7 @@
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
    * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
-   * Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. (Zach)
+   * Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD.
 * 17:00-17:15 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30-late  Dinner?
 
