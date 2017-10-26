@@ -67,12 +67,12 @@
     * [Data privacy protections](https://github.com/w3c/payment-request/pull/628#issuecomment-331249756)
 * 14:30-15:00 Enumerate list of "new topics" for revised charter (Ian)
 * 15:00-15:30 Coffee break and **start of AC meeting for AC reps**
-* 15:30-16:30 Merchant adoption (Ian, Molly)
+* 15:30-16:00 Merchant adoption (Ian, Molly)
   * Merchant adoption strategy and resources
-* 16:30-16:45: Next face-to-face meetings. 
+* 16:00-16:30: Next face-to-face meetings. 
   * Asia between Q2/Q3 2018?
   * TPAC 2018 is in Lyon 22-26 October 2018.
-* 16:45-17:00 Wrap-up
+* 16:30-17:00 Wrap-up
 
 ## Joint meetings?
 * WebAuthN?
