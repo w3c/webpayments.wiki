@@ -39,7 +39,8 @@
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
-   * Web-based payment app demo (Rouslan). Manu to show payment apps working with other browsers via polyfill.
+   * Web-based payment app demo (Rouslan). 
+   * [Web Payments Polyfill](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit) - [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/), [Video](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
    * Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
    * Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. (Zach)
 * 17:00-17:15 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
