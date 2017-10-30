@@ -44,7 +44,7 @@
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
    * 35 minutes: Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
-   * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD.
+   * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. (Rouslan)
 * 17:00-17:15 QR Code demo
 * 17:15-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30-late  Dinner?
