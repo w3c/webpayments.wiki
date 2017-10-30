@@ -10,6 +10,7 @@
 * Ensure shared understanding of roadmap for current deliverables
 * Identify and prioritize new topics in scope for the next Working Group charter
 * Share early adoption experience, feedback from merchants
+* Determine next face-to-face meeting regions and approximate dates
 
 ##  Agenda (times are local)
 ### Monday
