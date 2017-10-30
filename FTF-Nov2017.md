@@ -18,8 +18,10 @@
 * 09:00-09:15 Review Goals, Quick Introductions (Names around the room)
 * 09:15-10:30 Payment Request API
   * Implementation status report
-  * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
   * Test suite status report (Marcos). How are manual tests being handled? Do we have guidance for users of the API on testing their code?
+  * [Marcos' CR exit todo list](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
+  * Issues
+     * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
 * 10:30-11:00 Coffee
 * 11:00-11:30 Rechartering (NickTR)
   * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
