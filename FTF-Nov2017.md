@@ -54,7 +54,7 @@
 ## Tuesday
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
-  * 25 minutes: Credit transfer payment method (Cyril and Ian). See [Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/) and the [PISP Credit Payment](https://w3c.github.io/payment-method-pisp-credit/). MattS may share experiences with the APIs.
+  * 25 minutes: Credit transfer payment method (Matt and Cyril). ([Slides](https://www.w3.org/2017/Talks/ct-20171107/)
   * 25 minutes: [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
   * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
 * 10:30-11:00 Coffee
