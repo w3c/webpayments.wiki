@@ -90,6 +90,7 @@
 * Etienne Bomcke
 * Jeff Gipson
 * George Danforth
+* James MacWhyte
 
 # Rechartering milestones (proposed)
 * 6-7 November: Working Group discusses new charter
