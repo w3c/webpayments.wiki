@@ -49,7 +49,7 @@
    * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. (Rouslan)
 * 17:00-17:15 QR Code demo
 * 17:15-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
-* 18:30-late  Dinner?
+* 18:30 Farm and Vine Bistro
 
 ## Tuesday
 * 08:30-09:00 Get settled
