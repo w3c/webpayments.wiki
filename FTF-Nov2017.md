@@ -91,6 +91,7 @@
 * Jeff Gipson
 * George Danforth
 * James MacWhyte
+* Jason Dominicak
 
 # Rechartering milestones (proposed)
 * 6-7 November: Working Group discusses new charter
