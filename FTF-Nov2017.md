@@ -91,6 +91,7 @@
 * Jeff Gipson
 * George Danforth
 * James MacWhyte
+* Aaron Voisine
 * Rahul Deshpande
 * Brian Piel
 * Robert Reany
