@@ -91,6 +91,9 @@
 * Jeff Gipson
 * George Danforth
 * James MacWhyte
+* Rahul Deshpande
+* Brian Piel
+* Robert Reany
 
 
 # Rechartering milestones (proposed)
