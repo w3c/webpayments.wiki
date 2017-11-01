@@ -40,7 +40,7 @@
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
-   * 20 minutes: Web-based payment app demo (Rouslan). 
+   * 20 minutes: Web-based payment app demo (Rouslan and Manash) + questions raised through implementation.
    * 20 minutes: Web Payments Polyfill ([slides](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit)) (Manu)
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
