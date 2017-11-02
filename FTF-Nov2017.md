@@ -85,16 +85,16 @@
 
 # Guests
 * Aiki Matsushita, DDS
-* Andrew Olson
-* Ryan Watkins (MC)
-* Etienne Bomcke
-* Jeff Gipson
-* George Danforth
-* James MacWhyte
-* Aaron Voisine
-* Rahul Deshpande
-* Brian Piel
-* Robert Reany
+* Ryan Watkins, MasterCard
+* Etienne Bomcke, Ingenico
+* Jeff Gipson, Pulse
+* George Danforth, Pulse
+* James MacWhyte, Bread
+* Aaron Voisine, Bread
+* Rahul Deshpande, 3DS 2.0
+* Brian Piel, 3DS 2.0
+* Robert Reany, 3DS 2.0
+* Jayakumar Krishnasamy, CA Technologies
 
 
 # Rechartering milestones (proposed)
