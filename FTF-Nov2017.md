@@ -55,7 +55,7 @@
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
   * 25 minutes: Credit transfer payment method (Matt and Cyril). ([Slides](https://www.w3.org/2017/Talks/ct-20171107/))
-  * 25 minutes: [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
+  * 25 minutes: Demo of [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
   * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
