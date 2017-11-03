@@ -42,6 +42,13 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 * PNG, SVG, and EPS.
 
+# FAQ
+The following FAQ questions are derived from the [HTML5 logo FAQ](https://www.w3.org/html/logo/faq.html)
+
+## What does the logo represent?
+
+This logo communicates to the user that a particular user action (such as clicking on a button) will invoke a streamlined payment experience facilitated by the browser.
+
 # Licensing
 
 * Available under CC-BY
