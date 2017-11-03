@@ -81,9 +81,6 @@
   * For discussion: moving HTTP payment specs to NOTE, to simplify the PAG process.
 * 16:45-17:00 Wrap-up (Nick)
 
-## Joint meetings?
-* WebAuthN?
-
 # Guests
 * Aiki Matsushita, DDS
 * Ryan Watkins, MasterCard
