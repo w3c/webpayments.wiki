@@ -93,6 +93,7 @@
 * Brian Piel, 3DS 2.0
 * Robert Reany, 3DS 2.0
 * Jayakumar Krishnasamy, CA Technologies
+* Young Yang, Wells Fargo
 
 
 # Rechartering milestones (proposed)
