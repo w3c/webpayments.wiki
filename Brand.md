@@ -2,7 +2,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 # Goal
 * Create a trusted visual identity for the Payment Request API user experience.
-  * Examples: [RSS logo](https://en.wikipedia.org/wiki/RSS), [Wifi logo](https://qph.ec.quoracdn.net/main-qimg-5720273bd9b248d6d889d8c6524054f3), [HTML5 logo](https://www.w3.org/html/logo/)
+  * Examples: [RSS logo](https://en.wikipedia.org/wiki/RSS), [HTML5 logo](https://www.w3.org/html/logo/)
 
 ## Non-goals
 * Create a full-on "payments brand". We are focused instead on creating a recognized mark for a feature of the Web.
