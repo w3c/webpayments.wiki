@@ -42,10 +42,10 @@
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
    * 20 minutes: Web-based payment app demo ([Rouslan](https://docs.google.com/presentation/d/1hVtZdC66y6OTN3N5B1tURgSn5plbrPRmXoYke-WwqYs) and Manash) + questions raised through implementation.
+   * 35 minutes: Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
    * 20 minutes: Web Payments Polyfill ([slides](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit)) (Manu)
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
-   * 35 minutes: Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
    * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
    * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. ([Rouslan](https://docs.google.com/presentation/d/1FY3mvlkR3ftxefRYH54fIWdCmLUAmuvexyIaeJgIikQ))
 * 17:00-17:15 QR Code demo
