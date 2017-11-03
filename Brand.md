@@ -42,6 +42,11 @@ Notes for discussion about visual identity associated with Web payments. Questio
 
 * PNG, SVG, and EPS.
 
+# Other Notes
+* Start by experimenting with visual identity alone. Determine later depth of usage guidance.
+* Apparently there is a [universal currency symbol](https://en.wikipedia.org/wiki/Currency_sign_(typography))
+* Ian's previous blog post [Idea for a Web Payments Visual Identity](https://www.w3.org/blog/2015/04/idea-for-a-web-payments-visual-identity/)
+
 # FAQ
 The following FAQ questions are derived from the [HTML5 logo FAQ](https://www.w3.org/html/logo/faq.html)
 
@@ -49,11 +54,26 @@ The following FAQ questions are derived from the [HTML5 logo FAQ](https://www.w3
 
 This logo communicates to the user that a particular user action (such as clicking on a button) will invoke a streamlined payment experience facilitated by the browser.
 
-# Licensing
+## How is this work licensed?
 
-* Available under CC-BY
+The logo and buttons are licensed under Creative Commons Attribution 3.0 Unported
 
-# Other Notes
-* Start by experimenting with visual identity alone. Determine later depth of usage guidance.
-* Apparently there is a [universal currency symbol](https://en.wikipedia.org/wiki/Currency_sign_(typography))
-* Ian's previous blog post [Idea for a Web Payments Visual Identity](https://www.w3.org/blog/2015/04/idea-for-a-web-payments-visual-identity/)
+## The license says I need to attribute my usage or derivative work. Who do I attribute this to?
+
+This work is attributed to the W3C. Suggested markup: <span>HTML5 Logo by <a href="http://www.w3.org/"><abbr title="World Wide Web Consortium">W3C</abbr></a></span>.
+
+## Can I put this logo on stickers, t-shirts, etc?
+
+Yes, please, we encourage creative uses of the logo! Be creative, have fun, and show your support. (See the earlier question on how the logo is licensed.)
+
+## What are the original colors?
+
+@@TBD
+
+## Can I change the colors and size of the logo?
+
+Yes. (See the earlier question on how the logo is licensed.)
+
+## I have a question, who can I contact?
+
+Please send comments to site-comments@w3.org
