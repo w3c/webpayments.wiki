@@ -96,7 +96,7 @@
 
 
 # Rechartering milestones (proposed)
-* 6-7 November: Working Group discusses new charter
+* 6-7 November: Working Group discusses [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
 * 16 November: Call for Consensus in WG regarding new charter; announce "charter in development" to AC
 * 27 November: Working Group decision recorded 
 * 29 November: W3M discussion of new charter
