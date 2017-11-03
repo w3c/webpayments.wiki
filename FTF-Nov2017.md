@@ -76,10 +76,10 @@
 * 16:00-16:30: Next face-to-face meetings (Ian)
   * Asia between Q2/Q3 2018?
   * TPAC 2018 is in Lyon 22-26 October 2018.
-* 16:30-16:45: PAG planning
+* 16:30-16:35: PAG planning
   * In response to exclusions we will launch a PAG after TPAC.
   * For discussion: moving HTTP payment specs to NOTE, to simplify the PAG process.
-* 16:45-17:00 Wrap-up (Nick)
+* 16:35-17:00 Wrap-up (Nick)
 
 # Guests
 * Aiki Matsushita, DDS
