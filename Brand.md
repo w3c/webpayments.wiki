@@ -56,7 +56,7 @@ This logo communicates to the user that a particular user action (such as clicki
 
 ## How is this work licensed?
 
-The logo and buttons are licensed under Creative Commons Attribution 3.0 Unported
+@TBD
 
 ## The license says I need to attribute my usage or derivative work. Who do I attribute this to?
 
