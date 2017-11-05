@@ -97,6 +97,7 @@
 * Robert Reany, 3DS 2.0
 * Jayakumar Krishnasamy, CA Technologies
 * Young Yang, Wells Fargo
+* Hayato Watanabe, Hamamatsu Shinkin Bank
 
 
 # Rechartering milestones (proposed)
