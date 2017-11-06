@@ -50,8 +50,7 @@
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
    * [Issue 645](https://github.com/w3c/payment-request/issues/645) and [issue 639](https://github.com/w3c/payment-request/issues/639) from Stripe
    * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. ([Rouslan](https://docs.google.com/presentation/d/1FY3mvlkR3ftxefRYH54fIWdCmLUAmuvexyIaeJgIikQ))
-* 17:00-17:15 QR Code demo
-* 17:15-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
+* 17:00-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30 Farm and Vine Bistro
 
 ## Tuesday
