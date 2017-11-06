@@ -18,7 +18,8 @@
 * 09:00-09:15 Review Goals, Quick Introductions (Names around the room). Dinner count.
 * 09:15-10:30 Payment Request API
   * Implementation status report ([Rouslan](https://docs.google.com/presentation/d/1ADrky3QbO8E6obGCiRrfY8H6qqPE1YQLvRK90bk05GI) & others)
-  * ApplePay with PR API demo.
+  * ApplePay with PR API demo (Andy Estes)
+  * Firefox with PR API demo (Marcos)
   * Test suite status report (Marcos). How are manual tests being handled? Do we have guidance for users of the API on testing their code?
   * [Marcos' CR exit todo list](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
 * 10:30-11:00 Coffee
