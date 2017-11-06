@@ -27,6 +27,7 @@
   * Discuss rechartering process and group decision (see [milestones](https://github.com/w3c/webpayments/wiki/FTF-Nov2017#rechartering-milestones-proposed))
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
+  * [HTTP payments](https://lists.w3.org/Archives/Public/public-payments-wg/2017Nov/0007.html) (AdrianHB)
 * 11:30-12:30 Payment Request API next steps (AdrianHB)
   * Review [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
   * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
@@ -38,7 +39,6 @@
     * Address validation after payment authorization.
   * [Possible to update total and displayItems before show?](https://github.com/w3c/payment-request/issues/639)
   * [PR API support for billing address?](https://github.com/w3c/payment-request/issues/27#issuecomment-337064813)
-  * [HTTP payments](https://lists.w3.org/Archives/Public/public-payments-wg/2017Nov/0007.html) (AdrianHB)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
 * 15:00-15:30 Coffee
