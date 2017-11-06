@@ -15,7 +15,7 @@
 ##  Agenda (times are local)
 ### Monday
 * 08:30-09:00 Get settled
-* 09:00-09:15 Review Goals, Quick Introductions (Names around the room)
+* 09:00-09:15 Review Goals, Quick Introductions (Names around the room). Dinner count.
 * 09:15-10:30 Payment Request API
   * Implementation status report ([Rouslan](https://docs.google.com/presentation/d/1ADrky3QbO8E6obGCiRrfY8H6qqPE1YQLvRK90bk05GI) & others)
   * ApplePay with PR API demo.
