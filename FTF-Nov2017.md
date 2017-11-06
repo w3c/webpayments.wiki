@@ -22,7 +22,7 @@
   * Test suite status report (Marcos). How are manual tests being handled? Do we have guidance for users of the API on testing their code?
   * [Marcos' CR exit todo list](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
 * 10:30-11:00 Coffee
-* 11:00-11:30 Rechartering (NickTR) [Slides](https://drive.google.com/file/d/0B0Xnna_l7LZdcXhEdlNBb0VTaVE/view?usp=sharing)
+* 11:00-11:30 Rechartering (NickTR) [[Slides]](https://drive.google.com/file/d/0B0Xnna_l7LZdcXhEdlNBb0VTaVE/view?usp=sharing)
   * Review any comments on [draft charter](https://w3c.github.io/webpayments/proposals/charter-2017)
   * Discuss rechartering process and group decision (see [milestones](https://github.com/w3c/webpayments/wiki/FTF-Nov2017#rechartering-milestones-proposed))
   * Relation to discussion of next features
