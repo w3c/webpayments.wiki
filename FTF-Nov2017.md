@@ -38,7 +38,6 @@
     * Address validation after payment authorization.
   * [Possible to update total and displayItems before show?](https://github.com/w3c/payment-request/issues/639)
   * [PR API support for billing address?](https://github.com/w3c/payment-request/issues/27#issuecomment-337064813)
-  * [Issue 645](https://github.com/w3c/payment-request/issues/645) and [issue 639](https://github.com/w3c/payment-request/issues/639) from Stripe
   * [HTTP payments](https://lists.w3.org/Archives/Public/public-payments-wg/2017Nov/0007.html) (AdrianHB)
 * 12:30-13:30 Lunch
 * 13:30-15:00 Payment Request API next steps (continued)
@@ -49,7 +48,7 @@
    * 20 minutes: Web Payments Polyfill ([slides](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit)) (Manu)
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
-   * [Timing of canMakePayment before show](https://github.com/w3c/payment-request/issues/639#issuecomment-334801601) (Jenan and Rouslan)
+   * [Issue 645](https://github.com/w3c/payment-request/issues/645) and [issue 639](https://github.com/w3c/payment-request/issues/639) from Stripe
    * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. ([Rouslan](https://docs.google.com/presentation/d/1FY3mvlkR3ftxefRYH54fIWdCmLUAmuvexyIaeJgIikQ))
 * 17:00-17:15 QR Code demo
 * 17:15-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
