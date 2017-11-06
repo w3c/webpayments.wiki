@@ -30,7 +30,6 @@
 * 11:30-12:30 Payment Request API next steps (AdrianHB)
   * Review [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
   * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
-  * Card on File (Matt de Ganon)
   * Discount codes (Andre Lyver)
   * Webkit implementation topics (Andy Estes)
     * Custom events for payment methods (see [proposal from Rouslan](https://lists.w3.org/Archives/Public/public-payments-wg/2017Oct/0013.html))
