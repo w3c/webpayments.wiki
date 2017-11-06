@@ -28,7 +28,7 @@
   * Relation to discussion of next features
   * [Specification versioning](https://github.com/w3c/payment-request/issues/625) (Marcos)
   * [HTTP payments](https://lists.w3.org/Archives/Public/public-payments-wg/2017Nov/0007.html) (AdrianHB)
-* 11:30-12:30 Payment Request API next steps (AdrianHB)
+* 11:30-12:30 Payment Request API next steps (AdrianHB)[[Slides]](https://adrianhopebailie.github.io/downloads/tpac2017-next-steps.pptx)
   * Review [postponed issues](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Priority%3A+Postponed%22) and relation to charter scope
   * Review [candidate features](https://github.com/w3c/payment-request/issues?q=is%3Aopen+is%3Aissue+label%3A%22Future+Candidate+Feature%22)
   * Discount codes (Andre Lyver)
