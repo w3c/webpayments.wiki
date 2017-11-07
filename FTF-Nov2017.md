@@ -3,6 +3,7 @@
 ## Minutes
 
 * [6 November](https://www.w3.org/2017/11/06-wpwg-minutes.html)
+* [7 November](https://www.w3.org/2017/11/07-wpwg-minutes.html)
 
 ## Logistics
 * [TPAC home](https://www.w3.org/2017/11/TPAC/)
