@@ -50,7 +50,7 @@
 * 15:00-15:30 Coffee
 * 15:30-17:00 Payment apps
    * 20 minutes: Web-based payment app demo ([Rouslan](https://docs.google.com/presentation/d/1hVtZdC66y6OTN3N5B1tURgSn5plbrPRmXoYke-WwqYs) and Manash) + questions raised through implementation.
-   * 35 minutes: Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian; [draft slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
+   * 35 minutes: Review [payment app issues](https://github.com/w3c/payment-handler/issues) (Ian [slides](http://www.w3.org/2017/Talks/tpac2017-payment-apps/tpac2017-apps.pptx))
    * 20 minutes: Web Payments Polyfill ([slides](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit)) (Manu)
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
@@ -65,7 +65,7 @@
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
     * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
-    * Demo (Manash/Sachin) and report on experience. See [tokenized card wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki/Tokenized-Card) and slightly different draft[network tokenization spec](https://w3c.github.io/webpayments-methods-tokenization/index.html).
+    * Demo (Manash/Sachin) and report on experience. See [tokenized card wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki/Tokenized-Card) and slightly different draft [network tokenization spec](https://w3c.github.io/webpayments-methods-tokenization/index.html).
     * What are the adoption interests from merchants, gateways, and payment app providers? ([slides](http://www.w3.org/2017/Talks/mc-tpac2017.pptx))
     * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members ([slides](http://www.w3.org/2017/Talks/emv-3ds-w3c.pptx))
     * How can 3DS 2.0 scale through PR API. Note: We plan to continue this session as a [Wednesday breakout](https://www.w3.org/wiki/TPAC/2017/SessionIdeas#3DS_2.0.2C_Web_Authentication.2C_and_Payment_Request)
