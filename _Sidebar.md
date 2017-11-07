@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [6-7 Nov FTF at TPAC](https://github.com/w3c/webpayments/wiki/FTF-Nov2017)
+- Face-to-face during TPAC 2018 (22-26 Oct)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
