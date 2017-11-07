@@ -49,13 +49,12 @@
    * 20 minutes: Web Payments Polyfill ([slides](https://docs.google.com/presentation/d/12NP7fviZz04A_i1lYX78knZ9GvLQlCK5mRAeaJV1WkM/edit)) (Manu)
      * Demos: [Payment App](https://payment-handler.demo.digitalbazaar.com/) and [Merchant](https://payment-merchant.demo.digitalbazaar.com/)
      * Videos: [All Polyfill Demos](https://www.youtube.com/watch?v=Yb-gWT1t1Rg)
-   * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. ([Rouslan](https://docs.google.com/presentation/d/1FY3mvlkR3ftxefRYH54fIWdCmLUAmuvexyIaeJgIikQ))
-* 17:00-17:30 Review and adjust tomorrow's agenda. Ensure contentious topics covered before 3pm
 * 18:30 Farm and Vine Bistro
 
 ## Tuesday
 * 08:30-09:00 Get settled
 * 09:00-10:30 Payment Methods
+  * 10 minutes: Getting [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) to FPWD. ([Rouslan](https://docs.google.com/presentation/d/1FY3mvlkR3ftxefRYH54fIWdCmLUAmuvexyIaeJgIikQ))
   * 25 minutes: Credit transfer payment method (Matt and Cyril). ([Slides](https://www.w3.org/2017/Talks/ct-20171107/) and demo)
   * 25 minutes: Demo of [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB)
   * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
