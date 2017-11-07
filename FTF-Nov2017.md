@@ -1,4 +1,9 @@
 # WPWG Face-to-Face meeting during TPAC 2017, 6-7 November
+
+## Minutes
+
+* [6 November](https://www.w3.org/2017/11/06-wpwg-minutes.html)
+
 ## Logistics
 * [TPAC home](https://www.w3.org/2017/11/TPAC/)
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2017/). ([Who registered](https://www.w3.org/2002/09/wbs/35125/TPAC2017/registrants))
