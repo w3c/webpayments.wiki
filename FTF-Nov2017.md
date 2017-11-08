@@ -65,7 +65,7 @@
   * 25 minutes: Demo of [Interledger payment method](https://w3c.github.io/webpayments/proposals/interledger-payment-method.html) (AdrianHB) [[slides](http://www.w3.org/2017/Talks/ilp-tpac2017.pdf)]
 * 10:30-11:00 Coffee
 * 11:00-12:30 Network tokenization (Manash)
-    * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier)
+    * 25 minutes: [Encrypted Card](https://github.com/w3c/webpayments-methods-tokenization/wiki/encrypted_card) (Olivier) [[slides](http://www.w3.org/2017/Talks/encrypted-card.pdf)]
     * Demo (Manash/Sachin) and report on experience. See [tokenized card wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki/Tokenized-Card) and slightly different draft [network tokenization spec](https://w3c.github.io/webpayments-methods-tokenization/index.html). ([slides](http://www.w3.org/2017/Talks/mc-tpac2017.pptx))
     * 3DS 2.0, UX, Regulatory overview, Benefits to W3C members ([slides](http://www.w3.org/2017/Talks/emv-3ds-w3c.pptx))
        * How can 3DS 2.0 scale through PR API. Note: We plan to continue this session as a [Wednesday breakout](https://www.w3.org/wiki/TPAC/2017/SessionIdeas#3DS_2.0.2C_Web_Authentication.2C_and_Payment_Request)
