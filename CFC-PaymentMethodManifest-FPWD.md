@@ -9,7 +9,9 @@
 <pre>
 Dear Web Payments Working Group Participants,
 
-At the Chicago face-to-face meeting there we discussed [1] issuing a Call for Consensus (CfC) to publish Payment Method Manifest as a First Public Working Draft. 
+At the TPAC face-to-face meeting there we discussed [1] issuing a 
+Call for Consensus (CfC) to publish Payment Method Manifest as a 
+First Public Working Draft. 
 
 This is a Call for Consensus to publish:
 
@@ -17,7 +19,7 @@ This is a Call for Consensus to publish:
  https://w3c.github.io/payment-method-manifest/
 
  Source
- https://github.com/w3c/payment-method-manifest/commit/471fe365d6660a5499cda7c1ba83e19984a1d085#diff-eacf331f0ffc35d4b482f1d15a887d3b
+ https://github.com/w3c/payment-method-manifest/commit/471fe365d6660a5499cda7c1ba83e19984a1d085
 
 We would like to thank the editors for preparing this document.
 
