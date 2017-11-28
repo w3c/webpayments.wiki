@@ -1,5 +1,11 @@
 _WPWG participants are welcome to noodle on status section text for the "Web Payments HTTP API 1.0" if we decide to publish it as a group Note. Questions? Contact Ian Jacobs._
 
+Ian's goals in this draft:
+
+* Explain the context for publication as a Note so that future readers will know what happened and what can or should not be done with the specification.
+* Reduce the content to let the reader focus on the context.
+* Make it easy for readers looking for the actual content of the spec to find it (one link away).
+
 # Abstract
 
 This document outlines how to register payment applications, create payment requests, and reply with payment responses using a standard HTTP API.
