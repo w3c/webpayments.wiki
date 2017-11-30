@@ -22,7 +22,7 @@ Notes for discussion about visual identity associated with Web payments. Questio
 * Flexible enough to work with different platform branding
 * Identity should work on a checkout page where it is the only "buy" button, as well as on a checkout page with more than one brand.
 * Needs to scale well to small sizes.
-* Should stand along without words
+* A version should stand alone without words
 * Global: not specific to any currency or payment method.
 
 # Deliverables
