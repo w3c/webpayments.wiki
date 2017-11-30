@@ -19,6 +19,7 @@ Issues
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
 - [Payment Method Manifest](https://github.com/w3c/payment-method-manifest/issues)
 - [Tokenization](https://github.com/w3c/webpayments-methods-tokenization/issues)
+- [3DS](https://github.com/w3c/3ds/issues)
 
 Tests
 - [Testing: Payment Request](https://github.com/w3c/browser-payment-api/blob/gh-pages/test-plan.md#test-plan--payment-request-api)
