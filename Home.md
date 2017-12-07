@@ -13,7 +13,7 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 ## In Development but Not Yet Formally Taken Up
 
-* [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
+* [Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
 * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. 
 * [Generalized Encryption](https://github.com/w3c/webpayments-methods-tokenization/wiki/Generalisation-of-Encrypted-Card).
 * [3D Secure](https://github.com/w3c/3ds/wiki). More coming soon!
