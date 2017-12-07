@@ -2,7 +2,7 @@ Dear @@,
 
 The Web Payments Working Group has resolved [1] to request publication of a FPWD of:
 
-  Payment Method Manifest
+  Payment Method Manifest<br/>
   https://w3c.github.io/payment-method-manifest/
 
 Since this is the first publication of this document, please approve the shortname: payment-method-manifest.
