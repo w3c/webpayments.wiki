@@ -14,7 +14,7 @@ This document outlines how to register payment applications, create payment requ
 
 _This section describes the status of this document at the time of its publication. Other documents may supersede this document. A list of current W3C publications and the latest revision of this technical report can be found in the W3C technical reports index at http://www.w3.org/TR/._
 
-**The Web Payments Working Group has discontinued work on this document, although other groups make take up this work in the future. The specification should not be referenced in this form or implemented as-is.**
+**The Web Payments Working Group has discontinued work on this document, although other groups may take up this work in the future. The specification should not be referenced in this form or implemented as-is.**
 
 ## Looking for the Specification?
 
