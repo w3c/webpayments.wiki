@@ -1,0 +1,18 @@
+The Web Payments Working Group has resolved [1] to request publication of a FPWD of:
+
+  Payment Method Manifest
+  https://w3c.github.io/payment-method-manifest/
+
+Since this is the first publication of this document, please approve the shortname: payment-method-manifest.
+
+The estimated publication date is 14 December (confirmed with the Webmaster).
+
+There were no Formal Objections to publishing this FPWD.
+
+This request is sent per "How to Organize a Technical Report Transition" [2].
+
+For the co-Chairs of the Web Payments Working Group,
+Ian Jacobs
+
+[1] @@
+[2] https://www.w3.org/Guide/transitions?profile=FPWD
