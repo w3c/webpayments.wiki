@@ -1,3 +1,8 @@
+# Subject
+
+Transition Request: Payment Method Manifest to FPWD
+
+# Body
 Dear @@,
 
 The Web Payments Working Group has resolved [1] to request publication of a FPWD of:
