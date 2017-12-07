@@ -9,13 +9,14 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 * [Payment Method Identifiers](https://w3c.github.io/payment-method-id/): This Recommendation-track document defines payment method identifier strings so that components in the payment ecosystem can determine which parties support which payment methods.
 * [Basic Card Payment](https://w3c.github.io/webpayments-methods-card/): This specification describes the data formats used by the Payment Request API to support payment by payment cards such as credit or debit cards. The Working Group intends for this specification to become a W3C Note.
 * [Payment Handler API](https://w3c.github.io/payment-handler/): This specification third party payment apps to the Payment Request API ecosystem. It defines how users register payment apps with user agents, how user agents support the display of information about payment options the user can select to handle the payment request, how the user selects a payment app, and how communication takes place between user agents and payment apps to fulfill the requirements of the underlying Payment Request API. This specification is being developed within the [Payment Apps Task Force](https://github.com/w3c/payment-handler/wiki).
-* [3D Secure](https://github.com/w3c/3ds/wiki). More coming soon!
+* [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/), which payment method owners publish to describe the software ecosystem for a payment method.
 
 ## In Development but Not Yet Formally Taken Up
 
-* [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/), which payment method owners publish to describe the software ecosystem for a payment method.
 * [Basic Credit Transfer Payment](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
 * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. 
+* [Generalized Encryption](https://github.com/w3c/webpayments-methods-tokenization/wiki/Generalisation-of-Encrypted-Card).
+* [3D Secure](https://github.com/w3c/3ds/wiki). More coming soon!
 * See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 
 ## No Longer In Development
@@ -33,10 +34,10 @@ The group anticipates the following:
 * Basic Card Payment: Finalized Group Note by Q1 2018.
 * Payment Handler API: Candidate Recommendation by Q3 2018
 * Payment Method Manifest: First Public Working Draft by Q4 2017
-* Credit Transfer: to be determined during TPAC 2017
-* Tokenized Card Payment: to be determined during TPAC 2017
-* Encrypted Card Payment: to be determined during TPAC 2017
-* Interledger Payment: to be determined during TPAC 2017
+* Credit Transfer: 2018
+* Tokenized Card Payment: 2018
+* Encryption: 2018
+* Interledger Payment: 2018
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
