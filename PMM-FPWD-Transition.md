@@ -13,8 +13,8 @@ There were no Formal Objections to publishing this FPWD.
 
 This request is sent per "How to Organize a Technical Report Transition" [2].
 
-For the co-Chairs of the Web Payments Working Group,
+For the co-Chairs of the Web Payments Working Group,<br/>
 Ian Jacobs
 
-[1] @@
+[1] @@<br/>
 [2] https://www.w3.org/Guide/transitions?profile=FPWD
