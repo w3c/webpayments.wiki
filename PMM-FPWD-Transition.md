@@ -16,6 +16,8 @@ The estimated publication date is 14 December (confirmed with the Webmaster).
 
 There were no Formal Objections to publishing this FPWD.
 
+The specification is currently implemented in Chrome.
+
 This request is sent per "How to Organize a Technical Report Transition" [2].
 
 For the co-Chairs of the Web Payments Working Group,<br/>
