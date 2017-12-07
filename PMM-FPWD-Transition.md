@@ -23,5 +23,5 @@ This request is sent per "How to Organize a Technical Report Transition" [2].
 For the co-Chairs of the Web Payments Working Group,<br/>
 Ian Jacobs
 
-[1] @@<br/>
+[1] https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0022.html<br/>
 [2] https://www.w3.org/Guide/transitions?profile=FPWD
