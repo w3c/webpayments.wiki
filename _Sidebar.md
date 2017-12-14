@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [14 December](https://github.com/w3c/webpayments/wiki/Agenda-20171214)
+- [4 January 2018](https://github.com/w3c/webpayments/wiki/Agenda-20180104)
 - Face-to-face during TPAC 2018 (22-26 Oct)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
