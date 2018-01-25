@@ -24,7 +24,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
-* [11 January 2018](https://www.w3.org/2018/01/11-wpwg-minutes)
+* [25 January](https://www.w3.org/2018/01/25-wpwg-minutes.html), [11 January](https://www.w3.org/2018/01/11-wpwg-minutes)
 * [14 December](https://www.w3.org/2017/12/14-wpwg-minutes.html), [7 December](https://www.w3.org/2017/12/07-wpwg-minutes.html)
 * [30 November](https://lists.w3.org/Archives/Public/public-payments-wg/2017Nov/0060.html)
 * [TPAC 2017 in Burlingame](https://github.com/w3c/webpayments/wiki/FTF-Nov2017): [6 Nov](https://www.w3.org/2017/11/06-wpwg-minutes.html), [7 Nov](https://www.w3.org/2017/11/07-wpwg-minutes.html), [8 Nov on 3DS](https://www.w3.org/2017/11/08-3ds-minutes.html)
