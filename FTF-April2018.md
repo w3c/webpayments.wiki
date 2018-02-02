@@ -2,7 +2,7 @@
 
 # Logistics
 
-Coming soon.
+* We have received a request for remote participation; will look into WebEx + a polycom
 
 # Agenda Notes
 
