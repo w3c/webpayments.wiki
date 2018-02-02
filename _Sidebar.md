@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [8 February 2018](https://github.com/w3c/webpayments/wiki/Agenda-20180208)
+- [19-20 April in Singapore](https://www.w3.org/WebCommerce/IG/wiki/Main_Page/FTF_Apr2018)
 - Face-to-face during TPAC 2018 (22-26 Oct)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
