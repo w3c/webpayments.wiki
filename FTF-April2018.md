@@ -8,4 +8,4 @@
 
 # Agenda Notes
 
-Coming soon.
+* Likely to have breakouts (e.g., on day 2)
