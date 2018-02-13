@@ -9,3 +9,5 @@
 # Agenda Notes
 
 * Likely to have breakouts (e.g., on day 2)
+* Tokenization
+* 3DS Secure
