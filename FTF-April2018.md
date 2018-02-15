@@ -8,7 +8,7 @@
 
 # Agenda Notes
 
+* Likely to have breakouts (e.g., on both days in the afternoon)
 * Make progress on PR API issues in advance
-* Likely to have breakouts (e.g., on day 2)
 * Tokenization
 * 3DS Secure
