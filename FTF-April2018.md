@@ -11,4 +11,7 @@
 * Likely to have breakouts (e.g., on both days in the afternoon)
 * Make progress on PR API issues in advance
 * Tokenization
+
+# Breakout topics (ideally in parallel)
 * 3DS Secure
+* PR API issues
