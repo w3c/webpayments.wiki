@@ -29,11 +29,11 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 The group anticipates the following:
 
-* Payment Request API: Recommendation by end of Q2 2018.
-* Payment Method Identifiers: Recommendation by end of Q2 2018.
-* Basic Card Payment: Finalized Group Note by Q1 2018.
+* Payment Request API: Recommendation by Q3 2018.
+* Payment Method Identifiers: Recommendation by Q3 2018.
+* Basic Card Payment: Finalized Group Note by Q2 2018.
 * Payment Handler API: Candidate Recommendation by Q3 2018
-* Payment Method Manifest: First Public Working Draft by Q4 2017
+* Payment Method Manifest: Candidate Recommendation by Q3 2018
 * Credit Transfer: 2018
 * Tokenized Card Payment: 2018
 * Encryption: 2018
