@@ -12,6 +12,7 @@
 * Make progress on PR API issues in advance
 * Tokenization
 * Paylib demo?
+* Merchant adoption strategy
 
 # Breakout topics (ideally in parallel)
 * 3DS Secure
