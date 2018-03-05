@@ -14,6 +14,9 @@
 * Paylib demo?
 * Merchant adoption strategy
 
-# Breakout topics (ideally in parallel)
-* 3DS Secure
+# Breakout candidate topics (ideally in parallel)
+* 3-DS Secure then Tokenization
 * PR API issues
+* Payment Handlers
+* Credit Transfer
+* ILP
