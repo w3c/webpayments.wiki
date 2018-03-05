@@ -2,7 +2,13 @@
 
 [Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open!
 
-# Logistics
+# Venue and Hotel
+
+* [One15 Marina](http://one15marina.com/) in the Novaroom
+* #01-01, 11 Cove Drive, Sentosa Cove, Singapore 098497
+* [Admission to the Island for the meeting](http://www.w3.org/2018/04/singapore-admission.pdf)
+
+# Remote Logistics
 
 * We have received a request for remote participation; will look into WebEx + a polycom
 
