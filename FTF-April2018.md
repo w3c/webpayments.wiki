@@ -30,3 +30,7 @@
 
 # Issues?
 * Billing address capture
+
+# Guests
+
+*  Guy Krug and Aparna Krishnan (Visa)
