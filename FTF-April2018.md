@@ -33,4 +33,5 @@
 
 # Guests
 
-*  Guy Krug and Aparna Krishnan (Visa)
+* Guy Krug and Aparna Krishnan (Visa)
+* Takashi Minamii (JCB)
