@@ -17,6 +17,7 @@
 
 * Likely to have breakouts (e.g., on both days in the afternoon)
 * Make progress on PR API issues in advance
+  * Status of feature at risk?
 * Tokenization
 * Paylib demo?
 * Merchant adoption strategy
