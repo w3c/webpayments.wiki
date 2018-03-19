@@ -50,12 +50,12 @@
 * 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler 
   * Tokenization
-* 11:30-12:00 3DS and Tokenization Recap
-* 12:00-12:30 Paylib demo [who?]
-* 12:30-13:30 Lunch
-* 13:30-14:30 Breakout 3 (with coffee)
+* 11:30-12:30 Breakout 3 
   * Interledger protocol
   * Credit transfer
+* 12:30-13:30 Lunch
+* 13:30-14:00 3DS and Tokenization Recap
+* 14:00-14:30 Paylib demo [who?]
 * 14:30-15:30 Additional breakout time
 * 15:30-16:30 Other topics
   * Merchant adoption strategy?
