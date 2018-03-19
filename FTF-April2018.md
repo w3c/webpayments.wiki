@@ -40,7 +40,7 @@
 * 12:30-13:30 Lunch
 * 13:30-17:00 Break out 1 (including coffee)
   * PR API issues
-  * Payment handler  [can we run these two in parallel?]
+  * 3DS
 * 17:00-17:30 Plenary - update from the breakouts, preparation for day 2
 
 ## Day 2 - Friday
@@ -54,13 +54,12 @@
 * 12:00-12:30 Paylib demo [who?]
 * 12:30-13:30 Lunch
 * 13:30-15:30 Breakout 2
-  * Tokenisation
-  * 3DS
+  * Payment Handler 
+  * Tokenization
+* 15:30-16:30 Breakout 3
   * Interledger protocol
   * Credit transfer
-* 15:30-16:00 Coffee
-* 16:00-16:30 Plenary - update from the breakouts
-* 16:30-17:00 Chairs' conclusions - next steps
+* 16:30-17:30 Chairs' conclusions - next steps
 
 # Issues?
 * Billing address capture
