@@ -55,10 +55,10 @@
 * 12:00-12:30 Paylib demo [who?]
 * 12:30-13:30 Lunch
 * 13:30-15:30 Breakout 2
-** Tokenisation
-** 3DS
-** Interledger protocol
-** Credit transfer
+  * Tokenisation
+  * 3DS
+  * Interledger protocol
+  * Credit transfer
 * 15:30-16:00 Coffee
 * 16:00-16:30 Plenary - update from the breakouts
 * 16:30-17:00 Chairs' conclusions - next steps
