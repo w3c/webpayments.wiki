@@ -36,6 +36,7 @@
 * 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
 * 10:30-11:00 Coffee break
 * 11:00-11:30 Basic Card, Payment Method Identifiers
+  * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
 * 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest
 * 12:30-13:30 Lunch
 * 13:30-17:00 Break out 1 (including coffee)
@@ -55,10 +56,9 @@
   * Credit transfer
 * 12:30-13:30 Lunch
 * 13:30-14:00 3DS and Tokenization Recap
-* 14:00-14:30 Paylib demo [who?]
+* 14:00-14:30 Paylib demo [if available then Ian?]
 * 14:30-15:30 Additional breakout time
-* 15:30-16:30 Other topics
-  * Merchant adoption strategy?
+* 15:30-16:30 Next version and other topics
 * 16:30-17:30 Chairs' conclusions - next steps
 
 # Issues?
