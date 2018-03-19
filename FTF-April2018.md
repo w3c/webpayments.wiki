@@ -35,8 +35,8 @@
 * 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
 * 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
 * 10:30-11:00 Coffee break
-* 11:00-11:30 Other specs
-* 11:30-12:30 Editors' Update on Payment Handler
+* 11:00-11:30 Basic Card, Payment Method Identifiers
+* 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest
 * 12:30-13:30 Lunch
 * 13:30-15:30 Break out 1
   * PR API issues
