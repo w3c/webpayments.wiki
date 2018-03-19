@@ -30,6 +30,9 @@
 * ILP
 
 # Agenda (times are local to Singapore which is at UTC+8:00)
+
+Note: People can change breakout sessions they attend at any time!
+
 ## Day 1 - Thursday
 * 8:30-9:00 Meeting gathers, coffee, any other breakouts?
 * 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
