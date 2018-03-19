@@ -31,7 +31,7 @@
 
 # Agenda (times are local to Singapore which is at UTC+8:00)
 ## Day 1 - Thursday
-* 8:30-9:00 Meeting gathers, coffee
+* 8:30-9:00 Meeting gathers, coffee, any other breakouts?
 * 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
 * 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
 * 10:30-11:00 Coffee break
@@ -44,7 +44,7 @@
 * 17:00-17:30 Plenary - update from the breakouts, preparation for day 2
 
 ## Day 2 - Friday
-* 8:30-9:00 Gather, coffee
+* 8:30-9:00 Gather, coffee,  any other breakouts?
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
 * 9:30-11:30 Breakout 2 (with coffee)
