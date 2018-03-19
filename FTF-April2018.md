@@ -38,11 +38,10 @@
 * 11:00-11:30 Basic Card, Payment Method Identifiers
 * 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest
 * 12:30-13:30 Lunch
-* 13:30-15:30 Break out 1
+* 13:30-17:00 Break out 1 (including coffee)
   * PR API issues
   * Payment handler  [can we run these two in parallel?]
-* 15:30-16:00 Coffee
-* 16:00-17:00 Plenary - update from the breakouts
+* 17:00-17:30 Plenary - update from the breakouts, preparation for day 2
 
 ## Day 2 - Friday
 * 8:30-9:00 Gather, coffee
