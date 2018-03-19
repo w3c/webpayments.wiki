@@ -33,9 +33,33 @@
 ## Day 1 - Thursday
 * 8:30-9:00 Meeting gathers, coffee
 * 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
-* 9:30-10:30 Editor's Update on Payment Request [editor - TBC]
+* 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
 * 10:30-11:00 Coffee break
-* 11:00-
+* 11:00-11:30 Other specs
+* 11:30-12:30 Editors' Update on Payment Handler
+* 12:30-13:30 Lunch
+* 13:30-15:30 Break out 1
+** PR API issues
+** Payment handler  [can we run these two in parallel?]
+* 15:30-16:00 Coffee
+* 16:00-17:00 Plenary - update from the breakouts
+
+## Day 2 - Friday
+* 8:30-9:00 Gather, coffee
+* 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
+* 9:15-9:45 Editors' update on Tokenisation
+* 9:45-10:15 Editors' updates on 3DS
+* 10:15-10:30 Update on SRC/EMVCo [Nick]
+* 10:30-11:00 Coffee
+* 11:00-12:00 Merchant adoption
+* 12:00-12:30 Paylib demo [who?]
+* 12:30-13:30 Lunch
+* 13:30-15:30 Breakout 2
+** Tokenisation
+** 3DS
+** Interledger protocol
+** Credit transfer
+*
 
 # Issues?
 * Billing address capture
