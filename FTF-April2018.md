@@ -46,19 +46,17 @@
 ## Day 2 - Friday
 * 8:30-9:00 Gather, coffee
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
-* 9:15-9:45 Editors' update on Tokenisation
-* 9:45-10:15 Editors' updates on 3DS
-* 10:15-10:30 Update on SRC/EMVCo [Nick]
-* 10:30-11:00 Coffee
-* 11:00-12:00 Merchant adoption
-* 12:00-12:30 Paylib demo [who?]
-* 12:30-13:30 Lunch
-* 13:30-15:30 Breakout 2
+* 9:15-9:30 Update on SRC/EMVCo [Nick]
+* 9:30-11:30 Breakout 2
   * Payment Handler 
   * Tokenization
-* 15:30-16:30 Breakout 3
+* 11:30-12:00 3DS and Tokenization Recap
+* 12:00-12:30 Paylib demo [who?]
+* 12:30-13:30 Lunch
+* 13:30-15:30 Breakout 3
   * Interledger protocol
   * Credit transfer
+* 15:30-16:30 Hot topics
 * 16:30-17:30 Chairs' conclusions - next steps
 
 # Issues?
