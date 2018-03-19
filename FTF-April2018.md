@@ -47,13 +47,13 @@
 * 8:30-9:00 Gather, coffee
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
-* 9:30-11:30 Breakout 2
+* 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler 
   * Tokenization
 * 11:30-12:00 3DS and Tokenization Recap
 * 12:00-12:30 Paylib demo [who?]
 * 12:30-13:30 Lunch
-* 13:30-15:30 Breakout 3
+* 13:30-15:30 Breakout 3 (with coffee)
   * Interledger protocol
   * Credit transfer
 * 15:30-16:30 Other topics
