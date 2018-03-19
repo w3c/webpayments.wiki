@@ -22,7 +22,7 @@
 * Paylib demo?
 * Merchant adoption strategy
 
-# Breakout candidate topics (ideally in parallel)
+# Breakout candidate topics (ideally in parallel) - but what can be run in parallel?
 * 3-DS Secure then Tokenization
 * PR API issues
 * Payment Handlers
@@ -39,8 +39,8 @@
 * 11:30-12:30 Editors' Update on Payment Handler
 * 12:30-13:30 Lunch
 * 13:30-15:30 Break out 1
-** PR API issues
-** Payment handler  [can we run these two in parallel?]
+  * PR API issues
+  * Payment handler  [can we run these two in parallel?]
 * 15:30-16:00 Coffee
 * 16:00-17:00 Plenary - update from the breakouts
 
