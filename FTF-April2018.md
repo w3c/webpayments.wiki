@@ -56,7 +56,8 @@
 * 13:30-15:30 Breakout 3
   * Interledger protocol
   * Credit transfer
-* 15:30-16:30 Hot topics
+* 15:30-16:30 Other topics
+  * Merchant adoption strategy?
 * 16:30-17:30 Chairs' conclusions - next steps
 
 # Issues?
