@@ -29,6 +29,14 @@
 * Credit Transfer
 * ILP
 
+# Agenda (times are local to Singapore which is at UTC+8:00)
+## Day 1 - Thursday
+* 8:30-9:00 Meeting gathers, coffee
+* 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
+* 9:30-10:30 Editor's Update on Payment Request [editor - TBC]
+* 10:30-11:00 Coffee break
+* 11:00-
+
 # Issues?
 * Billing address capture
 
