@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [22 March 2018](https://github.com/w3c/webpayments/wiki/Agenda-20180322)
+- [5 April 2018](https://github.com/w3c/webpayments/wiki/Agenda-20180405)
 - [19-20 April in Singapore](https://github.com/w3c/webpayments/wiki/FTF-April2018)
 - Face-to-face during TPAC 2018 (22-26 Oct)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
