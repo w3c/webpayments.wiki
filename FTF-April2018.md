@@ -52,11 +52,11 @@ Note: People can change breakout sessions they attend at any time!
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
 * 9:30-11:30 Breakout 2 (with coffee)
-  * Payment Handler 
+  * Payment Handler (Anthony?)
   * Tokenization (AHB)
 * 11:30-12:30 Breakout 3 
   * Interledger protocol (AHB)
-  * Credit transfer
+  * Credit transfer (VincentK)
 * 12:30-13:30 Lunch
 * 13:30-14:00 3DS and Tokenization Recap
 * 14:00-14:30 Paylib demo [if available then Ian?]
