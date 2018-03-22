@@ -53,9 +53,9 @@ Note: People can change breakout sessions they attend at any time!
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
 * 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler 
-  * Tokenization
+  * Tokenization (AHB)
 * 11:30-12:30 Breakout 3 
-  * Interledger protocol
+  * Interledger protocol (AHB)
   * Credit transfer
 * 12:30-13:30 Lunch
 * 13:30-14:00 3DS and Tokenization Recap
