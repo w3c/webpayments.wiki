@@ -44,7 +44,7 @@ Note: People can change breakout sessions they attend at any time!
 * 12:30-13:30 Lunch
 * 13:30-17:00 Break out 1 (including coffee)
   * PR API issues
-  * 3DS
+  * 3DS. Amex/Mastercard Flows. Stripe flow.
 * 17:00-17:30 Plenary - update from the breakouts, preparation for day 2
 
 ## Day 2 - Friday
