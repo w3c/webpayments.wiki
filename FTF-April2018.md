@@ -37,6 +37,7 @@ Note: People can change breakout sessions they attend at any time!
 * 8:30-9:00 Meeting gathers, coffee, any other breakouts?
 * 9:00-9:30 Chairs' Welcome, goals of meeting, administrivia [Nick/Adrian]
 * 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
+  * Removal of currencySystem and question of whether to have a local registry for some codes until they are added to ISO 4217
 * 10:30-11:00 Coffee break
 * 11:00-11:30 Basic Card, Payment Method Identifiers
   * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
