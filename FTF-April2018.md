@@ -57,13 +57,12 @@ Note: People can change breakout sessions they attend at any time!
   * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
 * 11:30-12:30 3DS and Tokenization Sync-up with browser vendors
 * 12:30-13:30 Lunch
-* 13:30-14:00 Credit transfer (VincentK)
-* 14:00-14:30 
-  * ILP demo? (AHB will decide)
+* 13:30-14:00 Credit transfer (VincentK) Relationship to Open Banking APIs (now more mature)?
+* 14:00-14:30 ILP Update from AHB. May include demo.
+* 14:30-15:00 
   * Paylib demo [if available then Ian?]
-  * Or next steps credit transfer? Relationship to Open Banking APIs (now more mature)?
   * Or BlueSnap demo?
-* 14:30-15:30 Additional breakout time
+* 15:00-15:30 Break
 * 15:30-16:30 Next version of Payment Request API and other topics
 * 16:30-17:30 Chairs' conclusions - next steps
   * Next FTF: TPAC 2018 in Lyon (22-23 October)
