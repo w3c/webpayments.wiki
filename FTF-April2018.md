@@ -60,7 +60,9 @@ Note: People can change breakout sessions they attend at any time!
   * Credit transfer (VincentK)
 * 12:30-13:30 Lunch
 * 13:30-14:00 3DS and Tokenization Recap
-* 14:00-14:30 Paylib demo [if available then Ian?]
+* 14:00-14:30 
+  * ILP demo? (AHB will decide)
+  * Paylib demo [if available then Ian?]
   * Or next steps credit transfer? Relationship to Open Banking APIs (now more mature)?
   * Or BlueSnap demo?
 * 14:30-15:30 Additional breakout time
