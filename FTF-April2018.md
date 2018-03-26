@@ -61,7 +61,7 @@ Note: People can change breakout sessions they attend at any time!
 * 14:00-14:30 ILP Update from AHB. May include demo.
 * 14:30-15:00 
   * Paylib demo [if available then Ian?]
-  * Or BlueSnap demo?
+  * BlueSnap demo?
 * 15:00-15:30 Break
 * 15:30-16:30 Next version of Payment Request API and other topics
 * 16:30-17:30 Chairs' conclusions - next steps
