@@ -55,11 +55,10 @@ Note: People can change breakout sessions they attend at any time!
 * 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler (Anthony?)
   * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
-* 11:30-12:30 Breakout 3 
+* 11:30-12:30 3DS and Tokenization Sync-up with browser vendors
   * Interledger protocol (AHB)
-  * Credit transfer (VincentK)
 * 12:30-13:30 Lunch
-* 13:30-14:00 3DS and Tokenization Recap
+* 13:30-14:00 Credit transfer (VincentK)
 * 14:00-14:30 
   * ILP demo? (AHB will decide)
   * Paylib demo [if available then Ian?]
