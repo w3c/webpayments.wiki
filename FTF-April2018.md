@@ -54,7 +54,7 @@ Note: People can change breakout sessions they attend at any time!
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
 * 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler (Anthony?)
-  * Tokenization (AHB)
+  * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
 * 11:30-12:30 Breakout 3 
   * Interledger protocol (AHB)
   * Credit transfer (VincentK)
