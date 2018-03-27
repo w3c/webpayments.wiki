@@ -74,3 +74,4 @@ Note: People can change breakout sessions they attend at any time!
 
 * Guy Krug and Aparna Krishnan (Visa)
 * Takashi Minamii (JCB)
+* Isaac Yuen (Microsoft, TBC)
