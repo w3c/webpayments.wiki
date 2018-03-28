@@ -1,6 +1,6 @@
 # 19-20 April 2018 in Singapore
 
-[Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open!
+[Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open! (see [who has registered](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/results))
 
 # Venue and Hotel
 
