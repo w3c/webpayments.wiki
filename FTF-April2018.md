@@ -41,7 +41,7 @@ Note: People can change breakout sessions they attend at any time!
 * 10:30-11:00 Coffee break
 * 11:00-11:30 Basic Card, Payment Method Identifiers
   * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
-  * Time to move Basic Card to Note?
+  * Time to move Basic Card to Note? (We can still use auto-publish with a Note.)
 * 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest (Ian)
 * 12:30-13:30 Lunch
 * 13:30-17:00 Break out 1 (including coffee)
