@@ -75,6 +75,14 @@ Note: People can change breakout sessions they attend at any time!
 # Issues?
 * Billing address capture
 
+##  Notes for PR API breakout
+
+* Propose text and IDL for merchant validation (and possibly write some backing WPTests at the same time).
+* Review the spec text for "paymentmethodchanged" event for supporting private-label credit cards (and possibly tests).
+* Hack (like with JS!) on the implementation report by processing the data output from running WPTests.
+* Get someone from Google to explain how to implement PaymentAddress.languageCode (by looking at Blink's C++ code!), and turn that into spec prose.
+* Gather experience feedback (e.g., from Stripe), and file bugs as needed (along with rough sketches of things we need to solve).
+
 # Guests
 
 * Guy Krug and Aparna Krishnan (Visa)
