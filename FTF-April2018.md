@@ -43,28 +43,32 @@ Note: People can change breakout sessions they attend at any time!
   * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
   * Time to move Basic Card to Note? (We can still use auto-publish with a Note.)
 * 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest (Ian)
+  * Changes since TPAC; demo
 * 12:30-13:30 Lunch
-* 13:30-17:00 Break out 1 (including coffee)
+* 13:30-15:30 Break out 1
   * PR API issues
-  * 3DS. Amex/Mastercard Flows. Stripe flow.
-* 17:00-17:30 Plenary - update from the breakouts, preparation for day 2
+  * 3DS/Strong Auth Amex/Mastercard Flows. Stripe flow.
+* 15:30-16:00 Break
+* 16:00-17:30 Plenary discussion of 3DS / strong auth
+* Group dinner
 
 ## Day 2 - Friday
-* 8:30-9:00 Gather, coffee,  any other breakouts?
+* 8:30-9:00 Gather, coffee
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-9:30 Update on SRC/EMVCo [Nick]
 * 9:30-11:30 Breakout 2 (with coffee)
   * Payment Handler (Anthony)
   * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
-* 11:30-12:30 3DS and Tokenization Sync-up with browser vendors
+* 11:30-12:30 Plenary discussion of tokenization
 * 12:30-13:30 Lunch
 * 13:30-14:00 Credit transfer (VincentK) Relationship to Open Banking APIs (now more mature)?
 * 14:00-14:30 ILP Update from AHB. May include demo.
-* 14:30-15:00 
+* 14:30-15:00 Any PR API or PH API updates after breakouts?
+* 15:00-15:30 Break
+* 15:30-16:30
   * Paylib demo [if available then Ian?]
   * BlueSnap demo?
-* 15:00-15:30 Break
-* 15:30-16:30 Next version of Payment Request API and other topics
+  * Other topics
 * 16:30-17:30 Chairs' conclusions - next steps
   * Next FTF: TPAC 2018 in Lyon (22-23 October)
 
