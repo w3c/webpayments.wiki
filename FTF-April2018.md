@@ -21,6 +21,7 @@
 * Tokenization
 * Paylib demo?
 * Merchant adoption strategy
+* Strong Authentication. Should it be part of PR API or outside it?
 
 # Breakout candidate topics (ideally in parallel) - but what can be run in parallel?
 * 3-DS Secure then Tokenization
