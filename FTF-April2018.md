@@ -61,7 +61,7 @@ Note: People can change breakout sessions they attend at any time!
   * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
 * 11:30-12:30 Plenary discussion of tokenization
 * 12:30-13:30 Lunch
-* 13:30-14:00 Credit transfer (VincentK) Relationship to Open Banking APIs (now more mature)?
+* 13:30-14:00 Credit transfer (VincentK) Relationship to Open Banking APIs (now more mature)? PayLater API.
 * 14:00-14:30 ILP Update from AHB. May include demo.
 * 14:30-15:00 Any PR API or PH API updates after breakouts?
 * 15:00-15:30 Break
