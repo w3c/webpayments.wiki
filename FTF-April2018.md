@@ -71,6 +71,7 @@ Note: People can change breakout sessions they attend at any time!
   * BlueSnap demo?
   * Other topics
      * [VAT?](https://github.com/w3c/payment-request/issues/699)
+     * [Elevate Billing Address to PR API?](https://github.com/w3c/payment-request/issues/550)
 * 16:30-17:30 Chairs' conclusions - next steps
   * Next FTF: TPAC 2018 in Lyon (22-23 October)
 
