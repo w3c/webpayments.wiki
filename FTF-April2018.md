@@ -92,3 +92,4 @@ Note: People can change breakout sessions they attend at any time!
 * Takashi Minamii (JCB)
 * Isaac Yuen (Microsoft, TBC)
 * Sachin Ahuja (MC)
+* Two more people from Mastercard local to Singapore
