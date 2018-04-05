@@ -1,6 +1,7 @@
 # 19-20 April 2018 in Singapore
 
-[Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open! (see [who has registered](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/results))
+* [Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open! (see [who has registered](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/results))
+* [WebEx invitation](http://www.w3.org/2018/04/wpwg-singapore.ics) to join remotely. Requires W3C password.
 
 # Venue and Hotel
 
