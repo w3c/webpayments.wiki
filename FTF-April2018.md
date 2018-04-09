@@ -68,7 +68,7 @@ Note: People can change breakout sessions they attend at any time!
   * Credit transfer (VincentK) 
   * Relationship to Open Banking APIs (now more mature)? (Ian)
   * PayLater API (VincentK)
-  * Strong Customer Authentication / relationship to 3DS? WebAuthN?
+  * Strong Customer Authentication / relationship to 3DS? WebAuthN? (Ian)
 * 14:00-14:30 ILP Update from AHB. May include demo.
 * 14:30-15:00 Any PR API or PH API updates after breakouts?
 * 15:00-15:30 Break
