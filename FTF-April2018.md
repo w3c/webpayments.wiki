@@ -95,7 +95,7 @@ Note: People can change breakout sessions they attend at any time!
 # Guests
 
 * Matt Saxon (Worldpay)
-* Guy Krug and Aparna Krishnan (Visa)
+* Guy Krug and Aparna Krishnan (V) (Visa)
 * Takashi Minamii (JCB)
 * Isaac Yuen (Microsoft, TBC)
 * Sachin Ahuja (MC)
