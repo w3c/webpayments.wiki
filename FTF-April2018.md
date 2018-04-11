@@ -49,7 +49,7 @@ Note: People can change breakout sessions they attend at any time!
 * 12:30-13:30 Lunch
 * 13:30-15:30 Break out 1
   * PR API issues
-  * 3DS/Strong Auth Amex/Mastercard Flows. Stripe flow.
+  * 3DS/Strong Auth Amex/Mastercard Flows. Stripe flow. See [value proposition](https://github.com/w3c/3ds/wiki/value_prop) and [3DS slides from IJ](https://www.w3.org/2018/Talks/ij_3ds_201804/3ds-201804.pdf)
 * 15:30-16:00 Break
 * 16:00-17:30 Plenary discussion of 3DS / strong auth
 * Group dinner
