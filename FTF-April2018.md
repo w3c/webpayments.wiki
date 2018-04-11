@@ -74,6 +74,7 @@ Note: People can change breakout sessions they attend at any time!
 * 15:30-16:30
   * Paylib demo [if available then Ian?]
   * BlueSnap demo?
+  * Merchant adoption stories and next steps
   * Other topics
      * Discount code (Andre)
      * [VAT?](https://github.com/w3c/payment-request/issues/699)
