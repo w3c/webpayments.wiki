@@ -102,3 +102,4 @@ Note: People can change breakout sessions they attend at any time!
 * Sachin Ahuja (MC)
 * Two more people from Mastercard local to Singapore
 * Eden
+* Dave Fortney (TCH)
