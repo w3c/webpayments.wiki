@@ -68,7 +68,7 @@ Note: People can change breakout sessions they attend at any time!
   * Credit transfer (VincentK) 
   * PayLater API (VincentK)
   * Conversations about Open Banking APIs and SCA (Ian)
-* 14:00-14:30 ILP Update from AHB. May include demo.
+* 14:00-14:30 ILP Update from AHB.
 * 14:30-15:00 Any PR API or PH API updates after breakouts?
 * 15:00-15:30 Break
 * 15:30-16:30
