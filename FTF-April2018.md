@@ -82,10 +82,7 @@ Note: People can change breakout sessions they attend at any time!
 * 16:30-17:30 Chairs' conclusions - next steps
   * Next FTF: TPAC 2018 in Lyon (22-23 October)
 
-# Issues?
-* Billing address capture
-
-##  Notes for PR API breakout
+#  Notes for PR API breakout
 
 * Propose text and IDL for merchant validation (and possibly write some backing WPTests at the same time).
 * Review the spec text for "paymentmethodchanged" event for supporting private-label credit cards (and possibly tests).
