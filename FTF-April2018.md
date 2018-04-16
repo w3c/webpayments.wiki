@@ -104,3 +104,4 @@ Note: People can change breakout sessions they attend at any time!
 * Eden
 * Dave Fortney and Ken Friedman (TCH)
 * Shunsuke Oka (Rakuten)
+* Someone from NAB
