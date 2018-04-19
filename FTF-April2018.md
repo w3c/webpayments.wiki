@@ -60,12 +60,12 @@ Note: People can change breakout sessions they attend at any time!
 ## Day 2 - Friday
 * 8:30-9:00 Gather, coffee
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
-* 9:15-9:30 Update on SRC/EMVCo [Nick]
-* 9:30-12:00 Breakout 2 (with coffee)
+* 9:15-12:00 Breakout 2 (with coffee)
   * Payment Handler (Anthony)
   * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
 * 12:00-12:30 Plenary discussion of tokenization (AHB)
-* 12:30-13:30 Lunch
+* 12:30-12:40 Update on SRC/EMVCo [Nick]
+* 12:40-13:30 Lunch
 * 13:30-14:00 PSD2
   * Regulatory update (NickTR)
   * PayLater API and Direct Debit (VincentK)
