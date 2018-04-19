@@ -25,17 +25,17 @@ Note: People can change breakout sessions they attend at any time!
 * 9:30-10:30 Editors' Update on Payment Request [editor - TBC]
   * Removal of currencySystem and question of whether to have a local registry for some codes until they are added to ISO 4217
 * 10:30-11:00 Coffee break
-* 11:00-11:30 Basic Card, Payment Method Identifiers
+* 11:00-13:00 Basic Card, Payment Method Identifiers
   * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
   * Time to move Basic Card to Note? (We can still use auto-publish with a Note.)
-* 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest (Ian)
+* 13:00-14:00 Lunch
+* 14:00-15:00 Editors' Update on Payment Handler, Payment Method Manifest (Ian)
   * [Changes since TPAC](http://www.w3.org/2018/Talks/ij_paymenthandler_201804/paymenthandler-201804.pdf); demo
-* 12:30-13:30 Lunch
-* 13:30-15:30 Breakout 1
+* 15:00-17:00 Breakout 1 including break
   * PR API issues
   * 3DS/Strong Auth Amex/[Mastercard Flows](https://www.w3.org/2018/Talks/web-payment-and-3ds2.pdf). We will review the [value proposition](https://github.com/w3c/3ds/wiki/value_prop) and [3DS opportunities](https://www.w3.org/2018/Talks/ij_3ds_201804/3ds-201804.pdf) that have been collected. (Ian)
 * 15:30-16:00 Break
-* 16:00-17:30 Plenary discussion of 3DS / strong auth
+* 17:00-17:30 Plenary discussion of 3DS / strong auth
 * Group dinner
 
 ## Day 2 - Friday
