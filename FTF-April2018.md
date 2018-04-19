@@ -14,23 +14,6 @@
 
 * We have received a request for remote participation; will look into WebEx + a polycom
 
-# Agenda Notes
-
-* Likely to have breakouts (e.g., on both days in the afternoon)
-* Make progress on PR API issues in advance
-  * Status of feature at risk?
-* Tokenization
-* Paylib demo?
-* Merchant adoption strategy
-* Strong Authentication. Should it be part of PR API or outside it?
-
-# Breakout candidate topics (ideally in parallel) - but what can be run in parallel?
-* 3-DS Secure then Tokenization
-* PR API issues
-* Payment Handlers
-* Credit Transfer
-* ILP
-
 # Agenda (times are local to Singapore which is at UTC+8:00)
 
 Note: People can change breakout sessions they attend at any time!
