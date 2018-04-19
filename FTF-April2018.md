@@ -18,11 +18,14 @@
 * It might also be called "Chinese Hot Pot". 
 * It's booked under "Nick Reed". 
 
-* [Location] (https://goo.gl/maps/qf9bx92JT7q)
-* [Helpful picture] (https://goo.gl/maps/tGk6kmQAQyR2)
-* [Menu] (https://www.facebook.com/hotpotruyi/menu/)
+## Useful links
+* [Location](https://goo.gl/maps/qf9bx92JT7q)
+* [Helpful picture](https://goo.gl/maps/tGk6kmQAQyR2)
+* [Menu](https://www.facebook.com/hotpotruyi/menu/)
 
-## Physical address: 68 Boat Quay, Singapore 049856
+## Physical address
+* 68 Boat Quay, Singapore 049856
+
 ## Getting there
 * I suggest we make our way there in taxis or ubers and we'll meet you there. It is about a 20 minute drive/taxi ride. 
 
