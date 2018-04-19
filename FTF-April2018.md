@@ -11,30 +11,6 @@
 * Special room rate available for 20-room block; contact Deric Lim &lt;dericlim@one15marina.com&gt;.
 * [Admission letter to the Island for the meeting](http://www.w3.org/2018/04/singapore-admission.pdf), includes some transportation information. Estimate of taxi cost from airport to hotel: S$25
 
-# Dinner on Thursday evening
-
-* We have booked a table for 20 people at 8pm at "Tong Xin Ru Yi" which is right on the Singapore River in the Clarke Quay area.
-
-* It might also be called "Chinese Hot Pot". 
-* It's booked under "Nick Reed". 
-
-## Useful links
-* [Location](https://goo.gl/maps/qf9bx92JT7q)
-* [Helpful picture](https://goo.gl/maps/tGk6kmQAQyR2)
-* [Menu](https://www.facebook.com/hotpotruyi/menu/)
-
-## Physical address
-* 68 Boat Quay, Singapore 049856
-
-## Getting there
-* I suggest we make our way there in taxis or ubers and we'll meet you there. It is about a 20 minute drive/taxi ride. 
-
-* If you are staying here at 1degree15, you will need your [letter to avoid the toll coming back onto the island](http://www.w3.org/2018/04/singapore-admission.pdf)
-
-# Remote Logistics
-
-* We have received a request for remote participation; will look into WebEx + a polycom
-
 # Agenda (times are local to Singapore which is at UTC+8:00)
 
 Note: People can change breakout sessions they attend at any time!
@@ -55,7 +31,7 @@ Note: People can change breakout sessions they attend at any time!
   * PR API issues
   * 3DS/Strong Auth Amex/[Mastercard Flows](https://www.w3.org/2018/Talks/web-payment-and-3ds2.pdf). We will review the [value proposition](https://github.com/w3c/3ds/wiki/value_prop) and [3DS opportunities](https://www.w3.org/2018/Talks/ij_3ds_201804/3ds-201804.pdf) that have been collected. (Ian)
 * 17:00-17:30 Plenary discussion of 3DS / strong auth
-* Group dinner
+* Group dinner at "Tong Xin Ru Yi"
 
 ## Day 2 - Friday
 
