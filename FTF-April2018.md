@@ -28,7 +28,7 @@ Note: People can change breakout sessions they attend at any time!
   * [Brand selection (issue 49)](https://github.com/w3c/payment-method-basic-card/issues/49). Is selectedNetwork in response data important now?
   * Time to move Basic Card to Note? (We can still use auto-publish with a Note.)
 * 11:30-12:30 Editors' Update on Payment Handler, Payment Method Manifest (Ian)
-  * Changes since TPAC; demo
+  * [Changes since TPAC](http://www.w3.org/2018/Talks/ij_paymenthandler_201804/paymenthandler-201804.pdf); demo
 * 12:30-13:30 Lunch
 * 13:30-15:30 Breakout 1
   * PR API issues
