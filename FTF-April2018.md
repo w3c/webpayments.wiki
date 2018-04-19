@@ -96,7 +96,7 @@ Note: People can change breakout sessions they attend at any time!
 * Guy Krug and Aparna Krishnan (V) (Visa)
 * Takashi Minamii (JCB)
 * Isaac Yuen (Microsoft, TBC)
-* Two more people from Mastercard local to Singapore
+* Harjender Singh (Mastercard)
 * Eden
 * Dave Fortney and Ken Friedman (TCH)
 * Shunsuke Oka (Rakuten)
