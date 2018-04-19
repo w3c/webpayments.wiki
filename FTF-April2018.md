@@ -97,7 +97,7 @@ Note: People can change breakout sessions they attend at any time!
 * Takashi Minamii (JCB)
 * Isaac Yuen (Microsoft, TBC)
 * Harjender Singh (Mastercard)
-* Eden
+* Eden Chuang
 * Dave Fortney and Ken Friedman (TCH)
 * Shunsuke Oka (Rakuten)
 * Lawrence Ho (in auth)
