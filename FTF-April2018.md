@@ -48,12 +48,11 @@ Note: People can change breakout sessions they attend at any time!
   * Together:
     * Regulatory update (NickTR)
     * [PayLater API](http://www.w3.org/2018/Talks/vk-paylater.pdf) and Direct Debit (VincentK)
-    * ILP Update from AHB.
+    * Payment pointers (AHB)
 * 15:00-15:30 Break
 * 15:30-16:30
-  * Browser/3DS debrief
-  * BlueSnap demo?
-  * Worldpay demo?
+  * BlueSnap demo
+  * Worldpay demo
   * SCA / PSD2 / EMVCo
   * Merchant adoption stories and next steps
   * Other topics
