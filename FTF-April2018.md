@@ -46,12 +46,13 @@ To figure out: 3ds plenary
 * 12:00-12:30 Plenary discussion of tokenization (AHB)
 * 12:30-12:40 Update on SRC/EMVCo [Nick]
 * 12:40-13:30 Lunch
-* 13:30-14:00 PSD2
-  * Regulatory update (NickTR)
-  * PayLater API and Direct Debit (VincentK)
-  * Conversations about Open Banking APIs and SCA (Ian)
-* 14:00-14:30 ILP Update from AHB.
-* 14:30-15:00 Any PR API or PH API updates after breakouts?
+* 13:30-15:00 Breakout 3
+  * 3DS with the browsers
+  * Together:
+    * Regulatory update (NickTR)
+    * PayLater API and Direct Debit (VincentK)
+    * Conversations about Open Banking APIs and SCA (Ian)
+    * ILP Update from AHB.
 * 15:00-15:30 Break
 * 15:30-16:30
   * Paylib demo [if available then Ian?]
