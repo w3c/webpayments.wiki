@@ -39,7 +39,7 @@ Note: People can change breakout sessions they attend at any time!
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-12:00 Breakout 2 (with coffee)
   * Payment Handler (Anthony)
-  * Tokenization (AHB) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
+  * [Tokenization (AHB)](https://www.w3.org/2018/Talks/ahb-tokenization-20180420.pdf) Includes encryption, data model, potential convergence of *Pay, discussion of browser support, discussion of data adequacy with respect to TSP APIs.
 * 12:00-12:30 Plenary discussion of tokenization (AHB)
 * 12:30-12:40 Update on SRC/EMVCo [Nick]
 * 12:40-13:30 Lunch
