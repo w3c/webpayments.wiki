@@ -35,9 +35,6 @@ Note: People can change breakout sessions they attend at any time!
 
 ## Day 2 - Friday
 
-To figure out: 3ds plenary
-
-
 * 8:30-9:00 Gather, coffee
 * 9:00-9:15 Welcome, summary of day 1, review agenda [Chairs]
 * 9:15-12:00 Breakout 2 (with coffee)
