@@ -48,12 +48,12 @@ Note: People can change breakout sessions they attend at any time!
   * Together:
     * Regulatory update (NickTR)
     * PayLater API and Direct Debit (VincentK)
-    * Conversations about Open Banking APIs and SCA (Ian)
     * ILP Update from AHB.
 * 15:00-15:30 Break
 * 15:30-16:30
   * BlueSnap demo?
   * Worldpay demo?
+  * SCA / PSD2 / EMVCo
   * Merchant adoption stories and next steps
   * Other topics
      * [VAT?](https://github.com/w3c/payment-request/issues/699)
