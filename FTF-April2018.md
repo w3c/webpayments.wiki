@@ -47,7 +47,7 @@ Note: People can change breakout sessions they attend at any time!
   * 3DS with the browsers
   * Together:
     * Regulatory update (NickTR)
-    * PayLater API and Direct Debit (VincentK)
+    * [PayLater API](http://www.w3.org/2018/Talks/vk-paylater.pdf) and Direct Debit (VincentK)
     * ILP Update from AHB.
 * 15:00-15:30 Break
 * 15:30-16:30
