@@ -51,6 +51,7 @@ Note: People can change breakout sessions they attend at any time!
     * ILP Update from AHB.
 * 15:00-15:30 Break
 * 15:30-16:30
+  * Browser/3DS debrief
   * BlueSnap demo?
   * Worldpay demo?
   * SCA / PSD2 / EMVCo
