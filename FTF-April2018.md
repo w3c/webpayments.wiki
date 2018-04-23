@@ -1,7 +1,7 @@
 # 19-20 April 2018 in Singapore
 
 * **Minutes** from [19 April](https://www.w3.org/2018/04/19-wpwg-minutes) and [20 April](https://www.w3.org/2018/04/20-wpwg-minutes)
-* [Registration](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/) is open! (see [who has registered](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/results))
+* See [who registered](https://www.w3.org/2002/09/wbs/83744/ftf-reg-201804/results)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 
 # Venue and Hotel
