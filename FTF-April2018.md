@@ -8,7 +8,6 @@
 
 * [One15 Marina](http://one15marina.com/) in the Novaroom
   * #01-01, 11 Cove Drive, Sentosa Cove, Singapore 098497
-* [Admission letter to the Island for the meeting](http://www.w3.org/2018/04/singapore-admission.pdf), includes some transportation information. Estimate of taxi cost from airport to hotel: S$25
 
 # Agenda (times are local to Singapore which is at UTC+8:00)
 
