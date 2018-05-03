@@ -24,6 +24,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [3 May](https://www.w3.org/2018/05/03-wpwg-minutes)
 * [19-20 April Singapore FTF](https://github.com/w3c/webpayments/wiki/FTF-April2018): [19 April minutes](https://www.w3.org/2018/04/19-wpwg-minutes), [20 April minutes](https://www.w3.org/2018/04/20-wpwg-minutes)
 * [5 April](https://www.w3.org/2018/04/05-wpwg-minutes.html)
 * [22 March](https://www.w3.org/2018/03/22-wpwg-minutes.html), [8 March](https://www.w3.org/2018/03/08-wpwg-minutes.html)
