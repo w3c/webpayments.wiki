@@ -27,6 +27,10 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 # Milestones
 
+See the [May 2018 priority list](https://github.com/w3c/webpayments/wiki/Agenda-20180503#draft-priorities)
+
+# Milestones
+
 The group anticipates the following:
 
 * Payment Request API: Recommendation by Q4 2018.
