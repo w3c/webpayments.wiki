@@ -8,7 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [31 May 2018](https://github.com/w3c/webpayments/wiki/Agenda-20180531)
-- Face-to-face during TPAC 2018 (22-26 Oct)
+- [22-23 Oct 2018 during TPAC 2018](https://www.w3.org/2018/10/TPAC/)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
