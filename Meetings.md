@@ -5,7 +5,7 @@
    * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
    * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
-* The [Tokenization Task Force](https://github.com/w3c/webpayments-methods-tokenization/wiki) meets weekly; see the [tokenization task force call information](https://www.w3.org/2017/04/tokenization-tf.ics). The task force meets on #wpwg on irc.w3.org.
+* The [Tokenized Card Task Force](https://github.com/w3c/webpayments-methods-tokenization/wiki) meets weekly; see the [tokenized card task force call information](https://www.w3.org/2017/04/tokenization-tf.ics). The task force meets on #wpwg on irc.w3.org.
 * For information about [3DS task force](https://github.com/w3c/3ds/wiki) meetings, see their wiki.
 
 ## Meeting policies
