@@ -18,7 +18,7 @@ Issues
 - [Basic Card Payment](https://github.com/w3c/webpayments-methods-card/issues)
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
 - [Payment Method Manifest](https://github.com/w3c/payment-method-manifest/issues)
-- [Tokenization](https://github.com/w3c/webpayments-methods-tokenization/issues)
+- [Tokenized Card](https://github.com/w3c/webpayments-methods-tokenization/issues)
 - [3DS](https://github.com/w3c/3ds/issues)
 
 Tests
