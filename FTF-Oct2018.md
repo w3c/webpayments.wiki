@@ -6,12 +6,12 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 # Agenda ideas
 
 * Version 2 features for PR API?
- * Refactoring of the APIs?
- * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+  * Refactoring of the APIs?
+  * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
 * Card Payment Security
- * SRC discussion?
- * Work with Web AuthN WG?
+  * SRC discussion?
+  * Work with Web AuthN WG?
 * Payment Handler
- * Half day allocated to payment handler? Should this be extended into Wednesday?
+  * Half day allocated to payment handler? Should this be extended into Wednesday?
 * PSD2
- * Discussion with Berlin Group?
+  * Discussion with Berlin Group?
