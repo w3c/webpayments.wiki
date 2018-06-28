@@ -16,5 +16,6 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * Half day allocated to payment handler? Should this be extended into Wednesday?
 * PSD2
   * Discussion with Berlin Group? Harmonization of APIs (VincentK)?
+  * PayLater API
 * Adoption
   * Visual identity?
