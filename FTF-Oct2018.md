@@ -3,6 +3,9 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 # Registration
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2018/) is open.
 
+# Structure ideas
+* Breakouts worked well in Singapore
+
 # Agenda ideas
 
 * Version 2 features for PR API?
