@@ -19,3 +19,4 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * PayLater API
 * Adoption
   * Visual identity?
+* WG dinner likely to be Monday
