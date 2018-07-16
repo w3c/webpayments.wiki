@@ -39,6 +39,10 @@ If you have questions about the use of GitHub or require access rights, please c
 * The Working Group uses member-payments-wg@w3.org internal administrative matters.
 * The Working Group receives public comments on public-payments-wg@w3.org.
 
+# Meetings
+
+See [Meetings](https://github.com/w3c/webpayments/wiki/Meetings).
+
 # Wiki
 
 * Group participants are invited to create new pages in the [group's main wiki](https://github.com/w3c/webpayments/wiki/). 
