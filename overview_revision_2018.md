@@ -70,6 +70,8 @@ W3C's specifications focus on the user experience of making a payment, and the w
 * The payment handler is closed and returns control to the user agent.
 * The user agent returns the payment handler response to the payee, completing the call to Payment Request API.
 
+This diagram illustrates the transaction flow.
+
 ![Payment Request API flow](https://www.w3.org/2017/02/payflow/payflow.001.jpeg)
 
 # Section heading ideas
