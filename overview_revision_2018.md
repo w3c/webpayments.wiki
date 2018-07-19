@@ -65,11 +65,10 @@ W3C's specifications focus on the user experience of making a payment, and the w
 * The user agent displays to the payer (in native browser chrome) the list of payment handlers that can be used for transaction (because they implement the intersection of payment methods). The [https://w3c.github.io/payment-handler/ Payment Handler API] specification defines how Web-based payment handlers participate in this flow.
 * The payer selects one to pay.
 * The user agent provides transaction details and payment method-specific data from the payee to the payment handler. The user agent then delegates control to the payment handler.
-* The payer interacts with the payment handler. payment handlers will vary greatly in the kinds of user interactions they support, for example, whether and how they support authentication, what services they offer in addition to payments, and the user experience optimizations they provide.
+* The payer interacts with the payment handler. Payment handlers will vary greatly in the kinds of user interactions they support, for example, whether and how they support authentication, what services they offer in addition to payments, and the user experience optimizations they provide.
 * When payee interaction with the payment handler completes, the payment handler communicates response data back to the user agent, including data specific to the payment method and status information. 
 * The payment handler is closed and returns control to the user agent.
-* The user agent returns the payment handler response to the payee.
-
+* The user agent returns the payment handler response to the payee, completing the call to Payment Request API.
 
 # Section heading ideas
 
