@@ -38,6 +38,16 @@ Thus, depending on the payment method, W3C also engages with:
 * issuing banks
 * organizations that develop open banking APIs
 
+# Terminology
+
+To help communicate the vision of the Web Payments Working Group it is useful to define some terms:
+
+* Payment Method: A payment method is characterized by the data that the merchant provides to the payer and receives from the payer in order to be paid.
+* Payment Handler: A payment handler is the software that the user uses to pay. A payment handler may support one or more payment methods. Payment handlers may be implemented using a variety of technologies, including those of native operating systems or Web technologies, or a hybrid. Browsers may also act as payment handlers, storing user credentials such as card information.
+* Open payment method: A payment method for which arbitrary parties may distribute a payment handler. W3C is defining a number of open payment method specifications.
+* URL-identified (or Proprietary) payment method: A payment method owned by an entity that controls the payment handler ecosystem for the payment method.
+* Payment Method Manifest: Instructions from the owner of a URL-identified payment method that tell a browser which payment handlers are authorized for the payment method.
+
 # Section heading ideas
 
 * Introduction/Problem statement
