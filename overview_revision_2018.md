@@ -84,6 +84,14 @@ Below are some screen shots of the Payment Request API user experience in differ
 
 ![Screen shots of UX for PR API](https://www.w3.org/2018/07/prapi.png)
 
+## Payment Handlers
+
+As of mid-2018:
+
+* Chrome Canary supports Web-based payment handlers through the Payment Handler API. Chrome also supports native Android payment handlers through a proprietary mechanism.
+* Mozilla and Samsung have indicated they plan to support Payment Handler API
+* Safari supports Apple Pay.
+* Edge supports Microsoft Wallet.
 
 # Section heading ideas
 
