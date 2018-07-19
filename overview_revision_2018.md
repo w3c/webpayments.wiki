@@ -78,7 +78,7 @@ This diagram illustrates the transaction flow.
 
 ## Payment Request API
 
-As of late 2017, all major browser makers are implementing Payment Request API. As of mid-2018, Payment Request API is supported in the latest versions of Chrome, Edge, Safari, and Samsung Internet Browser. In addition, a number of payment service providers offer Payment Request API to their customers, including Stripe, Braintree, and Shopify.
+As of late 2017, all major browser makers are implementing Payment Request API. As of mid-2018, Payment Request API is supported in the latest versions of Chrome, Edge, Safari, and Samsung Internet Browser. Mozilla has indicated plans to support Payment Request API in Firefox Nightly as of mid-August 2018. In addition, a number of payment service providers offer Payment Request API to their customers, including Stripe, Braintree, and Shopify.
 
 Below are some screen shots of the Payment Request API user experience in different platforms. The actual user experience may change over time.
 
