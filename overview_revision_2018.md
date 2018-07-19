@@ -48,6 +48,29 @@ To help communicate the vision of the Web Payments Working Group it is useful to
 * U**RL-identified (or Proprietary) payment method**: A payment method owned by an entity that controls the payment handler ecosystem for the payment method.
 * **Payment Method Manifest**: Instructions from the owner of a URL-identified payment method that tell a browser which payment handlers are authorized for the payment method.
 
+# Flows
+
+W3C's specifications focus on the user experience of making a payment, and the way that payees build checkout experiences on the Web to initiate payment. W3C's specifications do not address all aspects of the payment ecosystem.
+
+## Before a Transaction
+
+* For most payment methods, the payer enrolls (sets up an account) with various payment service providers. This includes setting up a card account, online payment service account, bank account, distributed ledger wallet, etc. The payer then provides credentials to payment handlers and registers those payment handlers with user agent(s) that support the API. 
+* The payee builds a checkout experience using the W3C API instead of a Web form. Note that the payee may delegate part of the checkout experience to its service providers. Indeed, the payee may never see payment response information that is sent directly to its service providers. In the description below, we simplify by referring only to the payee. The APIs do not change how merchants and their payment service providers relate.
+
+## During a transaction
+
+* The payer pushes the "buy button" (however it is labeled) on the payee Web site.
+* The payee Web site invokes the [https://w3c.github.io/browser-payment-api/ Payment Request API], with information about accepted payment methods (such as the [https://w3c.github.io/payment-method-basic-card/ basic card payment method]) and transaction details (e.g., price, currency, items being purchased). 
+* The user agent (typically a browser) computes the intersection of payment methods accepted by the payee and those supported by the payer's payment handlers. The [https://w3c.github.io/payment-method-id/ Payment Method Identifiers] specification discusses payment method identifier syntax and matching.
+* The user agent displays to the payer (in native browser chrome) the list of payment handlers that can be used for transaction (because they implement the intersection of payment methods). The [https://w3c.github.io/payment-handler/ Payment Handler API] specification defines how Web-based payment handlers participate in this flow.
+* The payer selects one to pay.
+* The user agent provides transaction details and payment method-specific data from the payee to the payment handler. The user agent then delegates control to the payment handler.
+* The payer interacts with the payment handler. payment handlers will vary greatly in the kinds of user interactions they support, for example, whether and how they support authentication, what services they offer in addition to payments, and the user experience optimizations they provide.
+* When payee interaction with the payment handler completes, the payment handler communicates response data back to the user agent, including data specific to the payment method and status information. 
+* The payment handler is closed and returns control to the user agent.
+* The user agent returns the payment handler response to the payee.
+
+
 # Section heading ideas
 
 * Introduction/Problem statement
