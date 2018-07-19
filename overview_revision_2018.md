@@ -89,7 +89,7 @@ Below are some screen shots of the Payment Request API user experience in differ
 As of mid-2018:
 
 * Chrome Canary supports Web-based payment handlers through the Payment Handler API. Chrome also supports native Android payment handlers through a proprietary mechanism.
-* Mozilla and Samsung have indicated they plan to support Payment Handler API
+* Mozilla and Samsung have indicated they plan to support Payment Handler API in their browsers.
 * Safari supports Apple Pay.
 * Edge supports Microsoft Wallet.
 
