@@ -33,10 +33,8 @@ Having said that, W3C is engaging with other stakeholders in the ecosystem for <
 
 Thus, depending on the payment method, W3C also engages with:
 
-* credit card networks
-* token service providers
-* issuing banks
-* organizations that develop open banking APIs
+* For debit and credit cards: card networks, token service providers, and issuing banks
+* For push payments: bank and organizations that develop open banking APIs
 
 # Terminology
 
