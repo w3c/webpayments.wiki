@@ -40,13 +40,13 @@ Thus, depending on the payment method, W3C also engages with:
 
 To help communicate the vision of the Web Payments Working Group it is useful to define some terms:
 
-* Payer: The party that is making a payment, typically and end user on the Web.
-* Payee: The party that is receiving a payment, typically a merchant or e-commerce site.
-* Payment Method: A payment method is characterized by the data that the payee provides to the payer and receives from the payer in order to be paid.
-* Payment Handler: A payment handler is the software that the user uses to pay. A payment handler may support one or more payment methods. Payment handlers may be implemented using a variety of technologies, including those of native operating systems or Web technologies, or a hybrid. Browsers may also act as payment handlers, storing payer credentials such as card information.
-* Open payment method: A payment method for which arbitrary parties may distribute a payment handler. W3C is defining a number of open payment method specifications.
-* URL-identified (or Proprietary) payment method: A payment method owned by an entity that controls the payment handler ecosystem for the payment method.
-* Payment Method Manifest: Instructions from the owner of a URL-identified payment method that tell a browser which payment handlers are authorized for the payment method.
+* **Payer**: The party that is making a payment, typically and end user on the Web.
+* **Payee**: The party that is receiving a payment, typically a merchant or e-commerce site.
+* **Payment Method**: A payment method is characterized by the data that the payee provides to the payer and receives from the payer in order to be paid.
+* **Payment Handler**: A payment handler is the software that the user uses to pay. A payment handler may support one or more payment methods. Payment handlers may be implemented using a variety of technologies, including those of native operating systems or Web technologies, or a hybrid. Browsers may also act as payment handlers, storing payer credentials such as card information.
+* **Open payment method**: A payment method for which arbitrary parties may distribute a payment handler. W3C is defining a number of open payment method specifications.
+* U**RL-identified (or Proprietary) payment method**: A payment method owned by an entity that controls the payment handler ecosystem for the payment method.
+* **Payment Method Manifest**: Instructions from the owner of a URL-identified payment method that tell a browser which payment handlers are authorized for the payment method.
 
 # Section heading ideas
 
