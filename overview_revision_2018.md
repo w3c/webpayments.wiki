@@ -93,14 +93,12 @@ As of mid-2018:
 * Safari supports Apple Pay.
 * Edge supports Microsoft Wallet.
 
-# Section heading ideas
+# Discussion Topics
 
-* Introduction/Problem statement
-* How it works
-* Stakeholders
-* Terminology
-* Flows
-* Implementation status
-* Next steps / active work
-* Related work (at W3C or elsewhere)
-* Bibliography / Resources
+## Card Payment Security
+
+* To be completed
+
+## Strong Authentication and Open Banking APIs
+
+* To be completed
