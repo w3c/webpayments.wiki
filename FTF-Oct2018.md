@@ -8,6 +8,8 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 # Agenda ideas
 
+* PR API to Proposed Recommendation
+  * Implementation status (and report), especially of features discussed in Singapore
 * Version 2 features for PR API?
   * Refactoring of the APIs?
   * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
