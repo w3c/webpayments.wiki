@@ -23,8 +23,10 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * PSD2
   * Discussion with Berlin Group and STET? Harmonization of APIs (VincentK)?
   * PayLater API
-* Adoption
+* Adoption (both merchant and user side)
   * Visual identity?
+* Web Monetization
+  * Interledger demo
 * WG dinner likely to be Monday
 
 # Guests
