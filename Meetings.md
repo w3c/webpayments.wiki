@@ -7,6 +7,7 @@
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
 * The [Tokenized Card Task Force](https://github.com/w3c/webpayments-methods-tokenization/wiki) meets weekly; see the [tokenized card task force call information](https://www.w3.org/2017/04/tokenization-tf.ics). The task force meets on #wpwg on irc.w3.org.
 * For information about [3DS task force](https://github.com/w3c/3ds/wiki) meetings, see their wiki.
+* A visual identity task force started meeting on 9 August 2018 and plans to meet every other week until TPAC. [Visual identity meeting invitation](http://www.w3.org/2018/07/visualid.ics)
 
 ## Meeting policies
 
