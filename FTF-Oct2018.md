@@ -25,8 +25,9 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * PayLater API
 * Adoption (both merchant and user side)
   * Visual identity?
-* Web Monetization
-  * Interledger demo
+* Other topics
+  * Web Monetization (Interledger demo by AHB)
+  * General purpose / universal token designed for the Web. (AHB)
 * WG dinner likely to be Monday
 
 # Guests
