@@ -17,7 +17,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * Card Payment Security
   * Next steps data and relation to 3DS (cf Singapore discussion)
   * SRC discussion?
-  * Joint meeting with the Web AuthN WG?
+  * Joint meeting with the Web AuthN WG? (TUESDAY given attendance)
 * Payment Handler
   * Half day allocated to payment handler? Should this be extended into Wednesday?
 * PSD2
