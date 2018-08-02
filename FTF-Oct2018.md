@@ -35,6 +35,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 * Emil Lundberg, Yubico (Tuesday)
 * Hervé Robache, STET
+* Bastien Latge, EMVCo
 
 # Remote
 * MattD
