@@ -16,7 +16,6 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
 * Card Payment Security
   * Next steps data and relation to 3DS (cf Singapore discussion)
-  * SRC discussion?
   * Joint meeting with the Web AuthN WG? (TUESDAY given attendance)
 * Payment Handler
   * Half day allocated to payment handler? Should this be extended into Wednesday?
@@ -39,3 +38,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 # Remote
 * MattD
+
+# Postponed
+
+* SRC
