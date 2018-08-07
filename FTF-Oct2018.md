@@ -26,7 +26,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * PayLater API
 * Adoption (both merchant and user side)
   * Visual identity
-  * User education/reducing surprise at pop-up
+  * User education and increasing trust in the sheet.
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * Exploratory topics
   * Web Monetization (Interledger demo by AHB)
