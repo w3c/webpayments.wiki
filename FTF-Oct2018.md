@@ -6,6 +6,30 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 # Structure ideas
 * Breakouts worked well in Singapore
 
+# DRAFT Agenda
+## 22 October 
+* 8:30-9:00
+* 9:00-9:30
+* 9:30-10:30
+* 10:30-11:00 Coffee break
+* 11:00-13:00
+* 13:00-14:00 Lunch
+* 14:00-15:00
+* 15:00-17:00 Breakout?
+* 17:00-17:30
+* Group dinner
+
+## 23 October 
+
+* 9:00-9:15 Welcome, summary of day 1, review agenda
+* 9:15-12:00 Breakout 2?
+* 12:00-13:30 Lunch
+* 13:30-14:00
+* 14:00-15:00 Breakout?
+* 15:00-15:30 Break
+* 15:30-16:30
+* 16:30-17:30
+
 # Agenda ideas
 
 * PR API to Proposed Recommendation
