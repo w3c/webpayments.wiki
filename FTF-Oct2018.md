@@ -2,33 +2,54 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 # Registration
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2018/) is open. See [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
+* Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+
 
 # Structure ideas
 * Breakouts worked well in Singapore
 
 # DRAFT Agenda
+
 ## 22 October 
-* 8:30-9:00
-* 9:00-9:30
-* 9:30-10:30
+* 8:30-9:00 Meeting gathers. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* 9:00-9:30 Chair welcome, review meeting goals, administrativa (e.g., dinner)
+* 9:30-10:30 Payment Request API Update
+  * Status of [features discussed in Singaore](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
+  * [Test suite report](https://w3c.github.io/test-results/payment-request/all.html)
+  * Readiness to request to advance to Proposed Recommendation
 * 10:30-11:00 Coffee break
-* 11:00-13:00
+* 11:00-12:00 Payment Handler API
+  * Chrome demos (including just-in-time registration and single handler optimization)
+  * Issue review
+  * Update on implementation plans
+* 12:00-13:00 European Payments
+  * Open Banking API Update
+  * PayLater
 * 13:00-14:00 Lunch
-* 14:00-15:00
-* 15:00-17:00 Breakout?
-* 17:00-17:30
+* 14:00-15:00 Card Payment Security
+  * Tokenization
+  * 3DS
+  * Demos?
+* 15:00-15:30 Coffee
+* 15:30-17:00 Breakout session
+* 17:00-17:30 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
 ## 23 October 
 
-* 9:00-9:15 Welcome, summary of day 1, review agenda
-* 9:15-12:00 Breakout 2?
-* 12:00-13:30 Lunch
-* 13:30-14:00
-* 14:00-15:00 Breakout?
-* 15:00-15:30 Break
-* 15:30-16:30
-* 16:30-17:30
+* 9:00-9:15 Agenda updates
+* 9:15-10:30 Merchant and User Adoption
+  * Visual identity
+  * User education and increasing trust in the sheet.
+  * What areas of the world should we be looking at for adoption (e.g., China, India)?
+* 10:30-11:00 Coffee
+* 11:00-12:30 Exploratory topics
+  * PR API version 2 features
+  * Web Monetization (Interledger demo by AHB)
+  * General purpose / universal token designed for the Web. (AHB)
+* 12:30-13:30 Lunch
+* 13:30-16:00 Breakout including coffee 
+* 16:00-16:30 Wrapup
 
 # Agenda ideas
 
