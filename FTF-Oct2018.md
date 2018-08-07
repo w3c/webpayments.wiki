@@ -31,6 +31,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * Demos?
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
+  * Joint discussion with Web Authentication WG?
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
