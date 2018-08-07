@@ -8,6 +8,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 * Seeking session owners
 * Seeking breakout session ideas
+* Any joint meetings to be scheduled? 
 
 ## 22 October 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
