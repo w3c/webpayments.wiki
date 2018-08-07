@@ -19,11 +19,14 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * Joint meeting with the Web AuthN WG? (TUESDAY given attendance)
 * Payment Handler
   * Half day allocated to payment handler? Should this be extended into Wednesday?
+  * Roadmap and implementation timelines for payment handler
+  * Registration good practice and just-in-time registration
 * PSD2
   * Discussion with Berlin Group and STET? Harmonization of APIs (VincentK)?
   * PayLater API
 * Adoption (both merchant and user side)
-  * Visual identity?
+  * Visual identity
+  * User education/reducing surprise at pop-up
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * Exploratory topics
   * Web Monetization (Interledger demo by AHB)
