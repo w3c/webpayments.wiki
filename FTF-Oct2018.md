@@ -77,13 +77,14 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * General purpose / universal token designed for the Web. (AHB)
 * WG dinner likely to be Monday
 
-# Guests
+# Other participation
 
+## In-person guests
 * Emil Lundberg, Yubico (Tuesday)
 * Hervé Robache, STET
 * Bastien Latge, EMVCo
 
-# Remote
+## Remote
 * MattD
 
 # Postponed
