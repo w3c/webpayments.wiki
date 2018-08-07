@@ -10,7 +10,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * Seeking breakout session ideas
 
 ## 22 October 
-* 8:30-9:00 Meeting gathers. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:30 Chair welcome, review meeting goals, administrativa (e.g., dinner)
 * 9:30-10:30 Payment Request API Update
   * Status of [features discussed in Singaore](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
@@ -19,7 +19,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API
   * Chrome demos (including just-in-time registration and single handler optimization)
-  * Issue review
+  * Discussion of key issues for WG feedback
   * Update on implementation plans
 * 12:00-13:00 European Payments
   * Open Banking API Update
@@ -30,8 +30,8 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
   * 3DS
   * Demos?
 * 15:00-15:30 Coffee
-* 15:30-17:00 Breakout session
-* 17:00-17:30 Recap of breakouts; agenda updates for tomorrow
+* 15:30-17:30 Breakout session
+* 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
 ## 23 October 
@@ -44,10 +44,12 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * 10:30-11:00 Coffee
 * 11:00-12:30 Exploratory topics
   * PR API version 2 features
+    * Refactoring of the APIs?
+    * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
 * 12:30-13:30 Lunch
-* 13:30-16:00 Breakout including coffee 
+* 13:30-16:00 Breakout session including coffee 
 * 16:00-16:30 Wrapup
 
 # Agenda ideas
