@@ -39,19 +39,20 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 ## 23 October 
 
 * 9:00-9:15 Agenda updates
-* 9:15-10:30 Merchant and User Adoption
+* 9:15-10:30 User authentication (with the Web Authentication WG). TENTATIVE
+* 10:30-11:00 Coffee
+* 11:00-12:00 Merchant and User Adoption
   * Visual identity
   * User education and increasing trust in the sheet.
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
-* 10:30-11:00 Coffee
-* 11:00-12:30 Exploratory topics
+* 12:00-13:00 Exploratory topics
   * PR API version 2 features
     * Refactoring of the APIs?
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
-* 12:30-13:30 Lunch
-* 13:30-16:00 Breakout session including coffee 
+* 13:00-14:00 Lunch
+* 14:00-16:00 Breakout session including coffee 
 * 16:00-16:30 Wrapup
 
 # Agenda ideas
