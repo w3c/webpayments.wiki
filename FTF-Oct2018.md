@@ -4,7 +4,9 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2018/) is open. See [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
 * Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 
-# DRAFT Agenda
+# Agenda
+
+STATUS: This is a DRAFT
 
 * Seeking session owners
 * Seeking breakout session ideas
