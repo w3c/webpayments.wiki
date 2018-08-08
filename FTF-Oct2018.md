@@ -29,9 +29,8 @@ STATUS: This is a DRAFT
   * PayLater
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security
-  * Tokenization
-  * 3DS
-  * Demos?
+  * Tokenization. Spec updates. Facebook demo (Roy)
+  * 3DS. Spec updates. See also auth discussion (tentative) tomorrow.
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
@@ -95,4 +94,4 @@ STATUS: This is a DRAFT
 
 # Postponed
 
-* SRC
+* SRC (until such time as the technical specification is publicly available)
