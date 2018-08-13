@@ -34,6 +34,7 @@ STATUS: This is a DRAFT
   * 3DS. Spec updates. See also auth discussion (tentative) tomorrow.
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
+  * Candidate: Deeper dive on card payment security.
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
