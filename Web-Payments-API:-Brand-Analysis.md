@@ -25,7 +25,7 @@ with emphasis placed on a single identifiable recognized ‘Mark’ or ‘Bug’
 * Mod-able logo/Bug that vendors can alter to suit their visual identities.
 * Possible UI to maintain cohesive look/feel of the brand for use by Vendors.
 
-_Discussion Point: Spec provided calls out landing page, need to confirm this is only design work_ _and not coding/developer work._
+_Discussion Point: Spec provided calls out landing page, need to confirm this is only design work _and not coding/developer work._
 
 ## Deliverables
 * Logo/assets in web and print formats, and a usage guidelines document in PDF format.
@@ -141,7 +141,7 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 
 ## Reiteration of Discussion Points:
 
-* Spec provided calls out landing page, need to confirm this is only design work_ _and not coding/developer work.
+* Spec provided calls out landing page, need to confirm this is only design work _and not coding/developer work._
 * Any additional audiences that need to be considered/researched?
 * Any additional outreach being used or developed?
 * Any additional competitors whose branding/strategies need to be
