@@ -43,7 +43,7 @@ check out. Less typing, consistency across multiple platforms.
 require multiple payment methods.
 * Reduces the friction of updating due to new payment innovation and adoption.
 * W3C is also working to improve the security of Web payments.
-* Because users store data, merchants may choose prefer not storing payment credentials, which can reduce liability and cost.
+* Because users store data, merchants may choose to not store payment credentials, which can reduce liability and cost.
 
 ## Greatest Challenges
 * Unknown product that needs to build trust and credibility.
