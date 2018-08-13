@@ -64,11 +64,11 @@ to both merchants and customers.
 ## Audience
 * Merchants, Developers and Customers.
 
-_Discussion point: Any additional audiences that need to be considered/researched?_
+_Discussion Point: Any additional audiences that need to be considered/researched?_
 
 ## Outreach
 * GitHub provides exposure to other developers.
-_Discussion point: Any additional outreach being used or developed?_
+_Discussion Point: Any additional outreach being used or developed?_
 
 ## Competition
 * Request AutoComplete. Lacks several important features from WP API.
@@ -98,7 +98,7 @@ _by competitors and the average layman user?_
 * Solves problems for both customer and merchants.
 * Creates less work for developers (and has the potential to increase security through adjacent Web technologies).
 
-_Discussion Point: What other characteristics are considered unique to Web Payments API._
+_Discussion Point: What other characteristics are considered unique to Web Payments API?_
 
 ## Descriptive Keywords
 Efficiency/Speed
@@ -120,8 +120,8 @@ brand/platform.
 multiple brands.
 * Global: Not specific to one currency or one payment method.
 
-_Discussion Points: Should the logo provided be 100% customizable or should it be mostly our_
-_brand with a smaller portion that provides opportunity for customization._
+_Discussion Point: Should the logo provided be 100% customizable or should it be mostly our_
+_brand with a smaller portion that provides opportunity for customization?_
 
 ## How would you define success for your new look and logo?
 * Looks good in its simple black and white form.
