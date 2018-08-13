@@ -96,7 +96,7 @@ _by competitors and the average layman user?_
 * Makes checkout incredibly easy.
 * Reduces cart abandonment and increases customer conversion.
 * Solves problems for both customer and merchants.
-* Creates less work for developers while making checkouts more secure.
+* Creates less work for developers (and has the potential to increase security through adjacent Web technologies).
 
 _Discussion Point: What other characteristics are considered unique to Web Payments API._
 
