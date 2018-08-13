@@ -23,6 +23,7 @@ STATUS: This is a DRAFT
 * 11:00-12:00 Payment Handler API
   * Chrome demos (including just-in-time registration and single handler optimization)
   * Discussion of key issues for WG feedback
+  * Payment handler demos or plans?
   * Update on implementation plans
 * 12:00-13:00 European Payments
   * Open Banking API Update
