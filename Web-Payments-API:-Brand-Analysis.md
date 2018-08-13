@@ -142,12 +142,16 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 **Discussion Point:**
 Spec provided calls out landing page, need to confirm this is only design work and not
 coding/developer work.
+
 **Discussion point:**
 Any additional audiences that need to be considered/researched?
+
 **Discussion Point:**
 What are the positive and negative things that can be said about the product by competitors and
 the average layman user?
+
 **Discussion Point:**
 Is there a motto or tagline being used?
+
 **Discussion Point:**
 Is there a Layman title for the product or is is the official name Web Payment API?
