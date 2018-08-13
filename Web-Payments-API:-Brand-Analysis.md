@@ -141,15 +141,12 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 
 ## Reiteration of Discussion Points:
 
-* Spec provided calls out landing page, need to confirm this is only design work _and not coding/developer work._
+* Spec provided calls out landing page, need to confirm this is only design work and not coding/developer work.
 * Any additional audiences that need to be considered/researched?
 * Any additional outreach being used or developed?
-* Any additional competitors whose branding/strategies need to be
-_considered/researched?_
+* Any additional competitors whose branding/strategies need to be considered/researched?
 * What other characteristics are considered unique to Web Payments API?
 * Has the group considered a motto/tagline?
 * Is the layman name Web Payments?
-* Should the logo provided be 100% customizable or should it be mostly our
-_brand with a smaller portion that provides opportunity for customization?_
-* Are there any other considerations that have not been presented in this
-_document?_
+* Should the logo provided be 100% customizable or should it be mostly our brand with a smaller portion that provides opportunity for customization?
+* Are there any other considerations that have not been presented in this document?
