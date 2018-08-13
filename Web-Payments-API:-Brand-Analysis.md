@@ -67,6 +67,8 @@ _Discussion Point: Any additional audiences that need to be considered/researche
 
 ## Outreach
 * GitHub provides exposure to other developers.
+* [Slack channel](https://webpayments.slack.com/messages) provides a second forum.
+
 _Discussion Point: Any additional outreach being used or developed?_
 
 ## Competition
