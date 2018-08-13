@@ -42,8 +42,8 @@ check out. Less typing, consistency across multiple platforms.
 * Reduces the time consuming burden on developers to create and maintain checkout pages that
 require multiple payment methods.
 * Reduces the friction of updating due to new payment innovation and adoption.
-* Improves security while also reducing liability.
-* Merchants do not store users data, making them less vulnerable to attacks.
+* W3C is also working to improve the security of Web payments.
+* Because users store data, merchants may choose prefer not storing payment credentials, which can reduce liability and cost.
 
 ## Greatest Challenges
 * Unknown product that needs to build trust and credibility.
