@@ -108,7 +108,9 @@ Practical/Useful
 
 ## Motto/tagline/layman name
 
-_Discussion Point: Is this something that has been thought about?_
+_Discussion Point: Has the group considered a motto/tagline?_
+
+_Discussion Point: Is the layman name Web Payments?_
 
 ## Other Design Considerations
 * Will be used by multiple developers and vendors, thus needs to be customizable to match their
@@ -138,19 +140,16 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 **Ian:** Read over Discussion Points and contribute thoughts/clarification.
 
 ## Reiteration of Discussion Points:
-**Discussion Point:**
-Spec provided calls out landing page, need to confirm this is only design work and not
-coding/developer work.
 
-**Discussion point:**
-Any additional audiences that need to be considered/researched?
-
-**Discussion Point:**
-What are the positive and negative things that can be said about the product by competitors and
-the average layman user?
-
-**Discussion Point:**
-Is there a motto or tagline being used?
-
-**Discussion Point:**
-Is there a Layman title for the product or is is the official name Web Payment API?
+* Spec provided calls out landing page, need to confirm this is only design work_ _and not coding/developer work.
+* Any additional audiences that need to be considered/researched?
+* Any additional outreach being used or developed?
+* Any additional competitors whose branding/strategies need to be
+_considered/researched?_
+* What other characteristics are considered unique to Web Payments API?
+* Has the group considered a motto/tagline?
+* Is the layman name Web Payments?
+* Should the logo provided be 100% customizable or should it be mostly our
+_brand with a smaller portion that provides opportunity for customization?_
+* Are there any other considerations that have not been presented in this
+_document?_
