@@ -1,0 +1,150 @@
+
+
+ The purpose of this document is to condense the information available across the multiple sources into as single living document. This document will be the standard for this branding effort moving forward. This document exists to ensure all parties are working with the same assumptions and guidelines, and all input is highly valued. 
+
+# Web Payments API: Brand Analysis
+
+* Payment Request API exists to enable users to complete a
+transaction more easily by reusing information stored in the browser
+or by third party payment handlers.
+* Up till now making payments has been frustrating and often
+confusing. Every website has a different method and flow, often
+repeating addresses, payment credentials, and contact information.
+* The goal of WP API is to streamline the payment process, create
+trust and reduce shopping cart abandonment.
+* This is achieved by allowing the user to store and reuse information
+in their browser to use across multiple platforms and use it quickly
+for a smooth check out process.
+
+## Scope
+* To create a trusted and complete visual identity for the Payments Request API user experience
+with emphasis placed on a single identifiable recognized ‘Mark’ or ‘Bug’
+* Logo, color palette, type family, and style guidelines.
+* Mod-able logo/Bug that vendors can alter to suit their visual identities.
+* Possible UI to maintain cohesive look/feel of the brand for use by Vendors.
+
+_Discussion Point: Spec provided calls out landing page, need to confirm this is only design work_
+_and not coding/developer work._
+
+## Deliverables
+* Logo/assets in web and print formats, and a usage guidelines document in PDF format.
+* Ready made assets for common use cases.
+
+## Strengths
+* WP API is a trusted and secure product that provides a streamlined user experience with greatly
+reduced developer work.
+* Reduces customer frustration by reusing their stored information for the speedy and low friction
+check out. Less typing, consistency across multiple platforms.
+* Can be used by multiple vendors.
+* Any payment method can be used with the API.
+* Reduces the time consuming burden on developers to create and maintain checkout pages that
+require multiple payment methods.
+* Reduces the friction of updating due to new payment innovation and adoption.
+* Improves security while also reducing liability.
+* Merchants do not store users data, making them less vulnerable to attacks.
+
+## Greatest Challenges
+* Unknown product that needs to build trust and credibility.
+* While it reduces the burden of merchants to build a checkout experience, it also implies that the
+merchant will have less control over aspects of their customer experience.
+* Some users will resist storing their credentials if they do not feel secure in the products safety
+and trustworthiness.
+
+## Short-Term Goals
+* Explore visual identity first.
+* Provide a logo/brand treatment that communicates trust and simplicity as an introduction to the
+product.
+
+## Long-Term Goals
+* Become the standard across web/mobile as a reliable, recognizable and secure payment method
+to both merchants and customers.
+
+## Audience
+* Merchants, Developers and Customers.
+
+_Discussion point: Any additional audiences that need to be considered/researched?_
+
+## Outreach
+* GitHub provides exposure to other developers.
+_Discussion point: Any additional outreach being used or developed?_
+
+## Competition
+* Request AutoComplete. Lacks several important features from WP API.
+
+_Discussion Point: Any additional competitors whose branding/strategies need to be_
+_considered/researched?_
+
+## Inspiration
+* HTML5 Logo, specifically its boldness and recognizability while still being adaptable for
+merchants, etc.
+* Traditional marks used by traders/businesses to certify trust and legitimacy of their product.
+* * Examples:
+* * Marks used by traders to symbolize their goods.
+* * Jewelers hallmarks to certify quality of metal and origin.
+* * -Images that evoke trust, money and security.
+* * Examples: Wallets, vaults, locks, coins.
+
+## Outside Voices
+
+_Discussion Point - What are the positive and negative things that can be said about the product_
+_by competitors and the average layman user?_
+
+## Unique and Ownable Aspects
+* Makes checkout incredibly easy.
+* Reduces cart abandonment and increases customer conversion.
+* Solves problems for both customer and merchants.
+* Creates less work for developers while making checkouts more secure.
+
+_Discussion Point: What other characteristics are considered unique to Web Payments API._
+
+## Descriptive Keywords
+Efficiency/Speed
+Simplicity/Convenience
+Payment/Money
+Security/trust
+Practical/Useful
+
+## Motto/tagline/layman name
+
+_Discussion Point: Is this something that has been thought about?_
+
+## Other Design Considerations
+* Will be used by multiple developers and vendors, thus needs to be customizable to match their
+brand/platform.
+* Easy to identify
+* Looks good at smaller scales
+* Needs to work on a checkout page where it is the “buy” button, as well as on pages with
+multiple brands.
+* Global: Not specific to one currency or one payment method.
+
+_Discussion Points: Should the logo provided be 100% customizable or should it be mostly our_
+_brand with a smaller portion that provides opportunity for customization._
+
+## How would you define success for your new look and logo?
+* Looks good in its simple black and white form.
+* Feels secure and trustworthy.
+* Easily identifiable at small scales.
+* Easily identifiable when surrounded by several other brands/in other platforms.
+* Continued brand recognizability when altered by merchants/developers.
+
+_Discussion Point: Are there any other considerations that have not been presented in this_
+_document?_
+
+## Action Items:
+**Heath:** Continued research and sandboxing of trustworthy identities that currently exist as well
+as traditional symbols/marks. Will present this Visual Brand Exploration document.  
+**Ian:** Read over Discussion Points and contribute thoughts/clarification.
+
+## Reiteration of Discussion Points:
+**Discussion Point:**
+Spec provided calls out landing page, need to confirm this is only design work and not
+coding/developer work.
+**Discussion point:**
+Any additional audiences that need to be considered/researched?
+**Discussion Point:**
+What are the positive and negative things that can be said about the product by competitors and
+the average layman user?
+**Discussion Point:**
+Is there a motto or tagline being used?
+**Discussion Point:**
+Is there a Layman title for the product or is is the official name Web Payment API?
