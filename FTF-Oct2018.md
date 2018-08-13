@@ -46,6 +46,7 @@ STATUS: This is a DRAFT
 * 11:00-12:00 Merchant and User Adoption
   * Visual identity
   * User education and increasing trust in the sheet.
+  * Any new merchant adoption / experiment data?
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * 12:00-13:00 Exploratory topics
   * PR API version 2 features
