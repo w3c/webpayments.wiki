@@ -38,7 +38,7 @@ reduced developer work.
 * Reduces customer frustration by enabling reuse of their stored information for the speedy and low friction
 check out. Less typing, consistency across multiple platforms.
 * Can be used by multiple vendors.
-* Any payment method can be used with the API.
+* Any payment method can be used with the API. The APIs are designed to support both Web-based and native mobile payment handlers.
 * Reduces the time consuming burden on developers to create and maintain checkout pages that
 require multiple payment methods.
 * Reduces the friction of updating due to new payment innovation and adoption.
@@ -72,6 +72,7 @@ _Discussion point: Any additional outreach being used or developed?_
 
 ## Competition
 * Request AutoComplete. Lacks several important features from WP API.
+* Pay buttons.
 
 _Discussion Point: Any additional competitors whose branding/strategies need to be_
 _considered/researched?_
