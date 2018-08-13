@@ -15,6 +15,8 @@ trust and reduce shopping cart abandonment.
 * This is achieved by allowing the user to store and reuse information
 in their browser to use across multiple platforms and use it quickly
 for a smooth check out process.
+* Furthermore, having a standard API for payments on the Web may foster
+payment innovation, including enabling more secure payments.
 
 ## Scope
 * To create a trusted and complete visual identity for the Payments Request API user experience
