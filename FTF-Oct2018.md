@@ -27,6 +27,7 @@ STATUS: This is a DRAFT
   * Update on implementation plans
 * 12:00-13:00 European Payments
   * Open Banking API Update
+  * Payment handler connections to these APIs
   * PayLater
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security
