@@ -35,7 +35,7 @@ _and not coding/developer work._
 ## Strengths
 * WP API is a trusted and secure product that provides a streamlined user experience with greatly
 reduced developer work.
-* Reduces customer frustration by reusing their stored information for the speedy and low friction
+* Reduces customer frustration by enabling reuse of their stored information for the speedy and low friction
 check out. Less typing, consistency across multiple platforms.
 * Can be used by multiple vendors.
 * Any payment method can be used with the API.
