@@ -45,7 +45,7 @@ STATUS: This is a DRAFT
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
   * Visual identity
-  * User education and increasing trust in the sheet.
+  * User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * Any new merchant adoption / experiment data?
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * 12:00-13:00 Exploratory topics
