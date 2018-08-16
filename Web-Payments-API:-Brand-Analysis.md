@@ -60,11 +60,9 @@ product.
 * Become the standard across web/mobile as a reliable, recognizable and secure payment method
 to both merchants and customers.
 
-## Audience
-* Primary audiences: customers and merchants
-* Secondary audiences: payment service providers, payment app providers
-
-_Discussion Point: Any additional audiences that need to be considered/researched?_
+## Audiences
+* Primary: customers, then merchants
+* Secondary: payment service providers, payment app providers
 
 ## Outreach
 * GitHub provides exposure to other developers.
