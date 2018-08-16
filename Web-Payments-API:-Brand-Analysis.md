@@ -67,8 +67,7 @@ to both merchants and customers.
 ## Outreach
 * GitHub provides exposure to other developers.
 * [Slack channel](https://webpayments.slack.com/messages) provides a second forum.
-
-_Discussion Point: Any additional outreach being used or developed?_
+* For Later: developer relations groups within browser vendors (and other W3C Members).
 
 ## Competition
 * Request AutoComplete. Lacks several important features from WP API.
