@@ -72,10 +72,7 @@ to both merchants and customers.
 ## Competition
 * Request AutoComplete. Lacks several important features from WP API.
 * Pay buttons.
-* Browser branding, perhaps
-
-_Discussion Point: Any additional competitors whose branding/strategies need to be_
-_considered/researched?_
+* Browser branding, perhaps. Should the browser render this in a manner consistent with the browser skin?
 
 ## Inspiration
 * HTML5 Logo, specifically its boldness and recognizability while still being adaptable for
