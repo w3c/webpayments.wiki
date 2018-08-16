@@ -25,7 +25,8 @@ with emphasis placed on a single identifiable recognized ‘Mark’ or ‘Bug’
 * Mod-able logo/Bug that vendors can alter to suit their visual identities.
 * Possible UI to maintain cohesive look/feel of the brand for use by Vendors.
 
-_Discussion Point: Spec provided calls out landing page, need to confirm this is only design work_ _and not coding/developer work._
+### Out of scope during design phase:
+* Landing page for logos and policies
 
 ## Deliverables
 * Logo/assets in web and print formats, and a usage guidelines document in PDF format.
