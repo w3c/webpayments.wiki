@@ -81,12 +81,11 @@ _considered/researched?_
 ## Inspiration
 * HTML5 Logo, specifically its boldness and recognizability while still being adaptable for
 merchants, etc.
-* Traditional marks used by traders/businesses to certify trust and legitimacy of their product.
-* * Examples:
-* * Marks used by traders to symbolize their goods.
-* * Jewelers hallmarks to certify quality of metal and origin.
-* * -Images that evoke trust, money and security.
-* * Examples: Wallets, vaults, locks, coins.
+* Traditional marks used by traders/businesses to certify trust and legitimacy of their product. Examples:
+  * Marks used by traders to symbolize their goods.
+  * Jewelers hallmarks to certify quality of metal and origin.
+  * Images that evoke trust, money and security.
+  * Examples: Wallets, vaults, locks, coins.
 
 ## Outside Voices
 
