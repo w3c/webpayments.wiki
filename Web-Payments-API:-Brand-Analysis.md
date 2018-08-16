@@ -61,7 +61,8 @@ product.
 to both merchants and customers.
 
 ## Audience
-* Merchants, Developers and Customers.
+* Primary audiences: customers and merchants
+* Secondary audiences: payment service providers, payment app providers
 
 _Discussion Point: Any additional audiences that need to be considered/researched?_
 
