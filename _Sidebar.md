@@ -32,9 +32,10 @@ Adoption
 - [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ)
 - [For Web Developers](https://github.com/w3c/payment-request-info)
 - [For Payment Method Owners](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice) 
-- [Adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017)
+- [Brand Analysis](https://github.com/w3c/webpayments/wiki/Web-Payments-API:-Brand-Analysis)
 
 Previous Topics
+- [Adoption strategy](https://github.com/w3c/webpayments/wiki/Adoption2017)
 - [Payment Flows](https://github.com/w3c/webpayments-flows/wiki)
 - [Work Plan](https://github.com/w3c/webpayments/wiki/Web-Payments-Working-Group-Plan)
 - [[Registration Types|RegistrationTypes]]
