@@ -1,4 +1,9 @@
-Notes for discussion about visual identity associated with Web payments. Questions? Contact Ian Jacobs <ij@w3.org>.
+Notes for discussion about visual identity associated with Web payments. 
+
+See:
+* [Brand Analysis](https://github.com/w3c/webpayments/wiki/Web-Payments-API:-Brand-Analysis)
+
+Questions? Contact Ian Jacobs <ij@w3.org>.
 
 # Goal
 * Create a trusted visual identity for the Payment Request API user experience.
