@@ -18,6 +18,7 @@ This is a draft plan based on the 20 January call.
 * Develop the identity of this new system
   * Find a marketing friendly name so that users gain confidence in using the standard APIs to initiate payments.
   * Subsequently we can consider visual identity, a domain for resources related to this identity, etc.
+  * See [design brief](https://github.com/w3c/webpayments/wiki/Brand)
 * Events
   * once we arrive at a key implementation moment, organize an event to highlight interoperability
   * organize a panel at a conference
