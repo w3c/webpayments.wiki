@@ -72,6 +72,7 @@ to both merchants and customers.
 ## Competition
 * Request AutoComplete. Lacks several important features from WP API.
 * Pay buttons.
+* Browser branding, perhaps
 
 _Discussion Point: Any additional competitors whose branding/strategies need to be_
 _considered/researched?_
