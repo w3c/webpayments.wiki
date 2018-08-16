@@ -139,7 +139,7 @@ _document?_
 ## Action Items:
 **Heath:** Continued research and sandboxing of trustworthy identities that currently exist as well
 as traditional symbols/marks. Will present this Visual Brand Exploration document.  
-**Ian:** Read over Discussion Points and contribute thoughts/clarification.
+**Ian:** <del>Read over Discussion Points and contribute thoughts/clarification.</del>
 
 ## Reiteration of Discussion Points:
 
