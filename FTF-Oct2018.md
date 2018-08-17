@@ -52,6 +52,7 @@ STATUS: This is a DRAFT
   * PR API version 2 features
     * Refactoring of the APIs?
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+    * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
   * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
