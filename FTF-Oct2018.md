@@ -13,7 +13,7 @@ STATUS: This is a DRAFT
 
 ## 22 October 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* 9:00-9:30 Chair welcome, review meeting goals, administrativa (e.g., dinner)
+* 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner)
 * 9:30-10:30 Payment Request API Update
   * Status of [features discussed in Singaore](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
   * [Test suite report](https://w3c.github.io/test-results/payment-request/all.html)
