@@ -72,6 +72,7 @@ STATUS: This is a DRAFT
 * Version 2 features for PR API?
   * Refactoring of the APIs?
   * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+  * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
 * Card Payment Security
   * Next steps data and relation to 3DS (cf Singapore discussion)
   * Joint meeting with the Web AuthN WG? (TUESDAY given attendance)
