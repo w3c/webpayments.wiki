@@ -30,6 +30,7 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
     * Clear goals and roadmap to moving ecosystem to using the standard 
     * **OR** understand blockers and face into them *(features? implementations? missing ecosystem players)*
 
+**TODO** review objectives with group, gain consensus, review agenda against objectives *(are we going to achieve what we are aiming for?)*
 
 
 # Agenda
