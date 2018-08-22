@@ -6,6 +6,8 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 # Objectives
 
+STATUS: this is a DRAFT
+
 1. Advancing core payment request, payment method identifiers specifications
     * Review steps to Rec and review blockers
     * Leave TPAC with a clear short timeline to call for consensus on PR with ownership on action items
