@@ -6,7 +6,25 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
 
 # Objectives
 
-* For NickTR
+1. Payment request, payment method identifiers
+    * Review steps to Rec and review blockers
+    * Leave TPAC with a clear short timeline to call for consensus on PR
+
+1. Payment handler
+    * Review steps to Rec and review blockers to CR
+    * *NTR comment: likely much more open debate. Implementations only just coming through*
+    * Leave TPAC with a clear short timeline to call for consensus on CR
+
+1. Group health
+    * New joiners up to speed and able to contribute
+    * Group consensus comfortable with direction and progress
+    * Major issues called out, discusses, and leadership/ownership to resolution agree ("who is going to help us fix this?")
+
+1. Industry adoption
+    * Clear goals and roadmap to moving ecosystem to using the standard 
+    * **OR** understand blockers and face into them *(features? implementations? missing ecosystem players)*
+
+
 
 # Agenda
 
