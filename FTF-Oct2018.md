@@ -21,6 +21,11 @@ Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/T
     * Major issues called out, discusses, and leadership/ownership to resolution agree ("who is going to help us fix this?")
     * Broader engagement (how to gain contributions from more of the group)
 
+1. Sharing new work and inviting comment and review
+    * Tokenisation
+    * Authentication and 3DS
+    * Payment method specifications
+
 1. Industry adoption
     * Clear goals and roadmap to moving ecosystem to using the standard 
     * **OR** understand blockers and face into them *(features? implementations? missing ecosystem players)*
