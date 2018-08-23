@@ -23,7 +23,7 @@ STATUS: this is a DRAFT
     * Major issues called out, discusses, and leadership/ownership to resolution agree ("who is going to help us fix this?")
     * Broader engagement (how to gain contributions from more of the group)
 
-1. Share new work and invite comment and review
+1. Share progress on newer work and invite comment and review
     * Tokenisation
     * Authentication and 3DS
     * Payment method specifications
