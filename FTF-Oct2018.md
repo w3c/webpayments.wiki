@@ -26,7 +26,6 @@ STATUS: this is a DRAFT
 1. Share progress on newer work and invite comment and review
     * Tokenisation
     * Authentication and 3DS
-    * Payment method specifications
 
 1. Foster industry adoption
     * Clear goals and roadmap to moving ecosystem to using the standard 
