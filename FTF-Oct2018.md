@@ -17,7 +17,7 @@ STATUS: this is a DRAFT
     * *NTR comment: likely much more open debate. Implementations only just coming through*
     * Leave TPAC with a clear short timeline to call for consensus on CR
 
-1. Assess group health
+1. Assess and promote group health
     * New joiners up to speed and able to contribute (meeting protocol, familiarity with specifications, who is who)
     * Group consensus comfortable with direction and progress
     * Major issues called out, discusses, and leadership/ownership to resolution agree ("who is going to help us fix this?")
