@@ -44,12 +44,12 @@ STATUS: This is a DRAFT
 ## 22 October 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner)
-* 9:30-10:30 Payment Request API Update
+* 9:30-10:30 Payment Request API Update (Marcos?)
   * Status of [features discussed in Singapore](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
   * [Test suite report](https://w3c.github.io/test-results/payment-request/all.html)
   * Readiness to request to advance to Proposed Recommendation
 * 10:30-11:00 Coffee break
-* 11:00-12:00 Payment Handler API
+* 11:00-12:00 Payment Handler API (Ian and Rouslan)
   * Chrome demos (including just-in-time registration and single handler optimization)
   * Discussion of key issues for WG feedback
   * Payment handler demos or plans?
@@ -59,9 +59,9 @@ STATUS: This is a DRAFT
   * Payment handler connections to these APIs
   * PayLater
 * 13:00-14:00 Lunch
-* 14:00-15:00 Card Payment Security
-  * Tokenization. Spec updates. Facebook demo (Roy)
-  * 3DS. Spec updates. See also auth discussion (tentative) tomorrow.
+* 14:00-15:00 Card Payment Security (Ian)
+  * Tokenization. Spec updates. Facebook demo (Roy) 
+  * 3DS. Spec updates. See also auth discussion (tentative) tomorrow. (Jonathan)
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: Deeper dive on card payment security.
