@@ -6,14 +6,14 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * In a variety of contexts (e.g., PSD2 in Europe, 3D-Secure from EMVCo), strong authentication plays an increasingly important role in payments flows.
 * Some approaches to strong authentication involve device fingerprinting (e.g., through JavaScript).
 * W3C is also working with the FIDO Alliance on WebAuthentication. 
-* The usual tensions between security, privacy, and usability are present:
-  * WebAuthentication supports a variety of strong assurances, but requires enrollment.
+* The usual tensions between security, privacy, and usability are present in all these approaches:
+  * Web Authentication supports a variety of strong assurances, but requires enrollment.
   * Device fingerprinting (e.g., as envisioned by 3D-Secure 2) reduces user friction but involves sharing information about the user silently with third parties (issuing banks).
 
 # Goals
 
 * Build shared understanding of authentication options and good practices
-* Determine whether new browser capabilities (e.g., user confidence scoring or an API to make user data available to payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
+* Determine whether new browser capabilities (e.g., a browser PI to make user data available to authorized payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
 * Promote privacy-protecting practices.
 
 # Good Practices
@@ -29,13 +29,14 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Under CTAP2, it will be possible to use a single device touch for 2-factor authentication (e.g., biometric input that represents possession of a device and information about the user).
 * Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials.
 
-# On a browser API to provide device data to validated payment handlers
+# On a browser API to provide device data to authorized payment handlers
 
 ## Benefits
 
-* Users can explicitly consent to sharing data with payment handlers. This is more transparent than sharing data with unidentified parties.
-* A standard API would lower the cost for developers, replacing JavaScript data gathering.
-* Payment handler validation can be distributed to payment method owners. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API.
+* One aspect of payment handler authorization is quality control by the payment method owner. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API.
+* Another aspect of payment handler authorization is user consent. Users can explicitly consent to sharing some or all of a set of standardized data with a payment handler. This is more transparent than sharing data with unidentified parties (e.g., to issuing bank JavaScript embedded in a merchant site).
+* A standard API would lower the cost for developers of gathering the data, and potentially increase reliability. In addition, a standardized data set might include confidence signals from the browser, which (if trusted) could be used as part of risk analysis.
+* Payment handler authorization can be distributed to payment method owners. 
 
 ## How it might work
 
