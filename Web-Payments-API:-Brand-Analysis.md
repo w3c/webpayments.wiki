@@ -74,6 +74,8 @@ to both merchants and customers.
 * Request AutoComplete. Lacks several important features from WP API.
 * Pay buttons.
 * Browser branding, perhaps. Should the browser render this in a manner consistent with the browser skin?
+* See [Competitor Visual Brands](https://github.com/w3c/webpayments/wiki/Competitor-Visual-Brands-Exploration)
+
 
 ## Inspiration
 * HTML5 Logo, specifically its boldness and recognizability while still being adaptable for
@@ -154,5 +156,3 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 
 * Include visual identity in the sheet, to connect it in users' minds.
 * In browser settings pages, include the identity so that users recognize the link to the button
-
-[Competitor Visual Brands](https://github.com/w3c/webpayments/wiki/Competitor-Visual-Brands-Exploration)
