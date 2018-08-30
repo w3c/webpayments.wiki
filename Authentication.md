@@ -18,8 +18,18 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Good Practices
 
+## Cascade of approaches
 
-# Regarding a browser API to provide device data to validated payment handlers
+* Web Authentication
+* If not supported, then browser API to provide device data to validated payment handlers
+* If not supported, then JavaScript device fingerprinting
+
+## Web Authentication User Experience
+
+* Under CTAP2, it will be possible to use a single device touch for 2-factor authentication (e.g., biometric input that represents possession of a device and information about the user).
+* Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials.
+
+# On a browser API to provide device data to validated payment handlers
 
 ## Benefits
 
