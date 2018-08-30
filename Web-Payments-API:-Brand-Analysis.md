@@ -154,3 +154,5 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 
 * Include visual identity in the sheet, to connect it in users' minds.
 * In browser settings pages, include the identity so that users recognize the link to the button
+
+[Competitor Visual Brands](https://github.com/w3c/webpayments/wiki/Competitor-Visual-Brands-Exploration)
