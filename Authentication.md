@@ -20,7 +20,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 ## Cascade of approaches
 
 * Web Authentication
-* If not supported, then browser API to provide device data to validated payment handlers
+* If not supported, then browser API to provide device data with user consent to authorized payment handlers
 * If not supported, then JavaScript device fingerprinting
 
 ## Web Authentication User Experience
