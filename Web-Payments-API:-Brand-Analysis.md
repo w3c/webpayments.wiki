@@ -133,8 +133,9 @@ _Discussion Point: Are there any other considerations that have not been present
 _document?_
 
 ## Action Items:
-**Heath:** Continued research and sandboxing of trustworthy identities that currently exist as well
-as traditional symbols/marks. Will present this Visual Brand Exploration document.  
+**Heath:** <del>Continued research and sandboxing of trustworthy identities that currently exist as well
+as traditional symbols/marks. Will present this Visual Brand Exploration document.</del>
+
 **Ian:** <del>Read over Discussion Points and contribute thoughts/clarification.</del>
 
 ## Reiteration of Discussion Points:
