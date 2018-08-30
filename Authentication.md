@@ -4,11 +4,10 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 # Background
 
 * In a variety of contexts (e.g., PSD2 in Europe, 3D-Secure from EMVCo), strong authentication plays an increasingly important role in payments flows.
-* Some approaches to strong authentication involve device fingerprinting (e.g., through JavaScript).
-* W3C is also working with the FIDO Alliance on WebAuthentication. 
-* The usual tensions between security, privacy, and usability are present in all these approaches:
+* W3C is working with the FIDO Alliance on Web Authentication. Other non-standard approaches involve device fingerprinting (e.g., through JavaScript).
+* The usual tensions between security, privacy, and usability are present in these approaches:
   * Web Authentication supports a variety of strong assurances, but requires enrollment.
-  * Device fingerprinting (e.g., as envisioned by 3D-Secure 2) reduces user friction but involves sharing information about the user silently with third parties (issuing banks).
+  * Device fingerprinting (e.g., as specified in the 3D-Secure 2 specification) reduces user friction but involves sharing information about the user silently with third parties (issuing banks).
 
 # Goals
 
