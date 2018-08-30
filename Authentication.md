@@ -42,3 +42,4 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Payment handler receives control from browser via Payment Handler API.
 * Payment handler invokes a method to request device data. The payment handler can request specific fields (or "all") from a standardized data set.
 * Browser confirms payment handler is authorized to request data, returns data (or error). Browser may not return all the data that was requested for a variety of reasons (e.g., user chooses not to share a piece of information).
+* Browser could encrypt data with public key. For example, if the browser knows who the issuing bank is, the browser could encrypt the data with the bank's public key.
