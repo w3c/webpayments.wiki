@@ -44,3 +44,19 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Payment handler invokes a method to request device data. The payment handler can request specific fields (or "all") from a standardized data set.
 * Browser confirms payment handler is authorized to request data, returns data (or error). Browser may not return all the data that was requested for a variety of reasons (e.g., user chooses not to share a piece of information).
 * Browser could encrypt data with public key. For example, if the browser knows who the issuing bank is, the browser could encrypt the data with the bank's public key.
+
+# TPAC Discussion Ideas
+
+## Tuesday (WPWG)
+
+* Clearly establish what different parties want
+* Establish whether the cascade described above makes sense, is "complete," should be further developed
+* Identify gaps in those approaches and which working group or organization might work on what
+* Identify what browsers are willing to do
+
+## Wednesday
+
+* Invite WebAppSec and TAG to a breakout session
+* Debrief on Tuesday discussion with WebAppSec, and continue as deemed useful
+* Place this conversation in Web App Sec context (e.g., via OWASP top 10)
+* Hear Web App Sec ideas/concerns
