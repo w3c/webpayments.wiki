@@ -34,7 +34,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 * One aspect of payment handler authorization is quality control by the payment method owner. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API. Payment handler authorization can thus be distributed to payment method owners. 
 * Another aspect of payment handler authorization is user consent. Users can explicitly consent to sharing some or all of a set of standardized data with a payment handler, and this can be done through a better and more consistent user experience. This is a more transparent approach than sharing data with unidentified parties (e.g., to issuing bank JavaScript embedded in a merchant site).
-* A standard API would lower the cost for developers of gathering the data, since they will not have to create and maintain JavaScript themselves. It can also potentially increase data reliability and consistency. In addition, a standardized data set might include confidence signals from the browser, which (if trusted) could be used as part of risk analysis.
+* A standard API would lower the cost for developers of gathering the data, since they will not have to create and maintain JavaScript themselves. It can also potentially increase data reliability and consistency. In addition, a standardized data set might include [user confidence signals from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore), which could be used as part of risk analysis.
 * User data related to payment would be sent to the party carrying out the payment on behalf of the user, rather than to the merchant.
 
 ## How it might work
