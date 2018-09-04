@@ -25,6 +25,25 @@ The following examples are for discussion purposes.
 5. Highly Trusted device
    * Device/Token Requestor account linkage tenure of at least 12 months AND positive financial activity each month from same device for at least 6 months
 
+## Standard scoring for user
+
+Note: These may or may not involve a user account.
+
+1. High risk user
+   * User did not complete successful authentication within last 30 days.
+   * Suspicious behavior.
+   * Fraudulent activity due to illegitimate user behavior identified.
+2. Moderate risk user
+   * Recent password reset
+   *  Recent unusual number of failed logins
+3. Neutral user
+   * New user or no known good or bad history
+4. Trusted user
+   * User tenure of at least 6 months AND Positive Financial activity each month for at least 3 months
+5. Highly Trusted user
+   *  User successfully authenticated within last 30 days, or
+   * Token Requestor account tenure of at least 12 months AND Positive Financial activity each month for at least 6 months
+
 # Benefits 
 
 * An API would eliminate the need for third-party JavaScript and could reduce the amount of data requested.
