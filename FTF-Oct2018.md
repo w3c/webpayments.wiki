@@ -124,6 +124,7 @@ STATUS: This is a DRAFT
 * Emil Lundberg, Yubico (Tuesday)
 * Hervé Robache, STET
 * Bastien Latge, EMVCo
+* Bryan Luo, Amazon
 
 ## Remote
 * MattD
