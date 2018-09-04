@@ -8,7 +8,7 @@ For some time, the Web Payments Working Group has discussed whether and how to i
 
 # Benefits 
 
-* An API would eliminate the need for third-party JavaScript and might reduce the amount of data requested.
+* An API would eliminate the need for third-party JavaScript and could reduce the amount of data requested.
 * It would also allow for consistency across browsers and may improve data quality. There are also opportunities to achieve data consistency with the native SDK version of 3 D-Secure 2.
 * There are also opportunities to improve user privacy and user experience through browser configurations and consent mechanisms.
 * There may also be other opportunities to improve security and privacy. For example, for a URL-identified payment method, it may be possible for browsers to limit which origins may request data based on authorization by the payment method owner.
