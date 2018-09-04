@@ -13,17 +13,17 @@ The following examples are for discussion purposes.
 ## Standard scoring for device characteristics
 
 1. High risk device
-  * Confirmed fraudulent transaction reported involving this device
-  * Suspicious behavior
+   * Confirmed fraudulent transaction reported involving this device
+   * Suspicious behavior
 2. Moderate risk device
-  * Device alteration (e.g., rooted, unlock bootloader)
-  * Other patterns (e.g., specific pages visited)
+   * Device alteration (e.g., rooted, unlock bootloader)
+   * Other patterns (e.g., specific pages visited)
 3. Neutral device
-  * New device or no known good or bad history
+   * New device or no known good or bad history
 4. Trusted device
-  * Device account linkage tenure of at least 6 months AND positive financial activity each month from same device for at least 3 months
+   * Device account linkage tenure of at least 6 months AND positive financial activity each month from same device for at least 3 months
 5. Highly Trusted device
-  * Device/Token Requestor account linkage tenure of at least 12 months AND positive financial activity each month from same device for at least 6 months
+   * Device/Token Requestor account linkage tenure of at least 12 months AND positive financial activity each month from same device for at least 6 months
 
 # Benefits 
 
