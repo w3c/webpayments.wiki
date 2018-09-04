@@ -127,7 +127,7 @@ STATUS: This is a DRAFT
 * Bryan Luo, Amazon
 
 ## Remote
-* MattD
+* Matt Detert
 
 # Postponed
 
