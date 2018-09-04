@@ -32,10 +32,9 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 ## Benefits
 
-* One aspect of payment handler authorization is quality control by the payment method owner. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API.
-* Another aspect of payment handler authorization is user consent. Users can explicitly consent to sharing some or all of a set of standardized data with a payment handler. This is more transparent than sharing data with unidentified parties (e.g., to issuing bank JavaScript embedded in a merchant site).
-* A standard API would lower the cost for developers of gathering the data, and potentially increase reliability. In addition, a standardized data set might include confidence signals from the browser, which (if trusted) could be used as part of risk analysis.
-* Payment handler authorization can be distributed to payment method owners. 
+* One aspect of payment handler authorization is quality control by the payment method owner. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API. Payment handler authorization can thus be distributed to payment method owners. 
+* Another aspect of payment handler authorization is user consent. Users can explicitly consent to sharing some or all of a set of standardized data with a payment handler, and this can be done through a better and more consistent user experience. This is a more transparent approach than sharing data with unidentified parties (e.g., to issuing bank JavaScript embedded in a merchant site).
+* A standard API would lower the cost for developers of gathering the data, since they will not have to create and maintain JavaScript themselves. It can also potentially increase data reliability and consistency. In addition, a standardized data set might include confidence signals from the browser, which (if trusted) could be used as part of risk analysis.
 * User data related to payment would be sent to the party carrying out the payment on behalf of the user, rather than to the merchant.
 
 ## How it might work
