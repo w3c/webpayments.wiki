@@ -61,7 +61,7 @@ STATUS: This is a DRAFT
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Ian)
   * Tokenization. Spec updates. Facebook demo (Roy) 
-  * 3DS. Spec updates. See also auth discussion (tentative) tomorrow. (Jonathan)
+  * 3DS. Spec updates. FIDO and 3DS. See also auth discussion (tentative) tomorrow. (Jonathan)
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: Deeper dive on card payment security.
@@ -71,7 +71,7 @@ STATUS: This is a DRAFT
 ## 23 October 
 
 * 9:00-9:15 Agenda updates
-* 9:15-10:30 User authentication (with the Web Authentication WG). TENTATIVE
+* 9:15-10:30 User authentication (with the Web Authentication WG).
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
   * Visual identity
