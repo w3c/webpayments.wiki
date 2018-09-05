@@ -11,21 +11,23 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Goals
 
-* Build shared understanding of authentication options and good practices
+* Build shared understanding of authentication options and best practices
 * Determine whether new browser capabilities (e.g., a browser PI to make user data available to authorized payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
 * Promote privacy-protecting practices.
 
-# Good Practices
+# Best Practices
 
 ## Cascade of approaches
 
-* Web Authentication
-* If not supported, then browser API to provide device data with user consent to authorized payment handlers
-* If not supported, then JavaScript device fingerprinting
+Authentication for a transaction can use any of the mechanisms below, with preference to the order in which they are listed. If the most preferred method isn't available, then the next method can be tried, and so on.
+
+1. Web Authentication
+2. If not supported, then browser API to provide device data with user consent to authorized payment handlers
+3. If not supported, then JavaScript device fingerprinting
 
 ## Web Authentication User Experience
 
-* Under CTAP2, it will be possible to use a single device touch for 2-factor authentication (e.g., biometric input that represents possession of a device and information about the user).
+* Under WebAuthn it is be possible to use a single device touch for 2-factor authentication (e.g., biometric and / or PIN-based user verification that represents both possession of a device and information about and / or knowledge of the user).
 * Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials.
 
 # On a browser API to provide device data to authorized payment handlers
