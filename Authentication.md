@@ -28,7 +28,7 @@ Authentication for a transaction can use any of the mechanisms below, with prefe
 ## Web Authentication User Experience
 
 * Under WebAuthn it is be possible to use a single device touch for 2-factor authentication (e.g., biometric and / or PIN-based user verification that represents both possession of a device and information about and / or knowledge of the user).
-* Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials.
+* Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials. (We should also look at the role of the Credential Management API here.)
 
 # Browser APIs to provide data to authorized payment handlers
 
