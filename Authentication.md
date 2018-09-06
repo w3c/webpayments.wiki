@@ -11,8 +11,8 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Goals
 
-* Build shared understanding of authentication options and best practices
-* Determine whether new browser capabilities (e.g., a browser PI to make user data available to authorized payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
+* Build shared understanding of authentication options and best practices.
+* Determine whether new browser capabilities (e.g., a browser API to make user data available to authorized payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
 * Promote privacy-protecting practices.
 
 # Best Practices
