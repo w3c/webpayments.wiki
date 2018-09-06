@@ -1,4 +1,4 @@
-This is a draft document with no consensus. It is for discussion purposes.
+This is a draft document with no consensus. It is for discussion purposes. Questions? Ian Jacobs &lt;ij@w3.org&gt;.
 
 # Background
 
