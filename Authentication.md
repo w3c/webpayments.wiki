@@ -1,4 +1,4 @@
-This wiki is for discussion of approaches to integrating strong authentication into payments flows.
+This wiki is for discussion of approaches to integrating strong (multi-factor) authentication into payments flows.
 This wiki is for discussion purposes and does not represent consensus. Questions? Contact the Web Payments Working Group (public-payments-wg@w3.org).
 
 # Background
