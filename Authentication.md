@@ -62,7 +62,7 @@ In addition, we should discuss a standard for [privacy-protecting user confidenc
 * Clearly establish what different parties want
 * Establish whether the cascade described above makes sense, is "complete," should be further developed
 * Identify gaps in those approaches and which working group or organization might work on what
-* Identify what browsers are willing to do
+* Get more browser vendor perspective
 
 ## Wednesday
 
