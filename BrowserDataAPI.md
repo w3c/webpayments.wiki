@@ -21,6 +21,30 @@ In the Payment Request ecosystem, some data that would be provided as input to a
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
+## Payment Request API
+
+## 3DS Extension to Payment Request API
+
+The following would come from the merchant:
+
+* acquirerBIN
+* acquirerMerchantID
+
+## Payment Method Data
+
+## 3-D Secure Data managed by the Payment Handler
+
+* threeDSCompInd
+* threeDSRequestorID
+* threeDSRequestorName
+* threeDSRequestorURL
+
+## Other Data that the Browser Might Provide through An API
+
+## Unsure
+
+* addrMatch
+
 # Privacy and Security Considerations
 
 * The browser may limit access to this API to authorized origins. In the case of the Payment Request API ecosystem, one way to authorize origins is through a Payment Method Manifest.
