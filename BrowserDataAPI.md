@@ -41,6 +41,9 @@ The following would come from the merchant:
 
 * acquirerBIN
 * acquirerMerchantID
+* merchantCountryCode
+* merchantName
+
 
 ## Payment Method Data
 
