@@ -70,3 +70,7 @@ In addition, we should discuss a standard for [privacy-protecting user confidenc
 * Debrief on Tuesday discussion with WebAppSec, and continue as deemed useful
 * Place this conversation in Web App Sec context (e.g., via OWASP top 10)
 * Hear Web App Sec ideas/concerns
+
+# Other Resources
+
+* [3DS Data Sources](https://github.com/w3c/webpayments/wiki/3DSDataSources)
