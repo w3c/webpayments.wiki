@@ -4,7 +4,8 @@ This is a draft document with no consensus. It is for discussion purposes. Quest
 
 Some aspects of 3-D Secure 2 (3DS) risk analysis involve device fingerprinting through JavaScript. The Web Payments Working Group has discussed the idea of creating a browser-based API for providing data to authorized parties. This offers an opportunity to improve privacy over the status quo.
 
-In this document we look at the data necessary to initiate a 3DS flow, which parties "know about" that data, and how to combine data from different sources so that a payment handler would have the data necessary to initiate a 3DS flow.
+In this document we look at the data necessary to initiate a 3DS flow and which parties "know about" that data.
+In order for a payment handler (browser or third party) to initiate a 3DS flow, the payment handler would presumably need access to all the data known to the browser.
 
 # Data Requirements
 
