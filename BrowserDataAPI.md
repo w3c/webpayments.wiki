@@ -90,6 +90,8 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 
 ## Data Managed by the Payment Handler
 
+Note: A browser may choose to operate as a payment handler.
+
 ### 3DS Protocol data
 
 * threeDSCompInd
