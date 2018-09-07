@@ -60,6 +60,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * merchantCountryCode
 * merchantName
 * mcc (merchant category code)
+* transType (transaction type, such as goods and services, check acceptance)
 
 ## 3-D Secure Data managed by the Payment Handler
 
