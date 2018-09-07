@@ -34,6 +34,9 @@ In the following sections we organize the AReq Message Data Elements into their 
 * shipAddrLine3
 * shipAddrPostCode
 * shipAddrState
+* purchaseAmount
+* purchaseCurrency
+* purchaseExponent
 
 ## 3DS Extension to Payment Request API
 
@@ -44,7 +47,6 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * merchantCountryCode
 * merchantName
 * mcc (merchant category code)
-
 
 ## Payment Method Data
 
@@ -71,6 +73,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 
 ## Data computable by the Payment Handler
 
+* purchaseDate
 * addrMatch (billing and shipping addresses match)
 * deviceChannel (02 = browser, 03?)
 
