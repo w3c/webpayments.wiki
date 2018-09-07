@@ -4,6 +4,8 @@ This is a draft document with no consensus. It is for discussion purposes. Quest
 
 Some aspects of 3-D Secure 2 risk analysis involve device fingerprinting through JavaScript. The Web Payments Working Group has discussed the idea of creating a browser-based API for providing data to authorized parties. This offers an opportunity to improve privacy over the status quo.
 
+In this document we organize 3DS data requirements by source, providing clues to what additional information might be needed through different APIs so that a payment handler can initiate a 3DS flow.
+
 # Data Requirements
 
 EMVCo's [3-D Secure 2 specification](https://www.emvco.com/emv-technologies/3d-secure/) defines data requirements in section "B.1 AReq Message Data Elements". 
