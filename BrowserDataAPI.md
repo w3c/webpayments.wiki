@@ -17,7 +17,7 @@ In the Payment Request ecosystem, some data that would be provided as input to a
 * 3-D Secure protocol data that is managed by the payment handler (browser or third party).
 * Other data (e.g., browserIP, browserUserAgent) typically retrieved through JavaScript calls from a merchant site or via included JavaScript.
 
-# Mapping Data to Sources
+# Mapping AREQ Data to Sources
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
