@@ -41,6 +41,7 @@ The data is drawn from [JSON Message Samples version 2.1.0](https://lists.w3.org
 * purchaseAmount
 * purchaseCurrency
 * purchaseExponent
+* shipIndicator (Indicates shipping method chosen for the transaction.)
 
 ### Defined in Basic Card
 
