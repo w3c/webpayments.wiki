@@ -39,6 +39,8 @@ In the following sections we organize the AReq Message Data Elements into their 
 
 ### Data about the browser
 
+Note: This is the data that might be made available through a new browser API.
+
 * browserAcceptHeader
 * browserIP
 * browserJavaEnabled
