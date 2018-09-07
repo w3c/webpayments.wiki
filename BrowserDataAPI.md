@@ -50,6 +50,7 @@ In the following sections we organize the AReq Message Data Elements into their 
 * billAddrPostCode
 * billAddrState
 * cardholderName
+* acctType (credit, debit; if removed from Basic Card this will come from payment handler)
 
 ## 3DS Extension to Payment Request API
 
@@ -78,6 +79,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * threeDSRequestorAuthenticationInd (nature of this authentication request)
 * threeDSRequestorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder before or during the transaction)
 * threeDSRequestorPriorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder as part of a previous 3DS transaction.)
+* threeDSServerOperatorID
 
 ## Data computable by the Payment Handler
 
