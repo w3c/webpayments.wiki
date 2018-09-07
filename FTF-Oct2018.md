@@ -65,6 +65,7 @@ STATUS: This is a DRAFT
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: Deeper dive on card payment security.
+  * Candidate: I18N WG discussion of string language and direction
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
