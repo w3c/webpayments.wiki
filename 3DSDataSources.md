@@ -53,7 +53,7 @@ Note: This is the data that might be made available through a new browser API.
 
 ## Data Potentially Known to the Browser
 
-### Provided by merchant via draft 3DS Extension to Payment Request API
+### Data about the merchant / transaction
 
 The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
 
