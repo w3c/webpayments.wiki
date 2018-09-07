@@ -74,6 +74,8 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * messageCategory (payment or non-payment)
 * messageType (AREQ)
 * messageVersion (3DS version number)
+* threeDSRequestorAuthenticationInd (nature of this authentication request)
+* threeDSRequestorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder before or during the transaction)
 
 ## Data computable by the Payment Handler
 
