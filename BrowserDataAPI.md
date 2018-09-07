@@ -70,6 +70,9 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * threeDSServerURL
 * threeDSServerTransID
 * threeDSServerRefNumber
+* messageCategory (payment or non-payment)
+* messageType (AREQ)
+* messageVersion (3DS version number)
 
 ## Data computable by the Payment Handler
 
