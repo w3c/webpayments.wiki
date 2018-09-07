@@ -37,7 +37,7 @@ In the following sections we organize the AReq Message Data Elements into their 
 
 ## 3DS Extension to Payment Request API
 
-The following would come from the merchant:
+The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
 
 * acquirerBIN
 * acquirerMerchantID
