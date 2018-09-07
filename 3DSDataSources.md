@@ -37,22 +37,6 @@ In the following sections we organize the AReq Message Data Elements into their 
 * purchaseExponent
 * shipIndicator (Indicates shipping method chosen for the transaction.)
 
-### Defined in Basic Card
-
-Note: This may also be managed by the Payment Handler
-
-* cardExpiryDate
-* acctNumber
-* billAddrCity
-* billAddrCountry
-* billAddrLine1
-* billAddrLine2
-* billAddrLine3
-* billAddrPostCode
-* billAddrState
-* cardholderName
-* acctType (credit, debit; if removed from Basic Card this will be data managed by the payment handler)
-
 ### Data about the browser
 
 * browserAcceptHeader
@@ -88,7 +72,21 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 
 ## Data Known to the Payment Handler
 
-Note: A browser may choose to operate as a payment handler.
+Note: A browser may choose to operate as a payment handler. 
+
+### Defined in Basic Card
+
+* cardExpiryDate
+* acctNumber
+* billAddrCity
+* billAddrCountry
+* billAddrLine1
+* billAddrLine2
+* billAddrLine3
+* billAddrPostCode
+* billAddrState
+* cardholderName
+* acctType (credit, debit; if removed from Basic Card this will be data managed by the payment handler)
 
 ### 3DS Protocol data
 
