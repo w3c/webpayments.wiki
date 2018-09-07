@@ -21,7 +21,9 @@ In the Payment Request ecosystem, some data that would be provided as input to a
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
-## Payment Request API
+## Data Managed by the Browser
+
+### Defined in Payment Request API
 
 * email
 * homePhone
@@ -38,7 +40,9 @@ In the following sections we organize the AReq Message Data Elements into their 
 * purchaseCurrency
 * purchaseExponent
 
-## Payment Method Data
+### Defined in Basic Card
+
+Note: This may also be managed by the Payment Handler
 
 * cardExpiryDate
 * acctNumber
@@ -52,7 +56,9 @@ In the following sections we organize the AReq Message Data Elements into their 
 * cardholderName
 * acctType (credit, debit; if removed from Basic Card this will be data managed by the payment handler)
 
-## 3DS Extension to Payment Request API
+## Data from the Merchant/PSP
+
+### Defined in 3DS Extension to Payment Request API
 
 The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
 
@@ -64,7 +70,22 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * transType (transaction type, such as goods and services, check acceptance)
 * threeDSRequestorChallengeInd (variations on whether merchant wants a challenge flow)
 
-## 3DS Protocol data managed by the Payment Handler
+### Other Data that the Browser Might Provide through An API
+
+* browserAcceptHeader
+* browserIP
+* browserJavaEnabled
+* browserLanguage
+* browserColorDepth
+* browserScreenHeight
+* browserScreenWidth
+* browserTZ
+* browserUserAgent
+
+
+## Data Managed by the Payment Handler
+
+### 3DS Protocol data
 
 * threeDSCompInd
 * threeDSRequestorID
@@ -81,28 +102,17 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * threeDSRequestorPriorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder as part of a previous 3DS transaction.)
 * threeDSServerOperatorID
 
-## User Account data managed by the Payment Handler
+### User account data
 
 * acctInfo (detailed information about the cardholder known to the payment handler)
 * acctID
 
-## Data computable by the Payment Handler
+### Computable data
 
 * purchaseDate
 * addrMatch (boolean: do billing and shipping addresses match?)
 * deviceChannel (02 = browser, 03?)
 
-## Other Data that the Browser Might Provide through An API
-
-* browserAcceptHeader
-* browserIP
-* browserJavaEnabled
-* browserLanguage
-* browserColorDepth
-* browserScreenHeight
-* browserScreenWidth
-* browserTZ
-* browserUserAgent
 
 # Privacy and Security Considerations
 
