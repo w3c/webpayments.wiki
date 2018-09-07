@@ -78,9 +78,15 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * acquirerMerchantID
 * merchantCountryCode
 * merchantName
+* merchantRiskIndicator
 * mcc (merchant category code)
 * transType (transaction type, such as goods and services, check acceptance)
 * threeDSRequestorChallengeInd (variations on whether merchant wants a challenge flow)
+* reorderItemsInd
+* preOrderPurchaseInd
+* preOrderDate
+* recurringExpiry
+* recurringFrequency
 
 ## Data Managed by the Payment Handler
 
@@ -100,6 +106,10 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * threeDSRequestorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder before or during the transaction)
 * threeDSRequestorPriorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder as part of a previous 3DS transaction.)
 * threeDSServerOperatorID
+* dsReferenceNumber (directory server info)
+* dsTransId (directory server info)
+* dsURL (directory server info)
+* broadInfo (Unstructured information sent between the 3DS Server, the DS and the ACS.)
 
 ### User account data
 
