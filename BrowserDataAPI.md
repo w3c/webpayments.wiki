@@ -61,6 +61,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * merchantName
 * mcc (merchant category code)
 * transType (transaction type, such as goods and services, check acceptance)
+* threeDSRequestorChallengeInd (variations on whether merchant wants a challenge flow)
 
 ## 3-D Secure Data managed by the Payment Handler
 
@@ -76,6 +77,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * messageVersion (3DS version number)
 * threeDSRequestorAuthenticationInd (nature of this authentication request)
 * threeDSRequestorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder before or during the transaction)
+* threeDSRequestorPriorAuthenticationInfo (Information about how the 3DS Requestor authenticated the cardholder as part of a previous 3DS transaction.)
 
 ## Data computable by the Payment Handler
 
