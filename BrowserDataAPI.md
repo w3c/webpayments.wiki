@@ -56,6 +56,18 @@ Note: This may also be managed by the Payment Handler
 * cardholderName
 * acctType (credit, debit; if removed from Basic Card this will be data managed by the payment handler)
 
+### Other Data that the Browser Might Provide through An API
+
+* browserAcceptHeader
+* browserIP
+* browserJavaEnabled
+* browserLanguage
+* browserColorDepth
+* browserScreenHeight
+* browserScreenWidth
+* browserTZ
+* browserUserAgent
+
 ## Data from the Merchant/PSP
 
 ### Defined in 3DS Extension to Payment Request API
@@ -69,19 +81,6 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * mcc (merchant category code)
 * transType (transaction type, such as goods and services, check acceptance)
 * threeDSRequestorChallengeInd (variations on whether merchant wants a challenge flow)
-
-### Other Data that the Browser Might Provide through An API
-
-* browserAcceptHeader
-* browserIP
-* browserJavaEnabled
-* browserLanguage
-* browserColorDepth
-* browserScreenHeight
-* browserScreenWidth
-* browserTZ
-* browserUserAgent
-
 
 ## Data Managed by the Payment Handler
 
