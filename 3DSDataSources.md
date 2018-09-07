@@ -2,28 +2,19 @@ This is a draft document with no consensus. It is for discussion purposes. Quest
 
 # Background
 
-Some aspects of 3-D Secure 2 risk analysis involve device fingerprinting through JavaScript. The Web Payments Working Group has discussed the idea of creating a browser-based API for providing data to authorized parties. This offers an opportunity to improve privacy over the status quo.
+Some aspects of 3-D Secure 2 (3DS) risk analysis involve device fingerprinting through JavaScript. The Web Payments Working Group has discussed the idea of creating a browser-based API for providing data to authorized parties. This offers an opportunity to improve privacy over the status quo.
 
-In this document we organize 3DS data requirements by source, providing clues to what additional information might be needed through different APIs so that a payment handler can initiate a 3DS flow.
+In this document we look at the data necessary to initiate a 3DS flow, which parties "know about" that data, and how to combine data from different sources so that a payment handler would have the data necessary to initiate a 3DS flow.
 
 # Data Requirements
 
 EMVCo's [3-D Secure 2 specification](https://www.emvco.com/emv-technologies/3d-secure/) defines data requirements in section "B.1 AReq Message Data Elements". 
 
-In the Payment Request ecosystem, some data that would be provided as input to a 3-D Secure 2 flow comes from a variety of sources:
-
-* The merchant via Payment Request API
-* The merchant via an extension to Payment Request API (cf the draft [3-D Secure 2 with Payment Request API](file:///Users/ianjacobs/GitHub/3ds/index.html))
-* The browser as implementer of Payment Request API (e.g., shipAddrCity)
-* The payment method data stored either in the browser or payment handler (e.g., acctNumber)
-* 3-D Secure protocol data that is managed by the payment handler (browser or third party).
-* Other data (e.g., browserIP, browserUserAgent) typically retrieved through JavaScript calls from a merchant site or via included JavaScript.
+The fields below were drawn directly from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
 
 # Mapping AREQ Data to Sources
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
-
-The data is drawn from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
 
 ## Data Known to the Browser
 
