@@ -43,6 +43,7 @@ The following would come from the merchant:
 * acquirerMerchantID
 * merchantCountryCode
 * merchantName
+* mcc (merchant category code)
 
 
 ## Payment Method Data
