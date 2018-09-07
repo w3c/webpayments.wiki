@@ -78,7 +78,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 ## Data computable by the Payment Handler
 
 * purchaseDate
-* addrMatch (billing and shipping addresses match)
+* addrMatch (boolean: do billing and shipping addresses match?)
 * deviceChannel (02 = browser, 03?)
 
 ## Other Data that the Browser Might Provide through An API
