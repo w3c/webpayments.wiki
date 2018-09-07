@@ -21,6 +21,8 @@ In the Payment Request ecosystem, some data that would be provided as input to a
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
+The data is drawn from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
+
 ## Data Managed by the Browser
 
 ### Defined in Payment Request API
