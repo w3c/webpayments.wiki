@@ -59,7 +59,7 @@ Note: This may also be managed by the Payment Handler
 * cardholderName
 * acctType (credit, debit; if removed from Basic Card this will be data managed by the payment handler)
 
-### Other Data that the Browser Might Provide through An API
+### Other Data that the Browser Might Provide through an API
 
 * browserAcceptHeader
 * browserIP
