@@ -55,7 +55,7 @@ Note: This is the data that might be made available through a new browser API.
 
 ### Data about the merchant / transaction
 
-The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
+The following are being discussed in "[3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)".
 
 * acquirerBIN
 * acquirerMerchantID
