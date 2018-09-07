@@ -38,16 +38,6 @@ In the following sections we organize the AReq Message Data Elements into their 
 * purchaseCurrency
 * purchaseExponent
 
-## 3DS Extension to Payment Request API
-
-The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
-
-* acquirerBIN
-* acquirerMerchantID
-* merchantCountryCode
-* merchantName
-* mcc (merchant category code)
-
 ## Payment Method Data
 
 * cardExpiryDate
@@ -60,6 +50,16 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * billAddrPostCode
 * billAddrState
 * cardholderName
+
+## 3DS Extension to Payment Request API
+
+The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
+
+* acquirerBIN
+* acquirerMerchantID
+* merchantCountryCode
+* merchantName
+* mcc (merchant category code)
 
 ## 3-D Secure Data managed by the Payment Handler
 
