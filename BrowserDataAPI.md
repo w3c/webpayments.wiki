@@ -65,6 +65,14 @@ The following would come from the merchant:
 * threeDSRequestorID
 * threeDSRequestorName
 * threeDSRequestorURL
+* threeDSServerURL
+* threeDSServerTransID
+* threeDSServerRefNumber
+
+## Data computable by the Payment Handler
+
+* addrMatch (billing and shipping addresses match)
+* deviceChannel (02 = browser, 03?)
 
 ## Other Data that the Browser Might Provide through An API
 
@@ -77,11 +85,6 @@ The following would come from the merchant:
 * browserScreenWidth
 * browserTZ
 * browserUserAgent
-
-## Unsure
-
-* addrMatch
-* deviceChannel
 
 # Privacy and Security Considerations
 
