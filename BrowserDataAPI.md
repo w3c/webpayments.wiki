@@ -17,11 +17,23 @@ In the Payment Request ecosystem, some data that would be provided as input to a
 * 3-D Secure protocol data that is managed by the payment handler (browser or third party).
 * Other data (e.g., browserIP, browserUserAgent) typically retrieved through JavaScript calls from a merchant site or via included JavaScript.
 
-# Catalog of Data Sources
+# Mapping Data to Sources
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
 ## Payment Request API
+
+* email
+* homePhone
+* mobilePhone
+* workPhone
+* shipAddrCity
+* shipAddrCountry
+* shipAddrLine1
+* shipAddrLine2
+* shipAddrLine3
+* shipAddrPostCode
+* shipAddrState
 
 ## 3DS Extension to Payment Request API
 
@@ -32,6 +44,17 @@ The following would come from the merchant:
 
 ## Payment Method Data
 
+* cardExpiryDate
+* acctNumber
+* billAddrCity
+* billAddrCountry
+* billAddrLine1
+* billAddrLine2
+* billAddrLine3
+* billAddrPostCode
+* billAddrState
+* cardholderName
+
 ## 3-D Secure Data managed by the Payment Handler
 
 * threeDSCompInd
@@ -41,9 +64,20 @@ The following would come from the merchant:
 
 ## Other Data that the Browser Might Provide through An API
 
+* browserAcceptHeader
+* browserIP
+* browserJavaEnabled
+* browserLanguage
+* browserColorDepth
+* browserScreenHeight
+* browserScreenWidth
+* browserTZ
+* browserUserAgent
+
 ## Unsure
 
 * addrMatch
+* deviceChannel
 
 # Privacy and Security Considerations
 
