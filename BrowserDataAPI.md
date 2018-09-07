@@ -117,6 +117,7 @@ Note: A browser may choose to operate as a payment handler.
 * dsURL (directory server info)
 * broadInfo (Unstructured information sent between the 3DS Server, the DS and the ACS.)
 * payTokenInd (A value of True indicates that the transaction was de-tokenised prior to being received by the ACS.)
+* messageExtension
 
 ### User account data
 
