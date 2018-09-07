@@ -129,6 +129,11 @@ Note: A browser may choose to operate as a payment handler.
 * addrMatch (boolean: do billing and shipping addresses match?)
 * deviceChannel (02 = browser, 03?)
 
+## Unsure
+
+* deliveryTimeframe. Might come from merchant or might be determined by data known to the brower.
+* deliveryEmailAddress. PR API does not yet include this.
+* giftCardAmount, giftCardCurr, giftCardCount. Some of this might be known to the browser (but depends on card type).
 
 # Privacy and Security Considerations
 
