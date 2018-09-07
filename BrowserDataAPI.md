@@ -63,7 +63,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * transType (transaction type, such as goods and services, check acceptance)
 * threeDSRequestorChallengeInd (variations on whether merchant wants a challenge flow)
 
-## 3-D Secure Data managed by the Payment Handler
+## 3DS Protocol data managed by the Payment Handler
 
 * threeDSCompInd
 * threeDSRequestorID
