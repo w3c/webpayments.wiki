@@ -87,6 +87,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * preOrderDate
 * recurringExpiry
 * recurringFrequency
+* purchaseInstalData (Indicates the maximum number of authorisations permitted for instalment payments.)
 
 ## Data Managed by the Payment Handler
 
