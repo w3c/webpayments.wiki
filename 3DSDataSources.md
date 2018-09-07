@@ -25,7 +25,7 @@ In the following sections we organize the AReq Message Data Elements into their 
 
 The data is drawn from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
 
-## Data Managed by the Browser
+## Data Known to the Browser
 
 ### Defined in Payment Request API
 
@@ -73,9 +73,9 @@ Note: This may also be managed by the Payment Handler
 * browserTZ
 * browserUserAgent
 
-## Data from the Merchant/PSP
+## Data Potentially Known to the Browser
 
-### Defined in 3DS Extension to Payment Request API
+### Provided by merchant via draft 3DS Extension to Payment Request API
 
 The following are being discussed in [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/)
 
@@ -94,7 +94,7 @@ The following are being discussed in [3-D Secure 2 with Payment Request API](htt
 * recurringFrequency
 * purchaseInstalData (Indicates the maximum number of authorisations permitted for instalment payments.)
 
-## Data Managed by the Payment Handler
+## Data Known to the Payment Handler
 
 Note: A browser may choose to operate as a payment handler.
 
