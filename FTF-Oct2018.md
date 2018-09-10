@@ -36,7 +36,7 @@ STATUS: this is a DRAFT
 
 # Agenda
 
-STATUS: This is a DRAFT
+STATUS: Stable draft
 
 * Seeking session owners
 * Seeking breakout session ideas
