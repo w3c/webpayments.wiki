@@ -2,20 +2,21 @@ This is a draft document with no consensus. It is for discussion purposes. Quest
 
 # Background
 
-Some aspects of 3-D Secure 2 (3DS) risk analysis involve device fingerprinting through JavaScript. The Web Payments Working Group has discussed the idea of creating a browser-based API for providing data to authorized parties. This offers an opportunity to improve privacy over the status quo.
+3-D Secure (3DS) involves a frictionless flow that begins by sending data to a Directory Server. Once underway, a <code>method_url</code> initiates a device fingerprinting process. There is a version of this process for the Web and for native apps. EMVCo has defined a data set for the native SDK (in [EMV® 3-D Secure SDK—Device Information](https://www.emvco.com/wp-content/plugins/pmpro-customizations/oy-getfile.php?u=/wp-content/uploads/documents/EMVCo_3DS_SDKDeviceInfo_210_1017_0318.pdf)) but there is no definition of the data gathered through JavaScript. Note in particular from the 3DS specification: "The manner in which the 3DS Method obtains Device Information and which information is gathered is outside the scope of this specification." 
 
-In this document we look at the data necessary to initiate a 3DS flow and which parties "know about" that data.
-In order for a payment handler (browser or third party) to initiate a 3DS flow, the payment handler would presumably need access to all the data known to the browser.
+There have been discussions within the Web Payments Working Group about whether it would be advantageous to have a 
+browser API to standardize this data gathering, with opportunities for increased privacy.
 
-NOTE: This document does not (yet) describe the data that is gathered via the <code>method_url</code>. Note in particular from the 3DS specification: "The manner in which the 3DS Method obtains Device Information and which information is gathered is outside the scope of this specification." See the related [EMV® 3-D Secure SDK—Device Information](https://www.emvco.com/wp-content/plugins/pmpro-customizations/oy-getfile.php?u=/wp-content/uploads/documents/EMVCo_3DS_SDKDeviceInfo_210_1017_0318.pdf)
+# About this Document
 
-# AREQ Data Requirements
+This document:
 
-EMVCo's [3-D Secure 2 specification](https://www.emvco.com/emv-technologies/3d-secure/) defines data requirements in section "B.1 AReq Message Data Elements". 
-
-The fields below were drawn directly from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
+* Lists the data required to initiate a 3DS 2 flow. 
+* Lists data that might be available through a browser API for the <code>method_url</code>
 
 # Mapping AREQ Data to Sources
+
+EMVCo's [3-D Secure 2 specification](https://www.emvco.com/emv-technologies/3d-secure/) defines data requirements in section "B.1 AReq Message Data Elements". The fields below were drawn directly from [JSON Message Samples version 2.1.0](https://lists.w3.org/Archives/Public/public-payments-wg/2018Apr/att-0036/EMVCo_3DS_Json_210_0418.pdf).
 
 In the following sections we organize the AReq Message Data Elements into their different sources (within the Payment Request API ecosystem). This intends to suggest a limited scope for a new browser API that would return some of the data elements to authorized parties.
 
@@ -132,7 +133,6 @@ Note: A browser may choose to operate as a payment handler.
 * deliveryEmailAddress. PR API does not yet include this.
 * giftCardAmount, giftCardCurr, giftCardCount. Some of this might be known to the browser (but depends on card type).
 
-# Privacy and Security Considerations
+# Browser API for data related to method_url
 
-* The browser may limit access to this API to authorized origins. In the case of the Payment Request API ecosystem, one way to authorize origins is through a Payment Method Manifest.
-* The browser must receive user consent before sharing data with these authorized origins. There may be different consent granularities.
+* TODO
