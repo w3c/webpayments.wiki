@@ -7,7 +7,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * W3C is working with the FIDO Alliance on Web Authentication and discussing 3D-Secure with EMVCo. Non-standard approaches involve device fingerprinting (e.g., through JavaScript).
 * The usual tensions between security, privacy, and usability are present in these approaches:
   * Web Authentication supports a variety of strong assurances, but requires enrollment.
-  * Device fingerprinting (e.g., as specified in the 3D-Secure 2 specification) reduces user friction but involves sharing information about the user silently with third parties (issuing banks, in the case of 3-D Secure 2).
+  * Device fingerprinting (e.g., as envisioned by the 3D-Secure 2 specification) reduces user friction but involves sharing information about the user silently with third parties (issuing banks, in the case of 3-D Secure 2).
 
 # Goals
 
@@ -22,8 +22,8 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 Authentication for a transaction can use any of the mechanisms below, with preference to the order in which they are listed. If the most preferred method isn't available, then the next method can be tried, and so on.
 
 1. Web Authentication
-2. Device data gathering through a browser API (with user consent to authorized payment handlers)
-3. Device data gathering through JavaScript
+2. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
+3. Device fingerprinting through JavaScript
 
 ## Web Authentication User Experience
 
