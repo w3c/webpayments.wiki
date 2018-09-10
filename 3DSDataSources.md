@@ -7,7 +7,7 @@ Some aspects of 3-D Secure 2 (3DS) risk analysis involve device fingerprinting t
 In this document we look at the data necessary to initiate a 3DS flow and which parties "know about" that data.
 In order for a payment handler (browser or third party) to initiate a 3DS flow, the payment handler would presumably need access to all the data known to the browser.
 
-NOTE: This document does not (yet) describe the data that is gathered via the <code>method_url</code>. Note in particular from the 3DS specification: "The manner in which the 3DS Method obtains Device Information and which information is gathered is outside the scope of this specification."
+NOTE: This document does not (yet) describe the data that is gathered via the <code>method_url</code>. Note in particular from the 3DS specification: "The manner in which the 3DS Method obtains Device Information and which information is gathered is outside the scope of this specification." See the related [EMV® 3-D Secure SDK—Device Information](https://www.emvco.com/wp-content/plugins/pmpro-customizations/oy-getfile.php?u=/wp-content/uploads/documents/EMVCo_3DS_SDKDeviceInfo_210_1017_0318.pdf)
 
 # AREQ Data Requirements
 
