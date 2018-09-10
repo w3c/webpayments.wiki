@@ -11,8 +11,8 @@ browser API to standardize this data gathering, with opportunities for increased
 
 This document:
 
-* Lists the data required to initiate a 3DS 2 flow. 
-* Lists data that might be available through a browser API for the <code>method_url</code>
+* Lists the data required to initiate a 3DS 2 flow. The purpose of this exercise was to determine how a payment handler (whether browser or third-party) might initiate a 3DS 2 flow, and the sources of the data necessary to do so.
+* Lists data that might be available through a browser API for the <code>method_url</code>. The purpose of this exercise was to start a discussion with browser vendors regarding sharing data through an API in a way that can be more privacy protecting.
 
 # Mapping AREQ Data to Sources
 
