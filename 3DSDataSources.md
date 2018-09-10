@@ -135,4 +135,12 @@ Note: A browser may choose to operate as a payment handler.
 
 # Browser API for data related to method_url
 
-* TODO
+* Browser Accept Headers
+* Browser IP Address
+* Browser Java Enabled
+* Browser Language
+* Browser Screen Color Depth
+* Browser Screen Height
+* Browser Screen Width
+* Browser Time Zone
+* Browser User-Agent
