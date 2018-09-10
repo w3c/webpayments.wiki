@@ -82,43 +82,16 @@ STATUS: This is a DRAFT
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * 12:00-13:00 Exploratory topics
   * PR API version 2 features
-    * Refactoring of the APIs?
-    * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+    * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
     * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
+    * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+    * Refactoring of the APIs?
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
   * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee 
 * 16:00-16:30 Wrapup
-
-# Agenda ideas
-
-* PR API to Proposed Recommendation
-  * Implementation status (and report), especially of features discussed in Singapore
-  * Are we ready to go to PR?
-* Version 2 features for PR API?
-  * Refactoring of the APIs?
-  * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
-  * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
-* Card Payment Security
-  * Next steps data and relation to 3DS (cf Singapore discussion)
-  * Joint meeting with the Web AuthN WG? (TUESDAY given attendance)
-* Payment Handler
-  * Half day allocated to payment handler? Should this be extended into Wednesday?
-  * Roadmap and implementation timelines for payment handler
-  * Registration good practice and just-in-time registration
-* PSD2
-  * Discussion with Berlin Group and STET? Harmonization of APIs (VincentK)?
-  * PayLater API
-* Adoption (both merchant and user side)
-  * Visual identity
-  * User education and increasing trust in the sheet.
-  * What areas of the world should we be looking at for adoption (e.g., China, India)?
-* Exploratory topics
-  * Web Monetization (Interledger demo by AHB)
-  * General purpose / universal token designed for the Web. (AHB)
-* WG dinner likely to be Monday
 
 # Other participation
 
