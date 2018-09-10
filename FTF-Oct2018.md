@@ -58,6 +58,7 @@ STATUS: This is a DRAFT
   * Open Banking API Update
   * Payment handler connections to these APIs
   * PayLater
+  * Request To Pay?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Ian)
   * Tokenization. Spec updates. Facebook demo (Roy) 
