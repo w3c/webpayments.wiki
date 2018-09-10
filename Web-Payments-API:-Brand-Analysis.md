@@ -152,6 +152,10 @@ as traditional symbols/marks. Will present this Visual Brand Exploration documen
 * Should the logo provided be 100% customizable or should it be mostly our brand with a smaller portion that provides opportunity for customization?
 * Are there any other considerations that have not been presented in this document?
 
+# Name Brainstorm
+
+Wondering if we need an alternative to "Web Payments". Suggest ideas below!
+
 # Useful notes on connections between sheet and visual identity
 
 * Include visual identity in the sheet, to connect it in users' minds.
