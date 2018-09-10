@@ -22,8 +22,8 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 Authentication for a transaction can use any of the mechanisms below, with preference to the order in which they are listed. If the most preferred method isn't available, then the next method can be tried, and so on.
 
 1. Web Authentication
-2. One or more browser APIs to provide device data with user consent to authorized payment handlers
-3. JavaScript device fingerprinting
+2. Device data gathering through a browser API (with user consent to authorized payment handlers)
+3. Device data gathering through JavaScript
 
 ## Web Authentication User Experience
 
