@@ -60,7 +60,7 @@ In addition, we should discuss a standard for [privacy-protecting user confidenc
 ## Tuesday (WPWG)
 
 * Clearly establish what different parties want
-* Establish whether the cascade described above makes sense, is "complete," should be further developed
+* Establish whether the cascade described above makes sense, is "complete," should be further developed. What do we need to do to make Web Authentication a success?
 * Identify gaps in those approaches and which working group or organization might work on what
 * Get more browser vendor perspective
 
