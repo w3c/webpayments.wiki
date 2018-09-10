@@ -135,6 +135,8 @@ Note: A browser may choose to operate as a payment handler.
 
 # Browser API for data related to method_url
 
+This data is drawn from "A.5.2 Browser Information—02-BRW Only" from 3-D Secure version 2.1.0.
+
 * Browser Accept Headers
 * Browser IP Address
 * Browser Java Enabled
