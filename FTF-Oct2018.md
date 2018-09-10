@@ -125,6 +125,7 @@ STATUS: This is a DRAFT
 * Hervé Robache, STET
 * Bastien Latge, EMVCo
 * Bryan Luo, Amazon
+* David Ballaschk, ECB/Bundesbank
 
 ## Remote
 * Matt Detert
