@@ -55,9 +55,9 @@ STATUS: This is a DRAFT
   * Payment handler demos or plans?
   * Update on implementation plans
 * 12:00-13:00 European Payments
-  * Open Banking API Update
+  * Open Banking API Update (Herve Robache, perhaps others)
   * Payment handler connections to these APIs
-  * PayLater
+  * PayLater (VincentK?)
   * Request To Pay?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Ian)
@@ -66,7 +66,7 @@ STATUS: This is a DRAFT
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: Deeper dive on card payment security.
-  * Candidate: I18N WG discussion of string language and direction
+  * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode?
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
