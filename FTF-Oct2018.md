@@ -74,6 +74,7 @@ STATUS: This is a DRAFT
 
 * 9:00-9:15 Agenda updates
 * 9:15-10:30 User authentication (with the Web Authentication WG).
+  * See [Notes on Authentication](https://github.com/w3c/webpayments/wiki/Authentication)
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
   * Visual identity. User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
