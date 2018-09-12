@@ -80,7 +80,7 @@ STATUS: Stable draft
 * 11:00-12:00 Merchant and User Adoption
   * Visual identity. User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * Shopify's experiment (Krystian/Andre)
-  * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting).
+  * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [issue 777](https://github.com/w3c/payment-request/issues/777).
   * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * 12:00-13:00 Exploratory topics
   * PR API version 2 features
