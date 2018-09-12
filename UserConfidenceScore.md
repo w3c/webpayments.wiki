@@ -49,3 +49,7 @@ Note: These may or may not involve a user account.
 * An API would eliminate the need for third-party JavaScript and could reduce the amount of data requested.
 * It would also allow for consistency across browsers and may improve data quality. There are also opportunities to achieve data consistency with the native SDK version of 3 D-Secure 2.
 * There are also opportunities to improve user privacy and user experience through browser configurations and consent mechanisms.
+
+# Other Notes
+
+* Browser could provide stable opaque identifier to issuer. Issuer could monitor usage over time and assign risk to that identifier + card combination.
