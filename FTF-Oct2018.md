@@ -94,6 +94,7 @@ STATUS: Stable draft
   * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee 
+  * User experience needs for PR API deployment
 * 16:00-16:30 Wrapup
 
 # Other participation
