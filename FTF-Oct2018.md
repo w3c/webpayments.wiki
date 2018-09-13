@@ -109,6 +109,7 @@ STATUS: Stable draft
 ## Remote
 * Matt Detert
 * Adam Solove
+* Berlin Group
 
 # Postponed
 
