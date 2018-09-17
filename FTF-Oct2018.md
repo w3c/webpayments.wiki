@@ -82,7 +82,6 @@ STATUS: Stable draft
   * Visual identity. User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * Shopify's experiment (Krystian/Andre)
   * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [issue 777](https://github.com/w3c/payment-request/issues/777) about browser-managed buttons.
-  * What areas of the world should we be looking at for adoption (e.g., China, India)?
 * 12:00-13:00 Exploratory topics
   * PR API version 2 features
     * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
@@ -96,6 +95,7 @@ STATUS: Stable draft
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
+  * What areas of the world should we be looking at for adoption (e.g., China, India)?
   * User experience needs for PR API deployment
 * 16:00-16:30 Wrapup
 
