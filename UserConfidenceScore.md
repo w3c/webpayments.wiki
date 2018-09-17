@@ -23,7 +23,6 @@ The following examples are for discussion purposes.
 4. Trusted device
    * Device account linkage tenure of at least 6 months AND positive financial activity each month from same device for at least 3 months
 5. Highly Trusted device
-   * Persistent cookies (e.g., greater than 18 months), or
    * Device/Token Requestor account linkage tenure of at least 12 months AND positive financial activity each month from same device for at least 6 months
 
 ## Standard scoring for user
@@ -42,7 +41,6 @@ Note: These may or may not involve a user account.
 4. Trusted user
    * User tenure of at least 6 months AND Positive Financial activity each month for at least 3 months
 5. Highly Trusted user
-   * Persistent cookies (e.g., greater than 18 months), or 
    *  User successfully authenticated within last 30 days, or
    * Token Requestor account tenure of at least 12 months AND Positive Financial activity each month for at least 6 months
 
