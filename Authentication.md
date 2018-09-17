@@ -26,6 +26,8 @@ Authentication for a transaction can use any of the mechanisms below, with prefe
 2. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
 3. Device fingerprinting through JavaScript
 
+Note: The value of these assurance signals may change over time based on how the ecosystem (and fraud) evolves.
+
 ## Web Authentication User Experience
 
 * Under WebAuthn it is be possible to use a single device touch for 2-factor authentication (e.g., biometric and / or PIN-based user verification that represents both possession of a device and information about and / or knowledge of the user).
