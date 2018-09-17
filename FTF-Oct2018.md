@@ -56,7 +56,7 @@ STATUS: Stable draft
   * Payment handler demos or plans?
   * Update on implementation plans (other browser makers)
 * 12:00-13:00 European Payments
-  * Open Banking API Update (Herve Robache, perhaps others)
+  * PSD2/Open Banking API Update (Herve Robache, perhaps others). PSD2 deadlines. Are API efforts converging?
   * Payment handler connections to these APIs
   * PayLater (VincentK?)
   * Request To Pay?
