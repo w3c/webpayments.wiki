@@ -83,20 +83,21 @@ STATUS: Stable draft
   * Shopify's experiment (Krystian/Andre)
   * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [issue 777](https://github.com/w3c/payment-request/issues/777) about browser-managed buttons.
 * 12:00-13:00 Exploratory topics
-  * PR API version 2 features (or is it too soon by one meeting for these?)
-    * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
-    * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
-    * Split tender.
-    * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
-    * Refactoring of the APIs?
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
   * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
-  * What areas of the world should we be looking at for adoption (e.g., China, India)?
-  * User experience needs for PR API deployment
+  * Candidate: What areas of the world should we be looking at for adoption (e.g., China, India)?
+  * Candidate: User experience needs for PR API deployment
+  * Candidate: PR API version 2 features
+    * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
+    * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
+    * Split tender.
+    * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
+    * Refactoring of the APIs?
+
 * 16:00-16:30 Wrapup
 
 # Other participation
