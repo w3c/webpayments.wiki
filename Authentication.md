@@ -22,6 +22,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 Authentication for a transaction can use any of the mechanisms below, with preference to the order in which they are listed. If the most preferred method isn't available, then the next method can be tried, and so on.
 
 1. Web Authentication
+2. Token binding (see [piece by MS](https://www.microsoft.com/en-us/microsoft-365/blog/2018/08/21/its-time-for-token-binding/) and [intent to implement by Google](https://www.chromestatus.com/feature/5097603234529280)
 2. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
 3. Device fingerprinting through JavaScript
 
