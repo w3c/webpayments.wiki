@@ -68,7 +68,6 @@ STATUS: Stable draft
 * 15:30-17:30 Breakout session
   * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
-  * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode?
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * Group dinner
 
@@ -95,7 +94,8 @@ STATUS: Stable draft
   * General purpose / universal token designed for the Web. (AHB)
   * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
 * 13:00-14:00 Lunch
-* 14:00-16:00 Breakout session including coffee 
+* 14:00-16:00 Breakout session including coffee
+  * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
   * User experience needs for PR API deployment
 * 16:00-16:30 Wrapup
 
