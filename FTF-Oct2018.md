@@ -83,7 +83,7 @@ STATUS: Stable draft
   * Shopify's experiment (Krystian/Andre)
   * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [issue 777](https://github.com/w3c/payment-request/issues/777) about browser-managed buttons.
 * 12:00-13:00 Exploratory topics
-  * PR API version 2 features
+  * PR API version 2 features (or is it too soon by one meeting for these?)
     * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
     * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
     * Split tender.
