@@ -66,6 +66,7 @@ STATUS: Stable draft
   * 3DS. Spec updates. FIDO and 3DS. See also auth discussion (tentative) tomorrow. (Jonathan)
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
+  * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode?
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
