@@ -11,7 +11,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Goals
 
-* Build shared understanding of risk analysis needs from different stakeholders, and emerging Web technologies that can inform risk analysis.
+* Build shared understanding of risk analysis needs of different stakeholders, and emerging Web technologies that can inform risk analysis.
 * Determine whether different stakeholders &mdash;users, browser makers, card networks, banks, and merchants&mdash; see opportunities to improve current JavaScript fingerprinting practices and promote privacy-protection.
 
 # Best Practices
