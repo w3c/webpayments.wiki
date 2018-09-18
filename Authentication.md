@@ -29,42 +29,9 @@ Risk analysis is likely to draw on a wide array of evolving signals, such as:
 
 For discussion:
 
-* An API where the browser returns high value device data with user consent to authorized payment handlers.
+* A [device data API](https://github.com/w3c/webpayments/wiki/DeviceDataAPI) where the browser returns high value device data with user consent to authorized payment handlers.
 * A standard for [a privacy-protecting user confidence score from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore)
 * Browsers acting as 3DS2 flow initiators. See [3DS Data Sources](https://github.com/w3c/webpayments/wiki/3DSDataSources).
-
-# Notes
-
-## Web Authentication User Experience
-
-* Under WebAuthn it is be possible to use a single device touch for 2-factor authentication (e.g., biometric and / or PIN-based user verification that represents both possession of a device and information about and / or knowledge of the user).
-* Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials. We should also look at the role of the [Credential Management API](https://www.w3.org/TR/credential-management-1/) here.
-* Quesiton: What is the status of authentication caching discussions? (See [FIDO &amp; PSD2](https://fidoalliance.org/wp-content/uploads/FIDO-PSD2-white-paper-FINAL.pdf))
-
-# Browser APIs to provide data to authorized payment handlers
-
-Currently, payment handlers have implemented a practice of "fingerprinting" users through their browsers to identify risk attributes for a transaction. From a browser perspective, this is an anti-pattern -- user agent fingerprinting breaches privacy in non-transparent ways and browsers are constantly looking for ways to prevent user agent fingerprinting.
-
-Rather than continue the status quo of an arms race between browsers and payment handlers, the following is an attempt to establish a framework that works for both parties. It should be recognized that financial institutions frequently feed the "signals" from browsers into black-box machine learning algorithms (often operated by third parties, e.g., FireEye). There is no one signal that indicates risk and the resulting risk scores are constantly changing in real-time based on real-world conditions. Thus, a risk score cannot be performed by a browser and a browser can only serve to provide the signals back to the algorithms that have a more global perspective.
-
-## Benefits
-
-* Privacy enhancements
-   * One aspect of payment handler authorization is quality control by the payment method owner. For example, a payment method owner might use a payment method manifest to whitelist payment handlers that are authorized to invoke a device-data API. Payment handler authorization can thus be distributed to payment method owners. 
-   * Another aspect of payment handler authorization is user consent. Users can explicitly consent to sharing some or all of a set of standardized data with a payment handler, and this can be done through a better and more consistent user experience. This is a more transparent approach than sharing data with unidentified parties (e.g., to issuing bank JavaScript embedded in a merchant site).
-   * User data related to payment would be sent to the party carrying out the payment on behalf of the user, rather than to the merchant.
-* Developer benefits
-   * A standard API would lower the cost for developers of gathering the data, since they will not have to create and maintain JavaScript themselves. 
-   * It can also potentially increase data reliability and consistency. 
-
-In addition, we should discuss a standard for [privacy-protecting user confidence signals from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore) that could further enhance risk analysis capabilities.
-
-## How it might work
-
-* Payment handler receives control from browser via Payment Handler API.
-* Payment handler invokes a method to request device data. The payment handler can request specific fields (or "all") from a standardized data set.
-* Browser confirms payment handler is authorized to request data, returns data (or error). Browser may not return all the data that was requested for a variety of reasons (e.g., user chooses not to share a piece of information).
-* Browser could encrypt data with public key. For example, if the browser knows who the issuing bank is, the browser could encrypt the data with the bank's public key.
 
 # TPAC Discussion Ideas
 
@@ -81,3 +48,12 @@ In addition, we should discuss a standard for [privacy-protecting user confidenc
 * Debrief on Tuesday discussion with WebAppSec, and continue as deemed useful
 * Place this conversation in Web App Sec context (e.g., via OWASP top 10)
 * Hear Web App Sec ideas/concerns
+
+
+# Notes
+
+## Web Authentication User Experience
+
+* Under WebAuthn it is be possible to use a single device touch for 2-factor authentication (e.g., biometric and / or PIN-based user verification that represents both possession of a device and information about and / or knowledge of the user).
+* Where it is necessary to use a password as part of 2-factor authentication, users can take advantage of the browser's password manager to reuse stored credentials. We should also look at the role of the [Credential Management API](https://www.w3.org/TR/credential-management-1/) here.
+* Question: What is the status of authentication caching discussions? (See [FIDO &amp; PSD2](https://fidoalliance.org/wp-content/uploads/FIDO-PSD2-white-paper-FINAL.pdf))
