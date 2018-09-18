@@ -16,15 +16,24 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Build shared understanding of risk analysis needs of different stakeholders, and emerging Web technologies that can inform risk analysis.
 * Determine whether different stakeholders &mdash;users, browser makers, card networks, banks, and merchants&mdash; see opportunities to improve current JavaScript fingerprinting practices and promote privacy-protection.
 
-# Risk Analysis Signals
+# Current Risk Analysis Signals
 
 Risk analysis is likely to draw on a wide array of evolving signals, such as:
 
 1. Web Authentication
 2. Token binding (see [slide deck](https://datatracker.ietf.org/meeting/91/materials/slides-91-uta-2) and [piece by MS](https://www.microsoft.com/en-us/microsoft-365/blog/2018/08/21/its-time-for-token-binding/) and [intent to implement by Google](https://www.chromestatus.com/feature/5097603234529280))
-3. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
-4. Device fingerprinting through JavaScript
-5. Persistent cookies
+3. Device fingerprinting through JavaScript
+4. Persistent cookies
+
+# Potential Risk Analysis Signals
+
+For discussion:
+
+* An API where the browser returns high value device data with user consent to authorized payment handlers.
+* A standard for [a privacy-protecting user confidence score from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore)
+* Browsers acting as 3DS2 flow initiators. See [3DS Data Sources](https://github.com/w3c/webpayments/wiki/3DSDataSources).
+
+# Notes
 
 ## Web Authentication User Experience
 
@@ -72,7 +81,3 @@ In addition, we should discuss a standard for [privacy-protecting user confidenc
 * Debrief on Tuesday discussion with WebAppSec, and continue as deemed useful
 * Place this conversation in Web App Sec context (e.g., via OWASP top 10)
 * Hear Web App Sec ideas/concerns
-
-# Other Resources
-
-* [3DS Data Sources](https://github.com/w3c/webpayments/wiki/3DSDataSources)
