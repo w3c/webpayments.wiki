@@ -1,13 +1,15 @@
-This wiki is for discussion of approaches to integrating strong (multi-factor) authentication into payments flows.
+This wiki is for discussion of approaches to understanding risk analysis in payment flows, and the role of various Web technologies (such as Web Authentication, Token Binding, and other ideas) in augmenting risk signals.
+
 This wiki is for discussion purposes and does not represent consensus. Questions? Contact the Web Payments Working Group (public-payments-wg@w3.org).
 
 # Background
 
-* In a variety of contexts (e.g., PSD2 in Europe, 3D-Secure from EMVCo), strong authentication plays an increasingly important role in payments flows.
-* W3C is working with the FIDO Alliance on Web Authentication and discussing 3D-Secure with EMVCo. Non-standard approaches involve device fingerprinting (e.g., through JavaScript).
+* Different parties in the e-Commerce ecosystem use a variety of signals from the user, merchant, browser, and other parties to assess transaction risk and reduce fraud. Confidence in specific signals may change over time, and new Web technologies such as Web Authentication add to the toolkit of available signals.
+* Regulatory bodies (e.g., in Europe via PSD2 but also in other parts of the world) are increasingly requiring multifactor authentication as part of fraud reduction.
+* W3C is working with partners in the payments ecosystem such as the FIDO Alliance and EMVCo to understand risk analysis requirements, user privacy expectations, user experience, and current practices.
 * The usual tensions between security, privacy, and usability are present in these approaches:
   * Web Authentication supports a variety of strong assurances, but requires enrollment.
-  * Device fingerprinting (e.g., as envisioned by the 3D-Secure 2 specification) reduces user friction but involves sharing information about the user silently with third parties (issuing banks, in the case of 3-D Secure 2).
+  * Device fingerprinting (e.g., as envisioned by the 3D-Secure 2 specification) reduces user friction but involves sharing device information with third parties (issuing banks, in the case of 3-D Secure 2) without explicit user consent.
 
 # Goals
 
