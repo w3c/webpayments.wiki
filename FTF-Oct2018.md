@@ -52,6 +52,7 @@ STATUS: Stable draft
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API (Ian and Rouslan)
   * Chrome demos (including just-in-time registration and single handler optimization)
+  * Google Pay payment handler
   * Discussion of key issues for WG feedback
   * Payment handler demos or plans?
   * Update on implementation plans (other browser makers)
