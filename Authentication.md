@@ -16,18 +16,15 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Build shared understanding of risk analysis needs of different stakeholders, and emerging Web technologies that can inform risk analysis.
 * Determine whether different stakeholders &mdash;users, browser makers, card networks, banks, and merchants&mdash; see opportunities to improve current JavaScript fingerprinting practices and promote privacy-protection.
 
-# Best Practices
+# Risk Analysis Signals
 
-## Cascade of approaches
-
-Authentication for a transaction can use any of the mechanisms below, with preference to the order in which they are listed. If the most preferred method isn't available, then the next method can be tried, and so on.
+Risk analysis is likely to draw on a wide array of evolving signals, such as:
 
 1. Web Authentication
 2. Token binding (see [slide deck](https://datatracker.ietf.org/meeting/91/materials/slides-91-uta-2) and [piece by MS](https://www.microsoft.com/en-us/microsoft-365/blog/2018/08/21/its-time-for-token-binding/) and [intent to implement by Google](https://www.chromestatus.com/feature/5097603234529280))
-2. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
-3. Device fingerprinting through JavaScript
-
-Note: The value of these assurance signals may change over time based on how the ecosystem (and fraud) evolves.
+3. Device fingerprinting through a browser API (with user consent to authorized payment handlers)
+4. Device fingerprinting through JavaScript
+5. Persistent cookies
 
 ## Web Authentication User Experience
 
