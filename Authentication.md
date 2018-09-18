@@ -11,9 +11,8 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Goals
 
-* Build shared understanding of authentication options and best practices.
-* Determine whether new browser capabilities (e.g., a browser API to make user data available to authorized payment handlers with user consent) would offer better tradeoffs between security, privacy, and usability.
-* Promote privacy-protecting practices.
+* Build shared understanding of risk analysis needs from different stakeholders, and emerging Web technologies that can inform risk analysis.
+* Determine whether different stakeholders &mdash;users, browser makers, card networks, banks, and merchants&mdash; see opportunities to improve current JavaScript fingerprinting practices and promote privacy-protection.
 
 # Best Practices
 
