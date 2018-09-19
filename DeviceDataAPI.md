@@ -103,7 +103,8 @@ WebAuthn shows great promise, especially with imminent one-touch multifactor aut
 
 * This mechanism requires server calls, but we are assuming the user is online during the e-commerce transaction.
   
+# Acknowledgments
 
-
+Bits and pieces of this document were provided by Roulsan Solomakhin, Ian Jacobs, and Adam Powers.
 
 
