@@ -1,3 +1,8 @@
+To add:
+ * encrypt data (after shrinking set) so google server doesn't see data
+ * add value proposition to browser maker which is additional security for users (e.g., account validations signals)
+ * abstract the server vouching phase; proprietary but possibly chatty
+
 This wiki is for discussion purposes and does not represent consensus. Questions? Contact the Web Payments Working Group (public-payments-wg@w3.org).
 
 # Background
