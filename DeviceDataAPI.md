@@ -3,7 +3,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 # Background
 
 [WebAuthn](https://www.w3.org/TR/webauthn/) and other FIDO2 specifications collectively enable users to authenticate easily to online services with desktop or mobile devices with phishing-resistant security.
-The protocol offers strong security properties in conjunction with streamlined, multifactor authentication. Single-gesture multi-factor authentication promises to enable streamlined and secure payments.
+The protocol offers strong security properties in conjunction with streamlined, multifactor authentication. Single-gesture multifactor authentication promises to enable streamlined and secure payments.
 
 Web Authentication involves an enrollment operation, and some parties have indicated concerns about the user experience friction that would add to some types of transactions. 
 
