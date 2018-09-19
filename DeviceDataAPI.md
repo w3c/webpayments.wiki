@@ -26,7 +26,7 @@ In what follows we mostly refer to Web-based payment handlers, although we could
 * Merchant Web sites may be subject to cross-site scripting attacks, which could tamper with JavaScript from an issuing bank injected as part of a payment flow. Therefore, we consider how an API called in a restricted context (namely payment request event handling within a Web-based payment handler) can reduce XSS attack risk.
 * Payment handlers may be bad actors. Therefore, we consider mechanisms such as whitelists to reduce the risk of fraudulent payment handlers.
 
-# Proposal
+# Goals
 
 To improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
 
