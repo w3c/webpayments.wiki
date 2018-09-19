@@ -74,7 +74,7 @@ For discussion, let's call this browser API the Device Data API. Below we assume
 * The user selects a Web-based payment handler to make a payment. The payment handler calls the Device Data API.
 * The browser does some checks here such as determining whether the call is made in a valid service worker context and checking whether user has granted consent to share Device Data with the payment handler origin. The browser may trigger errors.
 * The call to the Device Data API includes: 
-   * A list of high-value data fields the payment handler wants (from among a standardized list; for example see  Chrome's [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc?q=fingerprint.cc&sq=package:chromium&g=0&l=1)).
+   * A list of high-value data fields the payment handler wants (from among a standardized list; for example see  Chrome's [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc), which is only available in very restricted contexts today.)
    * A URL identifying a payment handler public key (used for encryption).
    * A globally unique identifier for this transaction.
 * The browser sends a request to sign to the browser maker server. The request includes:
