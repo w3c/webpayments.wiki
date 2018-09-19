@@ -81,7 +81,7 @@ Web-based payment handler (via Payment Handler API) to make a payment. The payme
 
 # Notes and Questions
 
-* Do server calls imply this would not work offline?
+* This mechanism requires server calls, but we are assuming the user is online during the e-commerce transaction.
   
 
 
