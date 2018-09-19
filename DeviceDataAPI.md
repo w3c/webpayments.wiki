@@ -18,4 +18,71 @@ From a browser perspective, JavaScript for device fingerprinting is an anti-patt
 
 Rather than continue the status quo of an arms race between browsers and payment handlers, the following is an attempt to establish a framework that works for both parties. It should be recognized that financial institutions frequently feed the "signals" from browsers into black-box machine learning algorithms (often operated by third parties, e.g., FireEye). There is no one signal that indicates risk and the resulting risk scores are constantly changing in real-time based on real-world conditions. Thus, a risk score cannot be performed by a browser and a browser can only serve to provide the signals back to the algorithms that have a more global perspective.
 
+In what follows we mostly refer to Web-based payment handlers, although we could broaden the discussion to native apps as well.
+
+# Attack Vectors
+
+* Browsers may be compromised. Therefore we consider how browser makers can play a role in "vouching" for the integrity of a browser as part of increasing confidence in device data returned by a browser API.
+* Merchant Web sites may be subject to cross-site scripting attacks, which could tamper with JavaScript from an issuing bank injected as part of a payment flow. Therefore, we consider how an API called in a restricted context (namely payment request event handling within a Web-based payment handler) can reduce XSS attack risk.
+* Payment handlers may be bad actors. Therefore, we consider mechanisms such as whitelists to reduce the risk of fraudulent payment handlers.
+
+# Proposal
+
+To improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
+
+* Offer higher value or more reliable data to risk engines than what can be achieved today through JavaScript. For example, browsers have information about CPU and GPU but do not make it available through ordinary JavaScript queries.
+* Increase confidence in the accuracy of this data by having browsers "vouch" for it (expressed through digital signatures).
+* Limit sharing of data to authorized parties.
+* Share more or less data with these parties based on browser confidence in those parties.
+* Give users the ability to consent to or deny the sharing of this data.
+
+## Incentives
+
+### Users
+
+* Ability to grant explicit consent to share data with trusted parties in exchange for a seamless payment experience.
+
+### Merchants
+
+* Lower friction for users at checkout
+* Easier checkout development and maintenance (since no JavaScript injection)
+* Better performance (faster page loads)
+
+### Issuing Banks
+
+* High value data not otherwise available through JavaScript
+* Browser confidence signals about data accuracy.
+* High quality, trusted payment handlers can access more data, increasing their value to customers.
+
+### Browsers
+
+* Provide users with increased security and privacy, and a good user experience. Creating this type of API would be consistent with other efforts to reduce silent access to user data such as [ITP2](https://webkit.org/blog/8311/intelligent-tracking-prevention-2-0/).
+* Ability to distinguish themselves in the market by tailoring data they are willing to return to payment handlers based on their own risk analysis.
+* Increase trust in Web commerce.
+
+### Card Networks
+
+* Help certify payment handler quality in the ecosystem (e.g., to inform browser risk assessments).
+* Route data to relevant parties as needed.
+
+# How it Could Work
+
+* For discussion, let's call this browser API the Device Data API. 
+* A Web-based payment handler selected by the user to make a payment calls this API. We imagine that a payment handler may not want "all the data" they might possibly be able to access, so when they call the API the indicate what they want. Some of those values may not be available to them. 
+  * This feature suggests we will need to define a standardized data set. Would that data set change by device type?
+* The browser determines whether the payment handler is authorized to call the API. This may be done in a variety of ways, including whitelisting (such as through a payment method manifest).
+* The browser determines whether the call is made in a valid service worker context.
+* If all goes well, the browser ships data (such as that in [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc?q=fingerprint.cc&sq=package:chromium&g=0&l=1) to a server run by the browser maker. The data set is limited to those fields requested by the payment handler. The payment handler also provides a URL where the browser maker's server can fetch a public key.
+* The browser maker's server performs two browser-specific (that is, proprietary) operations:
+  * A determination of the integrity of the browser.
+  * A risk analysis of the payment handler that made the call.
+* The browser maker server returns a response to the browser. Because either the browser or the payment handler (or both) may be untrusted, the response is encrypted (using the payment handler's public key) and signed (using the browser maker server's key). This enables the browser maker's server to hide the response from the browser (important if the browser maker's server wishes to inform the payment handler that the browser has been corrupted). It also allows the payment handler to verify that the response came from the trusted server.
+
+# Notes and Questions
+
+* Do server calls imply this would not work offline?
+  
+
+
+
 
