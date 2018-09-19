@@ -67,8 +67,9 @@ To improve on the status quo of risk engines using JavaScript to get as much dat
 
 # How it Could Work
 
-* For discussion, let's call this browser API the Device Data API. 
-* A Web-based payment handler selected by the user to make a payment calls this API. We imagine that a payment handler may not want "all the data" they might possibly be able to access, so when they call the API the indicate what they want. Some of those values may not be available to them. 
+* For discussion, let's call this browser API the Device Data API. Below we assume it is used by Web-based payment handlers.
+* During checkout, the user pushes the "buy" button which invokes Payment Request API. The user selects a 
+Web-based payment handler (via Payment Handler API) to make a payment. The payment handler calls the Device Data API. We imagine that a payment handler may not want "all the data" they might possibly be able to access, so when they call the API the indicate what they want. Some of those values may not be available to them. 
   * This feature suggests we will need to define a standardized data set. Would that data set change by device type?
 * The browser determines whether the payment handler is authorized to call the API. This may be done in a variety of ways, including whitelisting (such as through a payment method manifest).
 * The browser determines whether the call is made in a valid service worker context.
