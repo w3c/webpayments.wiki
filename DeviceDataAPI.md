@@ -81,7 +81,7 @@ Web-based payment handler (via Payment Handler API) to make a payment. The payme
 
 # FAQ
 
-# When would would this API be of interest compared to WebAuthn?
+# When might this API be of interest compared to WebAuthn?
 
 WebAuthn shows great promise, especially with imminent one-touch multifactor authentication user experiences. However, one can imagine some scenarios where a Device Data API might be of interest:
 
