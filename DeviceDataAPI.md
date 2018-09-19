@@ -76,7 +76,7 @@ Web-based payment handler (via Payment Handler API) to make a payment. The payme
 * The browser maker's server performs two browser-specific (that is, proprietary) operations:
   * A determination of the integrity of the browser.
   * A risk analysis of the payment handler that made the call.
-* The browser maker server returns a response to the browser. Because either the browser or the payment handler (or both) may be untrusted, the response is encrypted (using the payment handler's public key) and signed (using the browser maker server's key). This enables the browser maker's server to hide the response from the browser (important if the browser maker's server wishes to inform the payment handler that the browser has been corrupted). It also allows the payment handler to verify that the response came from the trusted server.
+* The browser maker server returns a response to the browser. Because either the browser or the payment handler (or both) may be untrusted, the response is encrypted (using the payment handler's public key) and signed (using the browser maker server's key). This enables the browser maker's server to hide the response from the browser (important if the browser maker's server wishes to inform the payment handler that the browser has been corrupted). It also allows the payment handler to verify that the response came from the trusted server. If the browser maker can return more or less data to the payment handler (including no data) based on the risk assessment of the payment handler.
 
 # Notes and Questions
 
