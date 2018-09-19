@@ -105,6 +105,6 @@ WebAuthn shows great promise, especially with imminent one-touch multifactor aut
   
 # Acknowledgments
 
-Bits and pieces of this document were provided by Roulsan Solomakhin, Ian Jacobs, and Adam Powers.
+Bits and pieces of this document were provided by Rouslan Solomakhin, Ian Jacobs, and Adam Powers.
 
 
