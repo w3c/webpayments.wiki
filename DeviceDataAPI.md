@@ -79,6 +79,16 @@ Web-based payment handler (via Payment Handler API) to make a payment. The payme
 * The browser maker server returns a response to the browser. Because either the browser or the payment handler (or both) may be untrusted, the response is encrypted (using the payment handler's public key) and signed (using the browser maker server's key). This enables the browser maker's server to hide the response from the browser (important if the browser maker's server wishes to inform the payment handler that the browser has been corrupted). It also allows the payment handler to verify that the response came from the trusted server. If the browser maker can return more or less data to the payment handler (including no data) based on the risk assessment of the payment handler.
 * The payment handler decrypts the response data and feed it to a risk engine.
 
+# FAQ
+
+# When would would choose this API over WebAuthn?
+
+WebAuthn shows great promise, especially with imminent one-touch multifactor authentication user experiences. However, one can imagine some scenarios where a Device Data API might be of interest:
+
+* If the user prefers less friction (e.g., one less user gesture, no need for hardware) with trusted payment handlers.
+* If the user's environment does not yet support WebAuthn, or the user has no compliant hardware.
+* As a complement to WebAuthn to gather additional data, with user consent.
+
 # Notes and Questions
 
 * This mechanism requires server calls, but we are assuming the user is online during the e-commerce transaction.
