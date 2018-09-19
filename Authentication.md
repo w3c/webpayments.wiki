@@ -17,7 +17,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 * Build shared understanding of risk analysis needs of different stakeholders, and emerging Web technologies that can inform risk analysis.
 * Determine whether different stakeholders &mdash;users, browser makers, card networks, banks, and merchants&mdash; see opportunities to improve current JavaScript fingerprinting practices and promote privacy-protection.
 
-# Risk Analysis Signals for Discussion
+# Browser-Based Risk Analysis Signals for Discussion
 
 * A [device data API](https://github.com/w3c/webpayments/wiki/DeviceDataAPI) where the browser returns high value device data with user consent to authorized payment handlers.
 * A standard for [a privacy-protecting user confidence score from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore)
