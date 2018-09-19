@@ -7,10 +7,9 @@ The protocol offers strong security properties in conjunction with streamlined, 
 
 Web Authentication involves an enrollment operation, and some parties have indicated concerns about the user experience friction that would add to some types of transactions. 
 
-To further reduce friction, EMVCo's 3D Secure 2 specification involves a two-step process:
+For example, to further reduce friction, EMVCo's 3D Secure 2 specification takes this two-step approach:
  
-* JavaScript is injected into a merchant site to create a device fingerprint that issuing banks use as input to risk analysis. 
-* The issuing bank can tell the merchant that the risk is low, and the merchant will likely have the payment
+* JavaScript is injected into a merchant site to create a device fingerprint that issuing banks use as input to risk analysis. The issuing bank can tell the merchant that the risk is low, and the merchant will likely have the payment
 authorized without further user interactions. 
 * Or, the issuing bank can request a "step up", essentially an explicit user authentication to gather additional information for risk analysis.
 
