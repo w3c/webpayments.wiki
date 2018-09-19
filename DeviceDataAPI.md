@@ -30,7 +30,7 @@ In what follows we mostly refer to Web-based payment handlers, although we could
 To improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
 
 * Offer higher value or more reliable data to risk engines than what can be achieved today through JavaScript. For example, browsers have information about CPU and GPU but do not make it available through ordinary JavaScript queries.
-* Increase confidence in the accuracy of this data by having browsers "vouch" for it (expressed through digital signatures).
+* Increase confidence in the accuracy of this data by having browser makers "vouch" for it (expressed through digital signatures).
 * Limit sharing of data to authorized parties.
 * Share more or less data with these parties based on browser confidence in those parties.
 * Give users the ability to consent to or deny the sharing of this data.
