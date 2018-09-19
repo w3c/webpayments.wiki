@@ -69,11 +69,10 @@ To improve on the status quo of risk engines using JavaScript to get as much dat
 
 * For discussion, let's call this browser API the Device Data API. Below we assume it is used by Web-based payment handlers.
 * During checkout, the user pushes the "buy" button which invokes Payment Request API. The user selects a 
-Web-based payment handler (via Payment Handler API) to make a payment. The payment handler calls the Device Data API. We imagine that a payment handler may not want "all the data" they might possibly be able to access, so when they call the API the indicate what they want. Some of those values may not be available to them. 
+Web-based payment handler (via Payment Handler API) to make a payment. The payment handler calls the Device Data API. We imagine that a payment handler may not want "all the data available, so the payment handler should be able to specify individual fields it wants. Some of those values may not be available to them (see browser maker assessment of payment handlers below). The payment handler also provides a URL where the browser maker's server can fetch a public key; this is used to encrypt the response that goes back to the payment handler.
   * This feature suggests we will need to define a standardized data set. Would that data set change by device type?
-* The browser determines whether the payment handler is authorized to call the API. This may be done in a variety of ways, including whitelisting (such as through a payment method manifest).
-* The browser determines whether the call is made in a valid service worker context.
-* If all goes well, the browser ships data (such as that in [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc?q=fingerprint.cc&sq=package:chromium&g=0&l=1) to a server run by the browser maker. The data set is limited to those fields requested by the payment handler. The payment handler also provides a URL where the browser maker's server can fetch a public key.
+* The browser determines whether the payment handler is authorized to call the API. This may be done in a variety of ways, including whitelisting (such as through a payment method manifest). The browser also determines whether the call is made in a valid service worker context.
+* If all goes well, the browser collects data (such as that in [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc?q=fingerprint.cc&sq=package:chromium&g=0&l=1) and sends it in a secure fashion to a server run by the browser maker. The data set is limited to those fields requested by the payment handler. 
 * The browser maker's server performs two browser-specific (that is, proprietary) operations:
   * A determination of the integrity of the browser.
   * A risk analysis of the payment handler that made the call.
