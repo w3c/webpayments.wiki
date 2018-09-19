@@ -5,6 +5,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 # Background
 
 * Different parties in the e-Commerce ecosystem use a variety of signals from the user, merchant, browser, and other parties to assess transaction risk and reduce fraud. Confidence in specific signals may change over time, and new Web technologies such as Web Authentication add to the toolkit of available signals.
+* Some current and emerging signals include Web Authentication, Token binding (see [slide deck](https://datatracker.ietf.org/meeting/91/materials/slides-91-uta-2) and [piece by MS](https://www.microsoft.com/en-us/microsoft-365/blog/2018/08/21/its-time-for-token-binding/) and [intent to implement by Google](https://www.chromestatus.com/feature/5097603234529280)), device fingerprinting through JavaScript, and persistent cookies.
 * Regulatory bodies (e.g., in Europe via PSD2 but also in other parts of the world) are increasingly requiring multifactor authentication as part of fraud reduction.
 * W3C is working with partners in the payments ecosystem such as the FIDO Alliance and EMVCo to understand risk analysis requirements, user privacy expectations, user experience, and current practices.
 * The usual tensions between security, privacy, and usability are present in these approaches:
@@ -20,10 +21,6 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 Risk analysis is likely to draw on a wide array of evolving signals, such as:
 
-1. Web Authentication
-2. Token binding (see [slide deck](https://datatracker.ietf.org/meeting/91/materials/slides-91-uta-2) and [piece by MS](https://www.microsoft.com/en-us/microsoft-365/blog/2018/08/21/its-time-for-token-binding/) and [intent to implement by Google](https://www.chromestatus.com/feature/5097603234529280))
-3. Device fingerprinting through JavaScript
-4. Persistent cookies
 
 # Potential Risk Analysis Signals
 
