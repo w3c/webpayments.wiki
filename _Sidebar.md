@@ -23,7 +23,7 @@ Issues
 
 Tests
 - [Implementation Report](https://w3c.github.io/test-results/payment-request/all.html)
-- [Generating implementation report](implementation-report-generation)
+- [Generate the report](implementation-report-generation)
 - [Test suite](https://github.com/web-platform-tests/wpt/tree/master/payment-request)
 - [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
