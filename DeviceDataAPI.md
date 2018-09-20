@@ -37,7 +37,8 @@ For discussion, let's call this browser API the Device Data API. Below we assume
 * The browser maker's server performs two proprietary operations:
   * A determination of the integrity of the browser. For example, if the user is logged into a Google account, Google might use proprietary approaches to assess risk.
   * A risk analysis of the payment handler that made the call (e.g., via certificates or certification by third parties).
-* The server:
+
+  The server then:
    * Signs the encrypted data and the original globally unique identifier using browser maker private key.
    * Encrypts (using payment handler public key) and signs (using browser maker private key) an indicator of trust in the browser integrity. In its simplest form, the indicator could be binary (trust/don't trust). Note that if the server does not trust the browser, it will still respond to the payment handler but not provide any data. If a corrupt browser forges the server signature, that can be detected by the payment handler. If the browser does not trust the payment handler, it will warn the browser (if trusted) who should not return any data to the payment handler.
 * If successful, the payment handler decrypts the response data, validates the trust signal from the browser maker (via their public key), verifies the response includes the unique identifier originally sent by the payment handler, and feeds it to a risk engine.
