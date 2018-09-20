@@ -35,7 +35,34 @@ To improve on the status quo of risk engines using JavaScript to get as much dat
 * Share more or less data with these parties based on browser confidence in those parties.
 * Give users the ability to consent to or deny the sharing of this data.
 
-## Incentives
+
+# How it Could Work
+
+For discussion, let's call this browser API the Device Data API. Below we assume it is used by Web-based payment handlers (using Payment Handler API).
+
+* During checkout, the user pushes the "buy" button which invokes Payment Request API. 
+* The browser shows the matching authorized payment handlers. The browser may use a variety of approaches to determining whether a payment handler is authorized, including through a payment method manifest, a safe browsing whitelist, etc.
+* The user selects a Web-based payment handler to make a payment. The payment handler calls the Device Data API.
+* The browser does some checks here such as determining whether the call is made in a valid service worker context and checking whether user has granted consent to share Device Data with the payment handler origin. The browser may trigger errors.
+* The call to the Device Data API includes: 
+   * A list of high-value data fields the payment handler wants (from among a standardized list; for example see  Chrome's [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc), which is only available in very restricted contexts today.)
+   * A URL identifying a payment handler public key (used for encryption). The browser should check that the origin of this URL is the same as the origin of the payment handler (service worker) scope.
+   * A globally unique identifier for this transaction.
+* The browser sends a request to sign to the browser maker server. The request includes:
+   * The computed data set requested by the payment handler. The browser can also reduce the data set further based on its own risk assessment of the payment handler. The data is then encrypted using the public key retrieved from the payment handler server so that it is not visible to the browser maker server.
+   * A URL for retrieving a public key from the payment handler server.
+* We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
+* The browser maker's server performs two proprietary operations:
+  * A determination of the integrity of the browser. For example, if the user is logged into a Google account, Google might use proprietary approaches to assess risk.
+  * A risk analysis of the payment handler that made the call (e.g., via certificates or certification by third parties).
+* The server:
+   * Signs the encrypted data and the original globally unique identifier using browser maker private key.
+   * Encrypts (using payment handler public key) and signs (using browser maker private key) an indicator of trust in the browser integrity. In its simplest form, the indicator could be binary (trust/don't trust). Note that if the server does not trust the browser, it will still respond to the payment handler but not provide any data. If a corrupt browser forges the server signature, that can be detected by the payment handler. If the browser does not trust the payment handler, it will warn the browser (if trusted) who should not return any data to the payment handler.
+* If successful, the payment handler decrypts the response data, validates the trust signal from the browser maker (via their public key), verifies the response includes the unique identifier originally sent by the payment handler, and feeds it to a risk engine.
+
+# FAQ
+
+## What are the incentives for various stakeholders to use this?
 
 ### Users
 
@@ -65,31 +92,6 @@ To improve on the status quo of risk engines using JavaScript to get as much dat
 * Help certify payment handler quality in the ecosystem (e.g., to inform browser risk assessments).
 * The data available through this API can be used within a framework such as 3DS2.
 
-# How it Could Work
-
-For discussion, let's call this browser API the Device Data API. Below we assume it is used by Web-based payment handlers (using Payment Handler API).
-
-* During checkout, the user pushes the "buy" button which invokes Payment Request API. 
-* The browser shows the matching authorized payment handlers. The browser may use a variety of approaches to determining whether a payment handler is authorized, including through a payment method manifest, a safe browsing whitelist, etc.
-* The user selects a Web-based payment handler to make a payment. The payment handler calls the Device Data API.
-* The browser does some checks here such as determining whether the call is made in a valid service worker context and checking whether user has granted consent to share Device Data with the payment handler origin. The browser may trigger errors.
-* The call to the Device Data API includes: 
-   * A list of high-value data fields the payment handler wants (from among a standardized list; for example see  Chrome's [fingerprint.cc](https://codesearch.chromium.org/chromium/src/components/autofill/content/browser/risk/fingerprint.cc), which is only available in very restricted contexts today.)
-   * A URL identifying a payment handler public key (used for encryption). The browser should check that the origin of this URL is the same as the origin of the payment handler (service worker) scope.
-   * A globally unique identifier for this transaction.
-* The browser sends a request to sign to the browser maker server. The request includes:
-   * The computed data set requested by the payment handler. The browser can also reduce the data set further based on its own risk assessment of the payment handler. The data is then encrypted using the public key retrieved from the payment handler server so that it is not visible to the browser maker server.
-   * A URL for retrieving a public key from the payment handler server.
-* We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
-* The browser maker's server performs two proprietary operations:
-  * A determination of the integrity of the browser. For example, if the user is logged into a Google account, Google might use proprietary approaches to assess risk.
-  * A risk analysis of the payment handler that made the call (e.g., via certificates or certification by third parties).
-* The server:
-   * Signs the encrypted data and the original globally unique identifier using browser maker private key.
-   * Encrypts (using payment handler public key) and signs (using browser maker private key) an indicator of trust in the browser integrity. In its simplest form, the indicator could be binary (trust/don't trust). Note that if the server does not trust the browser, it will still respond to the payment handler but not provide any data. If a corrupt browser forges the server signature, that can be detected by the payment handler. If the browser does not trust the payment handler, it will warn the browser (if trusted) who should not return any data to the payment handler.
-* If successful, the payment handler decrypts the response data, validates the trust signal from the browser maker (via their public key), verifies the response includes the unique identifier originally sent by the payment handler, and feeds it to a risk engine.
-
-# FAQ
 
 # When might this API be of interest compared to WebAuthn?
 
