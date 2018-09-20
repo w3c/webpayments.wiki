@@ -48,6 +48,7 @@ STATUS: Stable draft
   * Status of [features discussed in Singapore](https://github.com/w3c/payment-request/issues?q=is%3Aissue+is%3Aopen+label%3ACR-Exit)
   * [Test suite report](https://w3c.github.io/test-results/payment-request/all.html)
   * Firefox demo (Marcos)
+  * [Drop supportedTypes](https://github.com/w3c/payment-request/issues/753#issuecomment-416599706)?
   * Readiness to request to advance to Proposed Recommendation
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API (Ian and Rouslan)
