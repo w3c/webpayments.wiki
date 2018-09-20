@@ -9,12 +9,10 @@
 ## Generate the report
 
 1. Report is generated using [wptreport](https://www.npmjs.com/package/wptreport), so, install: 
-
 ```BASH
 npm install -g wptreport
 ```
 1. Git clone the following repository:
-
 ```BASH
 git clone git@github.com:w3c/test-results.git
 ```
