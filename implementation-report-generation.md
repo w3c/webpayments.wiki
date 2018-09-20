@@ -1,4 +1,4 @@
-To generate a JSON file:
+## Generate a JSON file
 
 1. [Go to the following on your browser](https://w3c-test.org/tools/runner/index.html). 
 1. Unselect Reftests and Manual tests. 
@@ -9,7 +9,7 @@ https://github.com/w3c/test-results/tree/gh-pages/payment-request
 
 With the new JSON file.  
 
-## Generating the actual report
+## Generate the report
 
 Report is generated using https://www.npmjs.com/package/wptreport
 
