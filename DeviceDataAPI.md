@@ -19,12 +19,6 @@ Rather than continue the status quo of an arms race between browsers and payment
 
 In what follows we mostly refer to Web-based payment handlers, although we could broaden the discussion to native apps as well.
 
-# Attack Vectors
-
-* Browsers may be compromised. Therefore we consider how browser makers can play a role in "vouching" for the integrity of a browser as part of increasing confidence in device data returned by a browser API.
-* Merchant Web sites may be subject to cross-site scripting attacks, which could tamper with JavaScript from an issuing bank injected as part of a payment flow. Therefore, we consider how an API called in a restricted context (namely payment request event handling within a Web-based payment handler) can reduce XSS attack risk.
-* Payment handlers may be bad actors. Therefore, we consider mechanisms such as whitelists to reduce the risk of fraudulent payment handlers.
-
 # Goals
 
 To improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
@@ -34,6 +28,12 @@ To improve on the status quo of risk engines using JavaScript to get as much dat
 * Limit sharing of data to authorized parties.
 * Share more or less data with these parties based on browser confidence in those parties.
 * Give users the ability to consent to or deny the sharing of this data.
+
+## Notes on attack vectors
+
+* Browsers may be compromised. Therefore we consider how browser makers can play a role in "vouching" for the integrity of a browser as part of increasing confidence in device data returned by a browser API.
+* Merchant Web sites may be subject to cross-site scripting attacks, which could tamper with JavaScript from an issuing bank injected as part of a payment flow. Therefore, we consider how an API called in a restricted context (namely payment request event handling within a Web-based payment handler) can reduce XSS attack risk.
+* Payment handlers may be bad actors. Therefore, we consider mechanisms such as whitelists to reduce the risk of fraudulent payment handlers.
 
 
 # How it Could Work
