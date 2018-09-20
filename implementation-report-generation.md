@@ -24,3 +24,5 @@ You need to git clone the following repository:
 ```BASH
 git clone git@github.com:w3c/test-results.git
 ```
+
+Navigate to the "payment-request" directory, and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
