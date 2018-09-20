@@ -22,11 +22,11 @@ Issues
 - [3DS](https://github.com/w3c/3ds/issues)
 
 Tests
-- [Test Suite Report](https://w3c.github.io/test-results/payment-request/all.html)
+- [Implementation Report](https://w3c.github.io/test-results/payment-request/all.html)
+- [Generating implementation report](implementation-report-generation)
 - [Test suite](https://github.com/web-platform-tests/wpt/tree/master/payment-request)
 - [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
-- [Generating implementation report](implementation-report-generation)
 
 Adoption
 - [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ)
