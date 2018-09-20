@@ -40,8 +40,8 @@ For discussion, let's call this browser API the Device Data API. Below we assume
 
   The server then:
    * Signs the encrypted data and the original globally unique identifier using browser maker private key.
-   * Encrypts (using payment handler public key) and signs (using browser maker private key) an indicator of trust in the browser integrity. In its simplest form, the indicator could be binary (trust/don't trust). Note that if the server does not trust the browser, it will still respond to the payment handler but not provide any data. If a corrupt browser forges the server signature, that can be detected by the payment handler. If the browser does not trust the payment handler, it will warn the browser (if trusted) who should not return any data to the payment handler.
-* If successful, the payment handler decrypts the response data, validates the trust signal from the browser maker (via their public key), verifies the response includes the unique identifier originally sent by the payment handler, and feeds it to a risk engine.
+   * Encrypts (using payment handler public key) and signs (using browser maker private key) an indicator of trust in the browser integrity. In its simplest form, the indicator could be binary (trust/don't trust). Note that if the server does not trust the browser, it will still respond (via the browser) to the payment handler but not provide any data. If a corrupt browser forges the server signature, that can be detected by the payment handler. If the server trusts the browser but not the payment handler, the server will warn the browser who should not return any data to the payment handler.
+* If successful, the payment handler decrypts the response data, confirms via the signature that the browser maker trusts the browser, verifies that the response includes the unique identifier originally sent by the payment handler, and feeds it to a risk engine.
 
 # FAQ
 
