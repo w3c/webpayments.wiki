@@ -30,7 +30,7 @@ For discussion, let's call this browser API the Device Data API. Below we assume
    * A URL identifying a payment handler public key (used for encryption). The browser should check that the origin of this URL is the same as the origin of the payment handler (service worker) scope.
    * A globally unique identifier for this transaction.
 * The browser sends a "request to sign the data" to the browser maker server. The request includes:
-   * The computed data set requested by the payment handler. The browser can also reduce the data set further based on its own risk assessment of the payment handler. The data is then encrypted using the public key retrieved from the payment handler server so that it is not visible to the browser maker server.
+   * The data set requested by the payment handler. The browser can further reduce the data set based on its own risk assessment of the payment handler. The data is then encrypted by the browser using the public key retrieved from the payment handler server. This ensures the browser maker server does not have access to the data.
    * A URL for retrieving a public key from the payment handler server.
 * We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
 * The browser maker's server performs two proprietary operations:
