@@ -9,3 +9,18 @@ https://github.com/w3c/test-results/tree/gh-pages/payment-request
 
 With the new JSON file.  
 
+## Generating the actual report
+
+Report is generated using https://www.npmjs.com/package/wptreport
+
+So, install: 
+
+```BASH
+npm install -g wptreport
+```
+
+You need to git clone the following repository:
+
+```BASH
+git clone git@github.com:w3c/test-results.git
+```
