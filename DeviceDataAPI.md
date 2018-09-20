@@ -19,6 +19,8 @@ In scenarios where near-zero user interactions are desired or [Web Authenticatio
 
 # How it Could Work
 
+[Flow diagram](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=http://www.w3.org/2018/09/devicedata.pml)
+
 For discussion, let's call this browser API the Device Data API. Below we assume it is used by Web-based payment handlers (using Payment Handler API).
 
 * During checkout, the user pushes the "buy" button which invokes Payment Request API. 
