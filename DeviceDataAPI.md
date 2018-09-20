@@ -2,7 +2,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 # Goals
 
-In scenarios where near-zero user interactions are desired or Web Authentication is unavailable, to improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
+In scenarios where near-zero user interactions are desired or [Web Authentication](https://w3c.github.io/webauthn/) is unavailable, to improve on the status quo of risk engines using JavaScript to get as much data as possible without user consent, it is desirable to do the following:
 
 * Give users the ability to consent to or deny the sharing of this data.
 * Offer higher value or more reliable data to risk engines than what can be achieved today through JavaScript. For example, browsers have information about CPU and GPU but do not make it available through ordinary JavaScript queries.
