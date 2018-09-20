@@ -23,8 +23,7 @@ Issues
 
 Tests
 - [Test Suite Report](https://w3c.github.io/test-results/payment-request/all.html)
-- [Testing: Payment Request](https://github.com/w3c/browser-payment-api/blob/gh-pages/test-plan.md#test-plan--payment-request-api)
-- [Test suite](https://w3c-test.org/payment-request/)
+- [Test suite](https://github.com/web-platform-tests/wpt/tree/master/payment-request)
 - [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
 - [Web Platform Test Documentation](http://testthewebforward.org/docs/)
 
