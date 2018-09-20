@@ -32,7 +32,8 @@ For discussion, let's call this browser API the Device Data API. Below we assume
 * The browser sends a "request to sign the data" to the browser maker server. The request includes:
    * The data set requested by the payment handler. The browser can further reduce the data set based on its own risk assessment of the payment handler. The data is then encrypted by the browser using the public key retrieved from the payment handler server. This ensures the browser maker server does not have access to the data.
    * A URL for retrieving a public key from the payment handler server.
-* We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
+
+   Note: Because of the server connection, some information about the transaction is shared, namely which payment handler the user is using. We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
 * The browser maker's server performs two proprietary operations:
   * A determination of the integrity of the browser. For example, if the user is logged into a Google account, Google might use proprietary approaches to assess risk.
   * A risk analysis of the payment handler that made the call (e.g., via certificates or certification by third parties).
