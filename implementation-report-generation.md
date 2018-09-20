@@ -16,4 +16,4 @@ npm install -g wptreport
 ```BASH
 git clone git@github.com:w3c/test-results.git
 ```
-3. Navigate to the "payment-request" directory, and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
+3. Navigate to the "test-results/payment-request" directory, and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
