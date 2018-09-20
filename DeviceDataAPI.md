@@ -93,7 +93,7 @@ For discussion, let's call this browser API the Device Data API. Below we assume
 * The data available through this API can be used within a framework such as 3DS2.
 
 
-# When might this API be of interest compared to WebAuthn?
+## When might this API be of interest compared to WebAuthn?
 
 WebAuthn shows great promise, especially with imminent one-touch multifactor authentication user experiences. However, one can imagine some scenarios where a Device Data API might be of interest:
 
