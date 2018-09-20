@@ -8,7 +8,7 @@
 
 ## Generate the report
 
-Report is generated using https://www.npmjs.com/package/wptreport
+Report is generated using [wptreport](https://www.npmjs.com/package/wptreport)
 
 So, install: 
 
