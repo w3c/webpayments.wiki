@@ -21,5 +21,5 @@ git clone git@github.com:w3c/test-results.git
 
 ### Generating the report
 
-1. In the "test-results" repo, navigate to the "payment-request" directory and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
+1. In the "test-results" repo, navigate to the "payment-request" directory and run `wptreport` without any arguments. It does not take long to run. It will update "all.html" (and typically other files in the directory). 
 2. Commit changed files; do a pull request.
