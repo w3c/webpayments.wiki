@@ -8,6 +8,8 @@
 
 ## Generate the report
 
+### Prerequisites
+
 1. The report is generated using [wptreport](https://www.npmjs.com/package/wptreport), so, install: 
 ```BASH
 npm install -g wptreport
@@ -16,5 +18,8 @@ npm install -g wptreport
 ```BASH
 git clone git@github.com:w3c/test-results.git
 ```
-3. Navigate to the "test-results/payment-request" directory, and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
-4. Commit changed files; do a pull request.
+
+### Generating the report
+
+1. Navigate to the "test-results/payment-request" directory, and run `wptreport`. That will update "all.html" and possibly other files in the directory. 
+2. Commit changed files; do a pull request.
