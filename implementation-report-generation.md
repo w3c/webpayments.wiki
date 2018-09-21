@@ -1,9 +1,9 @@
-## Generate a JSON file
+## Run the Tests in your Browser of Choice
 
 1. Visit the [test runner](https://w3c-test.org/tools/runner/index.html) with your browser of choice.
 1. Unselect Reftests and Manual tests. 
 1. Run path under "/payment-request/"
-1. When the tests finish running, download the JSON file and name it "CCNN", where "CC" is the name of the initials of the browser, NN is the version number. So, for example, Firefox 63 would be "FF63".
+1. When the tests finish running, download the resulting JSON file and name it "CCNN", where "CC" are the browser initials and NN is the version number. So, for example, Firefox 63 would be "FF63". Initials are FF (Firefox), CH (Chrome), ED (Edge), SF (Safari), and SI (Samsung Internet).
 1. Send a pull request with the new JSON file to [the payment request test repo](https://github.com/w3c/test-results/tree/gh-pages/payment-request)
 
 ## Generate the report
