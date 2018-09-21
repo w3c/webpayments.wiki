@@ -92,7 +92,7 @@ STATUS: Stable draft
 * 14:00-16:00 Breakout session including coffee
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
   * Candidate: What areas of the world should we be looking at for adoption (e.g., China, India)?
-  * Candidate: User experience needs for PR API deployment
+  * Candidate: User experience needs for PR API deployment (continuation of the adoption topic)
   * Candidate: PR API version 2 features
     * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
     * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
