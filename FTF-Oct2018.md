@@ -87,7 +87,7 @@ STATUS: Stable draft
 * 12:00-13:00 Exploratory topics
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
-  * [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
+  * FYI: Chairs and team contact working on [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
