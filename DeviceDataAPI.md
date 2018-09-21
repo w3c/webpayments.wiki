@@ -60,7 +60,8 @@ To further reduce friction, [EMVCo's 3D Secure 2 specification](https://www.emvc
 authorized without further user interactions. 
 * Or, the issuing bank can request a "step up", essentially an explicit user authentication to gather additional information for risk analysis.
 
-From a browser perspective, JavaScript for device fingerprinting is an anti-pattern because doing so breaches privacy in non-transparent ways and browsers are constantly looking for ways to protect user privacy. In addition, in some contexts (such as desktop browsers), an extension can intercept arbitrary JavaScript calls and change their results.
+From a browser perspective, JavaScript for device fingerprinting is an anti-pattern because doing so breaches privacy in non-transparent ways and browsers are constantly looking for ways to protect user privacy. In addition
+in some contexts (such as desktop browsers), an extension can intercept arbitrary JavaScript calls and change their results.
 
 Rather than continue the status quo of an arms race between browsers and payment handlers, the following is an attempt to establish a framework that works for both parties. It should be recognized that financial institutions frequently feed the "signals" from browsers into black-box machine learning algorithms (often operated by third parties, e.g., FireEye). There is no one signal that indicates risk and the resulting risk scores are constantly changing in real-time based on real-world conditions. Thus, a risk score cannot be performed by a browser and a browser can only serve to provide the signals back to the algorithms that have a more global perspective.
 
