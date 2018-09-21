@@ -81,7 +81,7 @@ STATUS: Stable draft
   * Questions for clarification: will WebAuthN have access to same authenticators as native apps? Are there any compatiblity restrictions envisioned?
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
-  * Shopify's experiment (Krystian/Andre)
+  * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) (Krystian/Andre)
   * Visual identity. User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [issue 777](https://github.com/w3c/payment-request/issues/777) about browser-managed buttons.
 * 12:00-13:00 Exploratory topics
