@@ -64,8 +64,8 @@ STATUS: Stable draft
   * Request To Pay?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Ian)
-  * Tokenization. Spec updates. Facebook demo (Roy) 
   * 3DS. Spec updates. FIDO and 3DS. See also auth discussion (tentative) tomorrow. (Jonathan)
+  * Tokenization. Spec updates. Facebook demo (Roy) 
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: More on payments in Europe
