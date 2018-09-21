@@ -96,6 +96,7 @@ STATUS: Stable draft
   * Candidate: PR API version 2 features
     * Enhance basic card to allow merchant to selectively exclude data in response? See [issue 97](https://github.com/w3c/payment-request/issues/97). This may be a general requirement, but we can start in a revision of Basic Card.
     * Cart images, primary/secondary label. See [issue 761](https://github.com/w3c/payment-request/issues/761)
+    * [Vat ID](https://github.com/w3c/payment-request/issues/699)
     * Split tender.
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
     * Refactoring of the APIs?
