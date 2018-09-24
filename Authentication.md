@@ -21,6 +21,7 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 
 * A [device data API](https://github.com/w3c/webpayments/wiki/DeviceDataAPI) where the browser returns high value device data with user consent to authorized payment handlers.
 * A standard for [a privacy-protecting user confidence score from the browser](https://github.com/w3c/webpayments/wiki/UserConfidenceScore)
+* An API for a user-resettable opaque string that, when paired with payment credentials, increases confidence over time in payments associated with those credentials.
 * Browsers doing fingerprinting (natively, not through JavaScript) as part of 3DS2 or similar flows. See [3DS Data Sources](https://github.com/w3c/webpayments/wiki/3DSDataSources).
 
 # TPAC Discussion Ideas
