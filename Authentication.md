@@ -29,9 +29,9 @@ This wiki is for discussion purposes and does not represent consensus. Questions
 ## Tuesday (WPWG)
 
 * Clearly establish what different parties want
-* Establish whether the cascade described above makes sense, is "complete," should be further developed. What do we need to do to make Web Authentication a success (e.g., demonstrating streamlined user experience).
+* What do we need to do to make Web Authentication a success (e.g., demonstrating streamlined user experience).
+* Determine whether there are any use cases (e.g., guest checkout) for which WebAuthn is not the desired approach. If so, is there interest in a browser API to provide additional signals?
 * Identify gaps in those approaches and which working group or organization might work on what
-* Get more browser vendor perspective
 
 ## Wednesday
 
