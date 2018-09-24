@@ -36,6 +36,9 @@ For discussion, let's call this browser API the Device Data API. Below we assume
    * A URL for retrieving a public key from the payment handler server.
 
    Note: Because of the server connection, some information about the transaction is shared, namely which payment handler the user is using. We expect browser maker servers to implement privacy protection mechanisms in light of this interaction.
+
+   Note: One can imagine implementations that do not contact a remote server but instead leverage secure hardware services on a device. It seems like the protocol should allow for that.
+
 * The browser maker's server performs two proprietary operations:
   * A determination of the integrity of the browser. For example, if the user is logged into a Google account, Google might use proprietary approaches to assess risk.
   * A risk analysis of the payment handler that made the call (e.g., via certificates or certification by third parties).
