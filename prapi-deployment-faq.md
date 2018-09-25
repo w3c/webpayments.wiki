@@ -6,10 +6,21 @@ The purpose of this FAQ is to help merchants and service providers understand th
 
 See [caniuse.com information about Payment Request API](https://caniuse.com/#feat=payment-request).
 
-# What are the benefits and limitations of accepting Basic Card through Payment Request?
+# What is the benefit of accepting Basic Card?
 
-* The primary benefit is a streamlined and faster user experience. Users quickly reuse cards stored in the browser. Major browsers support it already (or will support it) except for Safari.
-* Because basic card data is not tokenized or encrypted when it leaves the browsers, merchants and PSPs need to take into account PCI-DSS as they would if they were accepting the same data through a Web form.
+The primary benefit is a streamlined and faster user experience. Users quickly reuse cards stored in the browser. All major browsers except Safari support it (or soon will).
+
+# How do I use Basic Card ALONE with Payment Request?
+
+* For now plan on two checkout flows: (1) Payment Request (2) A fallback form.
+* The fallback form is for:
+   * Safari users
+   * Users of older browsers that don't support Payment Request
+
+Notes:
+
+ * Because basic card data is not tokenized or encrypted when it leaves the browsers, merchants and PSPs need to take into account PCI-DSS as they would if they were accepting the same data through a Web form.
+ * Google provides a [shim](https://github.com/GoogleChromeLabs/payment-request-shim) for additional stability in different browsers.
 
 # How do I use Apple Pay ALONE with Payment Request?
 
@@ -26,3 +37,4 @@ See [caniuse.com information about Payment Request API](https://caniuse.com/#fea
 # How do I use Samsung Pay ALONE with Payment Request?
 
 * See [Web Payments Integration Guide](https://developer.samsung.com/internet/android/web-payments-guide)
+
