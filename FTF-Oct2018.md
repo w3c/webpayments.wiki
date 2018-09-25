@@ -76,8 +76,8 @@ STATUS: Stable draft
 ## 23 October 
 
 * 9:00-9:15 Agenda updates
-* 9:15-10:30 User authentication (with the Web Authentication WG).
-  * See [Notes on Authentication](https://github.com/w3c/webpayments/wiki/Authentication)
+* 9:15-10:30 Risk Analysis and the Web (with the Web Authentication WG).
+  * See [Notes on Risk Analysis / Authentication](https://github.com/w3c/webpayments/wiki/Authentication)
   * Questions for clarification: will WebAuthN have access to same authenticators as native apps? Are there any compatiblity restrictions envisioned?
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
