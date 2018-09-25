@@ -38,3 +38,13 @@ Notes:
 
 * See [Web Payments Integration Guide](https://developer.samsung.com/internet/android/web-payments-guide)
 
+# How do I support multiple payment methods through Payment Request API?
+
+One goal of Payment Request API was to simplify checkout by enabling merchants to provide a single "buy button" that, when activated, would show available payment methods. This is somewhat feasible today and is likely to become more achievable as browser implementations of Payment Request mature.
+
+In the short term, here is some guidance:
+
+* First, note that one can invoke Payment Request from one or more buttons in the same page.
+* Apple Pay branding guidelines require a separate button for Apple Pay. That button can be attached to Payment Request API, but the button must stand on its own.
+* Other payment methods can be implemented behind a single "buy button", and reached by the user from the sheet that opens when the button is pressed.
+* Merchants can mix and match "single payment method" buttons and "multiple payment method" buttons on the same page.
