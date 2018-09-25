@@ -48,3 +48,23 @@ In the short term, here is some guidance:
 * Apple Pay branding guidelines require a separate button for Apple Pay. That button can be attached to Payment Request API, but the button must stand on its own.
 * Other payment methods can be implemented behind a single "buy button", and reached by the user from the sheet that opens when the button is pressed.
 * Merchants can mix and match "single payment method" buttons and "multiple payment method" buttons on the same page.
+
+# How do I detect browser and payment method support in order to build a checkout experience?
+
+There are two tools available:
+
+* <code>canMakePayment()</code> which provides some information about supported payment methods, but can be rate-limited for privacy reasons.
+* Browser detection through User Agent string parsing
+
+NOTE: The Working Group should continue to investigate improvements to this situation.
+
+# Which browsers support which payment methods?
+
+Today:
+
+* Safari supports Apple Pay
+* Edge supports Basic Card and Microsoft Wallet
+* Samsung Internet Browser supports Basic Card and Samsung Pay and is expected to later support Web-based payment handlers.
+* Chrome on Android supports Basic Card, Google Pay, third party native payment handlers, and Web-based payment handlers.
+* Chrome on desktop supports Basic Card, Google Pay, and Web-based payment handlers.
+* Firefox will soon support Basic Card, and is expected to later support Web-based payment handlers.
