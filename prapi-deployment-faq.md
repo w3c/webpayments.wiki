@@ -23,3 +23,6 @@ See [caniuse.com information about Payment Request API](https://caniuse.com/#fea
 
 * See [Simplify payments with the Payment Request API](https://docs.microsoft.com/en-us/windows/uwp/monetize/payment-request)
 
+# How do I use Samsung Pay ALONE with Payment Request?
+
+* See [Web Payments Integration Guide](https://developer.samsung.com/internet/android/web-payments-guide)
