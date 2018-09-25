@@ -11,4 +11,15 @@ See [caniuse.com information about Payment Request API](https://caniuse.com/#fea
 * The primary benefit is a streamlined and faster user experience. Users quickly reuse cards stored in the browser. Major browsers support it already (or will support it) except for Safari.
 * Because basic card data is not tokenized or encrypted when it leaves the browsers, merchants and PSPs need to take into account PCI-DSS as they would if they were accepting the same data through a Web form.
 
+# How do I use Apple Pay ALONE with Payment Request?
+
+* See [Apple Pay on the Web](https://developer.apple.com/documentation/apple_pay_on_the_web)
+
+# How do I use Google Pay ALONE with Payment Request?
+
+* See [Deep Dive into the Payment Request API](https://developers.google.com/web/fundamentals/payments/merchant-guide/deep-dive-into-payment-request)
+
+# How do I use Microsoft Pay ALONE with Payment Request?
+
+* See [Simplify payments with the Payment Request API](https://docs.microsoft.com/en-us/windows/uwp/monetize/payment-request)
 
