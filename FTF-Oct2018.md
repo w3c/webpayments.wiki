@@ -101,7 +101,7 @@ STATUS: Stable draft
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
     * Refactoring of the APIs?
 
-* 16:00-16:30 Wrapup
+* 16:00-16:30 Wrapup, review of priorities
 
 # Other participation
 
