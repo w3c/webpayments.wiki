@@ -64,9 +64,13 @@ NOTE: The Working Group should continue to investigate improvements to this situ
 
 Today:
 
-* Safari supports Apple Pay
-* Edge supports Basic Card and Microsoft Wallet
+* Safari supports Apple Pay.
+* Edge supports Basic Card and Microsoft Wallet.
 * Samsung Internet Browser supports Basic Card and Samsung Pay and is expected to later support Web-based payment handlers.
 * Chrome on Android supports Basic Card, Google Pay, third party native payment handlers, and Web-based payment handlers.
 * Chrome on desktop supports Basic Card, Google Pay, and Web-based payment handlers.
 * Firefox will soon support Basic Card, and is expected to later support Web-based payment handlers.
+
+# Will browsers support more payment methods in the future?
+
+That is an ongoing discussion within the Web Payments Working Group. Chrome ships today with support for Payment Handler API, which allows Web-based payment handlers to bring more payment methods to the Web. We anticipate support in Firefox and Samsung Internet browser as well. 
