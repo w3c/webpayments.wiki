@@ -20,7 +20,7 @@ The primary benefit is a streamlined and faster user experience. Users quickly r
 Notes:
 
  * Because basic card data is not tokenized or encrypted when it leaves the browsers, merchants and PSPs need to take into account PCI-DSS as they would if they were accepting the same data through a Web form.
- * Google provides a [shim](https://github.com/GoogleChromeLabs/payment-request-shim) for additional stability in different browsers.
+ * Google provides a [shim](https://github.com/GoogleChromeLabs/payment-request-shim) for additional stability in different browsers. However, you can use the shim OR Payment Request directly, but not both.
 
 # How do I use Apple Pay ALONE with Payment Request?
 
