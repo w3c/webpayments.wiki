@@ -73,4 +73,6 @@ Today:
 
 # Will browsers support more payment methods in the future?
 
-That is an ongoing discussion within the Web Payments Working Group. Chrome ships today with support for Payment Handler API, which allows Web-based payment handlers to bring more payment methods to the Web. We anticipate support in Firefox and Samsung Internet browser as well. 
+That is an ongoing discussion within the Web Payments Working Group and ultimately is a business decision by the companies that make browsers. 
+
+Chrome ships today with support for Payment Handler API, which allows Web-based payment handlers to bring more payment methods to the Web. We anticipate support in Firefox and Samsung Internet browser as well. 
