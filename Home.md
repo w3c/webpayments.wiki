@@ -33,15 +33,13 @@ See the [May 2018 priority list](https://github.com/w3c/webpayments/wiki/Agenda-
 
 The group anticipates the following:
 
-* Payment Request API: Recommendation by Q4 2018.
-* Payment Method Identifiers: Recommendation by Q4 2018.
+* Payment Request API: Recommendation by Q1 2019.
+* Payment Method Identifiers: Recommendation by Q1 2019.
 * Basic Card Payment: May finalize when PR API advances to Recommendation.
 * Payment Handler API: Candidate Recommendation by Q4 2018
-* Payment Method Manifest: Candidate Recommendation by Q4 2018
-* Tokenized Card Payment: 2018
-* Encryption: 2018
-* Credit Transfer: 2018
-* Interledger Payment: 2018
+* Payment Method Manifest: Candidate Recommendation by Q4 2019
+* Tokenized Card Payment: 2019
+* Encryption: 2019
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
