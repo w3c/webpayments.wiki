@@ -36,7 +36,7 @@ The group anticipates the following:
 * Payment Request API: Recommendation by Q1 2019.
 * Payment Method Identifiers: Recommendation by Q1 2019.
 * Basic Card Payment: May finalize when PR API advances to Recommendation.
-* Payment Handler API: Candidate Recommendation by Q4 2018
+* Payment Handler API: Candidate Recommendation by Q4 2019
 * Payment Method Manifest: Candidate Recommendation by Q4 2019
 * Tokenized Card Payment: 2019
 * Encryption: 2019
