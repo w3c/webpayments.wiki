@@ -2,6 +2,8 @@ Status: This is a draft document. It may be incorrect and does not represent con
 
 The purpose of this FAQ is to help merchants and service providers understand the status of Payment Request API deployment as of the end of 2018, and to provide practical guidance on the use of the API for some payment methods.
 
+Note: Some of the complexity evident below is mitigated for through payment service providers. 
+
 # Which browsers support Payment Request API?
 
 See [caniuse.com information about Payment Request API](https://caniuse.com/#feat=payment-request).
