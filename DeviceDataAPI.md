@@ -111,7 +111,8 @@ WebAuthn shows great promise, especially with imminent one-touch multifactor aut
 
 # Notes and Questions
 
-* This mechanism requires server calls, but we are assuming the user is online during the e-commerce transaction.
+* This mechanism requires server calls, but we are assuming the user is online during the e-commerce transaction. However, some server calls might be substituted for secured on-device activities in some caess.
+* As the risk ecosystem evolves and the value of different signals changes, the API could evolve without developers having to change code.
   
 # Acknowledgments
 
