@@ -76,3 +76,7 @@ Today:
 That is an ongoing discussion within the Web Payments Working Group and ultimately is a business decision by the companies that make browsers. 
 
 Chrome ships today with support for Payment Handler API, which allows Web-based payment handlers to bring more payment methods to the Web. We anticipate support in Firefox and Samsung Internet browser as well. 
+
+# Other notes
+
+* See the original [issue 774](https://github.com/w3c/payment-request/issues/774) that motivated this FAQ.
