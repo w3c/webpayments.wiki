@@ -111,7 +111,6 @@ STATUS: Stable draft
 * Bastien Latge, EMVCo
 * Bryan Luo, Amazon
 * David Ballaschk, ECB/Bundesbank
-* Brian Piel (Mastercard)
 
 ## Remote
 * Matt Detert
