@@ -83,7 +83,8 @@ STATUS: Stable draft
 * 11:00-12:00 Merchant and User Adoption
   * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) (Krystian/Andre)
   * Visual identity (Ian). User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
-  * See [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq)
+  * See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq).
+Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). 
 * 12:00-13:00 Exploratory topics
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
