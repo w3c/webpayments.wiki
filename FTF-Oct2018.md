@@ -103,7 +103,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
     * Refactoring of the APIs?
 
 * 16:00-16:30 Wrapup
-  * Review of priorities
+  * Review of priorities (see [priorities from May 2018](https://www.w3.org/blog/wpwg/2018/05/03/singapore-recap/))
   * Where to contribute
   * Any new or closed task forces
 
