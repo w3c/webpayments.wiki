@@ -104,7 +104,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
 
 * 16:00-16:30 Wrapup
   * Review of priorities (see [priorities from May 2018](https://www.w3.org/blog/wpwg/2018/05/03/singapore-recap/))
-  * Where to contribute
+  * Where to contribute (e.g., payment handler prototypes)
   * Any new or closed task forces
 
 # Other participation
