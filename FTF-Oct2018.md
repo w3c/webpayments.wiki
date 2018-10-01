@@ -80,7 +80,7 @@ STATUS: Stable draft
   * [Payment Risk Analysis on the Web](https://www.w3.org/2018/Talks/ij_tpac_auth/#start)
   * Questions for clarification: will WebAuthN have access to same authenticators as native apps? Are there any compatiblity restrictions envisioned?
 * 10:30-11:00 Coffee
-* 11:00-12:00 Merchant and User Adoption
+* 11:00-12:00 Merchant and User Adoption (NickTR)
   * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) (Krystian/Andre)
   * Visual identity (Ian). User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq).
