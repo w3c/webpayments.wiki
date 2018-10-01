@@ -102,7 +102,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
     * Refactoring of the APIs?
 
-* 16:00-16:30 Wrapup, review of priorities
+* 16:00-16:30 Wrapup, identify next priorities
 
 # Other participation
 
