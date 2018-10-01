@@ -115,6 +115,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
 * Bastien Latge, EMVCo
 * Bryan Luo, Amazon
 * David Ballaschk, ECB/Bundesbank
+* Rolf Lindemann, Nok Nok
 
 ## Remote
 * Matt Detert
