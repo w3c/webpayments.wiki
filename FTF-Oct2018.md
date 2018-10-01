@@ -85,7 +85,7 @@ STATUS: Stable draft
   * Visual identity (Ian). User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
   * See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq).
 Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). 
-  * FYI: Chairs and team contact working on [Update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018)
+  * Chairs and Team Contact seeking volunteers to help with general introductory material (about Web payments, how to contribute, status information). (As part of this effort, we are considering an [update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018) but also welcome a broader discussion.)
 * 12:00-13:00 Exploratory topics
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
