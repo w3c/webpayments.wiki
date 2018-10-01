@@ -63,9 +63,9 @@ STATUS: Stable draft
   * PayLater (VincentK?)
   * Request To Pay?
 * 13:00-14:00 Lunch
-* 14:00-15:00 Card Payment Security (Ian)
+* 14:00-15:00 Card Payment Security (Jonathan Grossar)
   * Perspectives on card payment security (Jonathan Grossar)
-  * Tokenization. Spec updates (including Encryption). Facebook demo (Roy) 
+  * Tokenization. Spec updates including Encryption (Ian). Facebook demo (Roy) 
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session
   * Candidate: More on payments in Europe
