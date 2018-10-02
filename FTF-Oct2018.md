@@ -60,7 +60,7 @@ STATUS: Stable draft
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Jonathan Grossar)
   * Perspectives on card payment security (Jonathan Grossar)
-  * Tokenization. Spec updates including Encryption (Ian). Facebook demo (Roy) 
+  * [Tokenization](https://www.w3.org/2018/Talks/ij_tpac_tokenization/#start). (Roy demo, Ian) 
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
   * Candidate: More on payments in Europe
