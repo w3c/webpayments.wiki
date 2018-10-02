@@ -59,9 +59,8 @@ STATUS: Stable draft
   * Update on implementation plans (other browser makers)
 * 12:00-13:00 European Payments (Hervé Robache and/or Vincent Kuntz)
   * PSD2 XS2A/Open Banking API Update (Herve Robache, perhaps others). Open banking API deadlines. Are API efforts converging?
-  * Open Banking UK Perspectives (15 mins, Chris Michael)
+  * Open Banking UK Perspectives including Request to Pay (RTP) (15 mins, Chris Michael)
   * PayLater (VincentK?)
-  * Request To Pay?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Jonathan Grossar)
   * Perspectives on card payment security (Jonathan Grossar)
