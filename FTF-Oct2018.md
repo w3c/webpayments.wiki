@@ -1,4 +1,4 @@
-Placeholder for WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
+The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 
 # Registration
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2018/) is open. See [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
