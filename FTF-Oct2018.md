@@ -57,7 +57,7 @@ STATUS: Stable draft
   * Discussion of key issues for WG feedback
   * Payment handler demos or plans?
   * Update on implementation plans (other browser makers)
-* 12:00-13:00 European Payments (Hervé Robache and/or Vincent Kuntz)
+* 12:00-13:00 European Payments (Hervé Robache, Chris Michael, Vincent Kuntz)
   * PSD2 XS2A/Open Banking API Update (Herve Robache, perhaps others). Open banking API deadlines. Are API efforts converging?
   * Open Banking UK Perspectives including Request to Pay (RTP) (15 mins, Chris Michael)
   * PayLater (VincentK?)
