@@ -6,8 +6,6 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 
 # Objectives
 
-STATUS: this is a DRAFT
-
 1. Advance core payment request, payment method identifiers specifications to PR
     * Review steps to Rec and review blockers
     * Leave TPAC with a clear short timeline to call for consensus on PR with ownership on action items
@@ -37,8 +35,6 @@ STATUS: this is a DRAFT
 # Agenda
 
 STATUS: Stable draft
-
-* Seeking session owners
 * Seeking breakout session ideas
 
 ## 22 October 
@@ -66,7 +62,7 @@ STATUS: Stable draft
   * Perspectives on card payment security (Jonathan Grossar)
   * Tokenization. Spec updates including Encryption (Ian). Facebook demo (Roy) 
 * 15:00-15:30 Coffee
-* 15:30-17:30 Breakout session
+* 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
   * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
@@ -89,7 +85,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
 * 13:00-14:00 Lunch
-* 14:00-16:00 Breakout session including coffee
+* 14:00-16:00 Breakout session including coffee (Salon Lumière, Level -1 - Lumière)
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
   * Candidate: What areas of the world should we be looking at for adoption (e.g., China, India)?
   * Candidate: User experience needs for PR API deployment (continuation of the adoption topic)
