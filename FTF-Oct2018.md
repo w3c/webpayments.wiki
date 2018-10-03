@@ -45,7 +45,7 @@ STATUS: Stable draft
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Firefox demo (Marcos)
   * [Drop supportedTypes](https://github.com/w3c/payment-method-basic-card/issues/59)? Can merchants use retry() after a hard decline of the card (because it is, say, credit rather than debit)?
-  * Readiness to request to advance to Proposed Recommendation
+  * Readiness to request to advance to Proposed Recommendation. Do we need a new Call for Implementations first if substantive changes?
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API (Ian and Rouslan)
   * Chrome demos (including just-in-time registration and single handler optimization)
