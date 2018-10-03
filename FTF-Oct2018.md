@@ -47,12 +47,7 @@ STATUS: Stable draft
   * [Drop supportedTypes](https://github.com/w3c/payment-method-basic-card/issues/59)? Can merchants use retry() after a hard decline of the card (because it is, say, credit rather than debit)?
   * Readiness to request to advance to Proposed Recommendation. Do we need a new Call for Implementations first if substantive changes?
 * 10:30-11:00 Coffee break
-* 11:00-12:00 Payment Handler API (Ian and Rouslan)
-  * Chrome demos (including just-in-time registration and single handler optimization)
-  * Google Pay payment handler
-  * Discussion of key issues for WG feedback
-  * Payment handler demos or plans?
-  * Update on implementation plans (other browser makers)
+* 11:00-12:00 Payment Handler API (Ian and Rouslan). [Payment handler update](https://www.w3.org/2018/Talks/ij_tpac_ph/#start)
 * 12:00-13:00 European Payments (Hervé Robache, Chris Michael, Vincent Kuntz)
   * PSD2 XS2A/Open Banking API Update (Herve Robache, perhaps others). Open banking API deadlines. Are API efforts converging?
   * Open Banking UK Perspectives including Request to Pay (RTP) (15 mins, Chris Michael)
