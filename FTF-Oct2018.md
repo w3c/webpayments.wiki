@@ -80,7 +80,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
   * Web Monetization (Interledger demo by AHB)
   * General purpose / universal token designed for the Web. (AHB)
 * 13:00-14:00 Lunch
-* 14:00-16:00 Breakout session including coffee (Salon Lumière, Level -1 - Lumière)
+* 14:00-16:00 Breakout session including coffee at 15:00 (Salon Lumière, Level -1 - Lumière)
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
   * Candidate: What areas of the world should we be looking at for adoption (e.g., China, India)?
   * Candidate: User experience needs for PR API deployment (continuation of the adoption topic)
