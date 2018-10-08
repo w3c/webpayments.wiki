@@ -21,7 +21,6 @@ Issues
 - [3DS](https://github.com/w3c/3ds/issues)
 
 Tests
-- [Implementation Report](https://w3c.github.io/test-results/payment-request/all.html)
 - [Generate the report](implementation-report-generation)
 - [Test suite](https://github.com/web-platform-tests/wpt/tree/master/payment-request)
 - [Test HowTo](https://github.com/w3c/testing-how-to/blob/gh-pages/README.md#web-spec-testing-how-to)
