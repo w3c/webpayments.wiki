@@ -1,6 +1,6 @@
 The purpose of this document is to condense the information available across the multiple sources into as single living document. This document will be the standard for this branding effort moving forward. This document exists to ensure all parties are working with the same assumptions and guidelines, and all input is highly valued. 
 
-The Visual Identity task force meets bi-weekly; see the [meeting invitation](http://www.w3.org/2018/07/visualid.ics) and minutes: [27 Sep](https://lists.w3.org/Archives/Public/public-payments-wg/2018Sep/0027.html), [13 Sep](https://www.w3.org/2018/09/13-wpwg-visual-minutes), [30 Aug](https://www.w3.org/2018/08/30-wpwg-visual-minutes), [16 Aug](https://www.w3.org/2018/08/16-wpwg-visual-minutes), [2 Aug](https://www.w3.org/2018/08/02-wpwg-visual-minutes)
+The Visual Identity task force meets bi-weekly; see the [meeting invitation](http://www.w3.org/2018/07/visualid.ics) and minutes: [15 Oct](https://www.w3.org/2018/10/15-wpwg-visual-minutes), [11 Oct](https://lists.w3.org/Archives/Public/public-payments-wg/2018Oct/0007.html), [27 Sep](https://lists.w3.org/Archives/Public/public-payments-wg/2018Sep/0027.html), [13 Sep](https://www.w3.org/2018/09/13-wpwg-visual-minutes), [30 Aug](https://www.w3.org/2018/08/30-wpwg-visual-minutes), [16 Aug](https://www.w3.org/2018/08/16-wpwg-visual-minutes), [2 Aug](https://www.w3.org/2018/08/02-wpwg-visual-minutes)
 
 # Web Payments API: Brand Analysis
 
