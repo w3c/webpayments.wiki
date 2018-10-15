@@ -73,7 +73,7 @@ STATUS: Stable draft
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption (NickTR)
   * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) (Krystian/Andre)
-  * Visual identity (Ian). User education and increasing trust in the sheet. Should the sheet provide more merchant identity (e.g., favicon-style)? Should the "Pay" button provide more browser identity (e.g., message pop-up style)?
+  * [Visual identity task force update slides](https://www.w3.org/2018/Talks/ij_tpac_visual/#start) (Ian)
   * See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq).
 Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). 
   * Chairs and Team Contact seeking volunteers to help with general introductory material (about Web payments, how to contribute, status information). (As part of this effort, we are considering an [update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018) but also welcome a broader discussion.)
