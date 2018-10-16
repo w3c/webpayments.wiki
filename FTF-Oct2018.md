@@ -62,7 +62,7 @@ STATUS: Stable draft
   * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
-* Group dinner
+* 19:30 [Cafe des Fédérations](http://restaurant-cafedesfederations-lyon.com/)
 
 ## 23 October 
 
