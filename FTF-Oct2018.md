@@ -51,7 +51,7 @@ STATUS: Stable draft
 * 12:00-13:00 European Payments
   * PSD2 XS2A/Open Banking API Update (25 mins, Herve Robache). Importance of payment handlers to EU payments
   * Open Banking UK Perspectives including Request to Pay (RTP) (15 mins, Chris Michael)
-  * PayLater (5 mins, Vincent Kuntz)
+  * PayLater (5-10 mins, Vincent Kuntz). Should we work on a PayLater payment method spec?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Jonathan Grossar)
   * Perspectives on card payment security (Jonathan Grossar)
