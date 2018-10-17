@@ -49,7 +49,7 @@ STATUS: Stable draft
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API (Ian and Rouslan). [Payment handler update slides](https://www.w3.org/2018/Talks/ij_tpac_ph/#start)
 * 12:00-13:00 European Payments
-  * PSD2 XS2A/Open Banking API Update (Herve Robache). Importance of payment handlers to EU payments
+  * PSD2 XS2A/Open Banking API Update (25 mins, Herve Robache). Importance of payment handlers to EU payments
   * Open Banking UK Perspectives including Request to Pay (RTP) (15 mins, Chris Michael)
   * PayLater (5 mins, Vincent Kuntz)
 * 13:00-14:00 Lunch
