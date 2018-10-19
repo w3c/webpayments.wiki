@@ -60,6 +60,7 @@ STATUS: Stable draft
 * 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
   * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
+  * Candidate: [EMVCo SRC](https://lists.w3.org/Archives/Public/public-payments-wg/2018Oct/0016.html) and how we should organize moving forward.
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * 19:30 [Cafe des Fédérations](http://restaurant-cafedesfederations-lyon.com/)
 
