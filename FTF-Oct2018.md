@@ -29,9 +29,6 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
     * Clear goals and roadmap to moving ecosystem to using the standard 
     * **OR** understand blockers and face into them *(features? implementations? missing ecosystem players)*
 
-**TODO** review objectives with group, gain consensus, review agenda against objectives *(are we going to achieve what we are aiming for?)*
-
-
 # Agenda
 ## 22 October 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
