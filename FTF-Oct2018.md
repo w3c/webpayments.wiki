@@ -106,7 +106,3 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
 * Matt Detert
 * Adam Solove
 * Berlin Group
-
-# Postponed
-
-* SRC (until such time as the technical specification is publicly available)
