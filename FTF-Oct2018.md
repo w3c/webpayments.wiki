@@ -56,8 +56,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 * 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
   * Candidate: canMakePayments() alignment
   * Candidate: More on payments in Europe
-  * Candidate: Deeper dive on card payment security.
-  * Candidate: [EMVCo SRC](https://lists.w3.org/Archives/Public/public-payments-wg/2018Oct/0016.html) and how we should organize moving forward.
+  * Candidate: Deeper dive on card payment security / [EMVCo SRC](https://lists.w3.org/Archives/Public/public-payments-wg/2018Oct/0016.html) and how we should organize moving forward.
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * 19:30 [Cafe des Fédérations](http://restaurant-cafedesfederations-lyon.com/). [8-9-10 rue Major Martin, Lyon](https://goo.gl/maps/F3hN3hPTveG2)
 
