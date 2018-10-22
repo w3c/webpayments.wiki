@@ -75,7 +75,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
   * Chairs and Team Contact seeking volunteers to help with general introductory material (about Web payments, how to contribute, status information). (As part of this effort, we are considering an [update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018) but also welcome a broader discussion.)
 * 12:00-13:00 Exploratory topics
   * Web Monetization (Demo by AHB of Coil product and proposed specification: https://interledger.org/rfcs/0028-web-monetization/)
-  * General purpose / universal payment token designed for pre-authorized pull-payments on the Web. (AHB)
+  * General purpose / universal payment token designed for pre-authorized push-payments on the Web. (AHB)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee at 15:00 (Salon Lumière, Level -1 - Lumière)
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
