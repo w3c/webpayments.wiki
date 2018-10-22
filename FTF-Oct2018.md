@@ -52,6 +52,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
   * [Tokenization update slides](https://www.w3.org/2018/Talks/ij_tpac_tokenization/#start). (Facebook demo 15-20 mins, Ian) 
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
+  * Candidate: canMakePayments() alignment
   * Candidate: More on payments in Europe
   * Candidate: Deeper dive on card payment security.
   * Candidate: [EMVCo SRC](https://lists.w3.org/Archives/Public/public-payments-wg/2018Oct/0016.html) and how we should organize moving forward.
