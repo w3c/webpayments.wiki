@@ -62,7 +62,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 
 ## 23 October 
 
-* 9:00-9:15 Agenda updates
+* 9:00-9:15 Agenda updates. Group photo.
 * 9:15-10:30 Risk Analysis and the Web (with the Web Authentication WG). (Ian)
   * [Payment Risk Analysis on the Web slides](https://www.w3.org/2018/Talks/ij_tpac_auth/#start)
   * Questions for clarification: will WebAuthN have access to same authenticators as native apps? Are there any compatiblity restrictions envisioned?
