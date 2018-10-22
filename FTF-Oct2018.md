@@ -38,6 +38,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Firefox demo (Marcos)
   * [Drop supportedTypes](https://github.com/w3c/payment-method-basic-card/issues/59)? Can merchants use retry() after a hard decline of the card (because it is, say, credit rather than debit)?
+  * What does canMakePayment mean?
   * Readiness to request to advance to Proposed Recommendation. Do we need a new Call for Implementations first if substantive changes?
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Payment Handler API (Ian and Rouslan). [Payment handler update slides](https://www.w3.org/2018/Talks/ij_tpac_ph/#start)
