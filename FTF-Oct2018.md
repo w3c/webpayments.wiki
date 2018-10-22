@@ -48,7 +48,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
   * [PayLater](http://www.w3.org/2018/Talks/vk_paylater_20181022.pdf) (5-10 mins, Vincent Kuntz). Should we work on a PayLater payment method spec?
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security (Jonathan Grossar)
-  * Perspectives on card payment security (Jonathan Grossar)
+  * [Perspectives on card payment security](http://www.w3.org/2018/Talks/jg-security-20181022.pdf) (Jonathan Grossar)
   * [Tokenization update slides](https://www.w3.org/2018/Talks/ij_tpac_tokenization/#start). (Facebook demo 15-20 mins, Ian) 
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session (Salon Lumière, Level -1 - Lumière)
