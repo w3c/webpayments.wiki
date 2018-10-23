@@ -68,7 +68,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
   * Questions for clarification: will WebAuthN have access to same authenticators as native apps? Are there any compatiblity restrictions envisioned?
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption (NickTR)
-  * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) (Krystian/Andre)
+  * [Shopify's experiment and findings](https://engineering.shopify.com/blogs/engineering/shaping-the-future-of-payments-in-the-browser) + [slides](https://docs.google.com/presentation/d/1WN-E6OG6wJUlYx0L-XJxccs5Q0ANKmKMcOnTdvURrFE/edit?usp=sharing) (Krystian)
   * [Visual identity task force update slides](https://www.w3.org/2018/Talks/ij_tpac_visual/#start) (Ian)
   * See [draft deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq). (Ian)
 Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). 
