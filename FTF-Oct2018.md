@@ -77,7 +77,7 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
   * [Web Monetization](http://www.w3.org/2018/Talks/ahb_monetization_20181023.pdf) (Demo by AHB of Coil product and [proposed specification](https://interledger.org/rfcs/0028-web-monetization/))
   * [Universal payment tokens](http://www.w3.org/2018/Talks/ahb_tokens_20181023.pdf) designed for pre-authorized push-payments on the Web. (AHB)
 * 13:00-14:00 Lunch
-* 14:00-16:00 Breakout session including coffee at 15:00 (Salon Lumière, Level -1 - Lumière)
+* 14:00-15:00 Breakout session including coffee at 15:00 (Salon Lumière, Level -1 - Lumière)
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
   * Candidate: What areas of the world should we be looking at for adoption (e.g., China, India)?
   * Candidate: User experience needs for PR API deployment (continuation of the adoption topic)
@@ -89,7 +89,10 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
     * Split tender.
     * Discount codes. See [issue 145](https://github.com/w3c/payment-request/issues/145)
     * Refactoring of the APIs?
+  * Candidate: Exploratory topics follow-up?
+  * Candidate: Group ways of working
 
+* 15:00-16:00 Tokenisation next steps in plenary
 * 16:00-16:30 Wrapup
   * Review of priorities (see [priorities from May 2018](https://www.w3.org/blog/wpwg/2018/05/03/singapore-recap/))
   * Where to contribute (e.g., payment handler prototypes, card security prototypes, web authentication prototypes)
