@@ -74,8 +74,8 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-request/issues/774) about managing branded buttons according to platforms (versus rate limiting). See also [proposal re: browser-generated buttons](https://github.com/w3c/payment-request/issues/777) and [more ideas from Shopify](https://github.com/w3c/payment-request/issues/777#issuecomment-423643505). 
   * Chairs and Team Contact seeking volunteers to help with general introductory material (about Web payments, how to contribute, status information). (As part of this effort, we are considering an [update to Web Payments Overview](https://github.com/w3c/webpayments/wiki/overview_revision_2018) but also welcome a broader discussion.)
 * 12:00-13:00 Exploratory topics
-  * Web Monetization (Demo by AHB of Coil product and [proposed specification](https://interledger.org/rfcs/0028-web-monetization/))
-  * General purpose / universal payment token designed for pre-authorized push-payments on the Web. (AHB)
+  * [Web Monetization](http://www.w3.org/2018/Talks/ahb_monetization_20181023.pdf) (Demo by AHB of Coil product and [proposed specification](https://interledger.org/rfcs/0028-web-monetization/))
+  * [Universal payment tokens](http://www.w3.org/2018/Talks/ahb_tokens_20181023.pdf) designed for pre-authorized push-payments on the Web. (AHB)
 * 13:00-14:00 Lunch
 * 14:00-16:00 Breakout session including coffee at 15:00 (Salon Lumière, Level -1 - Lumière)
   * Candidate: I18N WG discussion of string language and direction. Replacement for languageCode? 
