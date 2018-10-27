@@ -96,18 +96,3 @@ Based on [GitHub thread kicked off by Verizon](https://github.com/w3c/payment-re
   * Review of priorities (see [priorities from May 2018](https://www.w3.org/blog/wpwg/2018/05/03/singapore-recap/))
   * Where to contribute (e.g., payment handler prototypes, card security prototypes, web authentication prototypes)
   * Any new or closed task forces
-
-# Other participation
-
-## In-person guests
-* Emil Lundberg, Yubico (Tuesday)
-* Hervé Robache, STET
-* Bastien Latge, EMVCo
-* Bryan Luo, Amazon
-* David Ballaschk, ECB/Bundesbank
-* Rolf Lindemann, Nok Nok
-
-## Remote
-* Matt Detert
-* Adam Solove
-* Berlin Group
