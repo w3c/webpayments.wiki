@@ -1,9 +1,8 @@
 The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 
-# Registration
-* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2018/) is open. See [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
-* Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* IRC: irc.w3.org, #wpwg
+# Minutes 
+* Minutes from [22 October](https://www.w3.org/2018/10/22-wpwg-minutes) and [23 October](https://www.w3.org/2018/10/23-wpwg-minutes) 
+* See [who originally registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
 
 # Objectives
 
