@@ -7,6 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
+- [1 Nov teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20181101)
 - [22-23 Oct 2018 during TPAC 2018](https://github.com/w3c/webpayments/wiki/FTF-Oct2018)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
