@@ -25,6 +25,7 @@
      without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [TPAC 2018](https://github.com/w3c/webpayments/wiki/FTF-Oct2018): [22 Oct](https://www.w3.org/2018/10/22-wpwg-minutes), [23 Oct](https://www.w3.org/2018/10/23-wpwg-minutes)
 * [23 August](https://www.w3.org/2018/08/23-wpwg-minutes)
 * [26 July](https://www.w3.org/2018/07/26-wpwg-minutes.txt)
 * [28 June](https://www.w3.org/2018/06/28-wpwg-minutes), [14 June](https://www.w3.org/2018/06/14-wpwg-minutes.html)
