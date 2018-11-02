@@ -2,6 +2,7 @@ The WPWG FTF meeting during [TPAC 2018](https://www.w3.org/2018/10/TPAC/).
 
 # Minutes 
 * Minutes from [22 October](https://www.w3.org/2018/10/22-wpwg-minutes) and [23 October](https://www.w3.org/2018/10/23-wpwg-minutes) 
+* [Meeting summary (blog post)](https://www.w3.org/blog/wpwg/2018/11/02/tpac-2018-recap/)
 * See [who originally registered](https://www.w3.org/2002/09/wbs/35125/TPAC2018/registrants#WebPay).
 
 # Objectives
