@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [15 Nov teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20181115)
+- [29 Nov teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20181129)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
