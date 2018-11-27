@@ -29,8 +29,8 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 The group anticipates the following:
 
-* Payment Request API: Recommendation by Q1 2019.
-* Payment Method Identifiers: Recommendation by Q1 2019.
+* Payment Request API: Recommendation by Q2 2019.
+* Payment Method Identifiers: Recommendation by Q2 2019.
 * Basic Card Payment: May finalize when PR API advances to Recommendation.
 * Payment Handler API: Candidate Recommendation by Q4 2019
 * Payment Method Manifest: Candidate Recommendation by Q4 2019
