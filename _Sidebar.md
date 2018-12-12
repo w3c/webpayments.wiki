@@ -19,6 +19,7 @@ Issues
 - [Payment Method Manifest](https://github.com/w3c/payment-method-manifest/issues)
 - [Tokenized Card](https://github.com/w3c/webpayments-methods-tokenization/issues)
 - [3DS](https://github.com/w3c/3ds/issues)
+- [SRC](https://github.com/w3c/src/issues)
 
 Tests
 - [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
