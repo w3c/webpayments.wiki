@@ -13,10 +13,21 @@ The mission of the Web Payments Working Group, part of the [Web Payments Activit
 
 ## In Development but Not Yet Formally Taken Up
 
+### Card Payment Security
+
+A Card Payment Security Task Force is looking at a number of topics together.
+
 * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. Developed by the [Tokenization Task Force](https://github.com/w3c/webpayments-methods-tokenization/wiki).
 * [Payment Method Encryption](https://w3c.github.io/webpayments-crypto/). Developed by the [Tokenization Task Force](https://github.com/w3c/webpayments-methods-tokenization/wiki).
-* [3D Secure task force](https://github.com/w3c/3ds/wiki); see early draft of [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html).
+* [3D Secure](https://github.com/w3c/3ds/wiki); see early draft of [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html).
+* [Secure Remote Commerce (SRC)](https://github.com/w3c/src/wiki)
+
+### Credit Transfers
+
 * [Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
+
+### Other 
+
 * See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 
 ## No Longer In Development
