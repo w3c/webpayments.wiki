@@ -19,7 +19,7 @@ Status: These are Notes for Ian Jacobs to give a status update at the WPWG's 24 
 * Per W3C Process, we must return to Candidate Recommendation due to substantive changes.
 * In the request to return to CR, must include evidence of wide review from relevant parties; in this case Ian plans to request review on the changes from the Privacy Interest Group and the Security Interest Group. 
 * The Director approves publication as a revised CR.
-* At that point we turn attention to implementation; see the [implementation report](https://w3c.github.io/test-results/payment-request/all.html) and [tests with fewer than 2 implementations](https://w3c.github.io/test-results/payment-request/less-than-2.html). We will work with implementers during that time to bring implementations up to speed with the specification. 
+* At that point we turn attention to implementation; see the [implementation report](https://w3c.github.io/test-results/payment-request/all.html) and [tests with fewer than 2 implementations](https://w3c.github.io/test-results/payment-request/less-than-2.html). We will work with implementers during that time to bring implementations up to speed with the specification. We will also spend time doing manual testing (as some tests are not automated or automatable).
 * Once we have a suitable implementation report, we will request to advance to Proposed Recommendation (minimum 4-week review by the Advisory Committee).
 
 # Timeline
