@@ -7,7 +7,7 @@ Status: These are Notes for Ian Jacobs to give a status update at the WPWG's 24 
 # Status of canMakePayment / hasEnrolledInstrument
 
 * What is the timeline for browsers to converge in implementation on the agreed to semantics for canMakePayment?
-* What is the timeline (not for v1 of PR API, but in parallel) of support for specification and implementation of hasEnrolledCard?
+* What is the timeline (not for v1 of PR API, but in parallel) of support for specification and implementation of hasEnrolledInstrument?
 
 # Status of Open Issues
 
