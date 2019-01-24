@@ -2,7 +2,7 @@ Status: These are Notes for Ian Jacobs to give a status update at the WPWG's 24 
 
 # Status of Call for Consensus to remote regionCode
 
-* Anticipate decision to approve the proposal and email confirmation following the teleconference.
+* Anticipate decision to approve the [proposal](https://lists.w3.org/Archives/Public/public-payments-wg/2019Jan/0002.html). Email confirmation to follow the teleconference.
 
 # Status of canMakePayment / hasEnrolledCard
 
