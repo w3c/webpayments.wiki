@@ -4,7 +4,7 @@ Status: These are Notes for Ian Jacobs to give a status update at the WPWG's 24 
 
 * Anticipate decision to approve the [proposal](https://lists.w3.org/Archives/Public/public-payments-wg/2019Jan/0002.html). Email confirmation to follow the teleconference.
 
-# Status of canMakePayment / hasEnrolledCard
+# Status of canMakePayment / hasEnrolledInstrument
 
 * What is the timeline for browsers to converge in implementation on the agreed to semantics for canMakePayment?
 * What is the timeline (not for v1 of PR API, but in parallel) of support for specification and implementation of hasEnrolledCard?
