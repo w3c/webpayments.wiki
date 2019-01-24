@@ -10,3 +10,9 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * [Courtyard by Marriott](https://www.marriott.com/hotels/hotel-rooms/sfofc-courtyard-san-mateo-foster-city/)
 * [Crowne Plaza](https://www.ihg.com/crowneplaza/hotels/us/en/foster-city/sfofc/hoteldetail?qDest=Foster%20City,%20CA,%20United%20States)
 * [Townplace Suites](https://www.marriott.com/hotels/hotel-rooms/sfomt-towneplace-suites-san-mateo-foster-city/)
+
+# Candidate Agenda Items
+
+## Candidate Breakout Sessions
+
+* SRC considerations 
