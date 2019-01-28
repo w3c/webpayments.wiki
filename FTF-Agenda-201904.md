@@ -12,7 +12,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * [Townplace Suites](https://www.marriott.com/hotels/hotel-rooms/sfomt-towneplace-suites-san-mateo-foster-city/)
 
 # Agenda
-'''Status: This is a draft'''
+**Status: This is a draft**
 
 ## 2 April
 
