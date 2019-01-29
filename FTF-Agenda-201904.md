@@ -31,3 +31,4 @@ Placeholder.
 
 * SRC considerations 
 * Publishing and micropayments
+* [Payment handler FTF questions](https://github.com/w3c/payment-handler/issues?q=is%3Aissue+is%3Aopen+label%3A%22face-to-face+discussion%22)
