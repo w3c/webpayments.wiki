@@ -30,3 +30,4 @@ Placeholder.
 ## Candidate Breakout Sessions
 
 * SRC considerations 
+* Publishing and micropayments
