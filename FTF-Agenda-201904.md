@@ -27,6 +27,8 @@ Placeholder.
 
 # Candidate Agenda Items
 
+* [Payment Request features after v1](https://github.com/w3c/payment-request/projects/3)
+
 ## Candidate Breakout Sessions
 
 * SRC considerations 
