@@ -1,7 +1,7 @@
 ## Schedule
 
 * The WPWG as a whole meets [every other Thursday](https://lists.w3.org/Archives/Public/public-payments-wg/2018Jan/0016.html) at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
-   * [WebEx details of the teleconference](http://www.w3.org/2015/11/wpwg.ics) (Member-only)
+   * [Calendar invitation for Thursday meeting](http://www.w3.org/2015/11/wpwg.ics) (Member-only)
    * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
    * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
