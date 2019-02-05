@@ -37,3 +37,4 @@ Placeholder.
 
 # Guests
 * Avnish Miduthuri (Google)
+* Takashi Minamii (JCB)
