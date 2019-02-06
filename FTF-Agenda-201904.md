@@ -17,13 +17,48 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 # Agenda
 **Status: This is a draft**
 
+# Meeting objectives
+* Move Payment request 
+
 ## 2 April
 
-Placeholder.
+* 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (NickTR)
+* 9:30-10:30 Payment Request API Update (Editors)
+  * Progress to Proposed Recommendation - process recap
+  * Issues arising from 
+  * Issues arising from Security and Privacy review
+  * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
+  * Readiness to request to advance to Proposed Recommendation. 
+* 10:30-11:00 Coffee break
+* 11:00-13:00 Payment Handler API (Ian and Rouslan). 
+* 13:00-14:00 Lunch
+* 14:00-15:00 Card Payment Security Task Force report
+  * Include update on SRC
+  * Progress toward Secure Web Payment Interest Group formation
+* 15:00-15:30 Coffee
+* 15:30-17:30 Breakout session 1
+  * Candidate: Primer for new members - Payment Request, Payment Method Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
+  * Candidate: ?
+* 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
+* 19:30 Dinner
 
-## 3 April
+## 3 April 
 
-Placeholder.
+* 9:00-9:15 Agenda updates. Group photo.
+* 9:15-10:30 The road ahead - planning for Payment Request v2
+* 10:30-11:00 Coffee
+* 11:00-12:00 Merchant and User Adoption
+* 12:00-13:00 Exploratory topics
+  * Publishing and micropayments
+  * Open banking
+* 13:00-14:00 Lunch
+* 14:00-15:30 Breakout session 2 including coffee at 15:00 
+  * Candidates: TODO
+* 15:30-16:00 Recap of Breakout sessions
+* 16:00-16:30 Wrapup
+  * Review of priorities and actions 
+  * Any new or closed task forces
 
 # Candidate Agenda Items
 
