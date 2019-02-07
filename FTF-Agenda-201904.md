@@ -19,6 +19,9 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 
 # Meeting objectives
 * Move Payment request 
+* Address some payment handler issues
+* Would be great to see an SRC prototype
+* Demos welcome!
 
 ## 2 April
 
