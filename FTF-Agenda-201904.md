@@ -65,7 +65,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 
 # Candidate Agenda Items
 
-* [Payment Request features after v1](https://github.com/w3c/payment-request/projects/3)
+* 3DS input data
 
 ## Candidate Breakout Sessions
 
