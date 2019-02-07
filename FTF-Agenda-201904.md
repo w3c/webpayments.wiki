@@ -46,7 +46,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 ## 3 April 
 
 * 9:00-9:15 Agenda updates. Group photo.
-* 9:15-10:30 The road ahead - planning for Payment Request v2. See [feature proposal list](https://github.com/w3c/payment-request/projects/3)
+* 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3)
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
 * 12:00-13:00 Exploratory topics
