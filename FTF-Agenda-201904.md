@@ -52,7 +52,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
 * 12:00-13:00 Exploratory topics
-  * Publishing and micropayments
+  * Publishing and micropayments (Adrian Hope-Bailie)
   * Open banking
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
