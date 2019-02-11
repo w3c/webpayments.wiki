@@ -31,7 +31,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Progress to Proposed Recommendation - process recap
   * Issues arising from Security and Privacy review
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
-  * Readiness to request to advance to Proposed Recommendation. 
+  * Readiness to request to advance to Proposed Recommendation.  
+  * Demos
 * 10:30-11:00 Coffee break
 * 11:00-13:00 Payment Handler API (Ian and Rouslan). 
 * 13:00-14:00 Lunch
