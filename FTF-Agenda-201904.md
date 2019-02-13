@@ -56,6 +56,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3)
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
+  * Idea: panel of merchants and talk about what would help prioritize PR API adoption
+  * Idea: Recent conversations with merchants at US Payments Forum and MAG conference
 * 12:00-13:00 Exploratory topics
   * Publishing and micropayments (Adrian Hope-Bailie)
   * Open banking
