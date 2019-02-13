@@ -39,6 +39,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 14:00-15:00 Card Payment Security Task Force report
   * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
   * Prototypes (Visa, Mastercard)
+  * [Issues](https://github.com/w3c/src/issues)
+  * Discussion of browsers as SRC payment handlers
   * Progress toward Secure Web Payment Interest Group formation?
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
