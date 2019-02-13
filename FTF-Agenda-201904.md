@@ -37,8 +37,9 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 11:00-13:00 Payment Handler API (Ian and Rouslan). 
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security Task Force report
-  * Include update on SRC
-  * Progress toward Secure Web Payment Interest Group formation
+  * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
+  * Prototypes (Visa, Mastercard)
+  * Progress toward Secure Web Payment Interest Group formation?
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: Primer for new members - Payment Request, Payment Method Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
