@@ -34,7 +34,11 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Readiness to request to advance to Proposed Recommendation.  
   * Demos
 * 10:30-11:00 Coffee break
-* 11:00-13:00 Payment Handler API (Ian and Rouslan). 
+* 11:00-12:00 Payment Handler API (Ian and Rouslan). 
+  * Issues requiring group attention
+  * Anticipated next features
+  * Adoption
+* 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
 * 13:00-14:00 Lunch
 * 14:00-15:00 Card Payment Security Task Force report
   * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
