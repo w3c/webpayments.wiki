@@ -62,6 +62,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 11:00-12:00 Merchant and User Adoption
   * Idea: panel of merchants and talk about what would help prioritize PR API adoption
   * Idea: Recent conversations with merchants at US Payments Forum and MAG conference
+  * Guest checkout experience
 * 12:00-13:00 Exploratory topics
   * Publishing and micropayments (Adrian Hope-Bailie)
   * Open banking
