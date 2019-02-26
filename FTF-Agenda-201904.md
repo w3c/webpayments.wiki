@@ -90,3 +90,4 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Teddy Toms (PayPal)
 * Shahzheeb Khan (Capital One)
 * Dee O'Malley (BestBuy)
+* Kristy Cook (Target)
