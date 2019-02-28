@@ -92,3 +92,4 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Dee O'Malley (BestBuy)
 * Kristy Cook (Target)
 * Lanny Byers (First Data)
+* Srini Thirunarayanan (Facebook)
