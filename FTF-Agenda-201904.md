@@ -27,28 +27,29 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (NickTR)
-* 9:30-10:30 Payment Request API Update (Editors)
+* 9:30-10:30 Card Payment Security Task Force report
+  * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
+  * Prototypes (Visa, Mastercard)
+  * [Issues](https://github.com/w3c/src/issues)
+  * Discussion of browsers as SRC payment handlers
+  * Progress toward Secure Web Payment Interest Group formation?
+* 10:30-11:00 Coffee break
+* 11:00-12:00 Card Payment Security Task Force report (Continued)
+* 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
+* 13:00-14:00 Lunch
+* 14:00-14:30 Payment Handler API (Ian and Rouslan). 
+  * Issues requiring group attention
+  * Anticipated next features
+  * Adoption
+* 14:30-15:15 Payment Request API Update (Editors)
   * NOTE: May move to afternoon to accommodate remote participation.
   * Progress to Proposed Recommendation - process recap
   * Issues arising from Security and Privacy review
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Readiness to request to advance to Proposed Recommendation.  
   * Demos
-* 10:30-11:00 Coffee break
-* 11:00-12:00 Payment Handler API (Ian and Rouslan). 
-  * Issues requiring group attention
-  * Anticipated next features
-  * Adoption
-* 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
-* 13:00-14:00 Lunch
-* 14:00-15:00 Card Payment Security Task Force report
-  * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
-  * Prototypes (Visa, Mastercard)
-  * [Issues](https://github.com/w3c/src/issues)
-  * Discussion of browsers as SRC payment handlers
-  * Progress toward Secure Web Payment Interest Group formation?
-* 15:00-15:30 Coffee
-* 15:30-17:30 Breakout session 1
+* 15:15-15:45 Coffee
+* 15:45-17:30 Breakout session 1
   * Candidate: Primer for new members - Payment Request, Payment Method Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
   * Candidate: PSD2 / credit transfers
   * The "why" of SRC (requested by Lawrence Cheng)
