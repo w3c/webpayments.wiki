@@ -73,6 +73,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Candidates: Web Payment Security IG Update
 * 15:30-16:00 Recap of Breakout sessions
 * 16:00-16:30 Wrapup
+  * [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html), 16-20 September in Fukuoka, Japan. Should the WG plan to meet 16-17?
   * Review of priorities and actions 
   * Any new or closed task forces
 
