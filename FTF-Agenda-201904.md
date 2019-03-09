@@ -99,6 +99,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Puneet Shah (Adyen)
 * Trent Addington (Walmart)
 * Marek Kurylko (Mastercard)
+* Alan Bird (W3C)
 
 ## Dietary preferences of guests
 * Vegan: 1
