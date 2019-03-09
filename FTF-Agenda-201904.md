@@ -18,10 +18,10 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 **Status: This is a draft**
 
 # Meeting objectives
-* Move Payment request 
-* Address some payment handler issues
-* Would be great to see an SRC prototype
-* Demos welcome!
+* We hope by the meeting to have advanced PR API back to Candidate Recommendation. At the meeting we can check in on implementation status.
+* We want to discuss "next features" for Payment Request API
+* We want to make progress on an SRC payment method based on experience from Visa and Mastercard with prototypes.
+* We want to organize a merchant adoption session to understand any obstacles to adoption.
 
 ## 2 April
 
