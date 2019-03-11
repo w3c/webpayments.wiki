@@ -22,6 +22,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * We want to discuss "next features" for Payment Request API
 * We want to make progress on an SRC payment method based on experience from Visa and Mastercard with prototypes.
 * We want to organize a merchant adoption session to understand any obstacles to adoption.
+* Identify any high-priority topics in light of September 2019 PSD2 deadlines.
 
 ## 2 April
 
