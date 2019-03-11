@@ -100,6 +100,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Trent Addington (Walmart)
 * Marek Kurylko (Mastercard)
 * Alan Bird (W3C)
+* Dave Fortney
 
 ## Dietary preferences of guests
 * Vegan: 1
