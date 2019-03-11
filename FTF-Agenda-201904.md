@@ -32,7 +32,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Prototypes (Visa, Mastercard)
   * [Issues](https://github.com/w3c/src/issues)
   * Discussion of browsers as SRC payment handlers
-  * Role of 3DS outside of SRC in light of PS2 deadlines?
+  * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
   * Progress toward Secure Web Payment Interest Group formation?
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Card Payment Security Task Force report (Continued)
