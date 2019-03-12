@@ -72,7 +72,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Open banking
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
-  * Candidates: Web Payment Security IG Update
+  * Candidates: Web Payment Security IG Update. Agenda suggestions for a first FTF meeting?
 * 15:30-16:00 Recap of Breakout sessions
 * 16:00-16:30 Wrapup
   * [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html), 16-20 September in Fukuoka, Japan. Should the WG plan to meet 16-17?
