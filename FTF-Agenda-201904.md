@@ -104,5 +104,10 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Alan Bird (W3C)
 * Dave Fortney (TCH)
 
+# Remote participation
+
+* Marcos Caceres (Mozilla)
+* Zouhir Chahoud (Microsoft)
+
 ## Dietary preferences of guests
 * Vegan: 1
