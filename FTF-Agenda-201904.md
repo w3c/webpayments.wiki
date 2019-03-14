@@ -69,6 +69,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Customer checkout experience
 * 12:00-13:00 Exploratory topics
   * Publishing and micropayments (Adrian Hope-Bailie)
+  * POC of integration of GPI service (tracked payment) as a payment method (Vincent Kuntz; 20 minutes)
   * Open banking
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
