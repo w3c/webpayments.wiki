@@ -52,7 +52,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Demos
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
-  * Candidate: Primer for new members - Payment Request, Payment Method Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
+  * Candidate: More sophisticated checkout flow scenarios (hopefully driven by merchants).
+  * Candidate: Primer for new members - Payment Request, Payment Method  Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
   * Candidate: PSD2 / credit transfers
   * The "why" of SRC (requested by Lawrence Cheng)
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
