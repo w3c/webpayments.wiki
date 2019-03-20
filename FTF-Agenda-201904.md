@@ -31,25 +31,21 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 9:30-10:30 Card Payment Security Task Force report
   * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
   * Prototypes (Visa, Mastercard)
-  * [Issues](https://github.com/w3c/src/issues)
   * Discussion of browsers as SRC payment handlers
   * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
-  * Progress toward Secure Web Payment Interest Group formation?
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Card Payment Security Task Force report (Continued)
+  * Update on Web Payment Security Interest Group formation; more discussion at breakout session possible
+  * [Issues](https://github.com/w3c/src/issues)
 * 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
 * 13:00-14:00 Lunch
-* 14:00-14:30 Payment Handler API (Ian and Rouslan). 
-  * Issues requiring group attention
+* 14:00-14:30 Payment Handler API (Rouslan and Ian). 
   * Anticipated next features
   * Adoption
 * 14:30-15:15 Payment Request API Update (Editors)
-  * NOTE: May move to afternoon to accommodate remote participation.
-  * Progress to Proposed Recommendation - process recap
-  * Issues arising from Security and Privacy review
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Readiness to request to advance to Proposed Recommendation.  
-  * Demos
+  * Demos?
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
   * Candidate: More sophisticated checkout flow scenarios (hopefully driven by merchants).
@@ -66,9 +62,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3)
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
-  * Idea: panel of merchants and talk about what would help prioritize PR API adoption
-  * Idea: Recent conversations with merchants at US Payments Forum and MAG conference
-  * Customer checkout experience
+  * More advanced checkout flows, and new capabilities they might require
+  * What would help prioritize PR API adoption
 * 12:00-13:00 Exploratory topics
   * Publishing and micropayments (Adrian Hope-Bailie)
   * POC of integration of GPI service (tracked payment) as a payment method (Vincent Kuntz; 20 minutes)
