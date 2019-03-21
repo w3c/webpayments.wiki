@@ -102,6 +102,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Dave Fortney (TCH)
 * Samsung: Kinnera Mahankali, Roy Luo, Chung Liu, Parveen Bansal
 * American Express: Alaric Eby, Sophie Rainford
+* Itai Sela (MAG)
 
 
 
