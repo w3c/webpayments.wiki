@@ -42,6 +42,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 13:00-14:00 Lunch
 * 14:00-14:30 Payment Handler API (Rouslan and Ian). 
   * Anticipated next features
+  * Web Authn iFrame capability
   * Adoption
 * 14:30-15:15 Payment Request API Update (Editors)
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
@@ -61,7 +62,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 ## 3 April 
 
 * 9:00-9:15 Agenda updates. Group photo.
-* 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3)
+* 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3).
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
   * More advanced checkout flows, and new capabilities they might require
