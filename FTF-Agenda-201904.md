@@ -54,6 +54,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Candidate: PSD2 / credit transfers
   * Candidate: 3DS through PR API in time for PSD2 deadline (September)
   * The "why" of SRC (requested by Lawrence Cheng)
+  * Tokenization outside of SRC
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * 19:30 Dinner
 
