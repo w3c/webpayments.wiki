@@ -106,13 +106,13 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Samsung: Kinnera Mahankali, Roy Luo, Chung Liu, Parveen Bansal
 * American Express: Alaric Eby, Sophie Rainford
 * Itai Sela (MAG)
-
-
+* Steven Cole (Worldpay)
 
 # Remote participation
 
 * Marcos Caceres (Mozilla)
 * Zouhir Chahoud (Microsoft)
+* Matt Saxon, Rami Josef (Worldpay)
 
 ## Dietary preferences of guests
 * Vegan: 1
