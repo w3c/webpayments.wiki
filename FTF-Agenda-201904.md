@@ -42,7 +42,6 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 13:00-14:00 Lunch
 * 14:00-14:30 Payment Handler API (Rouslan and Ian). 
   * Anticipated next features
-  * Web Authn iFrame capability
   * Adoption
 * 14:30-15:15 Payment Request API Update (Editors)
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
@@ -71,6 +70,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * Publishing and micropayments (Adrian Hope-Bailie)
   * POC of integration of GPI service (tracked payment) as a payment method (Vincent Kuntz; 20 minutes)
   * Open banking
+  * [WebAuthn in iframe use case](https://lists.w3.org/Archives/Public/public-payments-wg/2019Mar/0024.html)
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
   * Candidates: Web Payment Security IG Update. Agenda suggestions for a first FTF meeting?
