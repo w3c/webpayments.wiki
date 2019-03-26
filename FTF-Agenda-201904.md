@@ -50,6 +50,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
   * Candidate: More sophisticated checkout flow scenarios (hopefully driven by merchants).
+  * Candidate: Candidate features for Payment Handlers
   * Candidate: Primer for new members - Payment Request, Payment Method  Identifiers, Payment Handler, Payment Method Manifest, Basic Card, Direct Credit Transfer
   * Candidate: PSD2 / credit transfers
   * Candidate: 3DS through PR API in time for PSD2 deadline (September)
@@ -74,6 +75,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
   * Candidates: Web Payment Security IG Update. Agenda suggestions for a first FTF meeting?
+  * Candidates: Payment Request API checkout experience
 * 15:30-16:00 Recap of Breakout sessions
 * 16:00-16:30 Wrapup
   * [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html), 16-20 September in Fukuoka, Japan. Should the WG plan to meet 16-17?
