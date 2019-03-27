@@ -59,7 +59,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * The "why" of SRC (requested by Lawrence Cheng)
   * Tokenization outside of SRC
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
-* 19:30 Dinner
+* 19:00 Dinner
 
 ## 3 April 
 
