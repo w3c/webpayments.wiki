@@ -2,6 +2,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 
 # Registration
 * [Registration form](https://www.w3.org/2002/09/wbs/83744/wpwg-201904/) and [who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-201904/results)
+* Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * For remote participation, contact Ian
 
 # Venue
