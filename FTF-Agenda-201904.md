@@ -29,8 +29,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
 * 9:30-10:30 Card Payment Security Task Force report (Ian Jacobs)
-  * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
   * Prototypes (Visa, Mastercard)
+  * If necessary, review [SRC flow diagrams](https://www.w3.org/2018/12/src-prapi/)
   * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
   * Discussion of browsers as SRC payment handlers
 * 10:30-11:00 Coffee break
