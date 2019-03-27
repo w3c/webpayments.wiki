@@ -46,7 +46,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 * 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Readiness to request to advance to Proposed Recommendation.  
-  * Demos?
+  * Potential demo (Roy McElmurry)
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
   * Candidate: More sophisticated checkout flow scenarios (hopefully driven by merchants).
