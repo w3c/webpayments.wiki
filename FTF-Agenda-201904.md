@@ -6,8 +6,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 
 # Venue
 
-* Visa HQ
-* 900 Metro Center Blvd, Foster City, CA 94404
+* Visa HQ, 900 Metro Center Blvd, Foster City, CA 94404
 
 # Nearby hotels
 
@@ -29,18 +28,18 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (NickTR)
-* 9:30-10:30 Card Payment Security Task Force report
+* 9:30-10:30 Card Payment Security Task Force report (Ian)
   * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
   * Prototypes (Visa, Mastercard)
-  * Discussion of browsers as SRC payment handlers
   * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
+  * Discussion of browsers as SRC payment handlers
 * 10:30-11:00 Coffee break
 * 11:00-12:00 Card Payment Security Task Force report (Continued)
   * Update on Web Payment Security Interest Group formation; more discussion at breakout session possible
   * [Issues](https://github.com/w3c/src/issues)
 * 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
 * 13:00-14:00 Lunch
-* 14:00-14:30 Payment Handler API (Rouslan and Ian). 
+* 14:00-14:30 Payment Handler API (Rouslan)
   * Anticipated next features
   * Adoption
 * 14:30-15:15 Payment Request API Update (Editors)
