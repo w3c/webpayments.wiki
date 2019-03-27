@@ -48,6 +48,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * [Potential timeline](https://w3c.github.io/spec-releases/milestones/?pr=2019-06-06&nowebmaster=true&noFPWD=true)
   * Potential demo (Roy McElmurry)
+  * Any new UX ideas for addressing some of the issues raised by Shopify (e.g., see [issue 834](https://github.com/w3c/payment-request/issues/834)?
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
   * Candidate: More sophisticated checkout flow scenarios (hopefully driven by merchants).
