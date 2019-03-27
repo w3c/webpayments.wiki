@@ -27,8 +27,8 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 ## 2 April
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (NickTR)
-* 9:30-10:30 Card Payment Security Task Force report (Ian)
+* 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
+* 9:30-10:30 Card Payment Security Task Force report (Ian Jacobs)
   * Include [update on SRC](https://www.w3.org/2018/12/src-prapi/)
   * Prototypes (Visa, Mastercard)
   * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
@@ -39,10 +39,10 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
   * [Issues](https://github.com/w3c/src/issues)
 * 12:00-12:30 ACH Payment Method prototype (Luis Guzman)
 * 13:00-14:00 Lunch
-* 14:00-14:30 Payment Handler API (Rouslan)
+* 14:00-14:30 Payment Handler API (Rouslan Solomakhin)
   * Anticipated next features
   * Adoption
-* 14:30-15:15 Payment Request API Update (Editors)
+* 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
   * [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
   * Readiness to request to advance to Proposed Recommendation.  
   * Demos?
