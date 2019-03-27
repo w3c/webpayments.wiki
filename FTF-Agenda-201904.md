@@ -108,6 +108,7 @@ Place holder for WPWG face-to-face meeting, 2-3 April 2019 in Foster City, Calif
 * Itai Sela (MAG)
 * Steven Cole (Worldpay)
 * Marcos Caceres (Mozilla)
+* Ernst and Young (2 April only): Patricia Partelow and Raj Sampath
 
 # Not yet definitive
 * Bryan Luo (Amazon)
