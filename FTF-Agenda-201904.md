@@ -65,7 +65,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 ## 3 April 
 
 * 9:00-9:15 Agenda updates. Group photo.
-* 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [feature proposal list](https://github.com/w3c/payment-request/projects/3).
+* 9:15-10:30 The road ahead - planning for Payment Request "after v1". See [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1)
 * 10:30-11:00 Coffee
 * 11:00-12:00 Merchant and User Adoption
   * More advanced checkout flows, and new capabilities they might require
