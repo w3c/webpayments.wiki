@@ -122,4 +122,4 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 
 ## Dietary preferences of guests
 * Vegan: 1
-* Vegetarian: 2
+* Vegetarian: 1
