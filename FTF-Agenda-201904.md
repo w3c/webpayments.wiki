@@ -111,9 +111,8 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 * Marcos Caceres (Mozilla)
 * Ernst and Young (2 April only): Patricia Partelow and Raj Sampath
 * Facebook (2 April only): Vaishali Parekh, Raman Walla
-
-# Not yet definitive
 * Bryan Luo (Amazon)
+* Mastercard (Ryan Beaudry)
 
 # Remote participation
 
