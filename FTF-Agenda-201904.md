@@ -38,10 +38,10 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * Role of 3DS outside of SRC in light of PS2 deadlines (September 2019)?
   * Discussion of browsers as SRC payment handlers
 * 10:30-11:00 Coffee break
-* 11:00-12:00 Card Payment Security Task Force report (Continued)
+* 11:00-12:30 Card Payment Security Task Force report (Continued)
   * Update on Web Payment Security Interest Group formation; more discussion at breakout session possible
   * [Issues](https://github.com/w3c/src/issues)
-* 12:00-12:30 ACH Payment Method (Luis Guzman)
+* 12:30-13:00 ACH Payment Method (Luis Guzman)
 * 13:00-14:00 Lunch
 * 14:00-14:30 Payment Handler API (Rouslan Solomakhin)
   * Anticipated next features
