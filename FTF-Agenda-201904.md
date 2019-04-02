@@ -31,7 +31,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 ## 2 April
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* 9:00-9:30 Chair welcome, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
+* 9:00-9:30 Chair welcome, rount-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
 * 9:30-10:30 Card Payment Security Task Force report (Ian Jacobs)
   * Prototypes (Visa, Mastercard)
   * If necessary, review [SRC flow diagrams](https://www.w3.org/2018/12/src-prapi/)
