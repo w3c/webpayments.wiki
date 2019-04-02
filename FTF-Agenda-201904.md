@@ -43,7 +43,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * [Issues](https://github.com/w3c/src/issues)
 * 12:30-13:00 ACH Payment Method (Luis Guzman)
 * 13:00-14:00 Lunch
-* 14:00-14:30 Payment Handler API (Rouslan Solomakhin)
+* 14:00-14:30 [Payment Handler API](http://www.w3.org/2019/Talks/rouslan-ph-20190402.pdf) (Rouslan Solomakhin)
   * Anticipated next features
   * Adoption
 * 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
