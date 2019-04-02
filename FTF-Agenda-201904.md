@@ -122,6 +122,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 * Zouhir Chahoud (Microsoft)
 * Matt Saxon, Rami Josef (Worldpay)
 * Gipson, Jeff (Discover)
+* Solove, Adam (Stripe)
 
 ## Dietary preferences of guests
 * Vegan: 1
