@@ -79,12 +79,11 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * [WebAuthn in iframe use case](https://lists.w3.org/Archives/Public/public-payments-wg/2019Mar/0024.html)
 * 13:00-14:00 Lunch
 * 14:00-15:30 Breakout session 2 including coffee at 15:00 
-  * Candidates: Web Payment Security IG Update. Agenda suggestions for a first FTF meeting?
+  * Candidates: SRC payment method design
 * 15:30-16:00 Recap of Breakout sessions
 * 16:00-16:30 Wrapup
   * [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html), 16-20 September in Fukuoka, Japan. Should the WG plan to meet 16-17?
   * Review of priorities and actions 
-  * Any new or closed task forces
 
 # Candidate Agenda Items
 
