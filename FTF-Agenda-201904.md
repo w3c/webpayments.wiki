@@ -9,7 +9,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 
 * Visa HQ, 900 Metro Center Blvd, Foster City, CA 94404
    * April 2: Main Visa building at 900 Metro Center Blvd (Main building aka as M1).  Room: M1 Auditorium. 
-   * April 3: M2 at 901 Metro Center Blvd (across the street from main building).  Room: M3 Portola. 
+   * April 3: M3 at 901 Metro Center Blvd (across the street from main building).  Room: M3 Portola. 
 
 
 # Nearby hotels
