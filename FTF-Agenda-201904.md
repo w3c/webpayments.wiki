@@ -75,7 +75,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * More advanced checkout flows, and new capabilities they might require
   * What would help prioritize PR API adoption
 * 12:00-13:00 Exploratory topics
-  * Publishing and micropayments (Adrian Hope-Bailie)
+  * [Publishing and micropayments](http://www.w3.org/2019/Talks/ahb-webmon-20190403.pdf) (Adrian Hope-Bailie)
   * POC of [Integration of GPI service](http://www.w3.org/2019/Talks/kuntz-tracked-20190403.pdf) (tracked payment) as a payment method (Vincent Kuntz; 20 minutes)
   * [WebAuthn in iframe use case](https://lists.w3.org/Archives/Public/public-payments-wg/2019Mar/0024.html)
 * 13:00-14:00 Lunch
