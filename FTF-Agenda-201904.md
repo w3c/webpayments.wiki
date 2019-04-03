@@ -86,16 +86,6 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
   * [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html), 16-20 September in Fukuoka, Japan. Should the WG plan to meet 16-17?
   * Review of priorities and actions 
 
-# Candidate Agenda Items
-
-* 3DS input data
-
-## Candidate Breakout Sessions
-
-* SRC considerations 
-* Publishing and micropayments
-* [Payment handler FTF questions](https://github.com/w3c/payment-handler/issues?q=is%3Aissue+is%3Aopen+label%3A%22face-to-face+discussion%22)
-
 # Guests
 * Avnish Miduthuri (Google)
 * Takashi Minamii (JCB)
