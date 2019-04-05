@@ -18,8 +18,6 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 * [Townplace Suites](https://www.marriott.com/hotels/hotel-rooms/sfomt-towneplace-suites-san-mateo-foster-city/)
 
 # Agenda
-**Status: This is a draft**
-
 # Meeting objectives
 * We hope by the meeting to have advanced PR API back to Candidate Recommendation. At the meeting we can check in on implementation status.
 * We want to discuss "next features" for Payment Request API
