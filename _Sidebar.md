@@ -9,7 +9,7 @@ Mailing list archives
 [[Meetings]]
 - [18 April 2019 teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20190418)
 - [2-3 April 2019 face-to-face](https://github.com/w3c/webpayments/wiki/FTF-Agenda-201904)
-- [TPAC 2019 in Sep](https://www.w3.org/2019/09/TPAC/Overview.html)
+- [16-17 Sep 2019 during TPAC](https://www.w3.org/2019/09/TPAC/Overview.html)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
