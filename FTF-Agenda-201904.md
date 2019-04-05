@@ -2,7 +2,7 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 
 # Minutes
 NOTE: These are still draft
-* [2 April](https://www.w3.org/2019/04/02-wpwg-minutes.html)]
+* [2 April](https://www.w3.org/2019/04/02-wpwg-minutes.html)
 * 3 April
 
 # Registration
