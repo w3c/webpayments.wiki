@@ -112,7 +112,3 @@ Web Payments Working Group face-to-face meeting, 2-3 April 2019 in Foster City, 
 * Solove, Adam (Stripe)
 * Mealey, Ken (American Express)
 * Boumedine, Sofiane (Canton Consulting)
-
-## Dietary preferences of guests
-* Vegan: 1
-* Vegetarian: 1
