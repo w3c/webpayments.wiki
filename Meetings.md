@@ -21,6 +21,7 @@
 5. On the following telcon, it will still be possible to comment on the minutes, but discussion without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [2 May](https://www.w3.org/2019/05/02-wpwg-minutes)
 * [25 April](https://www.w3.org/2019/04/25-wpwg-minutes)
 * [April FTF in Foster City](https://github.com/w3c/webpayments/wiki/FTF-Agenda-201904): [2 April](https://www.w3.org/2019/04/02-wpwg-minutes.html) and [3 April](https://www.w3.org/2019/04/03-wpwg-minutes.html)
 * [21 March](https://www.w3.org/2019/03/21-wpwg-minutes), [7 March](https://www.w3.org/2019/03/07-wpwg-minutes)
