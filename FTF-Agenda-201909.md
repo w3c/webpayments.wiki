@@ -2,4 +2,8 @@ This is a placeholder for the 16-17 September face-to-face meeting of the Web Pa
 
 # Notes
 
+* Agenda ideas
+   * Web Monetization
+   * SRC updates
+   * Will PR API 1.0 be done? New features of 1.1.
 * Reach out to contacts in Asia regarding participation (JCB, SWIFT)
