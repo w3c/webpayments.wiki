@@ -79,7 +79,7 @@ Chrome ships today with support for Payment Handler API, which allows Web-based 
 
 # Is it OK to use the response from PaymentRequest call to create an account for the user?
 
-When used as part of a payment flow, it is reasonable to support the creation of a user account using the data received from the PaymentRequest call. We recommend consulting payment method documentation for additional usage terms and conditions.
+When used as part of a payment flow, it is reasonable to support the creation of a user account using the data received from the PaymentRequest call. When doing so, be sure to provide sufficient context so the user understands how data will be used. We also recommend consulting payment method documentation for additional usage terms and conditions.
 
 # Other notes
 
