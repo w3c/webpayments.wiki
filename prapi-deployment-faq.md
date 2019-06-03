@@ -77,6 +77,10 @@ That is an ongoing discussion within the Web Payments Working Group and ultimate
 
 Chrome ships today with support for Payment Handler API, which allows Web-based payment handlers to bring more payment methods to the Web. We anticipate support in Firefox and Samsung Internet browser as well. 
 
+# Is it OK to use the response from PaymentRequest call to create an account for the user?
+
+When used as part of a payment flow, it's reasonable to let the user create a user account using the data received from the PaymentRequest call. Individual payment apps might have more guidance on this issue, so make sure you comply with them as well.
+
 # Other notes
 
 * See the original [issue 774](https://github.com/w3c/payment-request/issues/774) that motivated this FAQ.
