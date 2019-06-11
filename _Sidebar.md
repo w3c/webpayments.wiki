@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [13 June 2019 teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20190613)
+- [27 June 2019 teleconference](https://github.com/w3c/webpayments/wiki/Agenda-20190627)
 - [16-17 Sep 2019 face-to-face](https://github.com/w3c/webpayments/wiki/FTF-Agenda-201909)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
