@@ -1,5 +1,7 @@
 The mission of the Web Payments Working Group, part of the [Web Payments Activity](http://www.w3.org/Payments/), is to make payments easier and more secure on the Web. See the [goals below](#goals) and the [charter](http://www.w3.org/Payments/WG/charter-201510.html) for more information. See also the [Developer Portal](https://github.com/w3c/payment-request-info) for introductions, code examples, and more developer resources. The Working Group has also published a [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ).
 
+Questions? Contact Ian Jacobs &lt;ij@w3.org&gt;.
+
 # Deliverables
 
 ## Formally Adopted by the Working Group and in Development
