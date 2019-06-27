@@ -10,3 +10,63 @@ This is a placeholder for the 16-17 September face-to-face meeting of the Web Pa
    * New demos
       * Chrome
 * Reach out to contacts in Asia regarding participation (JCB, SWIFT)
+
+# Venue
+
+* [Hilton Fukuoka Sea Hawk]( https://www3.hilton.com/en/hotels/japan/hilton-fukuoka-sea-hawk-FUKHIHI/index.html)
+2 Chome-2-3 Jigyōhama
+Chūō-ku,
+Fukuoka city
+Fukuoka prefecture 810-8650
+Japan
+Tel: +81-92-844-8111
+
+# Nearby hotels
+
+* The venue itself is of course a hotel - more details can be seen in the [TPAC 2019 travel arrangements page](https://www.w3.org/2019/09/TPAC/travel.html)
+
+# Agenda
+# Meeting objectives
+* To be done
+* We hope by the meeting to have advanced PR API back to Candidate Recommendation. At the meeting we can check in on implementation status.
+* We want to discuss "next features" for Payment Request API
+* We want to make progress on an SRC payment method based on experience from Visa and Mastercard with prototypes.
+* We want to organize a merchant adoption session to understand any obstacles to adoption.
+* Identify any high-priority topics in light of September 2019 PSD2 deadlines (e.g., related to 3DS)
+
+## 16 September
+
+* 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* 9:00-9:30 Chair welcome, rount-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
+* 9:30-10:30 Card Payment Security Task Force report (Ian Jacobs)
+* 10:30-11:00 Coffee break
+* 11:00-12:30 Card Payment Security Task Force report (Continued)
+  * Update on Web Payment Security Interest Group which is now formed and meeting regularly (pointer to session at TPAC)
+  * [Issues](https://github.com/w3c/src/issues)
+* 12:30-13:00 
+* 13:00-14:00 Lunch
+* 14:00-14:30 
+* 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
+* 15:15-15:45 Coffee
+* 15:45-17:30 Breakout session 1
+  * Candidate: 
+  * Candidate: 
+  * Candidate: 
+* 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
+* 18:15 Leave for dinner 
+* 19:00 Dinner
+
+## 17 April 
+
+* 9:00-9:15 Agenda updates. Group photo.
+* 9:15-10:30 Version 1.1 of payment request. See [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1)
+* 10:30-11:00 Coffee
+* 11:00-12:00 Merchant and User Adoption
+* 12:00-13:00 Exploratory topics
+* 13:00-14:00 Lunch
+* 14:00-15:30 Breakout session 2 including coffee at 15:00 
+  * Candidates: 
+* 15:30-16:00 Recap of Breakout sessions
+* 16:00-16:30 Wrapup
+  * Next meeting (Europe - any volunteers to host?)
+  * Review of priorities and actions 
