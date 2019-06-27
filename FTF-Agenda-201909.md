@@ -16,6 +16,9 @@ Tel: +81-92-844-8111
 * The venue itself is of course a hotel - more details can be seen in the [TPAC 2019 travel arrangements page](https://www.w3.org/2019/09/TPAC/travel.html)
 
 # Agenda
+## Preparation
+* Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+
 ## Meeting objectives
 * To be done
 
