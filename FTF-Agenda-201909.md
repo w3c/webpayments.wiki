@@ -1,20 +1,5 @@
 This is a **draft** agenda for the 16-17 September face-to-face meeting of the Web Payments Working Group during [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html). We will update this page with logistics and agenda information.
 
-# Notes
-
-* Agenda ideas
-   * Retrospective - what's been done so far (facts and figures, highlights and lowlights)
-   * Shine a light on SRC v1 - what does it mean, how will it interact with Payment Request and Payment handler
-   * Unsticking payment handler progress
-   * Web Monetization
-   * SRC updates now v1.0 is available. 
-   * Will PR API 1.0 be done?
-   * New features of 1.1.
-   * PSD2 SCA implementation deadline falls 14 September - would be good to reflect on that and learnings for the working group
-   * New demos
-      * Chrome
-
-* Reach out to contacts in Asia regarding participation (JCB, SWIFT) - would be great to hear about some specifics of the Japanese or East Asian market
 
 # Venue
 
@@ -72,3 +57,19 @@ Tel: +81-92-844-8111
 * 16:00-16:30 Wrapup
   * Next meeting (Europe - any volunteers to host?)
   * Review of priorities and actions 
+
+# Notes
+
+* Agenda ideas
+   * Retrospective - what's been done so far (facts and figures, highlights and lowlights)
+   * Shine a light on SRC v1 - what does it mean, how will it interact with Payment Request and Payment handler
+   * Unsticking payment handler progress
+   * Web Monetization
+   * SRC updates now v1.0 is available. 
+   * Will PR API 1.0 be done?
+   * New features of 1.1.
+   * PSD2 SCA implementation deadline falls 14 September - would be good to reflect on that and learnings for the working group
+   * New demos
+      * Chrome
+
+* Reach out to contacts in Asia regarding participation (JCB, SWIFT) - would be great to hear about some specifics of the Japanese or East Asian market
