@@ -3,7 +3,7 @@ This is a placeholder for the 16-17 September face-to-face meeting of the Web Pa
 # Notes
 
 * Agenda ideas
-   * Retrospective - what's be done so far (facts and figures, highlights and lowlights)
+   * Retrospective - what's been done so far (facts and figures, highlights and lowlights)
    * Shine a light on SRC v1 - what does it mean, how will it interact with Payment Request and Payment handler
    * Unsticking payment handler progress
    * Web Monetization
