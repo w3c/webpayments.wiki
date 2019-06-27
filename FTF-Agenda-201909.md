@@ -3,13 +3,18 @@ This is a placeholder for the 16-17 September face-to-face meeting of the Web Pa
 # Notes
 
 * Agenda ideas
+   * Retrospective - what's be done so far (facts and figures, highlights and lowlights)
+   * Shine a light on SRC v1 - what does it mean, how will it interact with Payment Request and Payment handler
+   * Unsticking payment handler progress
    * Web Monetization
-   * SRC updates
-   * Will PR API 1.0 be done? 
+   * SRC updates now v1.0 is available. 
+   * Will PR API 1.0 be done?
    * New features of 1.1.
+   * PSD2 SCA implementation deadline falls 14 September - would be good to reflect on that and learnings for the working group
    * New demos
       * Chrome
-* Reach out to contacts in Asia regarding participation (JCB, SWIFT)
+
+* Reach out to contacts in Asia regarding participation (JCB, SWIFT) - would be great to hear about some specifics of the Japanese or East Asian market
 
 # Venue
 
@@ -26,26 +31,23 @@ Tel: +81-92-844-8111
 * The venue itself is of course a hotel - more details can be seen in the [TPAC 2019 travel arrangements page](https://www.w3.org/2019/09/TPAC/travel.html)
 
 # Agenda
-# Meeting objectives
+## Meeting objectives
 * To be done
-* We hope by the meeting to have advanced PR API back to Candidate Recommendation. At the meeting we can check in on implementation status.
-* We want to discuss "next features" for Payment Request API
-* We want to make progress on an SRC payment method based on experience from Visa and Mastercard with prototypes.
-* We want to organize a merchant adoption session to understand any obstacles to adoption.
-* Identify any high-priority topics in light of September 2019 PSD2 deadlines (e.g., related to 3DS)
+
 
 ## 16 September
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* 9:00-9:30 Chair welcome, rount-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
-* 9:30-10:30 Card Payment Security Task Force report (Ian Jacobs)
+* 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
+* 9:15-9:30 A quick retrospective - what have we achieved so far? (NTR)
+* 9:30-10:30 Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
 * 10:30-11:00 Coffee break
 * 11:00-12:30 Card Payment Security Task Force report (Continued)
   * Update on Web Payment Security Interest Group which is now formed and meeting regularly (pointer to session at TPAC)
   * [Issues](https://github.com/w3c/src/issues)
-* 12:30-13:00 
+* 12:30-13:00 PSD2 SCA implementation - reflections (who could give this session?)
 * 13:00-14:00 Lunch
-* 14:00-14:30 
+* 14:00-14:30 SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
 * 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
 * 15:15-15:45 Coffee
 * 15:45-17:30 Breakout session 1
