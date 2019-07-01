@@ -29,18 +29,19 @@ Tel: +81-92-844-8111
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
-* 9:15-9:30 A quick retrospective - what have we achieved so far? (NTR)
-* 9:30-10:30 Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
-* 10:30-11:00 Coffee break
-* 11:00-12:30 Card Payment Security Task Force report (Continued)
-  * Update on Web Payment Security Interest Group which is now formed and meeting regularly (pointer to session at TPAC)
+* 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
+* 9:30-10:00: Payment Request API 1.0 
+  * Status of advancing to Proposed Recommendation
+* 10:00-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
+* 10:30-11:00: Coffee break
+* 11:00-12:30: Card Payment Security Task Force
   * [Issues](https://github.com/w3c/src/issues)
-* 12:30-13:00 PSD2 SCA implementation - reflections (who could give this session?)
+* 12:30-13:00 SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
 * 13:00-14:00 Lunch
-* 14:00-14:30 SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
-* 14:30-15:15 Payment Request API Update (Marcos Caceres and Ian Jacobs)
-* 15:15-15:45 Coffee
-* 15:45-17:30 Breakout session 1
+* 14:00-14:30: PSD2 SCA implementation - reflections (who could give this session?)
+* 14:30-15:00: Web Payment Security Interest Group update
+* 15:00-15:30 Coffee
+* 15:30-17:30 Breakout session 1
   * Candidate: 
   * Candidate: 
   * Candidate: 
