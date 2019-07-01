@@ -30,9 +30,9 @@ Tel: +81-92-844-8111
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
 * 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
-* 9:30-10:00: Payment Request API 1.0 
+* 9:30-09:45: Payment Request API 1.0 
   * Status of advancing to Proposed Recommendation
-* 10:00-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
+* 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
 * 10:30-11:00: Coffee break
 * 11:00-12:30: Card Payment Security Task Force
   * [Issues](https://github.com/w3c/src/issues)
