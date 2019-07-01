@@ -34,9 +34,9 @@ Tel: +81-92-844-8111
   * Status of advancing to Proposed Recommendation
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
 * 10:30-11:00: Coffee break
-* 11:00-12:30: Card Payment Security Task Force
+* 11:00-13:00: Card Payment Security Task Force
   * [Issues](https://github.com/w3c/src/issues)
-* 12:30-13:00 SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
+  * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
 * 13:00-14:00 Lunch
 * 14:00-14:30: PSD2 SCA implementation - reflections (who could give this session?)
 * 14:30-15:00: Web Payment Security Interest Group update
