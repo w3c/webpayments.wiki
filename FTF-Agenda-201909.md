@@ -42,7 +42,9 @@ Tel: +81-92-844-8111
   * On taking up SRC as a Rec-track deliverable
 * 13:00-14:00 Lunch
 * 14:00-14:30: PSD2 SCA implementation - reflections (who could give this session?)
-* 14:30-15:00: Web Payment Security Interest Group update
+* 14:30-15:00: Web Payment Security Interest Group preview
+  * Upcoming on the WPSIG agenda
+  * Offering any questions for that agenda
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: 
