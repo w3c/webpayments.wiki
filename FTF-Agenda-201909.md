@@ -36,7 +36,8 @@ Tel: +81-92-844-8111
   * Likely demos
 * 10:30-11:00: Coffee break
 * 11:00-13:00: Card Payment Security Task Force
-  * [Issues](https://github.com/w3c/src/issues)
+  * [SRC payment method draft](https://github.com/w3c/src/wiki)
+  * [Issues](https://github.com/w3c/src/issues) for which we want larger group input.
   * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG? (volunteers needed!)
 * 13:00-14:00 Lunch
 * 14:00-14:30: PSD2 SCA implementation - reflections (who could give this session?)
