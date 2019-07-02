@@ -2,7 +2,7 @@ This is a **draft** agenda for the 16-17 September face-to-face meeting of the W
 
 # Registration
 * [Registration](https://www.w3.org/2019/09/TPAC/registration.html) is open until 6 September. 
-* [Who has registered](https://www.w3.org/register/tpac2019/registrants) (Member-only)
+* [Who has registered](https://www.w3.org/register/tpac2019/registrants#meeting-77) (Member-only)
 
 # Venue
 
