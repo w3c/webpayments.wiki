@@ -1,7 +1,8 @@
 This is a **draft** agenda for the 16-17 September face-to-face meeting of the Web Payments Working Group during [TPAC 2019](https://www.w3.org/2019/09/TPAC/Overview.html). We will update this page with logistics and agenda information.
 
 # Registration
-* [Registration](https://www.w3.org/2019/09/TPAC/registration.html) is open until 6 September.
+* [Registration](https://www.w3.org/2019/09/TPAC/registration.html) is open until 6 September. 
+* [Who has registered](https://www.w3.org/register/tpac2019/registrants) (Member-only)
 
 # Venue
 
