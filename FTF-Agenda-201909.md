@@ -62,6 +62,7 @@ Tel: +81-92-844-8111
 * 10:30-11:00: Coffee
 * 11:00-12:00: Web Monetization (AdrianHB / Stefan)
 * 12:00-13:00: Rechartering
+  * WG charter expires December 2019
 * 13:00-14:00: Lunch
 * 14:00-15:30: Breakout session 2 including coffee at 15:00 
   * Candidates: 
