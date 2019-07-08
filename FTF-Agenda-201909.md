@@ -84,5 +84,6 @@ Tel: +81-92-844-8111
    * PSD2 SCA implementation deadline falls 14 September - would be good to reflect on that and learnings for the working group
    * New demos
       * Chrome
+   * Japan / Asia payments (e.g., by SWIFT)
 
 * Reach out to contacts in Asia regarding participation (JCB, SWIFT) - would be great to hear about some specifics of the Japanese or East Asian market
