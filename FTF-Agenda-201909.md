@@ -61,7 +61,7 @@ Tel: +81-92-844-8111
 * 9:15-10:30 Version 1.1 of payment request. See [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1)
 * 10:30-11:00: Coffee
 * 11:00-12:00: Web Monetization (AdrianHB / Stefan)
-* 12:00-13:00: Rechartering
+* 12:00-13:00: Rechartering (NickTR/Ian)
   * WG charter expires December 2019
 * 13:00-14:00: Lunch
 * 14:00-15:30: Breakout session 2 including coffee at 15:00 
