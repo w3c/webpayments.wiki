@@ -41,11 +41,11 @@ Tel: +81-92-844-8111
   * [Issues](https://github.com/w3c/src/issues) for which we want larger group input.
   * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG?   (volunteers needed!)
   * On taking up SRC as a Rec-track deliverable
+  * Web Payment Security Interest Group preview (Ian)
 * 13:00-14:00 Lunch
-* 14:00-14:30: PSD2 SCA implementation - reflections (who could give this session?)
-* 14:30-15:00: Web Payment Security Interest Group preview (Ian)
-  * Upcoming on the WPSIG agenda
-  * Offering any questions for that agenda
+* 14:00-15:00 Payments in Asia
+  * Potential speaker: Takashi Minamii (JCB)
+  * Also reaching out to SWIFT Asia
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: Merchant and User Adoption
