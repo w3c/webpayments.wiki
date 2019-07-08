@@ -49,7 +49,7 @@ Tel: +81-92-844-8111
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: Merchant and User Adoption
-  * Candidate: Payment handlers
+  * Candidate: Payment handlers. Do we need a separate ftf meeting of browser vendors on this topic?
   * Candidate: 
 * 17:30-17:45 Recap of breakouts; agenda updates for tomorrow
 * 18:15 Leave for dinner 
