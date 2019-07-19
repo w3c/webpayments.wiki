@@ -39,10 +39,9 @@ Tel: +81-92-844-8111
 * 11:00-13:00: Card Payment Security Task Force
   * [SRC payment method draft](https://github.com/w3c/src/wiki)
   * [Issues](https://github.com/w3c/src/issues) for which we want larger group input.
-  * Whether browser functionality could make it easier for merchant or payment handler to invoke 3DS
   * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG?   (volunteers needed!)
   * On taking up SRC as a Rec-track deliverable
-  * Web Payment Security Interest Group preview (Ian)
+  * Web Payment Security Interest Group preview, including discussion of 3DS and future approaches that may be more privacy-protecting (Ian)
 * 13:00-14:00 Lunch
 * 14:00-15:00 Payments in Asia
   * Potential speaker: Takashi Minamii (JCB)
