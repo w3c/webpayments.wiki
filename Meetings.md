@@ -21,6 +21,7 @@
 5. On the following telcon, it will still be possible to comment on the minutes, but discussion without first having sent email will be frowned on ☹.
 
 ## Previous meetings
+* [25 July](https://www.w3.org/2019/07/25-wpwg-minutes)
 * [27 June](https://www.w3.org/2019/06/27-wpwg-minutes)
 * [30 May](https://www.w3.org/2019/05/30-wpwg-minutes), [16 May](https://www.w3.org/2019/05/16-wpwg-minutes), [2 May](https://www.w3.org/2019/05/02-wpwg-minutes)
 * [25 April](https://www.w3.org/2019/04/25-wpwg-minutes)
