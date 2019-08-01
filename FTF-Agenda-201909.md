@@ -56,7 +56,7 @@ Tel: +81-92-844-8111
 * 18:15 Leave for dinner 
 * 19:00 Dinner
 
-## 17 April 
+## 17 September 
 
 * 9:00-9:15 Agenda updates. Group photo.
 * 9:15-10:30 Version 1.1 of payment request. See [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1)
