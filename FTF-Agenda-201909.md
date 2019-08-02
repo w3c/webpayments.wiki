@@ -88,4 +88,6 @@ Tel: +81-92-844-8111
       * Chrome
    * Japan / Asia payments (e.g., by SWIFT)
 
-* Reach out to contacts in Asia regarding participation (JCB, SWIFT) - would be great to hear about some specifics of the Japanese or East Asian market
+# Guests
+
+* Sakiko Suzuki (SWIFT Asia)
