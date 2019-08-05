@@ -65,6 +65,7 @@ Tel: +81-92-844-8111
 * 12:00-13:00: Rechartering (NickTR/Ian)
   * WG charter expires December 2019
   * Review of main merchant and user issues we seek to address
+  * Discussions around other payment methods
 * 13:00-14:00: Lunch
 * 14:00-15:30: Breakout session 2 including coffee at 15:00 
   * Candidates: Rechartering and analysis of merchant/user requirements
