@@ -35,6 +35,7 @@ Tel: +81-92-844-8111
   * Status of advancing to Proposed Recommendation
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
   * Likely demos
+  * Topic: how to demonstrate value proposition of payment handlers (e.g., conversions, improved security).
 * 10:30-11:00: Coffee break
 * 11:00-13:00: Card Payment Security Task Force
   * [SRC payment method draft](https://github.com/w3c/src/wiki)
