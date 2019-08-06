@@ -68,7 +68,8 @@ Tel: +81-92-844-8111
   * Review of main merchant and user issues we seek to address
   * Discussions around other payment methods
 * 13:00-14:00: Lunch
-* 14:00-15:30: Breakout session 2 including coffee at 15:00 
+* 14:00-14:30: Web Authentication 2 and payments use cases
+* 14:30-15:30: Breakout session 2 including coffee at 15:00 
   * Candidates: Rechartering and analysis of merchant/user requirements
 * 15:30-16:00 Recap of Breakout sessions
 * 16:00-16:30 Wrapup
