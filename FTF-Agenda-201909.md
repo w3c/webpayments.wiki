@@ -65,6 +65,7 @@ Tel: +81-92-844-8111
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
 * 12:00-13:00: Rechartering (NickTR/Ian)
   * WG charter expires December 2019
+  * Review merchant pain point input
   * Review of main merchant and user issues we seek to address
   * Discussions around other payment methods
 * 13:00-14:00: Lunch
