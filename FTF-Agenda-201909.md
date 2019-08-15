@@ -97,3 +97,4 @@ Tel: +81-92-844-8111
 
 * Sakiko Suzuki (SWIFT Asia)
 * Ciciley Nelson (TSYS)
+* Vishal Mehta (Expedia)
