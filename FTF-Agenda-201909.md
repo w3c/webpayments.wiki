@@ -32,7 +32,8 @@ Tel: +81-92-844-8111
 * 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
 * 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
 * 9:30-09:45: Payment Request API 1.0 
-  * Status of advancing to Proposed Recommendation
+  * Status of advancing to Proposed Recommendation 
+  * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
   * Likely demos
   * Topic: how to demonstrate value proposition of payment handlers (e.g., conversions, improved security).
