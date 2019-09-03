@@ -44,6 +44,7 @@ The Chairs recommend reading the following in advance of the meeting:
   * Topic: standardization of just-in-time install and skip-the-sheet
 * 10:30-11:00: Coffee break
 * 11:00-13:00: Card Payment Security Task Force
+  * Demos
   * [SRC payment method draft](https://github.com/w3c/src/wiki)
   * [Issues](https://github.com/w3c/src/issues) for which we want larger group input.
   * User experience progress and topics for discussion (Jonathan and Ian)
