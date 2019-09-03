@@ -18,6 +18,13 @@ Tel: +81-92-844-8111
 
 * The venue itself is of course a hotel - more details can be seen in the [TPAC 2019 travel arrangements page](https://www.w3.org/2019/09/TPAC/travel.html)
 
+# Preparation
+
+The Chairs recommend reading the following in advance of the meeting:
+
+* [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
+* [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
+
 # Agenda
 ## Preparation
 * Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
