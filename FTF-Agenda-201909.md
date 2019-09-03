@@ -100,6 +100,7 @@ Tel: +81-92-844-8111
 * Ciciley Nelson (TSYS)
 * Vishal Mehta (Expedia)
 * Gerhard Oosthuizen (Entersekt)
+* Gildas Le Louarn
 
 # Regrets
 
