@@ -33,7 +33,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
 * 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
-* 9:30-09:45: Payment Request API 1.0 (Rouslan, Danyao, Justin)
+* 9:30-09:45: Payment Request API 1.0 (Rouslan, Justin)
   * Status of advancing to Proposed Recommendation 
   * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing. Billing address too?
   * Review [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
