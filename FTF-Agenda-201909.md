@@ -22,8 +22,11 @@ Tel: +81-92-844-8111
 
 The Chairs recommend reading the following in advance of the meeting:
 
+* [Current charter](https://www.w3.org/Payments/WG/charter-201803.html)
 * [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
 * [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
+* [Proposed privacy enhancement](https://github.com/w3c/payment-request/pull/873) and [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
+* [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785)
 
 # Agenda
 ## Preparation
