@@ -19,6 +19,7 @@ Tel: +81-92-844-8111
 
 The Chairs recommend reading the following in advance of the meeting:
 
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Current charter](https://www.w3.org/Payments/WG/charter-201803.html)
 * [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
 * [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
@@ -26,12 +27,6 @@ The Chairs recommend reading the following in advance of the meeting:
 * [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785)
 
 # Agenda
-## Preparation
-* Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-
-## Meeting objectives
-* To be done
-
 
 ## 16 September
 
