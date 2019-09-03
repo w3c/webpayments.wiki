@@ -34,6 +34,7 @@ Tel: +81-92-844-8111
 * 9:30-09:45: Payment Request API 1.0 
   * Status of advancing to Proposed Recommendation 
   * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing
+  * Review [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
   * Likely demos
   * Topic: how to demonstrate value proposition of payment handlers (e.g., conversions, improved security).
@@ -61,14 +62,12 @@ Tel: +81-92-844-8111
 ## 17 September 
 
 * 9:00-9:15 Agenda updates. Group photo.
-* 9:15-10:30 Version 1.1 of payment request. See [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1)
-  ** Review [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
+* 9:15-10:30: Merchant and consumer pain points (Lawrence and Ian)
 * 10:30-11:00: Coffee
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
 * 12:00-13:00: Rechartering (NickTR/Ian)
   * WG charter expires December 2019
-  * Review merchant pain point input
-  * Review of main merchant and user issues we seek to address
+  * Pain points and 1.1 features (see [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1))
   * Discussions around other payment methods
 * 13:00-14:00: Lunch
 * 14:00-14:30: Web Authentication 2 and payments use cases. See [issue 911: Integrate with Feature Policy and possibly Permissions and define appropriate identifier value for WebAuthn](https://github.com/w3c/webauthn/issues/911)
