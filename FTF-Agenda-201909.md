@@ -4,7 +4,7 @@ This is a **draft** agenda for the 16-17 September face-to-face meeting of the W
 * [Registration](https://www.w3.org/2019/09/TPAC/registration.html) is open until 6 September. 
 * [Who has registered](https://www.w3.org/register/tpac2019/registrants#meeting-77) (Member-only)
 
-# Venue
+# Venue and Accommodations
 
 * [Hilton Fukuoka Sea Hawk]( https://www3.hilton.com/en/hotels/japan/hilton-fukuoka-sea-hawk-FUKHIHI/index.html)
 2 Chome-2-3 Jigyōhama
@@ -13,9 +13,6 @@ Fukuoka city
 Fukuoka prefecture 810-8650
 Japan
 Tel: +81-92-844-8111
-
-# Nearby hotels
-
 * The venue itself is of course a hotel - more details can be seen in the [TPAC 2019 travel arrangements page](https://www.w3.org/2019/09/TPAC/travel.html)
 
 # Preparation
