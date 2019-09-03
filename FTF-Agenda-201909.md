@@ -66,7 +66,7 @@ Tel: +81-92-844-8111
 * 10:30-11:00: Coffee
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
 * 12:00-13:00: Rechartering (NickTR/Ian)
-  * WG charter expires December 2019
+  * WG [charter](https://www.w3.org/Payments/WG/charter-201803.html) expires December 2019
   * Pain points and 1.1 features (see [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1))
   * Discussions around other payment methods
 * 13:00-14:00: Lunch
