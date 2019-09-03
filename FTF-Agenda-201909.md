@@ -37,6 +37,7 @@ The Chairs recommend reading the following in advance of the meeting:
   * Status of advancing to Proposed Recommendation 
   * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing. Billing address too?
   * Review [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
+  * Chrome demo: retry
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
   * Chrome demos of (1) paymentmethodchange event (2) new UI (3) [337](https://github.com/w3c/payment-handler/issues/337): delegation of requests for data
   * Topic: how to demonstrate value proposition of payment handlers (e.g., conversions, improved security).
