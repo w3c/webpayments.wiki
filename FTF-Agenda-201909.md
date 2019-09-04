@@ -47,8 +47,6 @@ The Chairs recommend reading the following in advance of the meeting:
   * Demos (and how different from April demos). Focus on user flows and identity (30 minutes).
   * [SRC payment method draft](https://github.com/w3c/src/wiki) (30 minutes)
   * [Issues](https://github.com/w3c/src/issues) for which we want larger group input.
-  * User experience progress and topics for discussion (Jonathan and Ian)
-  * Identity management
   * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG?   (volunteers needed!)
   * On taking up SRC as a Rec-track deliverable
   * Web Payment Security Interest Group preview, including discussion of 3DS and future approaches that may be more privacy-protecting (Ian)
