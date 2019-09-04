@@ -44,9 +44,9 @@ The Chairs recommend reading the following in advance of the meeting:
   * Topic: standardization of just-in-time install and skip-the-sheet
 * 10:30-11:00: Coffee break
 * 11:00-13:00: Card Payment Security Task Force
+  * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG?   (volunteers needed!)
   * Demos (and how different from April demos). Focus on user flows and identity (30 minutes).
   * [SRC payment method draft](https://github.com/w3c/src/wiki) (30 minutes)
-  * SRC briefing - card scheme members of the group reflect on SRC v1 and how it fits with the work of WPWG?   (volunteers needed!)
   * On taking up SRC as a Rec-track deliverable
   * Web Payment Security Interest Group preview, including discussion of 3DS and future approaches that may be more privacy-protecting (Ian)
 * 13:00-14:00 Lunch
