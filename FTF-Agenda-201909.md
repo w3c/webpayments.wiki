@@ -104,7 +104,8 @@ The Chairs recommend reading the following in advance of the meeting:
 * Ciciley Nelson (TSYS)
 * Vishal Mehta (Expedia)
 * Gerhard Oosthuizen (Entersekt)
-* Gildas Le Louarn
+* Gildas Le Louarn (Linxo)
+* Jeremy Wagemans (Stripe)
 
 # Regrets
 
