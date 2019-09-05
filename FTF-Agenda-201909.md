@@ -67,10 +67,11 @@ The Chairs recommend reading the following in advance of the meeting:
 * 9:15-10:30: Merchant and consumer pain points and use cases (Lawrence and Ian)
 * 10:30-11:00: Coffee
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
-* 12:00-13:00: Rechartering (NickTR/Ian)
+* 12:00-12:20: GPI Tracked Payment and PR API (Vincent Kuntz)
+* 12:20-13:00: Rechartering (NickTR/Ian)
   * WG [charter](https://www.w3.org/Payments/WG/charter-201803.html) expires December 2019
   * Pain points and 1.1 features (see [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1))
-  * Discussions around other payment methods
+  * Other payment methods?
 * 13:00-14:00: Lunch
 * 14:00-14:30: Web Authentication 2 and payments use cases. See [issue 911: Integrate with Feature Policy and possibly Permissions and define appropriate identifier value for WebAuthn](https://github.com/w3c/webauthn/issues/911)
 * 14:30-15:30: Breakout session 2 including coffee at 15:00 
