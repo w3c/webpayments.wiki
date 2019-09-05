@@ -107,3 +107,4 @@ The Chairs recommend reading the following in advance of the meeting:
 # Regrets
 
 * Russell Kendall
+* Danyao Wang (Google)
