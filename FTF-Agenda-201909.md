@@ -19,7 +19,7 @@ Tel: +81-92-844-8111
 
 The Chairs recommend reading the following in advance of the meeting:
 
-* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* **Please review:** [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Current charter](https://www.w3.org/Payments/WG/charter-201803.html)
 * [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
 * [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
@@ -30,7 +30,7 @@ The Chairs recommend reading the following in advance of the meeting:
 
 ## 16 September
 
-* 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* 8:30-9:00 Get settled, laptop setup.
 * 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed).
 * 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
 * 9:30-09:45: Payment Request API 1.0 (Rouslan, Justin)
