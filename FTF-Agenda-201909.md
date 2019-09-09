@@ -33,6 +33,9 @@ The Chairs recommend reading the following in advance of the meeting:
 * 8:30-9:00 Get settled, laptop setup.
 * 9:00-9:10 Chair welcome, round-the-table intros, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed).
 * 9:10-9:30: Review of agenda and goals (Nick Telford-Reed)
+  * Status of current work (PR, PH, SRC, pain points)
+  * Candidate future work (rechartering, Web Monetization, pain points)
+  * Relationship to other work (WebAuthn, Payments in Asia)
 * 9:30-09:45: Payment Request API 1.0 (Rouslan, Justin)
   * Status of advancing to Proposed Recommendation 
   * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing. Billing address too?
