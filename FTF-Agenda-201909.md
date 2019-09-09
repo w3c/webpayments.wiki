@@ -53,7 +53,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * 14:00-15:00 Payments in Asia
   * QR Code Payments in Japan (Takashi Minimii, JCB)
   * Updates on Payments in Asia (Sakiko Suzuki, SWIFT Asia)
-  * GPI Tracked Payment and PR API (Vincent Kuntz, ISO 20022 RA)
+  * (Demo) GPI Tracked Payment and PR API (Vincent Kuntz, ISO 20022 RA)
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: Merchant and User Adoption
