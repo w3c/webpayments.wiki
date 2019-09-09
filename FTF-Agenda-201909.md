@@ -51,8 +51,9 @@ The Chairs recommend reading the following in advance of the meeting:
   * Web Payment Security Interest Group preview, including discussion of 3DS and future approaches that may be more privacy-protecting (Ian)
 * 13:00-14:00 Lunch
 * 14:00-15:00 Payments in Asia
-  * Potential speaker: Takashi Minamii (JCB)
-  * Also reaching out to SWIFT Asia
+  * QR Code Payments in Japan (Takashi Minimii, JCB)
+  * Updates on Payments in Asia (Sakiko Suzuki, SWIFT Asia)
+  * GPI Tracked Payment and PR API (Vincent Kuntz, ISO 20022 RA)
 * 15:00-15:30 Coffee
 * 15:30-17:30 Breakout session 1
   * Candidate: Merchant and User Adoption
@@ -67,8 +68,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * 9:15-10:30: Merchant and consumer pain points and use cases (Lawrence and Ian)
 * 10:30-11:00: Coffee
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
-* 12:00-12:10: GPI Tracked Payment and PR API (Vincent Kuntz)
-* 12:10-13:00: Rechartering (NickTR/Ian)
+* 12:00-13:00: Rechartering (NickTR/Ian)
   * WG [charter](https://www.w3.org/Payments/WG/charter-201803.html) expires December 2019
   * Pain points and 1.1 features (see [PR API 1.1 project](https://github.com/w3c/payment-request/projects/3) and [Basic Card 1.1 project](https://github.com/w3c/payment-method-basic-card/projects/1))
   * Other payment methods?
