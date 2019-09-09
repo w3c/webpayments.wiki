@@ -31,7 +31,7 @@ The Chairs recommend reading the following in advance of the meeting:
 ## 16 September
 
 * 8:30-9:00 Get settled, laptop setup. Please review: [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count), use of breakouts. (Nick Telford-Reed)
+* 9:00-9:15 Chair welcome, round-the-table intros, review meeting objectives, success criteria, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed).
 * 9:15-9:30: A quick retrospective - what have we achieved so far? (NTR)
 * 9:30-09:45: Payment Request API 1.0 (Rouslan, Justin)
   * Status of advancing to Proposed Recommendation 
