@@ -36,7 +36,7 @@ The Chairs recommend reading the following in advance of the meeting:
   * Status of current work (PR, PH, SRC, pain points)
   * Candidate future work (rechartering, Web Monetization, pain points)
   * Relationship to other work (WebAuthn, Payments in Asia)
-* 9:30-09:45: Payment Request API 1.0 (Rouslan, Justin)
+* 9:30-09:45: Payment Request API 1.0 (Rouslan Solomakhin, Google; Justin Toupin, Google)
   * Status of advancing to Proposed Recommendation 
   * [Privacy enhancement](https://github.com/w3c/payment-request/pull/873) and impact on timing. Billing address too?
   * Review [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
