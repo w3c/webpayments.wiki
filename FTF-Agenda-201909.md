@@ -20,7 +20,7 @@ Tel: +81-92-844-8111
 The Chairs recommend reading the following in advance of the meeting:
 
 * **Please review:** [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* [Current charter](https://www.w3.org/Payments/WG/charter-201803.html)
+* [Current Web Payments WG charter](https://www.w3.org/Payments/WG/charter-201803.html)
 * [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
 * [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
 * [Proposed privacy enhancement](https://github.com/w3c/payment-request/pull/873) and [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
