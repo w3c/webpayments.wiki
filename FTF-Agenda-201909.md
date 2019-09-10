@@ -24,7 +24,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * [Draft SRC payment method](https://github.com/w3c/src/wiki) and [issues list](https://github.com/w3c/src/issues)
 * [PR API 1.0 and 1.1 feature discussion](https://github.com/w3c/payment-request/wiki)
 * [Proposed privacy enhancement](https://github.com/w3c/payment-request/pull/873) and [basic card issue 72](https://github.com/w3c/payment-method-basic-card/issues/72)
-* [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785)
+* [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) and [interview with Stefan Thomas](https://www.w3.org/blog/2019/09/w3c-interview-coil-on-interledger-protocol-and-web-monetization/)
 
 # Agenda
 
