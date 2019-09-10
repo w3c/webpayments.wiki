@@ -49,7 +49,9 @@ The Chairs recommend reading the following in advance of the meeting:
   * Demos (and how different from April demos). (Jonathan Grossar, Mastercard). Focus on user flows and identity (30 minutes).
   * [SRC payment method draft](https://github.com/w3c/src/wiki) (30 minutes) (Tomasz Blachowitz, Mastercard).
   * On taking up SRC as a Rec-track deliverable (Ian Jacobs)
-  * Web Payment Security Interest Group preview, including discussion of 3DS and future approaches that may be more privacy-protecting (Ian)
+  * Related topics:
+     * Identity/Authentication: WebAuthn from iframe, delegation of authentication, cacheing of authentication results
+     * Payment handler experience: [delegation of data request](https://github.com/w3c/payment-handler/issues/337), [browser default handlers](https://www.w3.org/blog/wpwg/2019/05/16/the-next-innovation-in-payment-handler-distribution/), instruments in the sheet.
 * 13:00-14:00 Lunch
 * 14:00-15:00 Payments in Asia
   * QR Code Payments in Japan (Takashi Minimii, JCB)
