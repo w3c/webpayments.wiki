@@ -62,9 +62,10 @@ The Chairs recommend reading the following in advance of the meeting:
 * 16:00-17:45 Breakout session 1
   * Candidate: Merchant and User Adoption
   * Candidate: Payment handlers. Do we need a separate ftf meeting of browser vendors on this topic?
-* 17:45-18:00 Recap of breakouts
-* 18:15 Leave for dinner 
-* 19:00 Dinner at [Keien](https://kiss-keien.com/dinner.html) ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf))
+* 17:45-18:00: Recap of breakouts
+* 18:00: Note start time tomorrow!
+* 18:15: Leave for dinner 
+* 19:00: Dinner at [Keien](https://kiss-keien.com/dinner.html) ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf))
 
 ## 17 September 
 
