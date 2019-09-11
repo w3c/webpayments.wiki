@@ -83,21 +83,6 @@ The Chairs recommend reading the following in advance of the meeting:
   * Next meeting (Europe - any volunteers to host?)
   * Review of priorities and actions 
 
-# Notes
-
-* Agenda ideas
-   * Retrospective - what's been done so far (facts and figures, highlights and lowlights)
-   * Shine a light on SRC v1 - what does it mean, how will it interact with Payment Request and Payment handler
-   * Unsticking payment handler progress
-   * Web Monetization
-   * SRC updates now v1.0 is available. 
-   * Will PR API 1.0 be done?
-   * New features of 1.1.
-   * PSD2 SCA implementation deadline falls 14 September - would be good to reflect on that and learnings for the working group
-   * New demos
-      * Chrome
-   * Japan / Asia payments (e.g., by SWIFT)
-
 # Guests
 
 * Sakiko Suzuki (SWIFT Asia)
