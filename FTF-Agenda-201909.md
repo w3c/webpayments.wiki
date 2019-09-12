@@ -27,7 +27,7 @@ The Chairs recommend reading the following in advance of the meeting:
 
 ## 16 September
 
-* 8:30-9:00 Get settled, laptop setup.
+* 8:30-9:00 Get settled, laptop setup. '''rrsagent, this meeting spans midnight'''
 * 9:00-9:10 Chair welcome, round-the-table intros, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed).
 * 9:10-9:30: Review of agenda and goals (Nick Telford-Reed)
   * Status of current work (PR API, PH API, SRC, pain points)
