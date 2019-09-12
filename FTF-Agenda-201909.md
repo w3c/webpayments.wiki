@@ -57,7 +57,6 @@ The Chairs recommend reading the following in advance of the meeting:
 * 15:00-15:30 Coffee
 * 15:30-16:00 Airbnb experience with Payment Request (Alex Liu, Michel Weksler)
 * 16:00-17:45 Breakout session 1
-  * Candidate: Merchant and User Adoption
   * Candidate: Payment handlers. Do we need a separate ftf meeting of browser vendors on this topic?
 * 17:45-18:00: Recap of breakouts
 * 18:00: Note start time tomorrow!
