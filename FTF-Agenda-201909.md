@@ -2,6 +2,7 @@ This is the agenda for the 16-17 September 2019 face-to-face meeting of the Web 
 
 # Venue and Accommodations
 
+* Room: **Navis A, 1F**
 * [Hilton Fukuoka Sea Hawk]( https://www3.hilton.com/en/hotels/japan/hilton-fukuoka-sea-hawk-FUKHIHI/index.html)
 2 Chome-2-3 Jigyōhama
 Chūō-ku,
