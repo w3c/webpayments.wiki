@@ -67,7 +67,7 @@ The Chairs recommend reading the following in advance of the meeting:
 ## 17 September 
 
 * 8:45-9:00: Agenda updates. Group photo.
-* 9:00-10:30: [Merchant and consumer pain points and use cases](https://www.w3.org/2019/Talks/ij-painpoints-201909/#start) (Lawrence and Ian)
+* 9:00-10:30: [Merchant and consumer pain points and use cases](https://www.w3.org/2019/Talks/ij-painpoints-201909/#start) (Lawrence and Ian). Analysis via [importance/difficulty mapping](https://designsprintkit.withgoogle.com/methodology/phase1-understand/luma-importance-difficult-matrix)
 * 10:30-11:00: Coffee
 * 11:00-12:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
 * 12:00-13:00: [Rechartering](https://www.w3.org/2019/Talks/ij_recharter_20190917/#start) (NickTR/Ian)
