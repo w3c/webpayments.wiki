@@ -67,7 +67,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * 17:45-18:00: Recap of breakouts
 * 18:00: Note start time tomorrow!
 * 18:15: Leave for dinner 
-* 19:00: Dinner at [Keien](https://kiss-keien.com/dinner.html) ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf)). [Send request to Ian](mailto:ij@w3.org?Subject=Keien)
+* 19:00: Dinner at [Keien](https://kiss-keien.com/dinner.html) ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf)). [Send request to Ian](mailto:ij@w3.org?Subject=Keien%20Order)
 
 ## 17 September 
 
