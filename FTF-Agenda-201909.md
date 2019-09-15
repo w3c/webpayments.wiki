@@ -29,7 +29,7 @@ The Chairs recommend reading the following in advance of the meeting:
 ## 16 September
 
 * 8:30-9:00 Get settled, laptop setup. **rrsagent, this meeting spans midnight**
-* 9:00-9:10 Chair welcome, round-the-table intros, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed).
+* 9:00-9:10 Chair welcome, round-the-table intros, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed). For dinner: ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf)). [Send dinner request to Ian](mailto:ij@w3.org?Subject=Keien%20Order)
 * 9:10-9:30: Review of agenda and goals (Nick Telford-Reed)
   * Status of current work (PR API, PH API, SRC, pain points)
   * Candidate future work (rechartering, Web Monetization, pain points)
@@ -55,7 +55,7 @@ The Chairs recommend reading the following in advance of the meeting:
   * Related topics:
      * Identity/Authentication: WebAuthn from iframe, delegation of authentication, cacheing of authentication results
      * Payment handler experience: [delegation of data request](https://github.com/w3c/payment-handler/issues/337), [browser default handlers](https://www.w3.org/blog/wpwg/2019/05/16/the-next-innovation-in-payment-handler-distribution/), instruments in the sheet.
-* 13:00-14:00 Lunch
+* 13:00-14:00 Lunch. Place dinner order.
 * 14:00-15:00 Payments in Asia
   * QR Code Payments in Japan (Takashi Minimii, JCB) (25 minutes)
   * Updates on Payments in Asia (Sakiko Suzuki, SWIFT Asia) (25 minutes) 
@@ -67,8 +67,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * 17:45-18:00: Recap of breakouts
 * 18:00: Note start time tomorrow!
 * 18:15: Leave for dinner 
-* 19:00: Dinner at [Keien](https://kiss-keien.com/dinner.html) ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf)). [Send request to Ian](mailto:ij@w3.org?Subject=Keien%20Order)
-
+* 19:00: Dinner at [Keien](https://kiss-keien.com/dinner.html) 
 ## 17 September 
 
 * 8:45-9:00: Agenda updates. Group photo.
