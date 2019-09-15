@@ -35,6 +35,11 @@ The Chairs recommend reading the following in advance of the meeting:
   * Candidate future work (rechartering, Web Monetization, pain points)
   * Relationship to other work (WebAuthn, Payments in Asia)
   * Objectives
+    * Remove any blockers to moving Payment Request forward in publication process
+    * Explore enablers for wider engagement of community with Payment Handler
+    * Hear about developments in new payment methods
+    * Agree priorities for future work and re-chartering
+    * Continue to develop our web payment community
 * 9:30-09:45: [Payment Request API 1.0](https://www.w3.org/2019/Talks/ij-prapi-201909/#start) (Rouslan Solomakhin, Google; Justin Toupin, Google)
   * Chrome demo: retry 
 * 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
