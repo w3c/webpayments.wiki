@@ -57,7 +57,7 @@ The Chairs recommend reading the following in advance of the meeting:
      * Payment handler experience: [delegation of data request](https://github.com/w3c/payment-handler/issues/337), [browser default handlers](https://www.w3.org/blog/wpwg/2019/05/16/the-next-innovation-in-payment-handler-distribution/), instruments in the sheet.
 * 13:00-14:00 Lunch. Place dinner order.
 * 14:00-15:00 Payments in Asia
-  * QR Code Payments in Japan (Takashi Minimii, JCB) (25 minutes)
+  * [QR Code Payments in Japan](http://www.w3.org/2019/Talks/tm-qrcode-209109.pptx) (Takashi Minimii, JCB) (25 minutes)
   * Updates on Payments in Asia (Sakiko Suzuki, SWIFT Asia) (25 minutes) 
   * (Demo) GPI Tracked Payment and PR API (Vincent Kuntz, ISO 20022 RA) (10 minutes)
 * 15:00-15:30 Coffee
