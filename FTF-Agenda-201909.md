@@ -93,6 +93,7 @@ The Chairs recommend reading the following in advance of the meeting:
 * Gildas Le Louarn (Linxo)
 * Jeremy Wagemans (Stripe)
 * Yuriy Dybskiy (Puma Browser)
+* Tobie Langel (UnlockOpen)
 
 # Regrets
 
