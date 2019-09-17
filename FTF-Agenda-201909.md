@@ -42,7 +42,7 @@ The Chairs recommend reading the following in advance of the meeting:
     * Continue to develop our web payment community
 * 9:30-09:45: [Payment Request API 1.0](https://www.w3.org/2019/Talks/ij-prapi-201909/#start) (Rouslan Solomakhin, Google; Justin Toupin, Google)
   * Chrome demo: retry 
-* 09:45-10:30: Payment handlers - where are we, where do we go next? How do we get breakthrough here? 
+* 09:45-10:30: [Payment handlers](http://www.w3.org/2019/Talks/payment-handlers-201909.pdf) - where are we, where do we go next? How do we get breakthrough here? 
   * Chrome demos of (1) paymentmethodchange event (2) new UI (3) [337](https://github.com/w3c/payment-handler/issues/337): delegation of requests for data
   * Topic: how to demonstrate value proposition of payment handlers (e.g., conversions, improved security).
   * Topic: standardization of just-in-time install and skip-the-sheet
