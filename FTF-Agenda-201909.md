@@ -78,10 +78,8 @@ The Chairs recommend reading the following in advance of the meeting:
 * 12:15-12:45: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
 * 12:45-14:00: Web Monetization and Lunch
 * 14:00-14:30: Web Authentication 2 and payments use cases. See [issue 911: Integrate with Feature Policy and possibly Permissions and define appropriate identifier value for WebAuthn](https://github.com/w3c/webauthn/issues/911)
-* 14:30-15:30: Breakout session 2 including coffee at 15:00 
-  * Candidates: Rechartering and analysis of merchant/user requirements
-* 15:30-16:00 Recap of Breakout sessions
-* 16:00-16:30 Wrapup
+* 14:30-15:00 [Handling payments](http://www.w3.org/2019/Talks/ahb-handling-payments-201909.pdf) (Adrian Hope-Bailie)
+* 15:00-16:00 Wrapup
   * Next meeting (Europe - any volunteers to host?)
   * Review of priorities and actions 
 
