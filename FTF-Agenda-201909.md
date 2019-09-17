@@ -73,9 +73,10 @@ The Chairs recommend reading the following in advance of the meeting:
 * 8:45-9:00: Agenda updates. Group photo.
 * 9:00-10:30: [Merchant and consumer pain points and use cases](https://www.w3.org/2019/Talks/ij-painpoints-201909/#start) (Lawrence and Ian). Analysis via [importance/difficulty mapping](https://designsprintkit.withgoogle.com/methodology/phase1-understand/luma-importance-difficult-matrix)
 * 10:30-11:00: Coffee
-* 11:00-12:00: [Rechartering](https://www.w3.org/2019/Talks/ij_recharter_20190917/#start) (NickTR/Ian)
-* 12:00-13:00: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
-* 13:00-14:00: Lunch
+* 11:00-11:30: Review pain point breakouts
+* 11:30-12:15: [Rechartering](https://www.w3.org/2019/Talks/ij_recharter_20190917/#start) (NickTR/Ian)
+* 12:15-12:30: [Web Monetization](https://discourse.wicg.io/t/proposal-web-monetization-a-new-revenue-model-for-the-web/3785) (AdrianHB / Stefan)
+* 12:30-14:00: Web Monetization and Lunch
 * 14:00-14:30: Web Authentication 2 and payments use cases. See [issue 911: Integrate with Feature Policy and possibly Permissions and define appropriate identifier value for WebAuthn](https://github.com/w3c/webauthn/issues/911)
 * 14:30-15:30: Breakout session 2 including coffee at 15:00 
   * Candidates: Rechartering and analysis of merchant/user requirements
