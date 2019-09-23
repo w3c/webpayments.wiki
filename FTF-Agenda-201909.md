@@ -32,7 +32,7 @@ The Chairs recommend reading the following in advance of the meeting:
 
 ## 16 September
 
-* 8:30-9:00 Get settled, laptop setup. **rrsagent, this meeting spans midnight**
+* 8:30-9:00 Get settled, laptop setup. 
 * 9:00-9:10 Chair welcome, round-the-table intros, administrativa (e.g., dinner count and [W3C Dev meetup](https://www.w3.org/2019/09/Meetup/)), use of breakouts. (Nick Telford-Reed). For dinner: ([menu in English](http://www.w3.org/2019/09/MX-3650FN_20190911_125524.pdf)). [Send dinner request to Ian](mailto:ij@w3.org?Subject=Keien%20Order)
 * 9:10-9:30: Review of agenda and goals (Nick Telford-Reed)
   * Status of current work (PR API, PH API, SRC, pain points)
