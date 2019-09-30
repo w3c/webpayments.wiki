@@ -1,7 +1,7 @@
 Elements in a strategy to increase adoption of Payment Request and payment handlers. Questions? Email Ian Jacobs.
 
 # Increase Browser Interoperability 
-* Investigate secure modal dialog as a way to gain more browser adoption
+* Investigate [secure modal dialog](https://github.com/adrianhopebailie/modal-window/blob/master/explainer.md) as a way to gain more browser traction of Payment Handler API
 # Engage Merchants 
 * Hackathon
 * Continue to work closely with MAG and in other fora
