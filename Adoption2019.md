@@ -9,7 +9,7 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 * Start Business Group within W3C dedicated to merchant use cases and requirements?
 # Encourage Payment Handler Development 
 * Document benefits of payment handlers (Justin Toupin and Ian Jacobs to work on this)
-* Continue to engage with large payment service providers around requirements, obstacles
+* Continue to engage with priority payment service providers around requirements, obstacles
 * What sort of incentive program might we put in place (e.g., a grant)? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
 * Hackathon
 # Improve the User Experience 
