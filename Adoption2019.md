@@ -4,8 +4,8 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 * Investigate [secure modal dialog](https://github.com/adrianhopebailie/modal-window/blob/master/explainer.md) as a way to gain more browser traction of Payment Handler API
 # Engage Merchants 
 * Hackathon
-* Continue to work closely with MAG and in other fora
-* Share relevant adoption data (e.g., from Stripe, Google)
+* Continue to work closely with MAG and in other fora like Merchant Risk Council (MRC)
+* Share relevant adoption data (e.g., from Stripe, Google) - ideally demonstrating reduced drop-out, or improved conversion
 * Start Business Group within W3C dedicated to merchant use cases and requirements?
 # Encourage Payment Handler Experimentation 
 * Continue to engage with large payment service providers around requirements, obstacles
