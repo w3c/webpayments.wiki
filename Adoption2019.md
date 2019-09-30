@@ -6,7 +6,7 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 * Hackathon
 * Continue to work closely with MAG and in other fora
 * Share relevant adoption data (e.g., from Stripe, Google)
-* Start group within W3C dedicated to merchant use cases and requirements?
+* Start Business Group within W3C dedicated to merchant use cases and requirements?
 # Encourage Payment Handler Experimentation 
 * Continue to engage with large payment service providers around requirements, obstacles
 * What sort of incentive program might we put in place (e.g., a grant)? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
