@@ -10,7 +10,7 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 # Encourage Payment Handler Development 
 * Document benefits of payment handlers (Justin Toupin and Ian Jacobs to work on this)
 * Continue to engage with priority payment service providers around requirements, obstacles.
-* What sort of incentive program might we put in place (e.g., a grant)? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
+* What sort of incentive program might we put in place (e.g., a grant) to spur payment handler development? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
 * Hackathon
 # Improve the User Experience 
 * Continue to work with browser vendors on UX improvements (e.g., eliminate the sheet, minimal UX)
