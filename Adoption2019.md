@@ -1,0 +1,1 @@
+Ideas to increase adoption of Payment Request and payment handlers. Questions? Email Ian Jacobs.
