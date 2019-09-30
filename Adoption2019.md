@@ -8,6 +8,7 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 * Share relevant adoption data (e.g., from Stripe, Google)
 # Encourage Payment Handler Experimentation 
 * Continue to engage with large payment service providers around requirements, obstacles
+* What sort of incentive program might we put in place (e.g., a grant)? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
 * Hackathon
 # Improve the User Experience 
 * Continue to work with browser vendors on UX improvements (e.g., eliminate the sheet, minimal UX)
