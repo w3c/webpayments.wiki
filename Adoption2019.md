@@ -1,12 +1,14 @@
 Elements in a strategy to increase adoption of Payment Request and payment handlers. Questions? Email Ian Jacobs.
 
 # Increase Browser Interoperability 
+* Continue to create a superior user experience that is interoperable.
 * Investigate [secure modal dialog](https://github.com/adrianhopebailie/modal-window/blob/master/explainer.md) as a way to gain more browser traction of Payment Handler API
 # Engage Merchants 
 * Hackathon
 * Continue to work closely with MAG and in other fora like Merchant Risk Council (MRC)
 * Share relevant adoption data (e.g., from Stripe, Google) - ideally demonstrating reduced drop-out, or improved conversion
 * Start Business Group within W3C dedicated to merchant use cases and requirements?
+* Create resources for merchants to explain clearly how to use these APIs to create superior checkout experiences.
 # Encourage Payment Handler Development 
 * Document benefits of payment handlers (Justin Toupin and Ian Jacobs to work on this)
 * Continue to engage with priority payment service providers around requirements, obstacles.
