@@ -1,7 +1,7 @@
 Elements in a strategy to increase adoption of Payment Request and payment handlers. Questions? Email Ian Jacobs.
 
 # Increase Browser Interoperability 
-* Continue to create a superior user experience that is interoperable and takes into account merchant feedback (e.g., card-on-file integration)
+* Create a superior user experience that is interoperable and takes into account merchant feedback (e.g., card-on-file integration)
 * Investigate [secure modal dialog](https://github.com/adrianhopebailie/modal-window/blob/master/explainer.md) as a way to gain more browser traction of Payment Handler API
 # Engage Merchants 
 * Create resources for merchants to explain clearly how to use these APIs to create superior checkout experiences. Note: these might be output from a hackathon.
