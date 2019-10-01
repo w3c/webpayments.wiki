@@ -14,4 +14,4 @@ Elements in a strategy to increase adoption of Payment Request and payment handl
 * What sort of incentive program might we put in place (e.g., a grant) to spur payment handler development? For instance we might organize a formal study that involves comparing a payment handler solution to a traditional solution and evaluate the results.
 * Hackathon
 # Improve the User Experience 
-* Continue to work with browser vendors on UX improvements (e.g., eliminate the sheet, minimal UX)
+* Continue to work with browser vendors on UX improvements (e.g., eliminate the sheet? minimal UX? instrument-level display? default payment handlers?)
