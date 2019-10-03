@@ -3,6 +3,7 @@ This is the agenda for the 16-17 September 2019 face-to-face meeting of the Web 
 # Minutes
 
 * [Minutes](https://www.w3.org/2019/09/15-wpwg-minutes.html)
+* [Summary](https://www.w3.org/blog/wpwg/2019/10/01/tpac-recap-2019-edition/)
 
 # Venue and Accommodations
 
