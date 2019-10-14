@@ -798,7 +798,7 @@ Notes on deliverables:
 
 <td>Create draft</td>
 
-<td>?</td>
+<td>Ian</td>
 
 <td>17 October</td>
 
@@ -810,7 +810,7 @@ Notes on deliverables:
 
 <td>Get WG review</td>
 
-<td></td>
+<td>co-Chairs</td>
 
 <td>14 November</td>
 
