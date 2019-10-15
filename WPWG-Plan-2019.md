@@ -371,7 +371,7 @@ Other considerations:
     *   Organize a hackathon in Europe (March 2020)
     *   Publicize payment handler benefits
 *   Platforms
-    *   Gain support by three more PSP platforms for Payment Request API natively
+    *   Gain support by two more PSP platforms for Payment Request API natively
 *   Merchants
     *   Publish adoption trend data
     *   Compile a list of features required for a MVP (POC)
