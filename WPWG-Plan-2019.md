@@ -716,7 +716,7 @@ Notes on deliverables:
 
 <td>Justin Toupin and Ian</td>
 
-<td></td>
+<td>Done 2019-10-29, see <a href="https://www.w3.org/blog/wpwg/2019/10/29/payment-handler-value-proposition/">Payment Handler Value Proposition</a></td>
 
 <td>See discussion at TPAC as starting point</td>
 
