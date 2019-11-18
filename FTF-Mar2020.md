@@ -5,7 +5,6 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 # Venue
 
 * Airbnb Office in Dublin, Ireland at [The Reflector](http://thereflectordublin.com/)
-* Address details to follow
 
 # Accommodations
 
