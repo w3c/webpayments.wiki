@@ -9,6 +9,10 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 * Details to follow
 
-# 30-31 March WPWG Face-to-face meeting
+# Agendas
 
-# 1-2 April WPWG code-a-thon
+## 30-31 March WPWG Face-to-face meeting
+
+## 1-2 April WPWG code-a-thon
+
+This meeting is intended for WPWG participants who code to work together (with meeting guests) on user experiences for different payment method and authentication flows.
