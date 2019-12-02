@@ -770,7 +770,7 @@ Notes on deliverables:
 
 <td>17 October</td>
 
-<td></td>
+<td>Done./td>
 
 </tr>
 
@@ -782,7 +782,7 @@ Notes on deliverables:
 
 <td>14 November</td>
 
-<td></td>
+<td>Done.</td>
 
 </tr>
 
@@ -794,7 +794,7 @@ Notes on deliverables:
 
 <td>Ends 27 November</td>
 
-<td></td>
+<td>See [call for consensus](https://lists.w3.org/Archives/Public/public-payments-wg/2019Oct/0021.html) and [decision](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0016.html)</td>
 
 </tr>
 
@@ -806,7 +806,7 @@ Notes on deliverables:
 
 <td>4 December</td>
 
-<td></td>
+<td>Done.</td>
 
 </tr>
 
@@ -816,9 +816,9 @@ Notes on deliverables:
 
 <td>W3C Communications Team</td>
 
-<td>15 December</td>
+<td>13 December</td>
 
-<td></td>
+<td>[Announced 14 November](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0024.html). Review ends 13 December.</td>
 
 </tr>
 
