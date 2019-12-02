@@ -367,7 +367,7 @@ Other considerations:
 
 *   Payment Handlers
     *   Major payment service providers experiment with a Payment Handler
-    *   Organize a hackathon in the Bay Area (January 2020)
+    *   <del>Organize a hackathon in the Bay Area (January 2020)</del>. We decided only in Europe for now.
     *   Organize a hackathon in Europe (March 2020)
     *   Publicize payment handler benefits
 *   Platforms
@@ -577,7 +577,8 @@ Other ideas:
 
 </table>
 
-## Organize a hackathon in the Bay Area (January 2020)
+
+## Organize a hackathon in Europe (March 2020)
 
 Notes on participation:
 
@@ -588,41 +589,6 @@ Notes on deliverables:
 * Merchant requirements (e.g., on browser UX or functionality)
 * Demos / videos. These should be shared within companies to help socialize adoption, and see whether the APIs align with business requirements or what would need to change.
 
-
-
-<table border="">
-
-<tbody>
-
-<tr>
-
-<th>Action</th>
-
-<th>Owner</th>
-
-<th>Due</th>
-
-<th>Notes</th>
-
-</tr>
-
-<tr>
-
-<td>Develop Hackathon Plan</td>
-
-<td></td>
-
-<td></td>
-
-<td>May be joint project with MAG.</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-## Organize a hackathon in Europe (March 2020)
 
 <table border="">
 
