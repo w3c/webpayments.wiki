@@ -181,7 +181,7 @@ Other considerations:
 
 <td></td>
 
-<td></td>
+<td>See <a href="https://discourse.wicg.io/t/proposal-modal-window/3982">discourse thread in WICG</a></td>
 
 </tr>
 
