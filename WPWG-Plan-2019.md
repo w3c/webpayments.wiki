@@ -368,7 +368,7 @@ Other considerations:
 *   Payment Handlers
     *   Major payment service providers experiment with a Payment Handler
     *   <del>Organize a hackathon in the Bay Area (January 2020)</del>. We decided only in Europe for now.
-    *   Organize a hackathon in Europe (March 2020)
+    *   Organize a hackathon in Europe (April 2020)
     *   Publicize payment handler benefits
 *   Platforms
     *   Gain support by two more PSP platforms for Payment Request API natively
@@ -578,7 +578,9 @@ Other ideas:
 </table>
 
 
-## Organize a hackathon in Europe (March 2020)
+## Organize a hackathon in Europe (April 2020)
+
+[Scheduled for 1-2 April in Dublin](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0041.html)
 
 Notes on participation:
 
