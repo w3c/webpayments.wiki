@@ -355,7 +355,7 @@ Other considerations:
 
 <td></td>
 
-<td></td>
+<td><a href="https://lists.w3.org/Archives/Public/public-webauthn-pay/2019Oct/0000.html">Launched 31 October 2019</a></td>
 
 </tr>
 
