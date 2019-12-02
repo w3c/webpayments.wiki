@@ -770,7 +770,7 @@ Notes on deliverables:
 
 <td>17 October</td>
 
-<td>Done./td>
+<td>Done.</td>
 
 </tr>
 
