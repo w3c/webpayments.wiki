@@ -177,7 +177,7 @@ Other considerations:
 
 <td>Get WICG review of proposal</td>
 
-<td></td>
+<td>Rouslan</td>
 
 <td></td>
 
