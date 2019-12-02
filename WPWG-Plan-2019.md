@@ -445,7 +445,7 @@ Other ideas:
 
 <td>Mid-October</td>
 
-<td>Action from TPAC 2019</td>
+<td>Action from TPAC 2019. Outcome: no data available.</td>
 
 </tr>
 
@@ -457,7 +457,7 @@ Other ideas:
 
 <td></td>
 
-<td>Action from TPAC 2019</td>
+<td>Action from TPAC 2019. Outcome: no data available.</td>
 
 </tr>
 
