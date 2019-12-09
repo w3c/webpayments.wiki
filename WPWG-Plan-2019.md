@@ -179,7 +179,7 @@ Other considerations:
 
 <td>Get WICG review of proposal</td>
 
-<td>Rouslan</td>
+<td>AdrianHB</td>
 
 <td></td>
 
