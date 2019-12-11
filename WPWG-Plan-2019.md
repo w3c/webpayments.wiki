@@ -447,7 +447,7 @@ Other ideas:
 
 <td>Mid-October</td>
 
-<td>Action from TPAC 2019. Outcome: no data available.</td>
+<td>Action from TPAC 2019. Outcome: no data available yet!</td>
 
 </tr>
 
