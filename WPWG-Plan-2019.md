@@ -1,6 +1,6 @@
 # Status
 
-This is a draft document for discussion. 
+This is a draft document for discussion about plans from Q4 2019 through 2020.
 
 This document does _not_ include:
 
