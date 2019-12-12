@@ -21,3 +21,7 @@ This meeting is intended for WPWG participants who code to work together (with m
 # Participation
 
 * Participants are encouraged to review the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/).
+
+## Guests
+
+* Sumantro Das (1800Flowers)
