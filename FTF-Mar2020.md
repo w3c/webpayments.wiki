@@ -25,3 +25,7 @@ This meeting is intended for WPWG participants who code to work together (with m
 ## Guests
 
 * Sumantro Das (1800Flowers)
+
+# Agenda notes
+
+* Demos by guests
