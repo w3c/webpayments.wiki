@@ -1,6 +1,6 @@
 ## Run the Tests in your Browser of Choice
 
-1. Visit the [test runner](https://w3c-test.org/tools/runner/index.html) with your browser of choice.
+1. Visit the [test runner](http://wpt.live/tools/runner/index.html) with your browser of choice.
 1. Unselect Reftests and Manual tests. 
 1. Run path under "/payment-request/"
 1. When you run the test, an initially blank window opens.
