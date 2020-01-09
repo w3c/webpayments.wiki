@@ -22,7 +22,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 ### Day 1 - 30th March
 * 8:30-9:00 Get settled, laptop set up, coffee fuelling etc
 * 9:00-9:15 Chair welcome, round the table introductions, administrivia
-* 9:15-9:30 Review of agenda, goals, breakout session ideas. Note two day hackathon to follow
+* 9:15-9:30 Review of agenda, goals, breakout session ideas. Note two day code-a-thon to follow
 * 9:30-10:00 Payment request API (who?)
 * 10:00-10:30 Payment handlers (who?)
 * 10:30-11:00 Coffee break
@@ -41,7 +41,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 ### Day 2 - 31st March
 * 8:45-9:00: Agenda updates. Group photo.
 * 9:00-9:30: Web authentication - update from joint task force
-* 9:30-10:30 [Use cases for hackathon](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0041.html) 
+* 9:30-10:30 [Use cases for code-a-thon](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0041.html) 
 * 10:30-11:00: Coffee
 * 11:00-12:30: Breakout 2
 * 12:30-13:00: Breakout 2 recaps
