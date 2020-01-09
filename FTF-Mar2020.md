@@ -70,4 +70,4 @@ This meeting is intended for WPWG participants who code to work together (with m
 * Demos by guests
 * Open Banking API updates
 * Merchant perspectives on implementing SCA
-* Irish merchant
+* Merchant in Irish market
