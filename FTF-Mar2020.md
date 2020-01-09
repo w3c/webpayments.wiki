@@ -8,7 +8,8 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 # Accommodations
 
-* Details to follow
+* There are no preferred hotels or hotels with special rates for this meeting. There are some hotels relatively near the venue.
+* You may wish to contact your company’s travel manager to see whether <a href="https://www.airbnb.com/work”>Airbnb for Work</a> is an option.
 
 # Agendas
 
