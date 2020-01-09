@@ -37,6 +37,19 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 17:00-17:20 Recap on breakouts
 * 17:20-17:30 Closing day 1
 
+### Day 2 - 31st March
+* 8:45-9:00: Agenda updates. Group photo.
+* 9:00-9:30: Web authentication - update from joint task force
+* 9:30-10:30 Use cases for hackathon
+* 10:30-11:00: Coffee
+* 11:00-12:30: Breakout 2
+* 12:30-13:00: Breakout 2 recaps
+* 13:00-14:00: Lunch
+* 14:00-15:00: Action planning - moving our recommendation track documents along
+* 15:00-16:00 Wrapup
+  * Next meeting (TPAC)
+  * Review of priorities and actions 
+
 
 
 ## 1-2 April WPWG code-a-thon
