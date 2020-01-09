@@ -21,8 +21,23 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 ### Day 1 - 30th March
 * 8:30-9:00 Get settled, laptop set up, coffee fuelling etc
 * 9:00-9:15 Chair welcome, round the table introductions, administrivia
-* 9:15-9:30 Review of agenda, goals
-* 
+* 9:15-9:30 Review of agenda, goals, breakout session ideas. Note two day hackathon to follow
+* 9:30-10:00 Payment request API (who?)
+* 10:00-10:30 Payment handlers (who?)
+* 10:30-11:00 Coffee break
+* 11:00-12:00 Insight into Irish/EU payments market (merchant TBC)
+* 12:00-13:00 Getting implementation traction
+  * How do we get more merchant implementations?
+  * What are we missing? 
+* 13:00-14:00 Lunch
+* 14:00-15:00 Card security payment task force
+  * Update on SRC payment method
+* 15:00-15:30 Coffee break
+* 15:30-17:00 Breakout session 1
+* 17:00-17:20 Recap on breakouts
+* 17:20-17:30 Closing day 1
+
+
 
 ## 1-2 April WPWG code-a-thon
 
