@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [9 January 2020](https://github.com/w3c/webpayments/wiki/Agenda-20200109)
+- [23 January 2020](https://github.com/w3c/webpayments/wiki/Agenda-20200123)
 - [March/April 2020 FTF](https://github.com/w3c/webpayments/wiki/FTF-Mar2020)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
