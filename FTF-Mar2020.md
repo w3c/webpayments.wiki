@@ -67,6 +67,7 @@ This meeting is intended for WPWG participants who code to work together (with m
 
 # Agenda notes
 
+* Minimal UI demo
 * Demos by guests
 * Open Banking API updates
 * Merchant perspectives on implementing SCA
