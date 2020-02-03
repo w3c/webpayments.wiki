@@ -69,6 +69,7 @@ This meeting is intended for WPWG participants who code to work together (with m
 
 * Minimal UI demo (AHB)
 * Demos by guests
+* Status of modal dialog proposal
 * Open Banking API updates
 * Merchant perspectives on implementing SCA
 * Merchant in Irish market
