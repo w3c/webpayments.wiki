@@ -57,6 +57,8 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 This meeting is intended for WPWG participants who code to work together (with meeting guests) on user experiences for different payment method and authentication flows.
 
+Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 April.
+
 # Participation
 
 * Participants are encouraged to review the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/).
