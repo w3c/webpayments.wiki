@@ -69,6 +69,7 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 
 # Agenda notes
 
+* Federation authentication with store-and-forward
 * Review value proposition of PR API and PH API
 * Minimal UI demo (AHB)
 * Demos by guests
