@@ -26,7 +26,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 9:30-10:00 Payment request API (who?)
 * 10:00-10:30 Payment handlers (who?)
 * 10:30-11:00 Coffee break
-* 11:00-12:00 Insight into Irish/EU payments market (merchant TBC)
+* 11:00-12:00 Insights into open banking 
 * 12:00-13:00 Getting implementation traction
   * How do we get more merchant implementations?
   * What are we missing? 
