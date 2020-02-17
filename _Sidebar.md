@@ -9,6 +9,7 @@ Mailing list archives
 [[Meetings]]
 - [20 February 2020](https://github.com/w3c/webpayments/wiki/Agenda-20200220)
 - [March/April 2020 FTF](https://github.com/w3c/webpayments/wiki/FTF-Mar2020)
+- 29-30 Oct: Anticipated meeting during TPAC 2020
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
