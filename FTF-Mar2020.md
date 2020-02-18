@@ -26,8 +26,8 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 9:30-10:00 Payment request API (who?)
 * 10:00-10:30 Payment handlers (who?)
 * 10:30-11:00 Coffee break
-* 11:00-12:00 Insights into open banking 
-* 12:00-13:00 Getting implementation traction
+* 11:00-12:30 Payment handler privacy analysis
+* 12:30-13:00 Getting implementation traction
   * How do we get more merchant implementations?
   * What are we missing? 
 * 13:00-14:00 Lunch
@@ -43,7 +43,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 9:00-9:30: Web authentication - update from joint task force
 * 9:30-10:30 [Use cases for code-a-thon](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0041.html) / develop agenda for 1-2 April
 * 10:30-11:00: Coffee
-* 11:00-12:30: Breakout 2
+* 11:00-12:00: Open banking insights
 * 12:30-13:00: Breakout 2 recaps
 * 13:00-14:00: Lunch
 * 14:00-15:00: Action planning - moving our recommendation track documents along
