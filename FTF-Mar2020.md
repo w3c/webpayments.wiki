@@ -24,7 +24,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 9:00-9:15 Chair welcome, round the table introductions, administrivia
 * 9:15-9:30 Review of agenda, goals, breakout session ideas. Note two day code-a-thon to follow
 * 9:30-10:00 Payment request API (who?)
-* 10:00-10:30 Payment handlers (who?)
+* 10:00-10:30 Payment handler feature discussion
 * 10:30-11:00 Coffee break
 * 11:00-13:00 Payment handler privacy analysis. Goal is to understand whether there is consensus on proposed mitigation strategies, especially among payment handler distributors, browser implementers, and security and privacy experts.
 * 13:00-14:00 Lunch
