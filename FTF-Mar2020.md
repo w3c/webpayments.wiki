@@ -26,7 +26,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 9:30-10:00 Payment request API (who?)
 * 10:00-10:30 Payment handlers (who?)
 * 10:30-11:00 Coffee break
-* 11:00-12:30 Payment handler privacy analysis
+* 11:00-12:30 Payment handler privacy analysis. Goal is to understand whether there is consensus on proposed mitigation strategies.
 * 12:30-13:00 Getting implementation traction
   * How do we get more merchant implementations?
   * What are we missing? 
