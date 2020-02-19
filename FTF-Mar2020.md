@@ -43,7 +43,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
   * What are we missing? 
 * 10:30-11:00: Coffee
 * 11:00-12:00: Open banking insights
-* 12:30-13:00: Breakout 2 recaps
+* 12:30-13:00: Code-a-thon prep
 * 13:00-14:00: Lunch
 * 14:00-15:00: Action planning - moving our recommendation track documents along
 * 15:00-16:00 Wrapup
