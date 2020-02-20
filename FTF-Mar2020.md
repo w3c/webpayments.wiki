@@ -39,7 +39,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 * 8:45-9:00: Agenda updates. Group photo.
 * 9:00-10:30: Authentication
   * Update from the WebAuthn WG (Tony Nadalin)
-  * Update from the joint task force on payments use cases for Web Authentication
+  * Update from the joint task force on payments use cases for Web Authentication (Likely Ian)
 * 10:30-11:00: Coffee
 * 11:00-12:00: Open banking insights
 * 12:30-13:00: Code-a-thon prep
