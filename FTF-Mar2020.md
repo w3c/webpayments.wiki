@@ -37,7 +37,9 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 ### Day 2 - 31st March
 * 8:45-9:00: Agenda updates. Group photo.
-* 9:00-10:00: Web authentication - update from joint task force
+* 9:00-10:00: Authentication
+  * Update from the WebAuthn WG (Tony Nadalin)
+  * Update from the joint task force on payments use cases for Web Authentication
 * 10:00-10:30 Getting implementation traction
   * How do we get more merchant implementations?
   * What are we missing? 
