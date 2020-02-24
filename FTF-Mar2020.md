@@ -78,3 +78,4 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 * Open Banking API updates
 * Merchant perspectives on implementing SCA
 * Merchant in Irish market
+* Merchant BG update
