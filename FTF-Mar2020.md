@@ -58,6 +58,8 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 This meeting is intended for WPWG participants who code to work together (with meeting guests) on user experiences for different payment method and authentication flows.
 
+There is no cost for guests to attend this meeting.
+
 Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 April.
 
 # Participation
