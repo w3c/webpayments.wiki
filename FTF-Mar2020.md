@@ -76,6 +76,8 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 * Chrome: New consent / awareness behaviors based on privacy analysis.
 * Chrome: Clarify for user status when payment handler window is open (e.g., things a web page cannot do such as blur the browser top nav bar).
 * STET: Open banking API flow (cf diagram)	   
+* Payment handler updates instrument information in the background.   
+* Payment handler unregisters itself once payment instrument is no longer available.
 
 
 # Participation
