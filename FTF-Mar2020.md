@@ -62,6 +62,22 @@ There is no cost for guests to attend this meeting.
 
 Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 April.
 
+### Ideas for projects
+
+* Airbnb: integrate card on file into PR API UX
+* Airbnb: use PR API for account creation
+* Chrome: payment app selector user interface in the browser. In other words, the sheet is reduced to a selector.
+* Chrome: Preferred payment handler.
+* Chrome: Minimal UX payment handler
+* Chrome: Payment handler that installs another payment handler or hand execution to another payment handler.
+* Chrome: How to store authentication results for future reference from a payment handler (and/or embedded iframe).
+* Ian: ShowCheckoutButtons. Addresses privacy issues; let's user select a payment handler first, before merchant calls PR API. Merchants could control color palette of the selector (or other customizations such as the name of the primary action button).
+* Chrome: Show UX when the merchant calls PR API (like microphone icon used to show that mic is active). Click on the icon to set the default payment handler for the site.
+* Chrome: New consent / awareness behaviors based on privacy analysis.
+* Chrome: Clarify for user status when payment handler window is open (e.g., things a web page cannot do such as blur the browser top nav bar).
+* STET: Open banking API flow (cf diagram)	   
+
+
 # Participation
 
 * Participants are encouraged to review the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/).
