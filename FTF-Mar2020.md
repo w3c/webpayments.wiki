@@ -56,7 +56,7 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 ## 1-2 April WPWG code-a-thon
 
-This meeting is intended for WPWG participants who code to work together (with meeting guests) on user experiences for different payment method and authentication flows.
+This meeting is intended for WPWG participants who code to work together (with meeting guests) on user experiences for different payment method and authentication flows. See the [November 2019 call for use cases](https://lists.w3.org/Archives/Public/public-payments-wg/2019Nov/0041.html).
 
 There is no cost for guests to attend this meeting.
 
