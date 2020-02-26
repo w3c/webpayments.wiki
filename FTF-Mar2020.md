@@ -99,3 +99,4 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 * Merchant perspectives on implementing SCA
 * Merchant in Irish market
 * Merchant BG update
+* Machine learning in the browser and payments (e.g., edge computing, high performance risk analysis on the client)
