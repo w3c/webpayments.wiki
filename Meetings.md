@@ -9,7 +9,7 @@
    * [Calendar invitation for Card Payment Security TF](http://www.w3.org/2018/11/cps.ics) (Member-only information).
    * The task force meets on #wpwg on irc.w3.org. 
    * Note that this task force was created by merging the Tokenization and 3DS Task forces. Their GitHub repos remain available: [Tokenized Card Repo](https://github.com/w3c/webpayments-methods-tokenization/wiki) and [3DS Repo](https://github.com/w3c/3ds/wiki)
-* A joint task force with the Web Authentication WG meets every other Wednesday (starting 13 Nov 2019).
+* A [joint task force with the Web Authentication WG](https://github.com/w3c/webauthn-pay/wiki) meets every other Wednesday (starting 13 Nov 2019).
    * [Calendar invitation for joint task force of WebAuthn and WPWG](http://www.w3.org/2019/11/sectf.ics)
 
 ## Meeting policies
