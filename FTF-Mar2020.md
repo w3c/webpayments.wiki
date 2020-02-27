@@ -75,7 +75,7 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 * Chrome: Show UX when the merchant calls PR API (like microphone icon used to show that mic is active). Click on the icon to set the default payment handler for the site.
 * Chrome: New consent / awareness behaviors based on privacy analysis.
 * Chrome: Clarify for user status when payment handler window is open (e.g., things a web page cannot do such as blur the browser top nav bar).
-* STET: Open banking API flow (cf diagram)	   
+* STET: Open banking API flow (cf diagrams)	   
 * Payment handler updates instrument information in the background.   
 * Payment handler unregisters itself once payment instrument is no longer available.
 
