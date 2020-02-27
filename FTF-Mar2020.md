@@ -1,6 +1,6 @@
 These are agendas for Web Payments Working Group face-to-face meetings. 
 
-**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-20203/?login) is open!**
+**[Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-20203/) is open!**
 
 # Venue
 
