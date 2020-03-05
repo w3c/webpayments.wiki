@@ -4,7 +4,7 @@
 
 # Agendas
 
-This information is left here for archival purposes, but this meeting will not take place as scheduled.
+This information is left here for archival purposes, but this meeting will not take place as originally scheduled.
 
 ## 30-31 March WPWG Face-to-face meeting
 
