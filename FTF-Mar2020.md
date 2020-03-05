@@ -4,15 +4,6 @@ These are agendas for Web Payments Working Group face-to-face meetings.
 
 * [Who registered](https://www.w3.org/2002/09/wbs/83744/wpwg-20203/results)
 
-# Venue
-
-* Airbnb Office in Dublin, Ireland at [The Reflector](http://thereflectordublin.com/)
-
-# Accommodations
-
-* There are no preferred hotels or hotels with special rates for this meeting. There are some hotels relatively near the venue.
-* You may wish to contact your company’s travel manager to see whether [Airbnb for Work](https://www.airbnb.com/work) is an option.
-
 # Agendas
 
 ## 30-31 March WPWG Face-to-face meeting
