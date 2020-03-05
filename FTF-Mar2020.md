@@ -1,4 +1,4 @@
-**NOTE** Due to widespread travel restrictions, the Working Group at their 5 March teleconference resolved to transform this face-to-face agenda into a remote-first meeting. Details forthcoming***
+**NOTE**: Due to widespread travel restrictions, the Working Group at their 5 March teleconference resolved to transform this face-to-face agenda into a remote-first meeting. Details forthcoming***
 
 These are agendas for Web Payments Working Group face-to-face meetings. 
 
