@@ -43,6 +43,7 @@ This information is left here for archival purposes, but this meeting will not t
 * 14:30-15:00: Action planning - moving our recommendation track documents along
 * 15:00-16:00 Wrapup
   * Next meeting (TPAC)
+  * Stay tuned for Merchant BG
   * Review of priorities and actions 
 
 
