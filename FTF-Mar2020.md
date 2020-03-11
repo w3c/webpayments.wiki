@@ -2,7 +2,29 @@
 
 * [Who registered](https://www.w3.org/2002/09/wbs/83744/wpwg-20203/results)
 
-# Agendas
+# Remote-first Agendas
+
+## 30 March
+
+* Payment request and payment handler deployment updates
+* Proposed changes based on use cases and privacy analysis
+
+## 31 March
+
+* SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows)
+
+## 1 April
+
+* Web Authentication WG update
+* Update from the joint WebAuthn / WPWG task force
+
+## 2 April
+
+* 45 mins: Merchant Feedback
+* 75 mins: Open Banking
+
+
+# Original Agendas (FTF)
 
 This information is left here for archival purposes, but this meeting will not take place as originally scheduled.
 
