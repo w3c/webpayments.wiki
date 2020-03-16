@@ -22,7 +22,7 @@
 
 * 45 mins: Merchant Experience (presentation and Q&A)
 * 75 mins: Open Banking
-
+* If time: objectives review (NickTR)
 
 # Original Agendas (FTF)
 
