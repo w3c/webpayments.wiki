@@ -20,7 +20,7 @@
 
 ## 2 April
 
-* 45 mins: Merchant Experience (presentation and Q&A)
+* 45 mins: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 75 mins: Open Banking
 * If time: objectives review (NickTR)
 
