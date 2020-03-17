@@ -11,7 +11,7 @@
 
 ## 31 March
 
-* SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows)
+* SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows) (Jonathan Grossar and Tomasz Blachowicz)
 
 ## 1 April
 
