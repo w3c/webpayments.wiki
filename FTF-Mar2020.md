@@ -15,7 +15,9 @@
 
 ## 1 April
 
-* Web Authentication WG update
+* Web Authentication WG update (Tony Nadalin)
+  ** Cross-origin iframe
+  ** WG update (direction)
 * Update from the joint WebAuthn / WPWG task force
 
 ## 2 April
