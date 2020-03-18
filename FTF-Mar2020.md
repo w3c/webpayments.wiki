@@ -1,8 +1,8 @@
 **NOTE**: Due to widespread travel restrictions, the Working Group at their 5 March teleconference resolved to transform this face-to-face agenda into a remote-first meeting. Details forthcoming.
 
-* [Who registered](https://www.w3.org/2002/09/wbs/83744/wpwg-20203/results)
-
 # Remote-first Agendas
+
+* [Registration for the remote first meeting](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/)
 
 ## 30 March
 
