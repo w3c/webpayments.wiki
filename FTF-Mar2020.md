@@ -6,10 +6,14 @@
 
 ## 30 March
 
+Objective: Reach consensus on a series of proposals related to payment handler behavior based on a privacy analysis.
+
 * Payment request and payment handler deployment updates
 * Proposed changes based on use cases and privacy analysis
 
 ## 31 March
+
+Objective: Reach consensus on an architecture for doing SRC through Payment Request API.
 
 * SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows) (Jonathan Grossar and Tomasz Blachowicz)
 
