@@ -8,6 +8,8 @@
 
 Objective: Reach consensus on a series of proposals related to payment handler behavior based on a privacy analysis.
 
+Topic:
+
 * Payment request and payment handler deployment updates
 * Proposed changes based on use cases and privacy analysis
 
@@ -15,9 +17,18 @@ Objective: Reach consensus on a series of proposals related to payment handler b
 
 Objective: Reach consensus on an architecture for doing SRC through Payment Request API.
 
+Topic:
+
 * SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows) (Jonathan Grossar and Tomasz Blachowicz)
 
 ## 1 April
+
+Objectives:
+
+* Informational updates around Web Authentication
+* Synthesis of joint task force discussion to engage full WG on key topics, notably on possible capability  requirements.
+
+Topics:
 
 * Web Authentication WG update (Tony Nadalin)
    * Cross-origin iframe
@@ -25,6 +36,12 @@ Objective: Reach consensus on an architecture for doing SRC through Payment Requ
 * Update from the joint WebAuthn / WPWG task force
 
 ## 2 April
+
+Objectives:
+* Hear merchant feedback on Payment Request API and what else may be needed.
+* Rekindle engagement around open banking APIs with PR API.
+
+Topics:
 
 * 45 mins: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 75 mins: Open Banking
