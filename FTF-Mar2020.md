@@ -4,6 +4,10 @@
 
 * [Registration for the remote first meeting](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/)
 
+## Reading materials
+
+* [Payment Handler Privacy Threat Model](https://github.com/w3c/webpayments/wiki/FTF-Mar2020)
+
 ## 30 March
 
 Objective: Reach consensus on a series of proposals related to payment handler behavior based on a privacy analysis.
