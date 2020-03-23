@@ -6,7 +6,7 @@
 
 ## Reading materials
 
-* [Payment Handler Privacy Threat Model](https://github.com/w3c/webpayments/wiki/FTF-Mar2020)
+* [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 
 ## 30 March
 
