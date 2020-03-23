@@ -6,6 +6,8 @@
 
 ## Reading materials
 
+### For Day 1
+
 * [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 
 ## 30 March
