@@ -10,6 +10,10 @@
 
 * [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 
+### For Day 2
+
+* [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
+
 ## 30 March
 
 Objective: Reach consensus on a series of proposals related to payment handler behavior based on a privacy analysis.
