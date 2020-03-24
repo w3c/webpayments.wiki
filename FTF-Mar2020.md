@@ -18,10 +18,9 @@
 
 Objective: Reach consensus on a series of proposals related to payment handler behavior based on a privacy analysis.
 
-Topic:
+Topics:
 
-* Payment request and payment handler deployment updates
-* Proposed changes based on use cases and privacy analysis
+* Proposed changes based on use cases and [privacy analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 
 ## 31 March
 
