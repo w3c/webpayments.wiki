@@ -21,7 +21,7 @@ Objective: Reach consensus on a series of proposals related to payment handler b
 
 Topics:
 
-* Proposed changes based on use cases and [privacy analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
+* [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes) derived in part from the [privacy analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) (Led by Chrome Team)
 
 ## 31 March
 
