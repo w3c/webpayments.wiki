@@ -9,6 +9,7 @@
 ### For Day 1
 
 * [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
+* [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes), derived in part from the privacy threat model
 
 ### For Day 2
 
