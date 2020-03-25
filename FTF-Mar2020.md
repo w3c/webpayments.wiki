@@ -23,7 +23,7 @@ Topics:
 
 * 10m: Welcome, Logistics and getting started (NickTR)
 * 80m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and 1.* and 2.* from [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
-* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) (Led by Chrome Team)
+* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Led by Chrome Team)
 * 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
 
 ## 31 March
