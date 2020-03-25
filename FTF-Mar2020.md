@@ -13,7 +13,7 @@
 
 ### For Day 2
 
-* [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
+* For background on SRC: [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
 * [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
 
 ## 30 March
