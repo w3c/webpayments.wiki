@@ -4,7 +4,7 @@
 
 * [Registration for the remote first meeting](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/) and [who registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/results)
 
-## Reading materials
+## Reading / preparation materials
 
 ### For Day 1
 
@@ -13,6 +13,7 @@
 
 ### For Day 2
 
+* [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
 * [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
 
 ## 30 March
