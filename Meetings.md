@@ -22,6 +22,8 @@
         b. Where the commenter had said something that was missed in the minutes.
 5. On the following telcon, it will still be possible to comment on the minutes, but discussion without first having sent email will be frowned on ☹.
 
+See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
+
 ## Previous meetings
 * [19 March 2020](https://www.w3.org/2020/03/19-wpwg-minutes), [5 March 2020](https://www.w3.org/2020/03/05-wpwg-minutes.html)
 * [6 February 2020](https://www.w3.org/2020/02/06-wpwg-minutes)
