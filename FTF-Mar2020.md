@@ -43,10 +43,10 @@ Objectives:
 
 Topics:
 
-* Web Authentication WG update (Tony Nadalin)
+* 60m: Web Authentication WG update (Tony Nadalin)
    * Cross-origin iframe
    * WG update (direction)
-* [Update from the joint WebAuthn / WPWG task force](http://www.w3.org/2020/Talks/ij_webauthnpay_20200331/w3c.pdf) (Ian)
+* 60m: [Update from the joint WebAuthn / WPWG task force](http://www.w3.org/2020/Talks/ij_webauthnpay_20200331/w3c.pdf) (Ian)
 
 ## 2 April
 
