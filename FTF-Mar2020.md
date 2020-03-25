@@ -58,7 +58,9 @@ Topics:
 
 * 45 mins: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 75 mins: Open Banking
-* If time: objectives review (NickTR)
+* If time: 
+   *Objectives review (NickTR)
+   *Organizing a remote code-a-thon
 
 # HISTORICAL: Original Agendas (FTF)
 
