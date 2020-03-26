@@ -59,8 +59,8 @@ Objectives:
 Topics:
 
 * 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
-* 75m: Open Banking
-* If time: 
+* 60m: Open Banking
+* 15m: Wrap-up
     * Objectives review (NickTR)
     * Organizing a remote code-a-thon
 
