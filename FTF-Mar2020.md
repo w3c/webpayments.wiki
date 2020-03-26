@@ -6,6 +6,11 @@
 
 ## Reading / preparation materials
 
+### For all days
+
+* **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
+
+
 ### For Day 1
 
 * [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
@@ -15,6 +20,11 @@
 
 * For background on SRC: [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
 * [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
+
+## Logistics
+
+* See calendar information for WebEx details
+* irc.w3.org in #wpwg (minutes, attendance)
 
 ## 30 March
 
