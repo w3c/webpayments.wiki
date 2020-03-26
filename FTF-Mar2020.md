@@ -60,6 +60,9 @@ Topics:
 
 * 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 60m: Open Banking
+  - 20m: Open Banking UK Update and FAPI
+  - 20m: Berlin Group update and SCA deployments
+  - 20m: Problem statements and how to best address them (e.g., remote code-a-thon, competition, etc.)
 * 15m: Wrap-up
     * Objectives review (NickTR)
     * Organizing a remote code-a-thon
