@@ -40,6 +40,8 @@ Topics:
 * 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](http://www.w3.org/2020/Talks/ij_ph_proposals/w3c.pdf))
 * 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
 
+[Slides with all proposals and discussion points of proposals](https://www.w3.org/2020/Talks/ij_ph_proposals/summary.pdf)
+
 ## 31 March
 
 Objective: Reach consensus on an architecture for doing SRC through Payment Request API.
