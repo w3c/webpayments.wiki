@@ -33,7 +33,7 @@ Objective: Reach consensus on a series of proposals related to payment handler b
 
 Topics:
 
-* 10m: Welcome, Attendance, Video (NickTR)
+* 10m: Welcome, Attendance, Video, Timekeeping (NickTR)
 * 80m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
 * 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Led by Chrome Team; see [slides](http://www.w3.org/2020/Talks/ij_ph_proposals/w3c.pdf))
 * 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
