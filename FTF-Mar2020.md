@@ -20,6 +20,7 @@
 
 * For background on SRC: [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
 * [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
+* [SRC issues list](https://github.com/w3c/src/issues)
 
 ## Logistics
 
