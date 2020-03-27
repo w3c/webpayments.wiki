@@ -15,13 +15,13 @@
 
 * [Payment Handler Privacy Threat Model](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 * [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes), derived in part from the privacy threat model
-* [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
+* [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/) (for reference during discussion).
 
 ### For Day 2
 
 * For background on SRC: [EMV® SRC Understanding the Basics](https://www.youtube.com/watch?v=-z9OE8-NdxU)
 * [Proposed architecture for SRC through PR API](https://github.com/w3c/src/wiki/ProposedArchitecture)
-* [SRC issues list](https://github.com/w3c/src/issues)
+* [SRC issues list](https://github.com/w3c/src/issues) (for reference during discussion).
 
 ## Logistics
 
