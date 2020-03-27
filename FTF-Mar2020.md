@@ -77,9 +77,9 @@ Topics:
   - 20m: Berlin Group update and SCA deployments
   - 20m: Problem statements and how to best address them (e.g., remote code-a-thon, competition, etc.)
   - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels)
-* 15m: Wrap-up
-    * Objectives review (NickTR)
-    * Organizing a remote code-a-thon
+* A few minutes at the end
+    * Wrap-up
+    * Next call: 16 April
 
 # HISTORICAL: Original Agendas (FTF)
 
