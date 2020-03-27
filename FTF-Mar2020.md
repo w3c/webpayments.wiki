@@ -23,7 +23,7 @@
 
 ## Logistics
 
-* See calendar information for WebEx details
+* 3-5pm UTC. See calendar information for WebEx details
 * irc.w3.org in #wpwg (minutes, attendance)
 
 ## 30 March
