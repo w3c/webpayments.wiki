@@ -68,7 +68,7 @@ Topics:
    * Cross-origin iframe
    * WG update (direction)
 * 30m: [Update from the joint WebAuthn / WPWG task force](http://www.w3.org/2020/Talks/ij_webauthnpay_20200331/w3c.pdf) (Ian Jacobs). See also Adrian's [proposal related to combining gestures](http://www.w3.org/2020/03/ahb-webauthn.pdf)
-* 15m: STET update (precursor to 2 April call). (Hervé Robache)
+* 15m: STET update (precursor to 2 April call). (Hervé Robache; see [Hervé's slides](https://www.w3.org/2020/Talks/hr-stet-20200401.pptx))
 
 ## 2 April
 
