@@ -59,7 +59,7 @@ Objectives:
 
 Topics:
 
-* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](https://docs.google.com/presentation/d/1ix1dYqoLrNxjGfZjy0oN03RiVnGfIYAUbDONZTs-RdY/edit#) or [PDF version](http://www.w3.org/2020/Talks/sahel-ph-20200330.pdf))
+* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](https://docs.google.com/presentation/d/1mH90qis3nD3FyzbsHjx9zpnZF88SMQzGhLr0EaxXrGE/edit?usp=sharing) or [PDF version](http://www.w3.org/2020/Talks/sahel-ph-20200330.pdf))
 * 60m: Web Authentication WG update (Tony Nadalin)
    * Cross-origin iframe
    * WG update (direction)
