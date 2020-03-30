@@ -4,6 +4,10 @@
 
 * [Registration for the remote first meeting](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/) and [who registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2020/results)
 
+# Minutes
+
+* [30 March on payment handlers](https://www.w3.org/2020/03/30-wpwg-minutes.html)
+
 ## Reading / preparation materials
 
 ### For all days
