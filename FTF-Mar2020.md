@@ -38,7 +38,7 @@ Topics:
 
 * 10m: Welcome, Attendance, Video, Timekeeping (NickTR)
 * 95m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
-* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](https://docs.google.com/presentation/d/1ix1dYqoLrNxjGfZjy0oN03RiVnGfIYAUbDONZTs-RdY/edit#) or [PDF version](http://www.w3.org/2020/Talks/sahel-ph-20200330.pdf))
+* 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
 
 If useful: [Slides with all proposals and discussion points of proposals](https://www.w3.org/2020/Talks/ij_ph_proposals/summary.pdf)
 
@@ -59,10 +59,10 @@ Objectives:
 
 Topics:
 
+* 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](https://docs.google.com/presentation/d/1ix1dYqoLrNxjGfZjy0oN03RiVnGfIYAUbDONZTs-RdY/edit#) or [PDF version](http://www.w3.org/2020/Talks/sahel-ph-20200330.pdf))
 * 60m: Web Authentication WG update (Tony Nadalin)
    * Cross-origin iframe
    * WG update (direction)
-* 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
 * 30m: [Update from the joint WebAuthn / WPWG task force](http://www.w3.org/2020/Talks/ij_webauthnpay_20200331/w3c.pdf) (Ian Jacobs)
 * 15m: STET update (precursor to 2 April call). (Hervé Robache)
 
