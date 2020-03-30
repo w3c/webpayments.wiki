@@ -26,6 +26,7 @@
 ## Logistics
 
 * 3-5pm UTC. See calendar information for WebEx details
+* The meeting will not be recorded. 
 * irc.w3.org in #wpwg (minutes, attendance)
 * See also W3C's [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html)
 
