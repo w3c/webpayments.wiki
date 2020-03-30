@@ -160,10 +160,6 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 
 * Participants are encouraged to review the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/).
 
-## Guests
-
-* Sumantro Das (1800Flowers)
-
 # Agenda notes
 
 * Consent to pay fulfilled through Web Authentication gesture
