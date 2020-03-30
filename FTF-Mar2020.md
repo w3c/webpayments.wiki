@@ -37,7 +37,7 @@ Objective: Reach consensus on a series of proposals related to payment handler b
 Topics:
 
 * 10m: Welcome, Attendance, Video, Timekeeping (NickTR)
-* 80m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
+* 95m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
 * 20m: [Skip-the sheet proposal](https://bit.ly/PaymentRequestSkipTheSheet) and [JIT Install Proposal](https://docs.google.com/document/d/1bzhh14E1DuJGYrueFhg87decGwvpPQz7D9mLzW8Yif4/edit?usp=sharing) (Sahel Sharifymoghaddam <sahel@google.com>; see [slides](https://docs.google.com/presentation/d/1ix1dYqoLrNxjGfZjy0oN03RiVnGfIYAUbDONZTs-RdY/edit#) or [PDF version](http://www.w3.org/2020/Talks/sahel-ph-20200330.pdf))
 
 If useful: [Slides with all proposals and discussion points of proposals](https://www.w3.org/2020/Talks/ij_ph_proposals/summary.pdf)
