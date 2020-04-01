@@ -89,6 +89,7 @@ Topics:
   - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels)
 * A few minutes at the end
     * Wrap-up
+    * We welcome your feedback on the organization of the remote meeting
     * Next call: 16 April
 
 # HISTORICAL: Original Agendas (FTF)
