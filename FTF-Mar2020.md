@@ -53,7 +53,7 @@ Objective: Reach consensus on an architecture for doing SRC through Payment Requ
 
 Topic:
 
-* SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), flows) (Jonathan Grossar and Tomasz Blachowicz)
+* SRC ([proposed architecture](https://github.com/w3c/src/wiki/ProposedArchitecture), [draft flows](http://www.w3.org/2020/Talks/mc-src-20200331.pdf)) (Jonathan Grossar and Tomasz Blachowicz)
 
 ## 1 April
 
