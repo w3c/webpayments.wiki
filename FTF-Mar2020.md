@@ -8,6 +8,7 @@
 
 * [30 March on payment handlers](https://www.w3.org/2020/03/30-wpwg-minutes.html)
 * [31 March on SRC](https://www.w3.org/2020/03/31-wpwg-minutes.html)
+* [1 April on authentication, payment handlers, and open banking](https://www.w3.org/2020/04/01-wpwg-minutes.html)
 
 ## Reading / preparation materials
 
