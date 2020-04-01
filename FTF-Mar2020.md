@@ -45,7 +45,6 @@ Topics:
 * 10m: Welcome, Attendance, Video, Timekeeping (NickTR)
 * 95m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team)
 * 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
-* FYI: Check out the [security analysis of Web payments](https://github.com/w3c/payment-request/issues/903); Master's thesis from @crowgames.
 
 If useful: [Slides with all proposals and discussion points of proposals](https://www.w3.org/2020/Talks/ij_ph_proposals/summary.pdf)
 
@@ -81,6 +80,7 @@ Objectives:
 
 Topics:
 
+* Quick FYI: Check out the [security analysis of Web payments](https://github.com/w3c/payment-request/issues/903); Master's thesis from @crowgames.
 * 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 75m: Open Banking
   - 20m: Open Banking UK Update and FAPI (Chris Michael)
