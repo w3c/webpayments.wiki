@@ -85,8 +85,7 @@ Topics:
 * 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) ([slides](http://www.w3.org/2020/Talks/sd-flowers-20200402.pdf) and Q&A)
 * 75m: Open Banking
   - 20m: Open Banking UK Update and FAPI (Chris Michael)
-  - 20m: Berlin Group update and SCA deployments
-  - 20m: Problem statements and how to best address them (e.g., remote code-a-thon, competition, etc.)
+  - 20m: Berlin Group update and SCA deployments ([Berlin Group slides](http://www.w3.org/2020/Talks/berlin-20200402.pdf))
   - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels)
 * A few minutes at the end
     * Wrap-up
