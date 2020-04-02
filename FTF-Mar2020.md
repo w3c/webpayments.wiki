@@ -83,7 +83,7 @@ Topics:
 
 * A **[short survey for meeting feedback](https://www.w3.org/2002/09/wbs/83744/feedback-202004/)** is available for attendees
 * Quick FYI: Check out the [security analysis of Web payments](https://github.com/w3c/payment-request/issues/903); Master's thesis from @crowgames.
-* 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) ([slides](http://www.w3.org/2020/Talks/sd-flowers-20200402.pdf) and Q&A)
+* 45m: Sumantro Das (Sr. Director, Product, 1-800-FLOWERS.com) ([slides](http://www.w3.org/2020/Talks/sd-flowers-20200402.pdf) and Q&A)
 * 75m: Open Banking
   - 20m: Open Banking UK Update and FAPI (Chris Michael, [notes from Chris](https://lists.w3.org/Archives/Public/www-archive/2020Apr/0000.html))
   - 20m: Berlin Group update and SCA deployments ([Berlin Group slides](http://www.w3.org/2020/Talks/berlin-20200402.pdf))
