@@ -44,7 +44,7 @@ Topics:
 
 * 10m: Welcome, Attendance, Video, Timekeeping (NickTR)
 * 95m: [Privacy assessment](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html) and proposals in sections 1 and 2 of [Payment Handler Proposals](https://github.com/w3c/payment-handler/wiki/2020-Mar-proposed-changes). (Led by Chrome Team; [slides on payment handlers](http://www.w3.org/2020/Talks/chrome-handlers-20200330.pdf))
-* 15m: [Combining Web Authentication and Payment Handler Gestures Proposal](http://www.w3.org/2020/03/ahb-webauthn.pdf) (Adrian Hope-Bailie). Note: if more time needed, can continue discussion on 1 April.
+* 15m: Combining Web Authentication and Payment Handler Gestures(Adrian Hope-Bailie, [slides from Adrian](http://www.w3.org/2020/03/ahb-webauthn.pdf)).
 
 If useful: [Slides with all proposals and discussion points of proposals](https://www.w3.org/2020/Talks/ij_ph_proposals/summary.pdf)
 
