@@ -7,7 +7,6 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [March/April 2020 Virtual Meeting](https://github.com/w3c/webpayments/wiki/FTF-Mar2020)
 - [16 Apr teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200416)
 - 29-30 Oct: Anticipated meeting during TPAC 2020
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
