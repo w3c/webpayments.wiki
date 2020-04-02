@@ -80,6 +80,7 @@ Objectives:
 
 Topics:
 
+* Please share any feedback on the meeting via the [short feedback form](https://www.w3.org/2002/09/wbs/83744/feedback-202004/)
 * Quick FYI: Check out the [security analysis of Web payments](https://github.com/w3c/payment-request/issues/903); Master's thesis from @crowgames.
 * 45m: Sumantro Das (Sr. Director, Product, 1800 Flowers) (presentation and Q&A)
 * 75m: Open Banking
@@ -89,7 +90,6 @@ Topics:
   - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels)
 * A few minutes at the end
     * Wrap-up
-    * We welcome your feedback on the organization of the remote meeting
     * Next call: 16 April
 
 # HISTORICAL: Original Agendas (FTF)
