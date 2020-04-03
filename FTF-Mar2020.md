@@ -87,7 +87,7 @@ Topics:
 * 75m: Open Banking
   - 20m: Open Banking UK Update and FAPI (Chris Michael, [notes from Chris](https://lists.w3.org/Archives/Public/www-archive/2020Apr/0000.html))
   - 20m: Berlin Group update and SCA deployments ([Berlin Group slides](http://www.w3.org/2020/Talks/berlin-20200402.pdf))
-  - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels)
+  - 15m: SWIFT / ISO 20022 updates on open banking and identity, etc. (Kris Ketels, [Kris' slides](http://www.w3.org/2020/Talks/ketels-20200402.pdf))
 * A few minutes at the end
     * Wrap-up
     * Next call: 16 April
