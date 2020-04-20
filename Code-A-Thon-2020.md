@@ -42,6 +42,9 @@ All times below are US Pacific (UTC).
 * STET: Open banking API flow (cf diagrams)	   
 * Payment handler updates instrument information in the background.   
 * Payment handler unregisters itself once payment instrument is no longer available.
+* Secure Remote Commerce
+* Bill Pay
+* Making donations easier
 * Mobile money
 
 # Preparation Calendar
