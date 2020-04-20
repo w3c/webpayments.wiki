@@ -162,6 +162,7 @@ Note: In parallel, the Web Payment Security IG will hold a 1-day meeting on 1 Ap
 * STET: Open banking API flow (cf diagrams)	   
 * Payment handler updates instrument information in the background.   
 * Payment handler unregisters itself once payment instrument is no longer available.
+* Mobile money use cases
 
 
 # Participation
