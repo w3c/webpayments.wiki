@@ -49,3 +49,7 @@ All times below are US Pacific (UTC).
 30 April: Discuss with WPWG. Start outreach to participants.
 14 May: Detailed description available
 26-28 May: Code-a-thon
+
+# Resources
+
+* What can we learn from [Covid-19 Global Hackathon](https://covid-global-hackathon.devpost.com/)?
