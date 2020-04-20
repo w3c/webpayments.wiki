@@ -24,7 +24,7 @@ All times below are US Pacific (UTC).
 * Participants will use separate channels for ongoing communication
 * Participants may use any channels they want, but public logs of technical discussion are expected
 
-# Initial Topic Ideas
+# Initial Topic Ideas for Ideation
 
 * Airbnb: integrate card on file into PR API UX
 * Airbnb: use PR API for account creation
