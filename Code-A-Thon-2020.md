@@ -19,10 +19,7 @@ All times below are US Pacific (UTC).
 
 # Logistics
 
-# We expect to use video conferencing for the scheduled agenda sessions.
-
-# Communication channels
-
+* We expect to use video conferencing for the scheduled agenda sessions.
 * One main event channel on IRC will support our 2-hour synchronous discussion.
 * Participants will use separate channels for ongoing communication
 * Participants may use any channels they want, but public logs of technical discussion are expected
