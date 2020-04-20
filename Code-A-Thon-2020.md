@@ -1,5 +1,7 @@
 The Web Payments WG had to cancel its 1-2 April 2020 code-a-thon in Dublin. We propose below to hold a virtual code-a-thon **26-28 May 2020**.
 
+**Status**: This is a draft for discussion only
+
 # Goal
 
 Our goal is for participants to demonstrate through code that Payment Request, Payment Handler, and related APIs may be used to create compelling checkout experiences for a variety of payment method and authentication flows.
