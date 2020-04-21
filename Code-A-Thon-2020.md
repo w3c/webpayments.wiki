@@ -16,7 +16,7 @@ Our goal is for participants to demonstrate through code that Payment Request, P
 All times below are US Pacific (UTC).
 
 * 26 May: 9am (4pm) - 11am (6pm) : Ideation 
-  * As a way to help participants self-organize into topics of interest, we propose that people suggest topics via short lightning talks (3-5 minutes).
+  * As a way to help participants self-organize into topics of interest, participants will suggest topics via short lightning talks (3-5 minutes).
 * 27 May: 9am (4pm) - 11am (6pm) : Progress, challenges, questions
 * 28 May: 9am (4pm) - 11am (6pm) : Progress, challenges, questions
 
