@@ -1,6 +1,6 @@
 The Web Payments WG had to cancel its 1-2 April 2020 code-a-thon in Dublin. We propose below to hold a virtual code-a-thon **26-28 May 2020**.
 
-**Status**: This is a draft for discussion only
+**Status**: This is a draft for discussion only. The meeting dates are **not final**.
 
 # Goal
 
