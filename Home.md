@@ -43,13 +43,13 @@ A Card Payment Security Task Force is looking at a number of topics together.
 
 The group anticipates the following:
 
-* Payment Request API: Recommendation by Q1 2019.
-* Payment Method Identifiers: Recommendation by Q1 2019.
-* Basic Card Payment: May finalize when PR API advances to Recommendation.
-* Payment Handler API: Candidate Recommendation by Q4 2019
-* Payment Method Manifest: Candidate Recommendation by Q4 2019
-* Tokenized Card Payment: 2019
-* Encryption: 2019
+* Payment Request API: Recommendation by Q4 2020.
+* Payment Method Identifiers: Recommendation by Q4 2020.
+* Basic Card Payment: Stable; will become a Note.
+* Payment Handler API: Candidate Recommendation by Q4 2020
+* Payment Method Manifest: Candidate Recommendation by Q4 2020
+* Tokenized Card Payment: FPWD by Q3 2020.
+
 
 # Goals
 The Web Payments WG is committed to deliver technical specifications that cover three main areas:
