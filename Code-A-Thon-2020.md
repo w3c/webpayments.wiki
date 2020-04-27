@@ -23,9 +23,8 @@ All times below are US Pacific (UTC).
 # Logistics
 
 * We expect to use video conferencing for the scheduled agenda sessions.
-* One main event channel on IRC will support our 2-hour synchronous discussion.
-* Participants will use separate channels for ongoing communication. Participants can synchronize (e.g., via videoconferencing) as the need arises.
-* Participants may use any channels they want (e.g., Slack or IRC), but public logs of technical discussion are expected
+* We will use one main instant messaging platform (e.g., IRC or Slack) for synchronous sessions and for ongoing availability.
+* Participants may use any channels they want (e.g., Slack or IRC) for their projects, but public logs of technical discussion are expected
 
 # Initial Topic Ideas for Ideation
 
