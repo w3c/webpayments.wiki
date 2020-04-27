@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [30 Apr teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200430)
+- [26-28 May code-a-thon](https://github.com/w3c/webpayments/wiki/Code-A-Thon-2020)
 - 29-30 Oct: Anticipated meeting during TPAC 2020
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
