@@ -34,7 +34,6 @@ All times below are US Pacific (UTC).
 * Chrome: payment app selector user interface in the browser. In other words, the sheet is reduced to a selector.
 * Chrome: Preferred payment handler.
 * Chrome: Minimal UX payment handler
-* Chrome: Payment handler that installs another payment handler or hands execution to another payment handler.
 * Chrome: How to store authentication results for future reference from a payment handler (and/or embedded iframe). For example, some identity information stored in indexDB.
 * Ian: ShowCheckoutButtons. Addresses privacy issues; let's user select a payment handler first, before merchant calls PR API. Merchants could control color palette of the selector (or other customizations such as the name of the primary action button).
 * Chrome: Show UX when the merchant calls PR API (like microphone icon used to show that mic is active). Click on the icon to set the default payment handler for the site.
