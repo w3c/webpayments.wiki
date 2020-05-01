@@ -46,6 +46,7 @@ All times below are US Pacific (UTC).
 * Bill Pay
 * Making donations easier
 * Mobile money
+* Creating a good-looking demo to show off the APIs.
 
 # Preparation Calendar
 
