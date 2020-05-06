@@ -50,10 +50,10 @@ All times below are US Pacific (UTC).
 
 # Preparation Calendar
 
-30 April: Discuss with WPWG. Start outreach to participants.
-14 May: Detailed description available
-26-28 May: Code-a-thon
+* 30 April: Discuss with WPWG. Start outreach to participants.
+* 14 May: Detailed description available
+* 26-28 May: Code-a-thon
 
 # Resources
-
+* [Web-based Payment Handler Starter Kit](https://docs.google.com/document/d/12dXArNEw5UTQvvhJmNl0zBIOt4E_YqHbXesaw4RIF1I/edit#heading=h.gjdgxs)
 * What can we learn from [Covid-19 Global Hackathon](https://covid-global-hackathon.devpost.com/)?
