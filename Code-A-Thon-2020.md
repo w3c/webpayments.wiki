@@ -23,7 +23,7 @@ All times below are US Pacific (UTC).
 
 * [Calendar invitation](http://www.w3.org/2020/05/codeathon.ics) (requires Member access).
 * We expect to use video conferencing for the scheduled agenda sessions.
-* We will use one main instant messaging platform (e.g., IRC or Slack) for synchronous sessions. We encourage all participants to hang out there and use it.
+* We will use IRC for synchronous sessions (irc.w3.org in #wpwg-code). We encourage all participants to hang out there and use it.
 * Participants may use any channels they want (e.g., Slack or IRC) for their projects, but public logs of technical discussion are expected.
 
 # Initial Topic Ideas for Ideation
