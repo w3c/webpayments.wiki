@@ -7,8 +7,8 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [11 June teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200611)
 - [26-28 May code-a-thon](https://github.com/w3c/webpayments/wiki/Code-A-Thon-2020)
+- [11 June teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200611)
 - 29-30 Oct: TPAC 2020 (in discussion)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
