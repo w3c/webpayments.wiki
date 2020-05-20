@@ -12,6 +12,7 @@
 * A [joint task force with the Web Authentication WG](https://github.com/w3c/webauthn-pay/wiki) meets every other Wednesday (starting 13 Nov 2019).
    * [Calendar invitation for joint task force of WebAuthn and WPWG](http://www.w3.org/2019/11/sectf.ics)
    * The task force meets on #webauthn-pay on irc.w3.org. 
+   * [public-webauthn-pay archive](https://lists.w3.org/Archives/Public/public-webauthn-pay/)
 * A task force on payment handlers that meets approximately weekly on Tuesdays. Contact Ian Jacobs for information.
 
 ## Meeting policies
