@@ -46,6 +46,9 @@ All times below are US Pacific (UTC).
 * Making donations easier
 * Mobile money
 * Creating a good-looking demo to show off the APIs.
+* Entersekt: Fast Checkout”: E-commerce Push Provisioning (mobile)
+2. Entersekt: “Pay using QR”: QR Inside a Payment Handler
+
 
 # Resources
 * [Web-based Payment Handler Starter Kit](https://docs.google.com/document/d/12dXArNEw5UTQvvhJmNl0zBIOt4E_YqHbXesaw4RIF1I/edit#heading=h.gjdgxs)
