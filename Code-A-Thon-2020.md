@@ -47,7 +47,7 @@ All times below are US Pacific (UTC).
 * Mobile money
 * Creating a good-looking demo to show off the APIs.
 * Entersekt: Fast Checkout”: E-commerce Push Provisioning (mobile)
-2. Entersekt: “Pay using QR”: QR Inside a Payment Handler
+* Entersekt: “Pay using QR”: QR Inside a Payment Handler
 
 
 # Resources
