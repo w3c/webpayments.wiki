@@ -1,4 +1,9 @@
-The Web Payments WG had to cancel its 1-2 April 2020 code-a-thon in Dublin. We will hold a virtual code-a-thon on **26-28 May 2020**.
+The Web Payments WG had to cancel its 1-2 April 2020 code-a-thon in Dublin. The WPWG held a virtual code-a-thon on **26-28 May 2020**.
+
+Minutes:
+ * [26 May](https://www.w3.org/2020/05/26-wpwg-code-minutes.html)
+ * [27 May](https://www.w3.org/2020/05/27-wpwg-code-minutes.html)
+ * [28 May](https://www.w3.org/2020/05/28-wpwg-code-minutes.html)
 
 # Goal
 
