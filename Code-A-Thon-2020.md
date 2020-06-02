@@ -58,4 +58,3 @@ All times below are US Pacific (UTC).
 # Resources
 * [Web-based Payment Handler Starter Kit](https://docs.google.com/document/d/12dXArNEw5UTQvvhJmNl0zBIOt4E_YqHbXesaw4RIF1I/edit#heading=h.gjdgxs)
 * [How to FIDO](https://lists.w3.org/Archives/Public/public-webauthn/2020May/att-0015/How-to-FIDO-2020-04-07.pdf)
-* What can we learn from [Covid-19 Global Hackathon](https://covid-global-hackathon.devpost.com/)?
