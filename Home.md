@@ -16,28 +16,18 @@ Questions? Contact Ian Jacobs &lt;ij@w3.org&gt;.
 
 ## In Development but Not Yet Formally Taken Up
 
-### Card Payment Security
-
-A Card Payment Security Task Force is looking at a number of topics together.
-
-* [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. See the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
-* [Payment Method Encryption](https://w3c.github.io/webpayments-crypto/). See the the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
-* [3D Secure](https://github.com/w3c/3ds/wiki); see early draft of [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html).
 * [Secure Remote Commerce (SRC)](https://github.com/w3c/src/wiki)
-
-### Credit Transfers
-
-* [Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
-
-### Other 
-
-* See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 
 ## No Longer In Development
 
+* [Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
+* [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. See the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
+* [Payment Method Encryption](https://w3c.github.io/webpayments-crypto/). See the the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
+* [3D Secure](https://github.com/w3c/3ds/wiki); see early draft of [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html).
 * A [Web Payments Overview](https://w3c.github.io/webpayments-overview/) describes the Web Payments Working Group view of its work.
 * [Web Payments HTTP API 1.0](https://w3c.github.io/webpayments-http-api/) and [Web Payments HTTP Messages 1.0](https://w3c.github.io/webpayments-http-messages/) which describe how to initiate payments outside of a browser.
   * Issues lists for [HTTP API](https://github.com/w3c/webpayments-http-api/issues) and [Messages](https://github.com/w3c/webpayments-http-messages/issues)
+* See [additional proposals not yet taken up by the WG](https://github.com/w3c/webpayments/tree/gh-pages/proposals).
 
 # Milestones
 
