@@ -28,6 +28,7 @@
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
 ## Previous meetings
+* [11 June](https://www.w3.org/2020/06/11-wpwg-minutes)
 * [26-28 May Code-a-Thon](https://github.com/w3c/webpayments/wiki/Code-A-Thon-2020)
 * [14 May](https://www.w3.org/2020/05/14-wpwg-minutes)
 * [30 Apr](https://www.w3.org/2020/04/30-wpwg-minutes), [16 Apr](https://www.w3.org/2020/04/16-wpwg-minutes.html)
