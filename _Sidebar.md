@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [9 July teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200709)
+- [23 July teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20200723)
 - 29-30 Oct: TPAC 2020 (in discussion)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
