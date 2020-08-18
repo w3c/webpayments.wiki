@@ -30,7 +30,7 @@ Other considerations:
 
 ## Payment Request 1.0 advances to Proposed Recommendation
 
-**Note**: At the [31 October 2012 WPWG teleconference](https://www.w3.org/2019/10/31-wpwg-minutes.html#item03) we discussed delaying the advance to Proposed Recommendation to get more adoption first.
+**Note**: At the [31 October 2019 WPWG teleconference](https://www.w3.org/2019/10/31-wpwg-minutes.html#item03) we discussed delaying the advance to Proposed Recommendation to get more adoption first.
 
 <table border="">
 
