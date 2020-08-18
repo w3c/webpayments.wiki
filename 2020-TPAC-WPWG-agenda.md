@@ -1,0 +1,25 @@
+# Proposed Timing
+* We propose re-using the format we used for the "remote face to face" we held at the end of March
+* Four 2-hour sessions spread over four days: Monday 19 October, Tuesday 20 October, Wednesday 21 October, Thursday 23 October
+* Time of day: 15h00-17h00 UTC (which is 8-10am PDT, 4pm-6pm BST)
+
+# Logistics
+* Zoom or webex?
+    * implications for minutes/queue etc
+
+# Content 
+* Update on REC track deliverables
+* Moderated content panels
+* Web authentication/Secure Payment confirmation experimentation
+* Secure Remote Commerce
+
+# Attendees
+## Guests
+
+# Agendas
+## Session 1
+## Session 2
+## Session 3
+## Session 4
+
+# Other TODOs
