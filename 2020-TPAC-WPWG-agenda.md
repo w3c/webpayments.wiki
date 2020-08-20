@@ -22,4 +22,6 @@
 ## Session 3
 ## Session 4
 
+Proposed: updates from the ecosystem, e.g., web monetization, open banking, real-time payments, etc.
+
 # Other TODOs
