@@ -1,3 +1,5 @@
+This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](https://www.w3.org/2020/10/TPAC/)
+
 # Proposed Timing
 * We propose re-using the format we used for the "remote face to face" we held at the end of March
 * Four 2-hour sessions spread over four days: Monday 19 October, Tuesday 20 October, Wednesday 21 October, Thursday 23 October
