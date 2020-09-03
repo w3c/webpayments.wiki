@@ -10,10 +10,10 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
     * implications for minutes/queue etc
 
 # Content 
-* Update on REC track deliverables
+* Update on REC track deliverables (Ian)
    * Adoption?
 * Moderated content panels
-* Web authentication/Secure Payment confirmation experimentation
+* Web authentication/Secure Payment confirmation experimentation (Danyao)
    * Transaction Confirmation
 * Web Authn WG update
    * Authentication on a separate device (e.g., via mobile when doing desktop). QR auth? Ping Adam Langley?
