@@ -17,6 +17,7 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 * Web Authn WG update
 * Secure Remote Commerce
 * Non-card payment use cases (Adam Solove, 30mins confirmed)
+* Latest in QR-based payments. Alipay, PayPal, EMVCo. Ian to work with Gerhard on this.
 * Demos?
 
 # Attendees
