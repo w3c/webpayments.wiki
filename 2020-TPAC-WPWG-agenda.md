@@ -11,6 +11,7 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 
 # Content 
 * Update on REC track deliverables
+   * Adoption?
 * Moderated content panels
 * Web authentication/Secure Payment confirmation experimentation
    * Transaction Confirmation
