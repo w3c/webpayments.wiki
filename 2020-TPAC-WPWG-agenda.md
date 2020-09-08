@@ -1,6 +1,6 @@
 This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](https://www.w3.org/2020/10/TPAC/)
 
-* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2020/) is open. Please note: due to a limitation in this year's registration form, if you plan to attend more than one group meeting (e.g., WPSIG and WPWG), please choose one with a radio button and the other(s) with the checkbox ("with chair permission"). Contact Ian if you have any questions.
+* [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2020/) is open for group participants. Please note: due to a limitation in this year's registration form, if you plan to attend more than one group meeting (e.g., WPSIG and WPWG), please choose one with a radio button and the other(s) with the checkbox ("with chair permission"). Contact Ian if you have any questions.
 
 
 # Timing
