@@ -8,7 +8,7 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 * Time of day: 15h00-17h00 UTC (which is 8-10am PDT, 4pm-6pm BST)
 
 # Logistics
-* Based on 3 September discussion, we will use WebEx
+* [WebEx information](http://www.w3.org/2020/10/wpwg-202010.ics) (Member-only)
 
 # Content 
 * Update on REC track deliverables (Ian)
