@@ -9,6 +9,7 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 
 # Logistics
 * [WebEx information](http://www.w3.org/2020/10/wpwg-202010.ics) (Member-only)
+* irc.w3.org in #wpwg
 
 # Content 
 * Update on REC track deliverables (Ian)
