@@ -18,7 +18,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 
 ## 19 October
 
-* 11:00-11:15: Welcome and agenda review. 
+* 11:00-11:15: Welcome and agenda review. (Nick Telford-Reed)
 * 11:15-12:00: Payment Request API plan
    * Status of 1.0, handling feature requests moving forward, implementation status
 * 12:00-13:00: Secure Payment Confirmation (Danyao Wang)
