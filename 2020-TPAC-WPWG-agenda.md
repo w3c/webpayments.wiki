@@ -25,13 +25,15 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 ## 20 October
 
 * 11:00-12:00: Web Payments Architecture
+   * Adding instruments to SPC, role of payment apps, etc.
 * 12:00-13:00: Card Payment Security
+   * Status of experimentation with proposed architecture, impact of SPC on SRC thinking, etc.
 
 ## 21 October
 
 * 11:00-11:30: Non-Card Payment Flows (Adam Solove)
-* 11:30-12:30: QR Codes
-* 12:30-13:00: Web Authentication update
+* 11:30-12:30: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020)
+* 12:30-13:00: Web Authentication WG joint discussion
 
 ## 22 October
 
