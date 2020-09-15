@@ -21,7 +21,8 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:00-11:15: Welcome and agenda review. 
 * 11:15-12:00: Payment Request API plan
    * Status of 1.0, handling feature requests moving forward, implementation status
-* 12:00-13:00: Secure Payment Confirmation 
+* 12:00-13:00: Secure Payment Confirmation (Danyao Wang)
+   * Pilot status, transaction confirmation, issues encountered
 
 ## 20 October
 
@@ -33,8 +34,9 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 ## 21 October
 
 * 11:00-11:30: Non-Card Payment Flows (Adam Solove)
-* 11:30-12:30: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020)
+* 11:30-12:30: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).  (Ian to work with Danyao, Gerhard, Clinton, ChristinaH, AdrianHB on this.)
 * 12:30-13:00: Web Authentication WG joint discussion
+  * News from Web Authentication WG, questions about authentication on a separate device (e.g., via mobile when doing desktop)
 
 ## 22 October
 
@@ -42,19 +44,6 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:30-12:00: Web Monetization (Adrian Hope-Bailie)
 * 12:00-12:30: Real-time payments
 * 12:30-13:00: Wrap up
-
-# Content 
-* Update on REC track deliverables (Ian)
-   * Adoption?
-* Moderated content panels
-* Web authentication/Secure Payment confirmation experimentation (Danyao)
-   * Transaction Confirmation
-* Web Authn WG update
-   * Authentication on a separate device (e.g., via mobile when doing desktop). QR auth? Ping Adam Langley?
-* Secure Remote Commerce
-* Non-card payment use cases (Adam Solove, 30mins confirmed)
-* Latest in QR-based payments (see [draft discussion points](https://github.com/w3c/webpayments/wiki/QR_2020)). (Ian to work with Danyao, Gerhard, Clinton, ChristinaH, AdrianHB on this.). (60 minutes likely)
-* Demos?
 
 # Other TODOs
 
