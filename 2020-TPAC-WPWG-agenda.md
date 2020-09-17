@@ -22,13 +22,15 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:15-12:00: Payment Request API plan
    * Status of 1.0, handling feature requests moving forward, implementation status
 * 12:00-13:00: Secure Payment Confirmation (Danyao Wang)
-   * Pilot status, transaction confirmation, issues encountered
-   * Can we get a demo of Stripe flow?
+   * Demo, pilot status, transaction confirmation
+   * Browser implementation interest
+   * Questionnaire feedback
 
 ## 20 October
 
 * 11:00-12:00: Web Payments Architecture
    * Adding instruments to SPC, role of payment apps, etc.
+   * What's achievable in 2020 and then afterwards
 * 12:00-13:00: Card Payment Security
    * Status of experimentation with proposed architecture, impact of SPC on SRC thinking, etc.
 
