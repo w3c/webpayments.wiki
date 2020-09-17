@@ -23,6 +23,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
    * Status of 1.0, handling feature requests moving forward, implementation status
 * 12:00-13:00: Secure Payment Confirmation (Danyao Wang)
    * Pilot status, transaction confirmation, issues encountered
+   * Can we get a demo of Stripe flow?
 
 ## 20 October
 
