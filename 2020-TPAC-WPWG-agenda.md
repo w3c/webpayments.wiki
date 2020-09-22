@@ -36,10 +36,10 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 
 ## 21 October
 
-* 11:00-11:30: Non-Card Payment Flows (Adam Solove)
-* 11:30-12:30: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).  (Ian to work with Danyao, Gerhard, Clinton, ChristinaH, AdrianHB on this.)
+* 11:00-12:00: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).  (Ian to work with Danyao, Gerhard, Clinton, ChristinaH, AdrianHB on this.)
   * EMVCo use cases (Bastien Latge)
   * China Union Pay use cases (TBD)
+* 12:00-12:30: Non-Card Payment Flows (Adam Solove)
 * 12:30-13:00: Web Authentication WG joint discussion
   * News from Web Authentication WG, questions about authentication on a separate device (e.g., via mobile when doing desktop)
 
