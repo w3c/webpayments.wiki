@@ -59,3 +59,6 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 # Attendees
 
 In addition to [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG), these guests:
+
+* Berlin Group
+* Herve Robache, STET
