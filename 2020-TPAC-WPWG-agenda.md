@@ -47,6 +47,9 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 ## 22 October
 
 * 11:00-11:30: Open Banking Update
+  * STET (Herve Robache)
+  * ISO 20022 (Vincent Kuntz)
+  * Berlin Group
 * 11:30-12:00: Web Monetization (Adrian Hope-Bailie)
 * 12:00-12:30: Real-time payments (RTP) and registration for bill pay (Dave Fortney)
 * 12:30-13:00: Wrap up
