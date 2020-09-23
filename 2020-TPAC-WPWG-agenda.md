@@ -39,6 +39,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:00-12:00: [QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).  (Ian to work with Danyao, Gerhard, Clinton, ChristinaH, AdrianHB on this.)
   * EMVCo use cases (Bastien Latge)
   * China Union Pay use cases (TBD)
+  * Entersekt (Gerhard Oosthuizen)
 * 12:00-12:30: Non-Card Payment Flows (Adam Solove)
 * 12:30-13:00: Web Authentication WG joint discussion
   * News from Web Authentication WG, questions about authentication on a separate device (e.g., via mobile when doing desktop)
