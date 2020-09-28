@@ -42,7 +42,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
   * Entersekt (Gerhard Oosthuizen)
 * 12:00-12:30: Non-Card Payment Flows (Adam Solove)
 * 12:30-13:00: Web Authentication WG joint discussion
-  * News from Web Authentication WG, questions about authentication on a separate device (e.g., via mobile when doing desktop)
+  * News from Web Authentication WG
 
 ## 22 October
 
