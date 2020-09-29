@@ -42,8 +42,8 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
   * Entersekt (Gerhard Oosthuizen)
   * European Payments Council on Mobile Initiated SEPA Credit Transfers (Marijke De Soete)
 * 12:00-12:30: Non-Card Payment Flows (Adam Solove)
-* 12:30-13:00: Web Authentication WG joint discussion
-  * News from Web Authentication WG
+* 12:30-13:00: Web Authentication WG joint discussion (John Fontana)
+  * News from Web Authentication WG, milestones
 
 ## 22 October
 
