@@ -56,6 +56,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 12:30-13:00: Wrap up
   * Prioritization for next year
   * Implementer perspectives (resources, priorities, interoperability with native features)
+  * Engagement with new Merchant Business Group
 
 # Other TODOs
 
