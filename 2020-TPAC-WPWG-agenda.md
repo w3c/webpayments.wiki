@@ -18,8 +18,9 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 
 ## 19 October
 
-* 11:00-11:30: Welcome, socializing, and agenda review. (Nick Telford-Reed)
-* 11:30-12:00: Payment Request API plan (Ian)
+* 11:00-11:20: Welcome, socializing, and agenda review. (Nick Telford-Reed)
+* 11:20-11:40: Framing the agenda (Ian)
+* 11:40-12:00: Payment Request API (Ian)
    * Status of 1.0, handling feature requests moving forward, implementation status
 * 12:00-13:00: [Secure Payment Confirmation](https://github.com/rsolomakhin/secure-payment-confirmation) (Danyao Wang and Benjamin Tidor)
    * Demo, pilot status, transaction confirmation
