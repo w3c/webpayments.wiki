@@ -29,7 +29,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 ## 20 October
 
 * 11:00-12:00: Web Payments Architecture
-   * Adding instruments to SPC, role of payment apps, etc.
+   * Adding instruments to SPC, role of payment apps, etc.; see [draft architectural proposal](https://github.com/w3c/webpayments/blob/gh-pages/proposals/arch2020.md)
    * What's achievable in 2020 and then afterwards
 * 12:00-13:00: Card Payment Security
    * Status of experimentation with proposed architecture, impact of SPC on SRC thinking, etc.
