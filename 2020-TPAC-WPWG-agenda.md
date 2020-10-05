@@ -55,7 +55,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 12:00-12:30: Real-time payments (RTP) and registration for bill pay (Dave Fortney)
 * 12:30-13:00: Wrap up
   * Prioritization for next year
-  * Implementer perspectives (resources, priorities, interoperability with native features)
+  * Implementer perspectives (resources, priorities, interoperability with native features such as Chrome tap-to-pay)
   * Engagement with new Merchant Business Group
 
 # Other TODOs
