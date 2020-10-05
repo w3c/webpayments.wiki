@@ -53,7 +53,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
   * Berlin Group
 * 11:30-12:00: Web Monetization (Adrian Hope-Bailie)
 * 12:00-12:30: Real-time payments (RTP) and registration for bill pay (Dave Fortney)
-* 12:30-13:00: Wrap up
+* 12:30-13:00: Next Steps
   * Prioritization for next year
   * Implementer perspectives (resources, priorities, interoperability with native features such as Chrome tap-to-pay, [privacy changes in browsers and impact on payments](https://docs.google.com/document/d/1wetV2oVjYvBU-tD0nF_FiUsynXp17oXuvCm3O8Sv3y4/edit))
   * Engagement with new Merchant Business Group
