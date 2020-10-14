@@ -57,6 +57,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
   * Prioritization for next year
   * Implementer perspectives (resources, priorities, interoperability with native features such as Chrome tap-to-pay, [privacy changes in browsers and impact on payments](https://docs.google.com/document/d/1wetV2oVjYvBU-tD0nF_FiUsynXp17oXuvCm3O8Sv3y4/edit))
   * Engagement with new Merchant Business Group
+  * Next teleconference: Proposed to cancel 29 October and meet 12 November.
 
 # Attendees
 
