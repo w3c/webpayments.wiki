@@ -72,3 +72,4 @@ In addition to [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC202
 * Ciciley Nelson
 * Sumantro Das (1800FLOWERS.com)
 * Stephanie Rieger (Yiibu) (Day 4)
+* Chris Wood
