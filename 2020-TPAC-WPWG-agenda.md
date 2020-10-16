@@ -33,6 +33,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
    * What's achievable in 2020 and then afterwards
 * 12:00-13:00: Card Payment Security
    * Status of experimentation with proposed architecture, impact of SPC on SRC thinking, what would be the pros and cons of an implementation of SRC that does not use payment handlers?
+   * Demo (20 minutes)
 
 ## 21 October
 
