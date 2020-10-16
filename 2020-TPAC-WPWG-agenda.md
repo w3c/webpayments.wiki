@@ -21,7 +21,9 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:00-11:20: Welcome, socializing, and agenda review. (Nick Telford-Reed)
 * 11:20-11:40: [Background to the agenda](https://www.w3.org/2020/Talks/ij_wpwg_202008/index.html) (Ian)
 * 11:40-12:00: Payment Request API (Ian)
-   * Status of 1.0, handling feature requests moving forward, implementation status
+   * [Call for Consensus](https://lists.w3.org/Archives/Public/public-payments-wg/2020Oct/0006.html) to start to advance toward Recommendation (via CR) until 26 October.
+   * [Timeline](https://github.com/w3c/payment-request/wiki/REC_2020_Plan)
+   * Handling requests moving forward
 * 12:00-13:00: [Secure Payment Confirmation](https://github.com/rsolomakhin/secure-payment-confirmation) (Danyao Wang and Benjamin Tidor)
    * Demo, pilot status, transaction confirmation
    * Browser implementation interest
