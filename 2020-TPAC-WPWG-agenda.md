@@ -3,10 +3,8 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 * [Registration](https://www.w3.org/2002/09/wbs/35125/TPAC2020/) is open for group participants; see [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG). Please note: due to a limitation in this year's registration form, if you plan to attend more than one group meeting (e.g., WPSIG and WPWG), please choose one with a radio button and the other(s) as an observer with the checkbox ("with Chair's agreement"). Contact Ian if you have any questions.
 * **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
 
-
-# Timing
-* Four 2-hour sessions spread over four days: Monday 19 October, Tuesday 20 October, Wednesday 21 October, Thursday 22 October
-* Time of day: 15h00-17h00 UTC (which is 8-10am PDT, 4pm-6pm BST)
+# Minutes
+* [19 October](https://www.w3.org/2020/10/19-wpwg-minutes.html)
 
 # Logistics
 * [WebEx information](http://www.w3.org/2020/10/wpwg-202010.ics) (Member-only)
@@ -14,7 +12,7 @@ This is the WPWG agenda for a virtual meeting held as part of W3C's [TPAC 2020](
 
 # Agenda
 
-This is a DRAFT agenda; times may change. Times below shown are ET. 
+This is a DRAFT agenda; times may change. Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
 
 ## 19 October
 
