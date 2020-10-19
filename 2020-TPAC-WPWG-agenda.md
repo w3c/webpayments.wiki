@@ -21,6 +21,7 @@ This is a DRAFT agenda; times may change. Times below shown are ET.
 * 11:00-11:20: Welcome, socializing (Nick Telford-Reed)
 * 11:20-11:40: [Background to the agenda](https://www.w3.org/2020/Talks/ij_wpwg_202008/index.html) (Ian)
 * 11:40-12:40: [Secure Payment Confirmation](https://github.com/rsolomakhin/secure-payment-confirmation) (Danyao Wang and Benjamin Tidor)
+   * [Slides](http://www.w3.org/2020/Talks/spc-20201019.pdf)
    * Demo, pilot status, transaction confirmation
    * Browser implementation interest
 * 12:40-13:00: Payment Request API (Ian)
