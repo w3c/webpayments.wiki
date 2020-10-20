@@ -75,3 +75,5 @@ In addition to [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC202
 * Sumantro Das (1800FLOWERS.com)
 * Stephanie Rieger (Yiibu) (Day 3 & 4)
 * Chris Wood
+* Crystal Duan (Union Pay)
+* Yuejing Yang (Union Pay)
