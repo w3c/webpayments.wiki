@@ -25,7 +25,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
    * Browser implementation interest
 * 12:40-13:00: Payment Request API (Ian)
    * [Call for Consensus](https://lists.w3.org/Archives/Public/public-payments-wg/2020Oct/0006.html) to start to advance toward Recommendation (via CR) until 26 October.
-   * [Timeline](https://github.com/w3c/payment-request/wiki/REC_2020_Plan)
+   * [Optimistic Timeline](https://github.com/w3c/payment-request/wiki/REC_2020_Plan)
    * Handling [issues](https://github.com/w3c/payment-request/issues/) moving forward
 
 ## 20 October
