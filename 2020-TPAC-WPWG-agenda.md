@@ -68,11 +68,6 @@ In addition to [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC202
 
 * Berlin Group
 * Herve Robache, STET
-* Anne Pouillard, Worldline
-* Olivier Maas, Worldline
-* Jean-Michel Girard, Worldline
-* Squarespace
-* Ciciley Nelson
 * Sumantro Das (1800FLOWERS.com)
 * Stephanie Rieger (Yiibu) (Day 3 & 4)
 * Chris Wood
