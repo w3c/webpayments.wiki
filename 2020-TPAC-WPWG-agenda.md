@@ -39,12 +39,11 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 21 October
 
-* 11:00-12:15: [Payments use cases involving QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).
+* 11:00-12:30: [Payments use cases involving QR Codes](https://github.com/w3c/webpayments/wiki/QR_2020).
   * [EMVCo use cases](http://www.w3.org/2020/Talks/emvco-qr-20201021.pdf) (Bastien Latge). Will cover specifications for Consumer Presented Mode (CPM) and Merchant Presented Mode (MPM), and focus on the latter.
   * China Union Pay use cases (Crystal Duan and Yuejing Yang)
   * European Payments Council on Mobile Initiated SEPA Credit Transfers (Marijke De Soete)
   * Entersekt Perspectives (Gerhard Oosthuizen)
-* 12:15-12:30: (Open)
 * 12:30-13:00: Web Authentication WG joint discussion (John Fontana)
   * News from Web Authentication WG, milestones
 
