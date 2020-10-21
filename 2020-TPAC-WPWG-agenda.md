@@ -42,7 +42,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * [EMVCo use cases](http://www.w3.org/2020/Talks/emvco-qr-20201021.pdf) (Bastien Latge). Will cover specifications for Consumer Presented Mode (CPM) and Merchant Presented Mode (MPM), and focus on the latter.
   * China Union Pay use cases (Crystal Duan and Yuejing Yang)
   * European Payments Council on Mobile Initiated SEPA Credit Transfers (Marijke De Soete)
-  * Entersekt (Gerhard Oosthuizen)
+  * Entersekt Perspectives (Gerhard Oosthuizen)
 * 12:00-12:30: (Open)
 * 12:30-13:00: Web Authentication WG joint discussion (John Fontana)
   * News from Web Authentication WG, milestones
