@@ -6,6 +6,7 @@ This is the WPWG agenda for a virtual meeting held 19-22 October as part of W3C'
 * [21 October](https://www.w3.org/2020/10/21-wpwg-minutes.html)
 
 # Logistics
+* [Who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG)
 * [WebEx information](http://www.w3.org/2020/10/wpwg-202010.ics) (Member-only)
 * irc.w3.org in #wpwg
 
@@ -60,15 +61,3 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Implementer perspectives (resources, priorities, interoperability with native features such as Chrome tap-to-pay, [privacy changes in browsers and impact on payments](https://docs.google.com/document/d/1wetV2oVjYvBU-tD0nF_FiUsynXp17oXuvCm3O8Sv3y4/edit))
   * Engagement with new Merchant Business Group
   * Next teleconference: Proposed to cancel 29 October and meet 12 November.
-
-# Attendees
-
-In addition to [who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG), these guests:
-
-* Berlin Group
-* Herve Robache, STET
-* Sumantro Das (1800FLOWERS.com)
-* Stephanie Rieger (Yiibu) (Day 3 & 4)
-* Chris Wood
-* Crystal Duan (Union Pay)
-* Yuejing Yang (Union Pay)
