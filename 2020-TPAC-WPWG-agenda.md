@@ -4,6 +4,7 @@ This is the WPWG agenda for a virtual meeting held 19-22 October as part of W3C'
 * [19 October](https://www.w3.org/2020/10/19-wpwg-minutes.html)
 * [20 October](https://www.w3.org/2020/10/20-wpwg-minutes.html)
 * [21 October](https://www.w3.org/2020/10/21-wpwg-minutes.html)
+* [22 October](https://www.w3.org/2020/10/22-wpwg-minutes.html)
 
 # Logistics
 * [Who has registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG)
