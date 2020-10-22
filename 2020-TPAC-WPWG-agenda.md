@@ -51,9 +51,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## 22 October
 
 * 11:00-11:30: Open Banking Update
-  * STET (Herve Robache)
-  * ISO 20022 (Vincent Kuntz)
-  * Berlin Group
+  * STET (Hervé Robache)
+  * Berlin Group (Ortwin Scheja)
 * 11:30-12:00: Web Monetization (Adrian Hope-Bailie)
 * 12:00-12:30: Real-time payments (RTP) and registration for bill pay (Dave Fortney)
 * 12:30-13:00: Next Steps
