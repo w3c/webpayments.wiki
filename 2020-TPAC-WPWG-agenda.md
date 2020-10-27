@@ -8,8 +8,6 @@ This is the WPWG agenda for a virtual meeting held 19-22 October as part of W3C'
 
 # Logistics
 * [Who registered](https://www.w3.org/2002/09/wbs/35125/TPAC2020/registrants#WPAYWG)
-* [WebEx information](http://www.w3.org/2020/10/wpwg-202010.ics) (Member-only)
-* irc.w3.org in #wpwg
 
 # Agenda
 
