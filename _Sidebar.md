@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [12 November teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20201112)
+- [10 December teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20201210)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
