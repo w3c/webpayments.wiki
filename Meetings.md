@@ -5,7 +5,7 @@
    * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
    * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](http://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
-* The Card Payment Security Task Force meets every other Wednesday from 11:00-noon ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
+* **This group is on hiatus!** The Card Payment Security Task Force met every other Wednesday from 11:00-noon ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
    * [Calendar invitation for Card Payment Security TF](http://www.w3.org/2018/11/cps.ics) (Member-only information).
    * The task force meets on #wpwg on irc.w3.org. 
    * Note that this task force was created by merging the Tokenization and 3DS Task forces. Their GitHub repos remain available: [Tokenized Card Repo](https://github.com/w3c/webpayments-methods-tokenization/wiki) and [3DS Repo](https://github.com/w3c/3ds/wiki)
