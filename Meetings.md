@@ -28,6 +28,7 @@
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
 ## Previous meetings
+* [21 January 2021](https://www.w3.org/2021/01/21-wpwg-minutes)
 * [10 December](https://www.w3.org/2020/12/10-wpwg-minutes)
 * [12 November](https://www.w3.org/2020/11/12-wpwg-minutes)
 * 19-22 October: [Agenda](https://github.com/w3c/webpayments/wiki/2020-TPAC-WPWG-agenda), [22 Oct](https://www.w3.org/2020/10/22-wpwg-minutes.html), [21 Oct](https://www.w3.org/2020/10/21-wpwg-minutes.html), [20 Oct](https://www.w3.org/2020/10/20-wpwg-minutes.html), [19 Oct](https://www.w3.org/2020/10/19-wpwg-minutes.html)
