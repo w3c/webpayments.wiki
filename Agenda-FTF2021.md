@@ -6,6 +6,7 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
    * SPC and open banking
 * Privacy
    * Chrome research on browser changes related to privacy and payment flows
+   * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 * Web Authentication
    * Level 2 to Rec status?
    * New features in Level 3?
