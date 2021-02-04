@@ -1,7 +1,9 @@
 This is a placeholder for an agenda for a WPWG meeting in late March / early April 2021, possibly 29 March - 2 April.
 
 # Candidate items
-* Payment Request API status
+* Payment Request API
+   * V1 status
+   * Next version features
 * Secure Payment Confirmation
    * Draft specification
    * SPC and open banking
