@@ -13,4 +13,4 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
    * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 * Web Authentication
    * Level 2 to Rec status?
-   * New features in Level 3?
+   * New features in Level 3 (e.g., key recovery)
