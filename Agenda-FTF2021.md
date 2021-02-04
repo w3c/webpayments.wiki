@@ -14,3 +14,4 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
 * Web Authentication
    * Level 2 to Rec status?
    * New features in Level 3 (e.g., key recovery)
+* Merchant Business Group use cases (NickTR)
