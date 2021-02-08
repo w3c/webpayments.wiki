@@ -8,6 +8,8 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
    * Draft specification
    * SPC and open banking
    * Frictionless flow
+      * Risk assessment use cases
+      * Low value payments use cases (e.g., Web Monetization)
    * Possible demo of something similar by Worldline
 * Privacy
    * Chrome research on browser changes related to privacy and payment flows
