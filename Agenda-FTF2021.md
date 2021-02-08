@@ -3,7 +3,11 @@ This is the agenda of a WPWG meeting: 9 March - 1 April.
 * Registration
 * Call in logistics
 
-# Candidate items
+# Daily Agenda
+
+Coming soon
+
+# Candidate agenda items
 * Payment Request API
    * V1 status
    * Next version features
