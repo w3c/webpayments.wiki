@@ -1,6 +1,6 @@
 This is the agenda of a WPWG meeting: 9 March - 1 April.
 
-* Registration
+* [Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/). Please register to help us manage attendance. 
 * [Call in logistics](http://www.w3.org/2021/02/wpwg-remote-2021.ics). Requires a W3C Member account.
 
 # Daily Agenda
