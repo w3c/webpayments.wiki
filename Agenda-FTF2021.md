@@ -1,4 +1,7 @@
-This is a placeholder for an agenda for a WPWG meeting in late March / early April 2021, possibly 29 March - 1 April.
+This is the agenda of a WPWG meeting: 9 March - 1 April.
+
+* Registration
+* Call in logistics
 
 # Candidate items
 * Payment Request API
