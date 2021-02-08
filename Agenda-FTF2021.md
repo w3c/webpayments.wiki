@@ -11,7 +11,7 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
    * Frictionless / Risk assessment use cases
    * Possible demo of something similar by Worldline
 * Payment Apps
-  * Frictionless use cases (e.g., Web Monetization)
+  * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
   * SPC usage
   * Adoption
 * Privacy
