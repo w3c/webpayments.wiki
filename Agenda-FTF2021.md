@@ -6,6 +6,7 @@ This is a placeholder for an agenda for a WPWG meeting in late March / early Apr
    * Next version features
 * Secure Payment Confirmation
    * Draft specification
+   * Design requirements (e.g., usable in payment handler)
    * SPC and open banking
    * Frictionless flow
       * Risk assessment use cases
