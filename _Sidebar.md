@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [18 February 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210218)
+- [29 Mar - 1 Apr remote meeting](https://github.com/w3c/webpayments/wiki/Agenda-FTF2021)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
