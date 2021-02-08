@@ -21,9 +21,10 @@ Coming soon
   * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
   * SPC usage
   * Adoption
-* Privacy
-   * Chrome research on browser changes related to privacy and payment flows
-   * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
+  * hasEnrolledInstrument (cf Stripe)
+  * Privacy
+      * Chrome research on browser changes related to privacy and payment flows
+      * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 * Web Authentication
    * Level 2 to Rec status?
    * New features in Level 3 (e.g., key recovery)
