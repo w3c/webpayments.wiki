@@ -20,7 +20,7 @@ Coming soon
    * Possible demo of something similar by Worldline
 * Payment Apps
   * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
-  * SPC usage
+  * SPC usage from payment apps
   * Adoption
   * hasEnrolledInstrument (cf Stripe)
   * Privacy
