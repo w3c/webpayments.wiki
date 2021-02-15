@@ -21,7 +21,7 @@ Coming soon
    * Design requirements
    * SPC and open banking
    * Frictionless / Risk assessment use cases
-       * Entersekt will present
+       * Entersekt presentation
    * Possible demo of something similar by Worldline
 * Payment Apps
   * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
