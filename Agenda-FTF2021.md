@@ -12,7 +12,7 @@ Coming soon
    * V1 status
    * Next version features
 * Secure Payment Confirmation
-   * Draft specification
+   * Draft specification (any initial ideas from Google available?)
    * Design requirements
    * SPC and open banking
    * Frictionless / Risk assessment use cases
