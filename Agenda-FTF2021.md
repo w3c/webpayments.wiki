@@ -1,6 +1,6 @@
 This is the agenda of a WPWG meeting: 29 March - 1 April.
 
-* [Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/). Please register to help us manage attendance. 
+* [Registration](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/). Please register to help us manage attendance. See attendance below.
 * [Call in logistics](http://www.w3.org/2021/02/wpwg-remote-2021.ics). Requires a W3C Member account.
 
 # Background Reading
@@ -35,3 +35,8 @@ Coming soon
    * Level 2 to Rec status?
    * New features in Level 3 (e.g., key recovery)
 * Merchant Business Group use cases (NickTR)
+
+# Attendance
+
+* [Who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/results)
+* Bastien Latge
