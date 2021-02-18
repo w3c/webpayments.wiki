@@ -27,7 +27,6 @@ Coming soon
   * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
   * SPC usage from payment apps
   * Adoption
-  * hasEnrolledInstrument (cf Stripe)
   * Privacy
       * Chrome research on browser changes related to privacy and payment flows
       * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
