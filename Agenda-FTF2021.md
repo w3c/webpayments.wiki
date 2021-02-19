@@ -6,7 +6,7 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 # Background Reading
 
 * [Secure Payment Confirmation (SPC)](https://github.com/rsolomakhin/secure-payment-confirmation)
-* [SPC and Open Banking Use Cases](https://github.com/rsolomakhin/secure-payment-confirmation)
+* [SPC and Open Banking Use Cases](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ)
 
 # Daily Agenda
 
