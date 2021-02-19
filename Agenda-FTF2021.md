@@ -20,6 +20,7 @@ Coming soon
    * Draft specification (any initial ideas from Google available?)
    * Design requirements
    * SPC and open banking
+       * Chris Wood presentation confirmed; preferred days Monday or Tuesday.
    * Frictionless / Risk assessment use cases
        * Entersekt presentation confirmed
    * Worldline demo likely
