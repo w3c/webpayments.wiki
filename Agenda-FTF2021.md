@@ -17,12 +17,12 @@ Coming soon
    * V1 status
    * Next version features
 * Secure Payment Confirmation
-   * Draft specification (any initial ideas from Google available?)
-   * Design requirements
-   * SPC and open banking
-       * Chris Wood presentation confirmed; preferred days Monday or Tuesday.
+   * Experimental results (if not already presented)
+   * Process for API design and requirements-gathering, and any initial ideas (any initial ideas from Google available?)
    * Frictionless / Risk assessment use cases
        * Entersekt presentation confirmed
+   * SPC and open banking
+       * Chris Wood presentation confirmed; preferred days Monday or Tuesday.
    * Worldline demo likely
 * Payment Apps
   * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
