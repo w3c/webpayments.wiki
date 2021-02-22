@@ -29,7 +29,7 @@ Coming soon
   * SPC usage from payment apps
   * Adoption
   * Privacy
-      * Chrome research on browser changes related to privacy and payment flows
+      * Chrome research on browser changes related to privacy and payment flows; Chrome likely to do a presentation
       * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
 * Web Authentication
    * Level 2 to Rec status?
