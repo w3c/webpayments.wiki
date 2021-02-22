@@ -33,6 +33,7 @@ Coming soon
 * Web Authentication
    * Level 2 to Rec status?
    * New features in Level 3 (e.g., key recovery)
+   * Discussion about any payments-related requirements (e.g., with SPC in mind)
 * Merchant Business Group use cases (NickTR)
 
 # Attendance
