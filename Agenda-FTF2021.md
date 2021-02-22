@@ -8,11 +8,15 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 * [Secure Payment Confirmation (SPC)](https://github.com/rsolomakhin/secure-payment-confirmation)
 * [SPC and Open Banking Use Cases](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ)
 
-# Daily Agenda
+# Agenda
+
+**[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
+
+Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
 
 Coming soon
 
-# Candidate agenda items
+## Candidate agenda items
 * Payment Request API
    * V1 status
 * Secure Payment Confirmation
