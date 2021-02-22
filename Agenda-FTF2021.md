@@ -15,7 +15,6 @@ Coming soon
 # Candidate agenda items
 * Payment Request API
    * V1 status
-   * Next version features
 * Secure Payment Confirmation
    * Experimental results (if not already presented)
    * Process for API design and requirements-gathering, and any initial ideas (any initial ideas from Google available?)
