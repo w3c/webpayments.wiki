@@ -43,4 +43,5 @@ Coming soon
 # Attendance
 
 * [Who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/results)
-* Bastien Latge
+* Bastien Latge (EMVCo)
+* Christina Hulka (FIDO)
