@@ -46,3 +46,4 @@ Coming soon
 * Bastien Latge (EMVCo)
 * Christina Hulka (FIDO)
 * Sameer Tare (Mastercard)
+* Richard Ledain (EMVCo)
