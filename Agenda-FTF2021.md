@@ -45,3 +45,4 @@ Coming soon
 * [Who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/results)
 * Bastien Latge (EMVCo)
 * Christina Hulka (FIDO)
+* Sameer Tare (Mastercard)
