@@ -24,6 +24,7 @@ Coming soon
    * Process for API design and requirements-gathering, and any initial ideas (any initial ideas from Google available?)
    * Frictionless / Risk assessment use cases
        * Entersekt presentation confirmed
+       * 3DS Working Group requirements
    * SPC and open banking
        * Chris Wood presentation confirmed; preferred days Monday or Tuesday.
    * Worldline demo likely
@@ -37,6 +38,7 @@ Coming soon
 * Web Authentication
    * Level 2 to Rec status?
    * New features in Level 3 (e.g., key recovery)
+   * Browser / device identifiers
    * Discussion about any payments-related requirements (e.g., with SPC in mind)
 * Merchant Business Group use cases (NickTR)
 
