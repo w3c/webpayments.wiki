@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [4 March 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210304)
+- [18 March 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210318)
 - [29 Mar - 1 Apr remote meeting](https://github.com/w3c/webpayments/wiki/Agenda-FTF2021)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
