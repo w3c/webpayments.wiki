@@ -14,9 +14,34 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 
 Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
 
-Coming soon
+## 29 March
 
-## Candidate agenda items
+* 11:00-11:10: Welcome, socializing (Nick Telford-Reed)
+* 11:10-11:30: Background to the agenda / problem statements (Adrian Hope-Bailie)
+* 11:30-12:30: SPC experimental results and discussion (Stripe)
+* 12:30-13:00: EMV&reg; 3DS risk assessment requirements
+
+## 30 March
+
+* 11:00-12:00: SPC and frictionless flows (Entersekt)
+* 12:30-12:45: SPC and open banking (Chris Wood)
+* 12:45-13:00: Worldline demo
+
+## 31 March
+
+* 11:00-12:30: SPC design considerations and initial API thoughts (Google)
+* 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
+  * Level 2 status, Level 3 plans, any new payments features needed?
+
+## 1 April
+
+* 11:00-11:30: Privacy-protecting enumeration of payment methods / instruments (Stripe)
+* 11:30-12:30: Chrome research on browser changes related to privacy / payments (Google)
+* 12:30-13:00: Miscellaneous
+   * Payment Request API V1 status update (Ian)
+   * Wrap-up
+
+# Candidate agenda items
 * Payment Request API
    * V1 status
 * Secure Payment Confirmation
