@@ -37,9 +37,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 11:00-11:30: Privacy-protecting enumeration of payment methods / instruments (Stripe)
 * 11:30-12:30: Chrome research on browser changes related to privacy / payments (Google)
-* 12:30-13:00: Miscellaneous
-   * Payment Request API V1 status update (Ian)
-   * Wrap-up
+* 12:30-13:00: SRC and SPC use cases (Jonathan Grossar)
 
 # Candidate agenda items
 * Payment Request API
