@@ -35,9 +35,9 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 1 April
 
-* 11:00-11:30: Privacy-protecting enumeration of payment methods / instruments (Stripe)
-* 11:30-12:30: Chrome research on browser changes related to privacy / payments (Google)
-* 12:30-13:00: SRC and SPC use cases (Jonathan Grossar)
+* 11:00-11:30: SRC and SPC use cases (Jonathan Grossar)
+* 11:30-12:00: Privacy-protecting enumeration of payment methods / instruments (Stripe)
+* 12:00-13:00: Chrome research on browser changes related to privacy / payments (Google)
 
 # Candidate agenda items
 * Payment Request API
