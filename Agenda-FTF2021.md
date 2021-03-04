@@ -72,4 +72,5 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Christina Hulka (FIDO)
 * Sameer Tare (Mastercard)
 * Richard Ledain (EMVCo)
+* Christian Aabye (Visa)
 * James Longstaff (Deutsche Bank)
