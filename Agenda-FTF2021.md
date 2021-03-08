@@ -30,7 +30,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## 31 March
 
 * 11:00-12:30: SPC design considerations and initial API thoughts (Google)
-  * User journeys
+  * User journeys: today and ideally
   * Requirements and assumptions
   * API ideas
 * 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
