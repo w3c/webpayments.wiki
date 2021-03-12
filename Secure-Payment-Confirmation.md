@@ -22,6 +22,7 @@ More information about [Secure Payment Confirmation](https://github.com/rsolomak
 ## Merchants
 
 * Provide a reliable, reliably low-friction payment authentication mechanism.
+   * Browser provides authentication experience optimized for payment; improves on general purpose authentication.
    * Remove the need to redirect the user to another site to authenticate.
    * Remove need for PSP to open user-facing UX to authenticate the user.
       * HOW: Transaction confirmation dialog (built into browser)
