@@ -47,3 +47,4 @@ Accelerate adoption of FIDO (Web Authentication) to enable two-factor, biometric
 # To Be Discussed
 
 * Support for low friction (e.g., multifactor) and zero friction flows with the same API, where the preferred friction would be chosen by the RP with input from the merchant. However, user preference (e.g., for explicit interaction) would override other preferences.
+* Instrument storage; for more information see [payments architecture notes](https://github.com/w3c/webpayments/blob/gh-pages/proposals/arch2020.md)
