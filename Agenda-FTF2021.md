@@ -33,7 +33,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * User journeys: today and ideally
   * Views on [benefits of SPC](https://github.com/w3c/webpayments/wiki/Secure-Payment-Confirmation)
   * Requirements and assumptions
-  * API ideas
+  * API ideas and task force
 * 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
   * Level 2 status, Level 3 plans, any new payments features needed?
 
