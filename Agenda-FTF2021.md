@@ -41,7 +41,9 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 11:00-12:00: SRC use cases and requirements (Jonathan Grossar)
 * 12:00-12:30: Chrome research on browser changes related to privacy / payments (Google)
-* 12:30-13:00: Overflow and wrap-up
+* 12:30-13:00: 
+  * Next steps SPC in the Web Payments WG
+  * Overflow and wrap-up
 
 # Candidate agenda items
 * Payment Request API
