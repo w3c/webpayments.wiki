@@ -82,3 +82,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * James Longstaff (Deutsche Bank)
 * Jean-Luc di Manno (FIME)
 * Gustavo Kok (Netflix)
+* Rafael Cappelletti (Klarna)
+* Ulf Leopold (Klarna)
+* Daniele Berto (Klarna)
+* Remo Fiorentino (Klarna)
+* Timo Gmell (Klarna)
