@@ -96,3 +96,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Marc Perez i Ribas (Adyen)
 * Nils Brenkman (Adyen)
 * Staci Shatsoff (US Federal Reserve Bank of Boston)
+* Vish Shastry (PayPal)
+* Gargi Sharma (PayPal)
+* Ryan Regan (PayPal)
+* Jayasaleen Shanmugam (PayPal)
