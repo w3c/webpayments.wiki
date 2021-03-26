@@ -7,7 +7,7 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 
 * [Secure Payment Confirmation (SPC)](https://github.com/rsolomakhin/secure-payment-confirmation)
 * [SPC and Open Banking Use Cases](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ)
-* [Secure Payment Confirmation, Stripe Experiment, and Next Steps](https://www.w3.org/blog/wpwg/2021/03/26/secure-payment-confirmation-stripe-experiment-and-next-steps/)
+* Blog post: [Secure Payment Confirmation, Stripe Experiment, and Next Steps](https://www.w3.org/blog/wpwg/2021/03/26/secure-payment-confirmation-stripe-experiment-and-next-steps/)
 
 # Agenda
 
