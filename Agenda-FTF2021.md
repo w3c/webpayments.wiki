@@ -48,6 +48,10 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * PR API Next Steps
   * Overflow and wrap-up
 
+# Tracking Requirements
+
+* Enrollment as part of SPC (rather than payment handler)
+
 # Attendance
 
 * [Who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/results)
