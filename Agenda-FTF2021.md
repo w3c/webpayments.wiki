@@ -46,33 +46,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * 12:00-12:30: Chrome research on browser changes related to privacy / payments (Google)
 * 12:30-13:00: 
   * Next steps SPC in the Web Payments WG
+  * PR API Next Steps
   * Overflow and wrap-up
-
-# Candidate agenda items
-* Payment Request API
-   * V1 status
-* Secure Payment Confirmation
-   * Experimental results (if not already presented)
-   * Process for API design and requirements-gathering, and any initial ideas (any initial ideas from Google available?)
-   * Frictionless / Risk assessment use cases
-       * Entersekt presentation confirmed
-       * 3DS Working Group requirements
-   * SPC and open banking
-       * Chris Wood presentation confirmed; preferred days Monday or Tuesday.
-   * Worldline demo likely
-* Payment Apps
-  * Frictionless use cases (e.g., Web Monetization, Digital Goods API?)
-  * SPC usage from payment apps
-  * Adoption
-  * Privacy
-      * Chrome research on browser changes related to privacy and payment flows; Chrome likely to do a presentation
-      * Next steps on [privacy threat analysis](https://w3c.github.io/webpayments/proposals/privacy-threat-model.html)
-* Web Authentication
-   * Level 2 to Rec status?
-   * New features in Level 3 (e.g., key recovery)
-   * Browser / device identifiers
-   * Discussion about any payments-related requirements (e.g., with SPC in mind)
-* Merchant Business Group use cases (NickTR)
 
 # Attendance
 
