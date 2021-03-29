@@ -56,6 +56,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * UX behavior: if you don't have an authenticator, need silent fail to allow for seamless fallback.
 * Allow flexibility for no user presence check
 * Usable in delegated authentication scenario (delegation to the merchant)
+* Should SPC be tightly coupled to WebAuthn?
 
 # Attendance
 
