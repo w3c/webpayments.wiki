@@ -10,6 +10,10 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 * [SPC and Open Banking Use Cases](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ)
 * [Stripe presentation](http://www.w3.org/2021/Talks/spc-pilot-202103.pdf)
 
+# Minutes
+
+* [29 March](https://www.w3.org/2021/03/29-wpwg-minutes)
+
 # Agenda
 
 **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
