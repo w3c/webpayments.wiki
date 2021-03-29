@@ -51,6 +51,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 # Tracking Requirements
 
 * Enrollment as part of SPC (rather than payment handler)
+* Localization requirements of browser-standard displays
 
 # Attendance
 
