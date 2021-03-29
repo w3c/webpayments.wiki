@@ -59,6 +59,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Usable in delegated authentication scenario (delegation to the merchant)
 * Should SPC be tightly coupled to WebAuthn?
 * Should be possible to do SPC enrollment outside payment flow
+* Allow transaction to be completed (with initial ID&V) while SPC enrollment is happening.
 
 # Attendance
 
