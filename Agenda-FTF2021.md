@@ -20,6 +20,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * 11:00-11:10: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * 11:10-11:30: Background to the agenda / problem statements (Adrian Hope-Bailie)
 * 11:30-12:30: SPC experimental results and discussion (Stripe)
+   * See [18 March presentation](http://www.w3.org/2021/Talks/spc-pilot-202103.pdf) and [blog post on SPC](https://www.w3.org/blog/wpwg/2021/03/26/secure-payment-confirmation-stripe-experiment-and-next-steps/)
 * 12:30-13:00: EMV&reg; 3DS risk assessment requirements (EMVCo)
 
 ## 30 March
