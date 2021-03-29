@@ -54,6 +54,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Localization requirements of browser-standard displays
 * Parties should be able to distinguish the type of credential for a credential id (namely: standard Web Authn v. PaymentCredential)
 * UX behavior: if you don't have an authenticator, need silent fail to allow for seamless fallback.
+* Allow flexibility for no user presence check
 
 # Attendance
 
