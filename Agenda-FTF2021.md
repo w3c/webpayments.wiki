@@ -17,7 +17,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 29 March
 
-* 11:00-11:10: Welcome, socializing (Nick Telford-Reed)
+* 11:00-11:10: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * 11:10-11:30: Background to the agenda / problem statements (Adrian Hope-Bailie)
 * 11:30-12:30: SPC experimental results and discussion (Stripe)
 * 12:30-13:00: EMV&reg; 3DS risk assessment requirements (EMVCo)
