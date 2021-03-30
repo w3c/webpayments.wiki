@@ -12,7 +12,8 @@ This is the agenda of a WPWG meeting: 29 March - 1 April.
 
 # Minutes
 
-* [29 March](https://www.w3.org/2021/03/29-wpwg-minutes)
+* [29 March](https://www.w3.org/2021/03/29-wpwg-minutes.html)
+* [30 March](https://www.w3.org/2021/03/30-wpwg-minutes.html)
 
 # Agenda
 
