@@ -66,6 +66,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Parties should be able to distinguish the type of credential for a credential id (namely: standard Web Authn v. PaymentCredential)
 * UX behavior: if you don't have an authenticator, need silent fail to allow for seamless fallback.
 * Allow flexibility for no user presence check
+  * See Entersekt proposal as starting point
 * SPC should be usable in delegated authentication scenario (delegation to the merchant)
 * Should SPC be tightly coupled to WebAuthn, or could it be used with other authentication techniques?
 * Should be possible to do SPC enrollment outside payment flow
