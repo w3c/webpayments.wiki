@@ -64,8 +64,9 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Is the core of SPC the transaction confirmation dialog
 * Make the enrollment flow a standardized part of SPC.
 * Localization requirements of browser-standard displays
-* RP should be able to upgrade a WebAuthn credential to an SPC credential (SPC as "drop-in" solution)
-* Parties should be able to distinguish the type of credential for a credential id (namely: standard Web Authn v. SPC Credential)
+* Nature of SPC Credentials and relation to Web Authentication Credentials:
+   * RP should be able to upgrade a WebAuthn credential to an SPC credential (SPC as "drop-in" solution)
+   * Parties should be able to distinguish the type of credential for a credential id (namely: standard Web Authn v. SPC Credential)
 * UX behavior: if you don't have an authenticator, need silent fail to allow for seamless fallback.
 * Allow flexibility for no user presence check
   * See Entersekt proposal as starting point
