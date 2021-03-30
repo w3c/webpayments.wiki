@@ -76,11 +76,13 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Should be able to call SPC from an iframe?
 * Should be able to call SPC from a payment handler?
 * Should roaming authenticators be included in SPC's scope? 
-* Open banking questions:
+* Open banking:
    * What is value proposition to ASPSPs?
    * Does extending the SPC draft to add the consent identifer as a challenge make sense?
    * Is the name "Web Payments Cryptogram" too card-specific? Proposed: Payment Authorization Assertion
    * How does the PISP get access to the public key for assertion verification? (Ian: Might be done out-of-band)
+* SRC:
+   * See SRC presentation requirements
 
 # Attendance
 
