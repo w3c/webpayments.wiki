@@ -32,6 +32,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 11:00-12:00: SPC and frictionless flows (Entersekt)
 * 12:00-12:45: SPC and open banking (Chris Wood)
+* 12:45-13:00: Worldline demo (Anne Pouillard)
 
 ## 31 March
 
