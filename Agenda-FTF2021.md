@@ -82,7 +82,11 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
    * Is the name "Web Payments Cryptogram" too card-specific? Proposed: Payment Authorization Assertion
    * How does the PISP get access to the public key for assertion verification? (Ian: Might be done out-of-band)
 * SRC:
-   * See SRC presentation requirements
+   * SRCi/DCF can invoke FIDO, even as a non-RP origin, and retrieve FIDO assertion.
+   * SCRi/DCF has a mechanism to understand whether browser supports SPC
+   * SPC can be used with multiple payment methods
+   * SPC credential includes card metadata from relying party
+   * Transaction confirmation dialog displays card metdata, merchant origin, transaction amount.
 
 # Attendance
 
