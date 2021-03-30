@@ -73,6 +73,11 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Allow transaction to be completed (with initial ID&V) while SPC enrollment is happening.
 * RP should be able to upgrade a WebAuthn credential to an SPC credential (SPC as "drop-in" solution)
 * Should roaming authenticators be included in SPC's scope? 
+* Open banking questions:
+   * What is value proposition to ASPSPs?
+   * Does extending the SPC draft to add the consent identifer as a challenge make sense?
+   * Is the name "Web Payments Cryptogram" too card-specific? Proposed: Payment Authorization Assertion
+   * How does the PISP get access to the public key for assertion verification? (Ian: Might be done out-of-band)
 
 # Attendance
 
