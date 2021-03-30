@@ -32,7 +32,6 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 11:00-12:00: SPC and frictionless flows ([slides](http://www.w3.org/2021/Talks/entersekt-20210330.pdf)) (Entersekt)
 * 12:00-12:45: [SPC and open banking](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ) ([slides]( https://docs.google.com/presentation/d/1xvuO67_YzkGfavNKY-tEgRVCDp9PMIyksQF5p225JMI/edit?usp=sharing))(Chris Wood)
-* 12:45-13:00: Worldline demo (Anne Pouillard)
 
 ## 31 March
 
@@ -41,6 +40,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Views on [benefits of SPC](https://github.com/w3c/webpayments/wiki/Secure-Payment-Confirmation)
   * Requirements and assumptions
   * API ideas and task force
+* 12:00-12:15: Worldline demo (Anne Pouillard)
 * 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
   * Level 2 status, Level 3 plans, any new payments features needed?
 
