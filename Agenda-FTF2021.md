@@ -62,7 +62,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 # Requirements
 
-This is a list of comments overheard during the meeting that may help us identify future requirements.
+This is a list of comments overheard during the meeting that may help us identify future requirements related to SPC.
 
 * Is the core of SPC the transaction confirmation dialog
 * Make the enrollment flow a standardized part of SPC.
