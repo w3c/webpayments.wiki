@@ -36,12 +36,12 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 31 March
 
-* 11:00-12:30: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Danyao Wang, Google)
-  * User journeys: today and ideally
-  * Views on [benefits of SPC](https://github.com/w3c/webpayments/wiki/Secure-Payment-Confirmation)
-  * Requirements and assumptions
-  * API ideas and task force
-* 12:00-12:15: Worldline demo (Anne Pouillard, Worldline)
+* 11:00-12:15: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Danyao Wang, Google)
+  * 30 mins: Scope and parameters of the design space
+  * 10 mins: Crowdsource interest and priority for the use cases
+  * 30 mins: Open Discussion
+  * Next steps / call for editors for a task force
+* 12:15-12:30: Worldline demo (Anne Pouillard, Worldline)
 * 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
   * Level 2 status, Level 3 plans, any new payments features needed?
 
