@@ -25,29 +25,29 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 11:00-11:10: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * 11:10-11:30: Background to the agenda / problem statements ([slides](http://www.w3.org/2021/Talks/ahb-wpwg-20210329.pdf)) (Adrian Hope-Bailie)
-* 11:30-12:30: SPC experimental results and discussion (Benjamin Tidor)
+* 11:30-12:30: SPC experimental results and discussion (Benjamin Tidor, Stripe)
    * See [18 March presentation](http://www.w3.org/2021/Talks/spc-pilot-202103.pdf) and [summary blog post on SPC](https://www.w3.org/blog/wpwg/2021/03/26/secure-payment-confirmation-stripe-experiment-and-next-steps/)
-* 12:30-13:00: EMV&reg; 3DS risk assessment requirements (Sameer Tare)
+* 12:30-13:00: EMV&reg; 3DS risk assessment requirements (Sameer Tare, Mastercard)
 
 ## 30 March
 
-* 11:00-12:00: SPC and frictionless flows ([slides](http://www.w3.org/2021/Talks/entersekt-20210330.pdf)) (Gerhard Oosthuizen)
+* 11:00-12:00: SPC and frictionless flows ([slides](http://www.w3.org/2021/Talks/entersekt-20210330.pdf)) (Gerhard Oosthuizen, Entersekt)
 * 12:00-12:45: [SPC and open banking](https://docs.google.com/document/d/1qjBPa6l0EM9A3sLl9neccq_8UPHe90jXTGXqcbge2vQ) ([slides]( https://docs.google.com/presentation/d/1xvuO67_YzkGfavNKY-tEgRVCDp9PMIyksQF5p225JMI/edit?usp=sharing))(Chris Wood)
 
 ## 31 March
 
-* 11:00-12:30: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Danyao Wang)
+* 11:00-12:30: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Danyao Wang, Google)
   * User journeys: today and ideally
   * Views on [benefits of SPC](https://github.com/w3c/webpayments/wiki/Secure-Payment-Confirmation)
   * Requirements and assumptions
   * API ideas and task force
-* 12:00-12:15: Worldline demo (Anne Pouillard)
+* 12:00-12:15: Worldline demo (Anne Pouillard, Worldline)
 * 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
   * Level 2 status, Level 3 plans, any new payments features needed?
 
 ## 1 April
 
-* 11:00-12:00: SRC use cases and requirements (Jonathan Grossar)
+* 11:00-12:00: SRC use cases and requirements (Jonathan Grossar, Mastercard)
 * 12:00-12:30: Google origin trial for SPC (TENTATIVE)
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
