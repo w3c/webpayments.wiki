@@ -105,6 +105,7 @@ This is a list of comments overheard during the meeting that may help us identif
 * Marcos Caceres (W3C)
 * Stephen McGruer (Google)
 * Michel Weksler (Airbnb)
+* Sameer Tare (Mastercard)
 
 # Attendance
 
