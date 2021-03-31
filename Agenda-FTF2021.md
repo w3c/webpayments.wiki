@@ -96,6 +96,16 @@ This is a list of comments overheard during the meeting that may help us identif
    * FIDO assertion data includes merchant identifier and transaction amount in the signature.
 * What level of flexibility is required for nonce generation? Can browser generate one in some use cases?
 
+# Task Force Volunteers
+
+* Benjamin Tidor (Stripe)
+* Rolf Lindemann (Nok Nok Labs)
+* Gerhard  Oosthuizen (Entersekt)
+* Adrian Hope-Bailie (Coil)
+* Marcos Caceres (W3C)
+* Stephen McGruer (Google)
+* Michel Weksler (Airbnb)
+
 # Attendance
 
 * [Who has registered](https://www.w3.org/2002/09/wbs/83744/wpwg-remote-2021/results)
