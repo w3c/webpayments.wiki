@@ -42,14 +42,12 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * 10 mins: Crowdsource interest and priority for the use cases
   * 30 mins: Open Discussion
   * Next steps / call for editors for a task force
-* 12:15-12:30: Worldline demo (Anne Pouillard, Worldline)
-* 12:30-13:00: Discussion with Web Authentication WG (WebAuthn Chairs)
-  * Level 2 status, Level 3 plans, any new payments features needed?
+* 12:15-12:40: Worldline demo (Anne Pouillard, Worldline)
+* 12:40-13:00: [Second Google origin trial for SPC](https://developer.chrome.com/origintrials/#/view_trial/2735936773627576321)
 
 ## 1 April
 
 * 11:00-12:00: SRC use cases and requirements (Jonathan Grossar, Mastercard)
-* 12:00-12:30: Google origin trial for SPC (TENTATIVE)
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
   * Proposed: Take up SPC as a formal work item of the Web Payments WG
@@ -59,6 +57,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## Postponed:
 
 * Chrome research on browser changes related to privacy / payments (Google)
+* Discussion with Web Authentication WG (WebAuthn Chairs)
+  * Level 2 status, Level 3 plans, any new payments features needed?
 
 
 # Requirements
