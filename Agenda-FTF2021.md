@@ -48,6 +48,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## 1 April
 
 * 11:00-12:00: SRC use cases and requirements (Jonathan Grossar, Mastercard)
+* 12:00-12:30: Discussion with Web Authentication WG (WebAuthn Chairs)
+  * Level 2 status, Level 3 plans, any new payments features needed?
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
   * PR API Next Steps
@@ -56,8 +58,6 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## Postponed:
 
 * Chrome research on browser changes related to privacy / payments (Google)
-* Discussion with Web Authentication WG (WebAuthn Chairs)
-  * Level 2 status, Level 3 plans, any new payments features needed?
 
 
 # Requirements
