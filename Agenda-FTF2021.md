@@ -50,7 +50,6 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * 11:00-12:00: SRC use cases and requirements (Jonathan Grossar, Mastercard)
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
-  * Proposed: Take up SPC as a formal work item of the Web Payments WG
   * PR API Next Steps
   * Overflow and wrap-up
 
