@@ -51,7 +51,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * 12:00-12:30: Google origin trial for SPC (TENTATIVE)
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
-  * Next steps SPC in the Web Payments WG
+  * Proposed: Take up SPC as a formal work item of the Web Payments WG
   * PR API Next Steps
   * Overflow and wrap-up
 
