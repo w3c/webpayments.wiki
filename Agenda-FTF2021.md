@@ -36,7 +36,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 31 March
 
-* 11:00-12:30: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Google)
+* 11:00-12:30: SPC design considerations and initial API thoughts ([slides](https://docs.google.com/presentation/d/1jr1W66GCBl_caFS-Hf9V6DLumCCxvdlmnE_ghA3wcgc/edit?resourcekey=0-zC-TtFHPRAlvmL55pn-rrw#slide=id.p)(Danyao Wang)
   * User journeys: today and ideally
   * Views on [benefits of SPC](https://github.com/w3c/webpayments/wiki/Secure-Payment-Confirmation)
   * Requirements and assumptions
