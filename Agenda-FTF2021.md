@@ -96,7 +96,9 @@ This is a list of comments overheard during the meeting that may help us identif
    * FIDO assertion data includes merchant identifier and transaction amount in the signature.
 * What level of flexibility is required for nonce generation? Can browser generate one in some use cases?
 
-# Task Force Volunteers
+# SPC Task Force Volunteers
+
+The following people have expressed interest in participating in an SPC task force:
 
 * Benjamin Tidor (Stripe)
 * Rolf Lindemann (Nok Nok Labs)
