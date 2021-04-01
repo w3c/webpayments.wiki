@@ -52,7 +52,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Level 2 status, Level 3 plans, any new payments features needed?
 * 12:30-13:00: 
   * Next meeting: [15 April (agenda)](https://github.com/w3c/webpayments/wiki/Agenda-20210415)
-  * PR API Next Steps
+  * SPC next steps: start task force, set up (new) repo
+  * PR API Next Steps update
   * Overflow and wrap-up
 
 ## Postponed:
