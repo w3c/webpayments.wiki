@@ -96,6 +96,7 @@ This is a list of comments overheard during the meeting that may help us identif
    * FIDO assertion data includes merchant identifier and transaction amount in the signature.
    * To explore: How keys are exchanged between RPs (e.g., merchant) with SRC system (for validation)
 * What level of flexibility is required for nonce generation? Can browser generate one in some use cases?
+* Use Large Blob to create portable stored data to reduce enrollment costs (cf. John Bradley)
 
 See also: [SPC issues list](https://github.com/rsolomakhin/secure-payment-confirmation/issues)
 
