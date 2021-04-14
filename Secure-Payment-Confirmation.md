@@ -1,4 +1,4 @@
-More information about [Secure Payment Confirmation](https://github.com/rsolomakhin/secure-payment-confirmation). The current list of benefits is inspired by and borrows from that document.
+More information about [Secure Payment Confirmation](https://github.com/w3c/secure-payment-confirmation). The current list of benefits is inspired by and borrows from that document.
 
 # Benefits
 
