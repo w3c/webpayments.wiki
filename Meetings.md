@@ -6,6 +6,7 @@
    * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](https://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
 * The SPC Task Force meets every Monday from 12:00-12:30 ET (starting 19 April 2021)
+   * [SPC repo](https://github.com/w3c/secure-payment-confirmation)
    * [SPC invitation](http://www.w3.org/2021/04/spc-tf.ics)
    * On irc.w3.org #wpwg-spc
 * **This group is on hiatus!** The Card Payment Security Task Force met every other Wednesday from 11:00-noon ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
