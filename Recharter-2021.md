@@ -8,6 +8,7 @@ The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/char
 * 5 October: Resolve issues / Review any changes with Strategy Team. Request 6 October review by W3M.
 * 6 October: Start W3M review
 * 20 October: W3M decision
-* 1 November: Start AC review until 29 Nov
-* 29 Nov - 14 Dec: Resolve any issues
-* 15 Dec: Announce renewed charter.
+* 22 October: Start AC review until 19 Nov
+* 19 Nov - 23 Nov: Resolve any issues, then if necessary request W3M approval
+* 24 Nov: W3M discussion (and decision)
+* 1 Dec: Announce renewed charter.
