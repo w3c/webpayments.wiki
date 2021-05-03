@@ -6,6 +6,7 @@ The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/char
 * 16 September: Review any changes to charter based on CfC
 * 20 September: Team contact requests review of revised charter by Strategy Team (see the [funnel](https://github.com/w3c/strategy/projects/2)). Team contact also requests [horizontal review](https://www.w3.org/Guide/process/charter.html#horizontal-review) of the charter (via GitHub label). Horizontal review period ends 3 October.
 * 5 October: Resolve issues / Review any changes with Strategy Team. Request 6 October review by W3M.
+* 6 October: Start W3M review
 * 20 October: W3M decision
 * 1 November: Start AC review until 29 Nov
 * 29 Nov - 14 Dec: Resolve any issues
