@@ -1,4 +1,4 @@
-The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/charter-201912.html) expires 31 December 2021. This is the conservative timeline for renewing it, based on the [rechartering guide](https://www.w3.org/Guide/process/charter.html).
+The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/charter-201912.html) expires 31 December 2021. This is a rough timeline for renewing it, based on the [rechartering guide](https://www.w3.org/Guide/process/charter.html).
 
 * 19 August: Announce via email and at WPWG call this rechartering plan. Invite suggested changes to charter.
 * 2 September: Web Payments WG discussion of revised charter.
