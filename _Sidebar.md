@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [27 May 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210527)
+- [10 June 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210610)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
