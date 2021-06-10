@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [10 June 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210610)
+- [24 June 2021 teleconf](https://github.com/w3c/webpayments/wiki/Agenda-20210624)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
