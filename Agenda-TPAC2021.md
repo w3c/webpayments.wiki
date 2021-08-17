@@ -1,0 +1,31 @@
+This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
+
+* Registration. Please register to help us manage attendance. See [attendance](#Attendance) below.
+* [Call in logistics](http://www.w3.org/2021/10/wpwg-202110.ics). 
+* Meet on [irc.w3.org](http://irc.w3.org/) in #wpwg
+
+# Background Reading
+
+* [Secure Payment Confirmation (SPC)](https://w3c.github.io/secure-payment-confirmation/)
+* [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+
+# Agenda
+
+**[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
+
+Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
+
+## 25 October
+## 26 October
+## 27 October
+## 28 October
+
+## Candidate Topics
+
+* Charter review
+* Chrome research on browser changes related to privacy / payments (Google)
+
+# Attendance
+
+* Who has registered
+* @@Guests@@
