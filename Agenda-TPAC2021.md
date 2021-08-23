@@ -25,7 +25,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Charter review
 * Chrome research on browser changes related to privacy / payments (Google)
 * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
-* Instrument storage and selection
+* Persistent Identity (in the face of 3p cookie changes)
+* Instrument display, selection, storage
 * Privacy changes in the browser
 
 # Attendance
