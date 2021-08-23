@@ -30,6 +30,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Instrument display, selection, storage
 * Privacy changes in the browser
 * Joint discussion with Web Authentication WG
+* Web Monetization?
 
 # Attendance
 
