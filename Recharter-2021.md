@@ -1,7 +1,7 @@
 The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/charter-201912.html) expires 31 December 2021. This is a rough timeline for renewing it, based on the [rechartering guide](https://www.w3.org/Guide/process/charter.html).
 
-* 5 August: Announce via email and at WPWG call this rechartering plan. Invite suggested changes to charter.
-* 19 August: Web Payments WG discussion of [revised charter](https://www.w3.org/Payments/WG/charter-2021.html).
+* 5 August: [Announce](https://lists.w3.org/Archives/Public/public-payments-wg/2021Aug/0001.html) via email and at WPWG call this rechartering plan. Invite suggested changes to charter.
+* 19 August: [Web Payments WG discussion](https://www.w3.org/2021/08/19-wpwg-minutes.html#t01) of [revised charter](https://www.w3.org/Payments/WG/charter-2021.html).
 * 30 August: Start CfC for charter, ending 9 September
 * 9 September: Team contact requests review of revised charter by Strategy Team (see the [funnel](https://github.com/w3c/strategy/projects/2)). Team contact also requests [horizontal review](https://www.w3.org/Guide/process/charter.html#horizontal-review) of the charter (via GitHub label). Horizontal review period ends 23 September.
 * 28 September: Resolve issues / Review any changes with Strategy Team. Request 29 September review by W3M.
