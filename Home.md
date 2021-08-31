@@ -14,9 +14,6 @@ Questions? Contact Ian Jacobs &lt;ij@w3.org&gt;.
 * [Payment Handler API](https://w3c.github.io/payment-handler/): This specification third party payment apps to the Payment Request API ecosystem. It defines how users register payment apps with user agents, how user agents support the display of information about payment options the user can select to handle the payment request, how the user selects a payment app, and how communication takes place between user agents and payment apps to fulfill the requirements of the underlying Payment Request API. This specification is being developed within the [Payment Apps Task Force](https://github.com/w3c/payment-handler/wiki).
 * [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/), which payment method owners publish to describe the software ecosystem for a payment method.
 
-## In Development but Not Yet Formally Taken Up
-
-
 ## No Longer In Development
 
 * [Basic Card](https://www.w3.org/TR/payment-method-basic-card/)
