@@ -35,22 +35,6 @@ The group anticipates the following:
 * Payment Method Identifiers: Recommendation by Q4 2021.
 * Tokenized Card Payment: CR by Q3 2022.
 
-
-# Goals
-The Web Payments WG is committed to deliver technical specifications that cover three main areas:
-
-1. a set of messages that can be used to accomplish a payment,
-2. message flows for the initiation and, where scheme-permitting, confirmation or completion of a payment, and
-3. an Application Programming Interface (API) to allow Web applications to participate in these flows.
-
-Improved interoperability between payer and payee systems will offer a number of benefits:
-
-* A better checkout experience for users, particularly on mobile devices. The standards should facilitate automation, one approach to improving the user experience.
-* Streamlined payment flow, which is expected to reduce the percentage of transactions abandoned prior to completion ("shopping cart abandonment").
-* Easier adoption of payment instrument improvements (e.g., related to security) or new payment instruments.
-* Added value through machine-readable digital payment requests and payment responses.
-
-
 # [[How the Working Group Works|How-the-Working-Group-works]]
 
 [Working Group participants](https://www.w3.org/2004/01/pp-impl/83744/status) hold regular [[meetings|Meetings]], for which proceedings are public. The Working Group uses Github to manage the majority of the group's activity, notably for specifications, issues, and actions. However, a small number of actions are at times recorded in the W3C [action tracking tool](https://www.w3.org/Payments/WG/track/actions/open). Read more about [[how the Working Group works|How-the-Working-Group-works]].
