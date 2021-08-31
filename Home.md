@@ -31,12 +31,9 @@ Questions? Contact Ian Jacobs &lt;ij@w3.org&gt;.
 
 The group anticipates the following:
 
-* Payment Request API: Recommendation by Q4 2020.
-* Payment Method Identifiers: Recommendation by Q4 2020.
-* Basic Card Payment: Stable; will become a Note.
-* Payment Handler API: Candidate Recommendation by Q4 2020
-* Payment Method Manifest: Candidate Recommendation by Q4 2020
-* Tokenized Card Payment: FPWD by Q3 2020.
+* Payment Request API: Recommendation by Q4 2021.
+* Payment Method Identifiers: Recommendation by Q4 2021.
+* Tokenized Card Payment: CR by Q3 2022.
 
 
 # Goals
