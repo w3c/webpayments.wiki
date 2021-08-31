@@ -12,16 +12,15 @@ Mailing list archives
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
-- [General](https://github.com/w3c/webpayments/issues)
+- [Secure Payment Confirmation](https://w3c.github.io/secure-payment-confirmation/issues)
 - [Payment Request API](https://github.com/w3c/payment-request/issues)
 - [Payment Method Identifiers](https://github.com/w3c/payment-method-id/issues)
-- [Basic Card Payment](https://github.com/w3c/webpayments-methods-card/issues)
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
 - [Payment Method Manifest](https://github.com/w3c/payment-method-manifest/issues)
+- [General](https://github.com/w3c/webpayments/issues)
 - [Tokenized Card](https://github.com/w3c/webpayments-methods-tokenization/issues)
 - [3DS](https://github.com/w3c/3ds/issues)
 - [SRC](https://github.com/w3c/src/issues)
-- [Secure Payment Confirmation (SPC)](https://github.com/w3c/secure-payment-confirmation/issues)
 
 Tests
 - [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
