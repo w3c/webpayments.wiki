@@ -16,10 +16,11 @@ Questions? Contact Ian Jacobs &lt;ij@w3.org&gt;.
 
 ## In Development but Not Yet Formally Taken Up
 
-* [Secure Remote Commerce (SRC)](https://github.com/w3c/src/wiki)
 
 ## No Longer In Development
 
+* [Basic Card](https://www.w3.org/TR/payment-method-basic-card/)
+* [Secure Remote Commerce (SRC)](https://github.com/w3c/src/wiki)
 * [Credit Transfer](http://w3c.github.io/webpayments-methods-credit-transfer-direct-debit/): This specification describes the data formats used by the Payment Request API to support payment by credit transfers (e.g., via SEPA, BACS, ACH, CHAPS, etc.).
 * [Tokenized Card Payment](https://w3c.github.io/webpayments-methods-tokenization/index.html), which describes the data formats used by the PaymentRequest API to support payment by tokenized payment cards. See the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
 * [Payment Method Encryption](https://w3c.github.io/webpayments-crypto/). See the the [Tokenization wiki](https://github.com/w3c/webpayments-methods-tokenization/wiki).
