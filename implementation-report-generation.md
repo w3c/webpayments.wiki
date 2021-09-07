@@ -1,11 +1,8 @@
-## Run the Tests in your Browser of Choice
+## Run the tests
 
-1. Visit the [test runner](https://wpt.live/tools/runner/index.html) with your browser of choice.
-1. Unselect Reftests and Manual tests. 
-1. Run path under "/payment-request/"
-1. When you run the test, an initially blank window opens.
-1. When the tests finish running, download the resulting JSON file and name it "CCNN", where "CC" are the browser initials and NN is the version number. Initials are FF (Firefox), CH (Chrome), ED (Edge), SF (Safari), and SI (Samsung Internet). So, for example, Firefox 63 would be "FF63". 
-1. Send a pull request with the new JSON file to [the payment request test repo](https://github.com/w3c/test-results/tree/gh-pages/payment-request).
+ 1. Install web platform tests per instructions
+ 1. Safari `./wpt run --log-wptreport "safari.json" --channel=preview safari payment-request/`
+ 1. Chrome ` ./wpt run --log-wptreport "chrome.json" --binary=/Applications/Google\ Chrome\ Canary.app/Contents/MacOS/Google\ Chrome\ Canary chrome payment-request` 
 
 ## Generate the report
 
