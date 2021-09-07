@@ -3,6 +3,8 @@
  1. Install web platform tests per instructions
  1. Safari `./wpt run --log-wptreport "safari.json" --channel=preview safari payment-request/`
  1. Chrome ` ./wpt run --log-wptreport "chrome.json" --binary=/Applications/Google\ Chrome\ Canary.app/Contents/MacOS/Google\ Chrome\ Canary chrome payment-request` 
+ 1. Remove any "tentative" results
+ 1. Move the results to test-results folder (see below!). 
 
 ## Generate the report
 
