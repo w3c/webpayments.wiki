@@ -18,6 +18,9 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## 25 October
 ## 26 October
 ## 27 October
+
+* 10:00-11:00: Joint meeting with the Web Authentication Working Group
+
 ## 28 October
 
 ## Candidate Topics
