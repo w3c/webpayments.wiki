@@ -26,7 +26,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 28 October
 
-* 11:00-11:30: Unlocking the Potential of the Web of Value (Uchi Uchibeke)
+* 11:00-11:30: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
 
 ## Candidate Topics
 
