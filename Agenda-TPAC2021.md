@@ -26,6 +26,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 28 October
 
+* 11:00-11:30: Web Monetization Update (Uchi Uchibeke)
+
 ## Candidate Topics
 
 * SPC specification, test suite, implementation, experiment results, new use cases, new underlying protocols (e.g., SRC)
