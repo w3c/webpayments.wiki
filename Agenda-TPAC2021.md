@@ -21,6 +21,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * 10:00-11:00: Joint meeting with the Web Authentication Working Group
   * Hot SPC/Web Authentication topics (e.g., preventing divergence, discoverable credentials)
+  * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 
 
