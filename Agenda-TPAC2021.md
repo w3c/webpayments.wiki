@@ -42,6 +42,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 * Web Monetization?
 * Internationalization WG joint discussion?
 * PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
+* Current status of Chrome deployment (Stephen and Rouslan)
 
 # Attendance
 
