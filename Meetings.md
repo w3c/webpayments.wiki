@@ -32,7 +32,7 @@
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
 ## Previous meetings
-* [2 September](https://www.w3.org/2021/09/02-wpwg-minutes)
+* [16 September](https://www.w3.org/2021/09/16-wpwg-minutes), [2 September](https://www.w3.org/2021/09/02-wpwg-minutes)
 * [19 August](https://www.w3.org/2021/08/19-wpwg-minutes), [5 August](https://www.w3.org/2021/08/05-wpwg-minutes)
 * [22 July](https://www.w3.org/2021/07/22-wpwg-minutes)
 * [24 June](https://www.w3.org/2021/06/24-wpwg-minutes), [10 June](https://www.w3.org/2021/06/10-wpwg-minutes)
