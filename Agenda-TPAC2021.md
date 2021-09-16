@@ -16,6 +16,9 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
 
 ## 25 October
+
+11:00-11:30: SPC status and future plans in Chrome (Chrome team)
+
 ## 26 October
 ## 27 October
 
@@ -23,6 +26,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Hot SPC/Web Authentication topics (e.g., preventing divergence, discoverable credentials)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
+* 11:00-11:30: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
 
 
 ## 28 October
