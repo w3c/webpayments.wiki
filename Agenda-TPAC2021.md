@@ -37,8 +37,8 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 * SPC
   * SPC specification, 
-    ** Test suite, experiment results, new use cases, new underlying protocols (e.g., SRC)
-    ** Internationalization WG joint discussion?
+     * Test suite, experiment results, new use cases, new underlying protocols (e.g., SRC)
+     * Internationalization WG joint discussion?
   * Deployment
      * Current status of Chrome deployment (Stephen and Rouslan)
   * Integrations
