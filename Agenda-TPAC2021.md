@@ -36,13 +36,16 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## Candidate Topics
 
 * SPC
-  * SPC specification, 
-     * Test suite, experiment results, new use cases, new underlying protocols (e.g., SRC)
+  * Rec Track process
+     * Test suite,  new use cases
      * Internationalization WG joint discussion?
+  * Experimentation
+     * Adyen/Airbnb
   * Deployment
      * Current status of Chrome deployment (Stephen and Rouslan)
   * Integrations
      * Introduction to 3DS 2.3 assuming public
+     * SRC
      * Open Banking
 * Privacy 
   * SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
