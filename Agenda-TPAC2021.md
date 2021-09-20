@@ -17,9 +17,12 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 25 October
 
-11:00-11:30: SPC status and future plans in Chrome (Chrome team)
+* 11:00-11:30: SPC status and future plans in Chrome (Chrome team)
 
 ## 26 October
+
+* 11:00-11:30: Joint meeting with I18N Working Group
+
 ## 27 October
 
 * 10:00-11:00: Joint meeting with the Web Authentication Working Group
