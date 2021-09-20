@@ -18,7 +18,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 25 October
 
-* 11:00-11:30: SPC status and future plans in Chrome (Chrome team)
+* **11:00-11:30**: SPC status and future plans in Chrome (Chrome team)
 
 ## 26 October
 
@@ -30,12 +30,12 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Hot SPC/Web Authentication topics (e.g., preventing divergence, discoverable credentials)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
-* 11:00-11:30: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
+* **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
 
 
 ## 28 October
 
-* 11:00-11:30: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
+* **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
 
 ## Candidate Topics
 
