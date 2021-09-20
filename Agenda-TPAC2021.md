@@ -8,10 +8,11 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 
 * [Secure Payment Confirmation (SPC)](https://w3c.github.io/secure-payment-confirmation/)
 * [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
-
 # Agenda
 
 **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
+
+Slots in bold below have been agreed to with other parties; please only move after discussion with Ian.
 
 Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
 
@@ -21,11 +22,11 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## 26 October
 
-* 11:00-11:30: Joint meeting with I18N Working Group
+* **11:00-11:30**: Joint meeting with I18N Working Group.
 
 ## 27 October
 
-* 10:00-11:00: Joint meeting with the Web Authentication Working Group
+* **10:00-11:00**: Joint meeting with the Web Authentication Working Group
   * Hot SPC/Web Authentication topics (e.g., preventing divergence, discoverable credentials)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
