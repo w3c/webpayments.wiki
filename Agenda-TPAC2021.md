@@ -45,11 +45,11 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
   * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
   * PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
   * Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
-* Payment Methods
-  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
 * Web Authentication
   * Level 3 updates
   * SPC alignment
+* Payment Methods
+  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
 * New Topics
   * Web Monetization?
 * Administrative
