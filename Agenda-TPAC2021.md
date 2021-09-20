@@ -35,18 +35,25 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 
 ## Candidate Topics
 
-* SPC specification, test suite, implementation, experiment results, new use cases, new underlying protocols (e.g., SRC)
-* SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
-* Charter review
+* SPC
+** SPC specification, test suite, implementation, experiment results, new use cases, new underlying protocols (e.g., SRC)
+** Internationalization WG joint discussion?
+** Current status of Chrome deployment (Stephen and Rouslan)
+** Introduction to 3DS 2.3 assuming public
+* Privacy 
+** SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
 * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
-* Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
-* Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
-* Joint discussion with Web Authentication WG
-* Web Monetization?
-* Internationalization WG joint discussion?
-* PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
-* Current status of Chrome deployment (Stephen and Rouslan)
-* Introduction to 3DS 2.3 assuming public
+** PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
+** Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
+* Payment Methods
+** Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
+* Web Authentication
+** Level 3 updates
+** SPC alignment
+* New Topics
+** Web Monetization?
+* Administrative
+** Charter review
 
 # Attendance
 
