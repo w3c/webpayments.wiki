@@ -36,24 +36,24 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 ## Candidate Topics
 
 * SPC
-** SPC specification, test suite, implementation, experiment results, new use cases, new underlying protocols (e.g., SRC)
-** Internationalization WG joint discussion?
-** Current status of Chrome deployment (Stephen and Rouslan)
-** Introduction to 3DS 2.3 assuming public
+  * SPC specification, test suite, implementation, experiment results, new use cases, new underlying protocols (e.g., SRC)
+  * Internationalization WG joint discussion?
+  * Current status of Chrome deployment (Stephen and Rouslan)
+  * Introduction to 3DS 2.3 assuming public
 * Privacy 
-** SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
-* Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
-** PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
-** Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
+  * SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
+  * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
+  * PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
+  * Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
 * Payment Methods
-** Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
+  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
 * Web Authentication
-** Level 3 updates
-** SPC alignment
+  * Level 3 updates
+  * SPC alignment
 * New Topics
-** Web Monetization?
+  * Web Monetization?
 * Administrative
-** Charter review
+  * Charter review
 
 # Attendance
 
