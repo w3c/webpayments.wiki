@@ -69,4 +69,5 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
 # Attendance
 
 * Who has registered
-* @@Guests@@
+* Bastien Latge (EMVCo)
+* Christina Hulka (FIDO)
