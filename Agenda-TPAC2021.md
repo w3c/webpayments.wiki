@@ -51,6 +51,7 @@ Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 
      * Introduction to 3DS 2.3 assuming public
      * SRC
      * Open Banking
+     * Other rails?
 * Privacy 
   * SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124))
   * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
