@@ -27,7 +27,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 ## 27 October
 
 * **10:00-11:00**: Joint meeting with the Web Authentication Working Group
-  * Hot SPC/Web Authentication topics (e.g., preventing divergence, discoverable credentials)
+  * Hot SPC/Web Authentication topics (e.g., cross-origin registration and authentication, preventing divergence, discoverable credentials)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
