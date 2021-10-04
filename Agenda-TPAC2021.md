@@ -19,7 +19,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 ## 25 October
 
 * **11:00-11:30**: SPC status and future plans in Chrome (Chrome team)
-* **11:30-12:00**: [Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
+* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
 
 ## 26 October
 
