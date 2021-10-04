@@ -36,6 +36,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 ## 28 October
 
+* **10:00-10:30**: An introduction to Digital Goods API (Chrome team)
 * **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
 
 ## Candidate Topics
