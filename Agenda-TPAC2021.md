@@ -75,3 +75,4 @@ Guests:
 
 * Bastien Latge (EMVCo)
 * Christina Hulka (FIDO)
+* Jordan Harband?
