@@ -7,7 +7,7 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 # Background Reading
 
 * [Secure Payment Confirmation (SPC)](https://w3c.github.io/secure-payment-confirmation/)
-* [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+* [Highlighted issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B) from the [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 # Agenda
 
 **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
