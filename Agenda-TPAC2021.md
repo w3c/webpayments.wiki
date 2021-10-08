@@ -18,8 +18,10 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 ## 25 October
 
-* **11:00-11:30**: SPC status and future plans in Chrome (Chrome team)
-* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
+* **11:00-11:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
+* **11:10-11:30**: Background to the agenda (Ian)
+* **11:30-12:00**: SPC status and future plans in Chrome (Chrome team)
+* **12:00-12:30**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
 
 ## 26 October
 
