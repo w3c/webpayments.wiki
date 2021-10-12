@@ -12,7 +12,7 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 
 **[Please Review Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)**
 
-Times below shown are ET. Other time zone hints: 15h00-17h00 UTC / 8-10am PDT / 4pm-6pm BST.
+Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 10-11am ET / 4-6pm CET.
 
 NOTE: Slots in bold below have been arranged with other parties; please only move after discussion with Ian.
 
