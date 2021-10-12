@@ -78,3 +78,5 @@ Guests:
 * Bastien Latge (EMVCo)
 * Christina Hulka (FIDO)
 * Jordan Harband?
+* Lee Goddard (FIS)
+* Brant Peterson (FIS)
