@@ -26,6 +26,10 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 ## 26 October
 
 * **11:00-11:30**: Joint meeting with I18N Working Group. See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
+* **12:00-13:00**: Frictionless flows. 
+  * Refresher (Sameer)
+  * Browser OTP (Ian)
+  * Browser ID
 
 ## 27 October
 
