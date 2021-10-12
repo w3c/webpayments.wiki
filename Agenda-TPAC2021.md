@@ -18,18 +18,20 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 ## 25 October
 
-* **11:00-11:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
-* **11:10-11:30**: Background to the agenda (Ian)
-* **11:30-12:00**: SPC status and future plans in Chrome (Chrome team)
-* **12:00-12:30**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
+* **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
+* **10:10-10:30**: Background to the agenda (Ian)
+* **10:30-11:00**: SPC status and future plans in Chrome (Chrome team)
+* **11:00-11:30**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
+* **11:30-12:00**: (Confirming)
 
 ## 26 October
 
-* **11:00-11:30**: Joint meeting with I18N Working Group. See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
-* **12:00-13:00**: Frictionless flows. 
+* **10:00-11:00**: Frictionless flows. 
   * Refresher (Sameer)
   * Browser capability ideas (Ian)
   * Browser ID
+* **11:00-11:30**: Joint meeting with I18N Working Group. See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
+* **11:30-12:00**: (Confirming)
 
 ## 27 October
 
@@ -38,12 +40,14 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
-
+* **11:30-12:00**: (Confirming)
 
 ## 28 October
 
 * **10:00-10:30**: An introduction to Digital Goods API (Chrome team)
+* **10:30-11:00**: (Confirming)
 * **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
+* **11:30-12:00**: (Confirming)
 
 ## Candidate Topics
 
