@@ -21,8 +21,8 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * **10:10-10:30**: Background to the agenda (Ian)
 * **10:30-11:00**: SPC status and future plans in Chrome (Chrome team)
-* **11:00-11:30**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
-* **11:30-12:00**: Adyen on the setup of their SPC pilot
+* **11:00-11:30**: Adyen on the setup of their SPC pilot
+* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
 
 ## 26 October
 
