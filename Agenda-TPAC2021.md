@@ -40,14 +40,14 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
-* 11:30-12:00: (Confirming)
+* **11:30-12:00**: Frictionless flows (EMVCo 3DS Working Group)
 
 ## 28 October
 
-* **10:00-10:30**: An introduction to Digital Goods API (Chrome team)
-* 10:30-11:00: (Confirming)
+* **10:00-10:30**: PING comments on SPC
+* **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke)
-* 11:30-12:00: (Confirming)
+* **11:30-12:00**: An introduction to Digital Goods API (Chrome team)
 
 ## Candidate Topics
 
