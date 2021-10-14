@@ -31,7 +31,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Additional comments (Jonathan Grossar)
   * Browser ID
 * **11:00-11:30**: Joint meeting with I18N Working Group. See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
-* 11:30-12:00: (Confirming)
+* **11:30-12:00**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
 
 ## 27 October
 
@@ -39,8 +39,10 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Hot SPC/Web Authentication topics (e.g., cross-origin registration and authentication, preventing divergence, discoverable credentials, SPC and roaming authenticators)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
-* **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
-* **11:30-12:00**: Frictionless flows (EMVCo 3DS Working Group)
+* **11:00-12:00**: Frictionless flows (EMVCo 3DS Working Group)
+  * Refresher (Sameer Tare)
+  * Additional comments (Jonathan Grossar)
+  * Browser ID
 
 ## 28 October
 
