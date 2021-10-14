@@ -64,6 +64,9 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
      * Open Banking
      * Other rails?
   * Adoption
+     * Compliance confirmation
+     * Education / awareness
+     * Tools
 * Privacy 
   * SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124) and [issue 128](https://github.com/w3c/secure-payment-confirmation/issues/128), [issue 142](https://github.com/w3c/secure-payment-confirmation/issues/142), [issue 143](https://github.com/w3c/secure-payment-confirmation/issues/143))
   * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
