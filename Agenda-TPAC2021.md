@@ -1,6 +1,7 @@
 This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 
 * [Registration](https://www.w3.org/register/tpac2021virtual).
+* [TPAC 2021 Virtual Meeting Hub](https://eur.cvent.me/yGw02)
 * [Call in logistics](http://www.w3.org/2021/10/wpwg-202110.ics). 
 * Meet on [irc.w3.org](http://irc.w3.org/) in #wpwg
 
