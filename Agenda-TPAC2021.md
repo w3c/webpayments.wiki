@@ -46,7 +46,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 * **11:00-12:00**: Frictionless flows (EMVCo 3DS Working Group)
-  * Refresher (Sameer Tare)
+  * Refresher (Sameer Tare). See also draft [EMVCo 3DS requirements for risk assessment](https://github.com/w3c/wpsig/blob/gh-pages/3ds-reqs.md)
   * Additional comments (Jonathan Grossar)
   * Browser ID
 
