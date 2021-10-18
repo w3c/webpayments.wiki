@@ -23,7 +23,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:10-10:30**: [Background to the agenda](http://www.w3.org/2021/Talks/ij-wpwg-overview-202110/w3c.pdf) (Ian)
 * **10:30-11:00**: SPC status and future plans in Chrome (Chrome team)
 * **11:00-11:30**: Adyen on the setup of their SPC pilot
-* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/labels/Working%20Group%20Agenda)
+* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B)
 
 ## 26 October
 
