@@ -11,12 +11,14 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 * [Highlighted issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B) from the [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 * [EMVCo press release on 3DS 2.3](https://www.emvco.com/wp-content/uploads/documents/EMV-3DS-2.3-PR_FINAL-.pdf)
 
-# Agenda
+# Meeting Participation Policies
 
 Before attending, please review:
 
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+
+# Agenda
 
 Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4-6pm CET.
 
