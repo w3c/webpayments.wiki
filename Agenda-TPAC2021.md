@@ -28,7 +28,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 * **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * **10:10-10:30**: [Background to the agenda](http://www.w3.org/2021/Talks/ij-wpwg-overview-202110/w3c.pdf) (Ian)
-* **10:30-11:00**: SPC status and future plans in Chrome (Chrome team)
+* **10:30-11:00**: SPC status and future plans in Chrome (Stephen McGruer)
 * **11:00-11:30**: Adyen on the setup of their SPC pilot
 * **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B)
 
@@ -37,7 +37,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:00-10:30**: Issue review (continued, if needed)
 * **10:30-11:00**: (Confirming)
 * **11:00-11:30**: Joint meeting with I18N Working Group. See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
-* **11:30-12:00**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Chrome Team)
+* **11:30-12:00**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
 
 ## 27 October
 
@@ -55,7 +55,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:00-10:30**: PING comments on SPC
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
-* **11:30-12:00**: An introduction to Digital Goods API (Chrome team). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
+* **11:30-12:00**: An introduction to Digital Goods API Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 
 ## Candidate Topics
 
