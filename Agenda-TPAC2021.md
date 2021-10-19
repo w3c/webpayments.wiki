@@ -47,8 +47,8 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Update from the WebAuthn WG on Level 3
 * **11:00-12:00**: Frictionless flows (EMVCo 3DS Working Group)
   * Refresher (Sameer Tare). See also draft [EMVCo 3DS requirements for risk assessment](https://github.com/w3c/wpsig/blob/gh-pages/3ds-reqs.md)
-  * Additional comments (Jonathan Grossar)
   * Browser ID
+  * Related use cases (Jonathan Grossar)
 
 ## 28 October
 
