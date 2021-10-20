@@ -35,7 +35,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 ## 26 October
 
 * **10:00-10:30**: Issue review (continued, if needed)
-* **10:30-11:00**: (Confirming)
+* **10:30-11:00**: Discussion with PayPal
 * **11:00-11:30**: Joint meeting with I18N Working Group. 
   * Payment Request: See [pull request 971](https://github.com/w3c/payment-request/pull/971)
   * SPC: See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
