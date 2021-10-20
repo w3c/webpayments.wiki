@@ -105,3 +105,7 @@ Guests:
 * Brant Peterson (FIS)
 * Steve Cole (FIS)
 * Ryan Watkins (Mastercard)
+* Gargi Sharma (PayPal)
+* Jayadevi Natarajan (PayPal)
+* Solaiyappan Perichiappan (PayPal)
+* Ashok Kalanithi (PayPal)
