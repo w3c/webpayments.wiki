@@ -47,10 +47,10 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Hot SPC/Web Authentication topics (e.g., cross-origin registration and authentication, preventing divergence, discoverable credentials, SPC and roaming authenticators)
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
-* **11:00-12:00**: Frictionless flows (EMVCo 3DS Working Group)
+* **11:00-11:45**: Frictionless flows (EMVCo 3DS Working Group)
   * Refresher (Sameer Tare). See also draft [EMVCo 3DS requirements for risk assessment](https://github.com/w3c/wpsig/blob/gh-pages/3ds-reqs.md)
   * Browser ID
-  * Related use cases (Jonathan Grossar)
+* **11:45-12:00**: Additional user recognition use cases (Jonathan Grossar)
 
 ## 28 October
 
