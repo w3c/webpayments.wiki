@@ -54,7 +54,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 ## 28 October
 
-* **10:00-10:30**: PING comments on SPC
+* **10:00-10:30**: [PING comments on SPC](https://github.com/w3cping/tracking-issues/issues?q=is%3Aissue+is%3Aopen+label%3As%3Asecure-payment-confirmation)
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
 * **11:30-12:00**: An introduction to Digital Goods API Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
