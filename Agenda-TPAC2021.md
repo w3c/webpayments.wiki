@@ -88,7 +88,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
   * Level 3 updates
   * SPC alignment
 * Payment Methods
-  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card
+  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card. (See [Chrome sunsetting Basic Card](https://blog.chromium.org/2021/10/sunsetting-basic-card-payment-method-in.html)).
 * New Topics
   * Web Monetization?
 * Administrative
