@@ -5,6 +5,10 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 * [Call in logistics](http://www.w3.org/2021/10/wpwg-202110.ics). 
 * Meet on [irc.w3.org](http://irc.w3.org/) in #wpwg
 
+# Minutes
+
+* [25 October](https://www.w3.org/2021/10/25-wpwg-minutes.html)
+
 # Background Reading
 
 * [Secure Payment Confirmation (SPC)](https://w3c.github.io/secure-payment-confirmation/)
