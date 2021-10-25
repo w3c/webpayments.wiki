@@ -58,7 +58,7 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * Short break
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
-* **11:30-12:00**: An introduction to Digital Goods API Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
+* **11:30-12:00**: An introduction to Digital Goods API (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 
 ## Candidate Topics
 
