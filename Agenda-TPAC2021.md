@@ -22,8 +22,6 @@ Before attending, please review:
 
 Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4-6pm CET.
 
-NOTE: Slots in bold below have been arranged with other parties; please only move after discussion with Ian.
-
 ## 25 October
 
 * **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
