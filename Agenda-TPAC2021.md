@@ -39,7 +39,8 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **11:00-11:30**: Joint meeting with I18N Working Group. 
   * Payment Request: See [pull request 971](https://github.com/w3c/payment-request/pull/971)
   * SPC: See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
-* **11:30-12:00**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
+* **11:30-12:00**: (STILL CONFIRMING MOVING THIS SESSION TO THIS TIME) Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
+
 
 ## 27 October
 
@@ -58,7 +59,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:00-10:30**: [PING comments on SPC](https://github.com/w3cping/tracking-issues/issues?q=is%3Aissue+is%3Aopen+label%3As%3Asecure-payment-confirmation)
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * Short break
-* **11:00-11:30**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
+* **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
 * **11:30-12:00**: An introduction to Digital Goods API Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 
 ## Candidate Topics
