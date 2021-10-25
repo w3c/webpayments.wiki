@@ -28,7 +28,7 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 
 * **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * **10:10-10:30**: [Background to the agenda](http://www.w3.org/2021/Talks/ij-wpwg-overview-202110/w3c.pdf) (Ian)
-* **10:30-11:00**: SPC status and future plans in Chrome (Stephen McGruer)
+* **10:30-11:00**: [SPC status and future plans in Chrome](http://www.w3.org/2021/Talks/chrome-spc-20211025.pdf) (Stephen McGruer)
 * **11:00-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B)
 
 ## 26 October
