@@ -59,6 +59,7 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 ## 28 October
 
 * **10:00-10:30**: [PING comments on SPC](https://github.com/w3cping/tracking-issues/issues?q=is%3Aissue+is%3Aopen+label%3As%3Asecure-payment-confirmation)
+   * See also editorial suggestion for [issue 137](https://github.com/w3c/secure-payment-confirmation/issues/137) and [pull request for issue 140](https://github.com/w3c/secure-payment-confirmation/pull/148)
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * Short break
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
