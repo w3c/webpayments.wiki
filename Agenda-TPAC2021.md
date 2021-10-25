@@ -29,12 +29,11 @@ NOTE: Slots in bold below have been arranged with other parties; please only mov
 * **10:00-10:10**: Welcome, IRC, [Antitrust reminder](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) (Nick Telford-Reed)
 * **10:10-10:30**: [Background to the agenda](http://www.w3.org/2021/Talks/ij-wpwg-overview-202110/w3c.pdf) (Ian)
 * **10:30-11:00**: SPC status and future plans in Chrome (Stephen McGruer)
-* **11:00-11:30**: Adyen on the setup of their SPC pilot
-* **11:30-12:00**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B)
+* **11:00-12:30**: [SPC Issue review](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aagenda%2B)
 
 ## 26 October
 
-* **10:00-10:30**: Issue review (continued, if needed)
+* **10:00-10:30**: Adyen on the setup of their SPC pilot
 * **10:30-11:00**: Discussion with PayPal
 * **11:00-11:30**: Joint meeting with I18N Working Group. 
   * Payment Request: See [pull request 971](https://github.com/w3c/payment-request/pull/971)
