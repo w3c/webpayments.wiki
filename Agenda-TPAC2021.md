@@ -41,7 +41,7 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * **11:00-11:30**: Joint meeting with I18N Working Group. 
   * Payment Request: See [pull request 971](https://github.com/w3c/payment-request/pull/971)
   * SPC: See [issue 93](https://github.com/w3c/secure-payment-confirmation/issues/93).
-* **11:30-12:00**: (STILL CONFIRMING MOVING THIS SESSION TO THIS TIME) Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
+* **11:30-12:00**: Unlocking the Potential of the Internet of Value (Uchi Uchibeke). See the [Web Monetization spec](https://webmonetization.org/specification.html)
 
 
 ## 27 October
