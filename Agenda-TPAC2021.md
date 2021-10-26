@@ -8,6 +8,7 @@ This is the agenda of a WPWG meeting: 25-28 October 2021, part of TPAC 2021.
 # Minutes
 
 * [25 October](https://www.w3.org/2021/10/25-wpwg-minutes.html)
+* [26 October](https://www.w3.org/2021/10/26-wpwg-minutes.html)
 
 # Background Reading
 
