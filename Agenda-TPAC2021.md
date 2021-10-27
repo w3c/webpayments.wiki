@@ -52,10 +52,9 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
   * Thoughts on the future of the payment extension?
   * Update from the WebAuthn WG on Level 3
 * Short break
-* **11:00-11:45**: Frictionless flows (EMVCo 3DS Working Group)
+* **11:00-12:00**: Frictionless flows (EMVCo 3DS Working Group)
   * Refresher (Sameer Tare). See also draft [EMVCo 3DS requirements for risk assessment](https://github.com/w3c/wpsig/blob/gh-pages/3ds-reqs.md)
   * Browser ID
-* **11:45-12:00**: Additional user recognition use cases (Jonathan Grossar)
 
 ## 28 October
 
@@ -64,7 +63,8 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * **10:30-11:00**: PING and Privacy CG updates for the WPWG.
 * Short break
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
-* **11:30-12:00**: An introduction to Digital Goods API (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
+* **11:30-11:45**: Additional user recognition use cases (Jonathan Grossar)
+* **11:45-12:00**: An introduction to Digital Goods API (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 
 ## Candidate Topics
 
