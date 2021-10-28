@@ -68,23 +68,3 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * **11:30-11:45**: Additional user recognition use cases (Jonathan Grossar)
 * **POSTPONED**: [Privacy Sandbox](http://www.w3.org/2021/Talks/rouslan-sandbox-20211028.pdf) and impact on payments. (Rouslan Solomakhin)
 * Next meeting: 11 Nov a holiday in Europe. No meeting on 25 Nov (US Thanksgiving). Proposed to meet 4 Nov, 18 Nov, 9 Dec.
-
-# Attendance
-
-Guests:
-
-* Bastien Latge (EMVCo)
-* Christina Hulka (FIDO)
-* Jordan Harband?
-* Lee Goddard (FIS)
-* Brant Peterson (FIS)
-* Steve Cole (FIS)
-* Ryan Watkins (Mastercard)
-* Gargi Sharma (PayPal)
-* Jayadevi Natarajan (PayPal)
-* Solaiyappan Perichiappan (PayPal)
-* Ashok Kalanithi (PayPal)
-* Haribalu Venkataramanaraju (PayPal)
-* Rufus Thayalarajan (PayPal)
-* Krunal Patel (PayPal)
-* Hemnath Dhananjayan (PayPal)
