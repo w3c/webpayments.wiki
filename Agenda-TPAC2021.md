@@ -67,41 +67,6 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * **11:30-11:45**: Additional user recognition use cases (Jonathan Grossar)
 * **11:45-12:00**: An introduction to Digital Goods API (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 
-## Candidate Topics
-
-* SPC
-  * Rec Track process
-     * Test suite,  new use cases
-     * Internationalization WG joint discussion?
-  * Experimentation
-     * Adyen/Airbnb
-  * Deployment
-     * Current status of Chrome deployment (Stephen and Rouslan)
-  * Integrations
-     * Introduction to 3DS 2.3 assuming public
-     * SRC
-     * Open Banking
-     * Other rails?
-  * Adoption
-     * Compliance confirmation
-     * Education / awareness
-     * Tools
-* Privacy 
-  * SPC privacy model and challenges (cf [issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124) and [issue 128](https://github.com/w3c/secure-payment-confirmation/issues/128), [issue 142](https://github.com/w3c/secure-payment-confirmation/issues/142), [issue 143](https://github.com/w3c/secure-payment-confirmation/issues/143))
-  * Chrome research on browser changes related to privacy / payments (Google). See [sandbox post](https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/)
-  * PING/Privacy CG discussion on Persistent Identity (in the face of 3p cookie changes)
-  * Updates from PING and Privacy CG relevant to payments
-  * Instrument selection managed by the browser (Adrian Hope-Bailie). Display, selection, storage
-* Web Authentication
-  * Level 3 updates
-  * SPC alignment
-* Payment Methods
-  * Tokenized payment method; see [19 August discussion](https://www.w3.org/2021/08/19-wpwg-minutes) of life after Basic Card. (See [Chrome sunsetting Basic Card](https://blog.chromium.org/2021/10/sunsetting-basic-card-payment-method-in.html)).
-* New Topics
-  * Web Monetization?
-* Administrative
-  * Charter review
-
 # Attendance
 
 Guests:
