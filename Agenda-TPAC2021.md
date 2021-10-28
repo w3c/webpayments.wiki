@@ -65,7 +65,7 @@ Times below shown are ET. Other time zone hints: 14h00-16h00 UTC / 7-9am PDT / 4
 * Short break
 * **11:00-11:30**: [Privacy Sandbox](https://privacysandbox.com/) and impact on payments. (Rouslan Solomakhin)
 * **11:30-11:45**: Additional user recognition use cases (Jonathan Grossar)
-* **11:45-12:00**: An introduction to Digital Goods API (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
+* **11:45-12:00**: [An introduction to Digital Goods API](http://www.w3.org/2021/Talks/rouslan-dgapi-20211028.pdf) (Rouslan Solomakhin). See the [Digital Goods API explainer](https://github.com/WICG/digital-goods/blob/main/explainer.md)
 * Next meeting: 11 Nov a holiday in Europe. No meeting on 25 Nov (US Thanksgiving). Proposed to meet 4 Nov, 18 Nov, 9 Dec.
 
 # Attendance
