@@ -9,6 +9,8 @@ Mailing list archives
 [[Meetings]]
 - [18 November](https://github.com/w3c/webpayments/wiki/Agenda-20211118)
 - No meeting 25 November
+- 9 December 
+- 6 January 2021
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
