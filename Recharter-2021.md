@@ -11,8 +11,9 @@ The (then current) [Web Payments WG charter](https://www.w3.org/Payments/WG/char
 
 Note: At this point in the schedule Adrian Hope-Bailie announced his plan to step down as co-Chair, so the staff made a decision to identify new chair(s) prior to sending the charter to the Membership for review. The timeline
 
-* N: Start AC review until N + 4 weeks. Begin addressing any formal objections from the AC during this time.
-* N + 4 weeks until ?: Work to resolve any formal objections
+* 19 November: <del>Extend current WG charter until 31 December 2022</del>
+* 19 November: <del>Start AC review until 17 December.</del> Begin addressing any formal objections from the AC during this time.
+* 17 December until ?: Work to resolve any formal objections
 * If subsantative changes to the charter, seek confirmation from Members who reviewed it (for 7 days)
 * Request W3M discussion if needed
 * W3M discussion if needed
