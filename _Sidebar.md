@@ -8,7 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [9 December](https://github.com/w3c/webpayments/wiki/Agenda-20211209)
-- 6 January 2021
+- 20 January 2021
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
