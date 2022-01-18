@@ -9,15 +9,11 @@
    * [SPC repo](https://github.com/w3c/secure-payment-confirmation)
    * [SPC invitation](http://www.w3.org/2021/04/spc-tf.ics)
    * On irc.w3.org #wpwg-spc
-* **This group is on hiatus!** The Card Payment Security Task Force met every other Wednesday from 11:00-noon ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
-   * [Calendar invitation for Card Payment Security TF](http://www.w3.org/2018/11/cps.ics) (Member-only information).
-   * The task force meets on #wpwg on irc.w3.org. 
-   * Note that this task force was created by merging the Tokenization and 3DS Task forces. Their GitHub repos remain available: [Tokenized Card Repo](https://github.com/w3c/webpayments-methods-tokenization/wiki) and [3DS Repo](https://github.com/w3c/3ds/wiki)
-* **This group is on hiatus!**  A [joint task force with the Web Authentication WG](https://github.com/w3c/webauthn-pay/wiki) meets every other Wednesday (starting 13 Nov 2019).
-   * [Calendar invitation for joint task force of WebAuthn and WPWG](http://www.w3.org/2019/11/sectf.ics)
-   * The task force meets on #webauthn-pay on irc.w3.org. 
-   * [public-webauthn-pay archive](https://lists.w3.org/Archives/Public/public-webauthn-pay/)
-* A task force on payment handlers that meets approximately weekly on Tuesdays. Contact Ian Jacobs for information.
+
+Task forces on hiatus:
+
+* The Card Payment Security Task Force
+* [Joint task force with the Web Authentication WG](https://github.com/w3c/webauthn-pay/wiki)
 
 ## Meeting policies
 
