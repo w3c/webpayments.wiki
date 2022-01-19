@@ -8,6 +8,8 @@ Mailing list archives
 
 [[Meetings]]
 - [20 January 2022](https://github.com/w3c/webpayments/wiki/Agenda-20220120)
+- [3 February](https://github.com/w3c/webpayments/wiki/Agenda-20220203)
+- [16 February](https://github.com/w3c/webpayments/wiki/Agenda-20220216)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
