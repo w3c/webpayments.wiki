@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [31 March](https://github.com/w3c/webpayments/wiki/Agenda-20220331)
+- [3-5 May](https://github.com/w3c/webpayments/wiki/Remote-Agenda-202205)
 - TPAC 12-16 September
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
