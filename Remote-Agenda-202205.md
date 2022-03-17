@@ -16,3 +16,12 @@ Before attending, please review:
 Not yet decided
 
 # Candidate Agenda items
+
+* Experimental results (Airbnb/Adyen?)
+* Highest priority SPC issues (other than auth, privacy)
+* Joint discussion with Web Authn on SPC
+* Joint discussion with Privacy on SPC
+* Worldpay / FIS use cases based on checkout as a service
+* MAG hot topics and use cases?
+* User recognition (Mastercard?)
+* Chrome update (SPC implementation, privacy, etc.)?
