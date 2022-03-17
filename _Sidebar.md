@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [17 March](https://github.com/w3c/webpayments/wiki/Agenda-20220317)
+- [31 March](https://github.com/w3c/webpayments/wiki/Agenda-20220331)
 - TPAC 12-16 September
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
