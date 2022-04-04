@@ -10,5 +10,14 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 
 ## Horizontal review
 
-* Positive [TAG review](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818)
 * See [how to get horizontal reviews](https://www.w3.org/Guide/documentreview/#how_to_get_horizontal_review)
+* Ensure [security/privacy self-review](https://github.com/w3c/secure-payment-confirmation/blob/main/security-privacy-questionnaire.md) is up-to-date
+* Request privacy review and resolve [privacy issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aprivacy-needs-resolution)
+* Request i18n review and resolve [i18n issue](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Ai18n-tracker)
+* Request WAI review and resolve [accessibility issue](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aa11y-tracker)
+* Request security review and resolve [security issue](https://github.com/w3c/secure-payment-confirmation/issues/12)
+* Ensure in sync with Web Authentication WG; see [WebAuthn liaison issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3A%22WebAuthn+liaison%22)
+
+### Completed
+
+* Positive [TAG review](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818)
