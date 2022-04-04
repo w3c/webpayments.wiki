@@ -27,8 +27,17 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 * Request WAI review and resolve [accessibility issue](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aa11y-tracker)
 * Request security review and resolve [security issue](https://github.com/w3c/secure-payment-confirmation/issues/12)
 
-
-
 ### Completed
 
 * Positive [TAG review](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818)
+
+## Identify Features at risk
+
+## Document how implementation experience will be shown
+
+* Stripe experiment
+* Adyen / Airbnb experiment
+* Modirum experience
+* Question: Second browser engine
+
+# Timeline
