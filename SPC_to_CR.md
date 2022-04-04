@@ -48,4 +48,7 @@ This is a draft with no consensus. The author is creating a plan for discussion 
    * Editors review and update [security/privacy self-review](https://github.com/w3c/secure-payment-confirmation/blob/main/security-privacy-questionnaire.md)
 * 3-5 May: WPWG meeting. Anticipate coordination discussions on privacy, Web Authentication issues. Review plans for each issue.
 * 6-19 May: Incorporate changes to specification for any resolved issues.
-* 19 May: Call for horizontal review of SPC
+* 19 May - 10 June: 
+   * Call for additional horizontal review of SPC of changes since 7 September 2021. 
+   * Develop plan for how implementation experience will be shown
+* 10 June - 1 July: Resolve remaining horizontal issues.
