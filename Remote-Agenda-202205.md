@@ -20,9 +20,9 @@ Not yet decided
 * Experimental results (Airbnb/Adyen?)
 * Highest priority SPC issues (other than auth, privacy)
 * Joint discussion with Web Authn on SPC
+   * Conditional UI and SRC flow for user recognition
 * Joint discussion with Privacy on SPC
 * Worldpay / FIS use cases based on checkout as a service
 * MAG hot topics and use cases?
-* User recognition (Mastercard?)
 * Antifraud CG presentation of various proposals?
 * Chrome update (SPC implementation, privacy, etc.)?
