@@ -24,4 +24,5 @@ Not yet decided
 * Worldpay / FIS use cases based on checkout as a service
 * MAG hot topics and use cases?
 * User recognition (Mastercard?)
+* Antifraud CG presentation of various proposals?
 * Chrome update (SPC implementation, privacy, etc.)?
