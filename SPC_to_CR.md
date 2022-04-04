@@ -29,6 +29,7 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 
 ### Completed
 
+* [Call for horizontal review](https://lists.w3.org/Archives/Public/public-payments-wg/2021Sep/0003.html) (7 September 2021)
 * Positive [TAG review](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818)
 
 ## Identify Features at risk
@@ -41,3 +42,8 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 * Question: Second browser engine
 
 # Timeline
+
+* 4-30 April: Chairs and Editors develop proposals for [SPC issues to be addressed in v1](https://github.com/w3c/secure-payment-confirmation/issues)
+* 3-5 May: WPWG meeting. Anticipate coordination discussions on privacy, Web Authentication issues. Review plans for each issue.
+* 6-19 May: Incorporate changes to specification for any resolved issues.
+* 19 May: Call for horizontal review of SPC
