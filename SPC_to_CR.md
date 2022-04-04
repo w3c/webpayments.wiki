@@ -19,6 +19,7 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 * Request WAI review and resolve [accessibility issue](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aa11y-tracker)
 * Request security review and resolve [security issue](https://github.com/w3c/secure-payment-confirmation/issues/12)
 * Ensure in sync with Web Authentication WG; see [WebAuthn liaison issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3A%22WebAuthn+liaison%22)
+* Evaluate [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md) and determine if they have been met or why not.
 
 ### Completed
 
