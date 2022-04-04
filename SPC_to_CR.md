@@ -8,6 +8,8 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 
 # Dependencies
 
+* See [W3C Process Transitioning to Candidate Recommendation](https://www.w3.org/2021/Process-20211102/#transition-cr)
+
 ## Horizontal review
 
 * See [how to get horizontal reviews](https://www.w3.org/Guide/documentreview/#how_to_get_horizontal_review)
