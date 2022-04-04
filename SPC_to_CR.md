@@ -51,4 +51,10 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 * 19 May - 10 June: 
    * Call for additional horizontal review of SPC of changes since 7 September 2021. 
    * Develop plan for how implementation experience will be shown
+   * Identify any features at risk
 * 10 June - 1 July: Resolve remaining horizontal issues.
+* 7 July - 14 July: Call for Consensus to WPWG to advance to Candidate Recommendation
+* 8 August: Begin process of handling any formal objections.
+* 12-16 September: TPAC 2022. Address formal objections if not yet done.
+* Announce decision regarding proposal to go to CR
+* Request transition to advance to CR.
