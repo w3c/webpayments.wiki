@@ -1,27 +1,22 @@
-# Status
+# Plan for advancing SPC to Candidate Recommendation
+## Status
 
 This is a draft with no consensus. The author is creating a plan for discussion at the WPWG's May meeting.
 
-# Goal
+## Goal
 
 * Advance Secure Payment Confirmation (SPC) to Candidate Recommendation.
 
-# Dependencies
+## Dependencies
 
 * See [W3C Process Transitioning to Candidate Recommendation](https://www.w3.org/2021/Process-20211102/#transition-cr)
 * Our Charter indicates a dependency on EMVCo. We have coordinated with the EMVCo 3DS Working Group, leading to the integration of SPC into 3DS version 2.3. In addition, we are addressing issues they raised based on implementation experience.
 * Our Charter indicates a dependency on Open Banking groups. We have been meeting with these groups during the development of SPC.
-
-## 
-
+* Ensure in sync with Web Authentication WG; see [WebAuthn liaison issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3A%22WebAuthn+liaison%22)
 
 ## Requirements
 
 * Evaluate [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md) and determine if they have been met or why not.
-
-## Dependencies
-
-* Ensure in sync with Web Authentication WG; see [WebAuthn liaison issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3A%22WebAuthn+liaison%22)
 
 ## Horizontal review
 
