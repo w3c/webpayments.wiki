@@ -12,8 +12,23 @@ Before attending, please review:
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 
 # Agenda
+All times below UTC.
 
-Not yet decided
+## Tuesday, 3 May
+
+14:00-15:00: TBD
+15:00-16:00: TBD
+
+## Wednesday, 4 May
+
+14:00-15:00: TBD
+15:00-16:00: Privacy discussion
+
+## Thursday, 5 May
+
+14:00-15:00: TBD
+15:00-16:00: TBD
+
 
 # Candidate Agenda items
 
