@@ -10,6 +10,7 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 
 * See [W3C Process Transitioning to Candidate Recommendation](https://www.w3.org/2021/Process-20211102/#transition-cr)
 * Our Charter indicates a dependency on EMVCo. We have coordinated with the EMVCo 3DS Working Group, leading to the integration of SPC into 3DS version 2.3. In addition, we are addressing issues they raised based on implementation experience.
+* Our Charter indicates a dependency on Open Banking groups. We have been meeting with these groups during the development of SPC.
 
 ## 
 
