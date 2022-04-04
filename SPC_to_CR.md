@@ -43,7 +43,9 @@ This is a draft with no consensus. The author is creating a plan for discussion 
 
 # Timeline
 
-* 4-30 April: Chairs and Editors develop proposals for [SPC issues to be addressed in v1](https://github.com/w3c/secure-payment-confirmation/issues)
+* 4-30 April: 
+   * Chairs and Editors develop proposals for [SPC issues to be addressed in v1](https://github.com/w3c/secure-payment-confirmation/issues)
+   * Editors review and update [security/privacy self-review](https://github.com/w3c/secure-payment-confirmation/blob/main/security-privacy-questionnaire.md)
 * 3-5 May: WPWG meeting. Anticipate coordination discussions on privacy, Web Authentication issues. Review plans for each issue.
 * 6-19 May: Incorporate changes to specification for any resolved issues.
 * 19 May: Call for horizontal review of SPC
