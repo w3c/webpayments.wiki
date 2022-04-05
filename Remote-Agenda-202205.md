@@ -35,6 +35,7 @@ All times below UTC.
 * Experimental results (Airbnb/Adyen?)
 * Highest priority SPC issues (other than auth, privacy)
 * Joint discussion with Web Authn on SPC
+   * Updates from WebAuthn / FIDO (e.g., synched credentials)
    * Conditional UI and SRC flow for user recognition
 * Joint discussion with Privacy on SPC
 * Worldpay / FIS use cases based on checkout as a service
