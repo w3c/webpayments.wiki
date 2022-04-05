@@ -42,6 +42,7 @@ All times below UTC.
 * MAG hot topics and use cases?
 * Antifraud CG presentation of various proposals?
 * Chrome update (SPC implementation, privacy, etc.)?
+* BPCE presentation?
 
 # Guests
 
