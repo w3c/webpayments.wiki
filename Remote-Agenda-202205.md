@@ -27,7 +27,7 @@ All times below UTC.
 ## Thursday, 5 May
 
 * 14:00-15:00: TBD
-* 15:00-16:00: TBD
+* 15:00-16:00: Hold for Conditional UI flows (Jonathan Grossar)
 
 
 # Candidate Agenda items
