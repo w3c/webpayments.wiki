@@ -33,11 +33,12 @@ All times below UTC.
 # Candidate Agenda items
 
 * Experimental results (Airbnb/Adyen?)
-* Highest priority SPC issues (other than auth, privacy)
-* Joint discussion with Web Authn on SPC
+* Joint discussion with Privacy on SPC
+* Joint discussion with Web Authn
+   * SPC issues
    * Updates from WebAuthn / FIDO (e.g., synched credentials)
    * Conditional UI and SRC flow for user recognition
-* Joint discussion with Privacy on SPC
+* Highest priority SPC issues (other than auth, privacy)
 * Worldpay / FIS use cases based on checkout as a service
 * MAG hot topics and use cases?
 * Antifraud CG presentation of various proposals?
