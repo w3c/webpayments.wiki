@@ -16,7 +16,8 @@ All times below UTC.
 
 ## Tuesday, 3 May
 
-* 14:00-15:00: TBD
+* 14:00-15:00: Welcome, Antitrust reminder.
+* 14:15-15:15 TBD
 * 15:00-16:00: TBD
 
 ## Wednesday, 4 May
@@ -28,6 +29,7 @@ All times below UTC.
 
 * 14:00-15:00: TBD
 * 15:00-16:00: Hold for Conditional UI flows (Jonathan Grossar)
+* Revisit biweekly meeting schedule (frequency, date, time)
 
 
 # Candidate Agenda items
