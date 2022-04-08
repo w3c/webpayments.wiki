@@ -23,7 +23,7 @@ All times below UTC.
 ## Wednesday, 4 May
 
 * 14:00-15:00: TBD
-* 15:00-16:00: Privacy discussion
+* 15:00-16:00: Privacy discussion with PING
 
 ## Thursday, 5 May
 
