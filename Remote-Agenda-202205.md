@@ -39,6 +39,7 @@ All times below UTC.
    * SPC issues
    * Updates from WebAuthn / FIDO (e.g., synched credentials)
    * Conditional UI and SRC flow for user recognition
+   * Standard API used to query authenticator for credentials for an RPID (used with Conditional UI)
    * [WebAuthn 1667](https://github.com/w3c/webauthn/issues/1667#issuecomment-1060941206) and relation to CTAP
 * Highest priority SPC issues (other than auth, privacy)
 * Worldpay / FIS use cases based on checkout as a service
