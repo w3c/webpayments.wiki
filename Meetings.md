@@ -28,7 +28,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 * [17 March](https://www.w3.org/2022/03/17-wpwg-minutes.html), [3 March](https://www.w3.org/2022/03/03-wpwg-minutes.html)
 * [16 February](https://www.w3.org/2022/02/16-wpwg-minutes.html)
-* [20 January](https://www.w3.org/2022/01/20-wpwg-minutes.html), [13 January 2022](https://lists.w3.org/Archives/Public/public-payments-wg/2022Jan/0014.html)
+* [20 January](https://www.w3.org/2022/01/20-wpwg-minutes.html), [13 January 2022](https://www.w3.org/2022/01/13-wpwg-minutes)
 * [9 December](https://www.w3.org/2021/12/09-wpwg-minutes)
 * [18 November](https://www.w3.org/2021/11/18-wpwg-minutes), [4 November](https://www.w3.org/2021/11/04-wpwg-minutes)
 * 25-28 October: [Agenda](https://github.com/w3c/webpayments/wiki/Agenda-TPAC2021), [28 October](https://www.w3.org/2021/10/28-wpwg-minutes.html), [27 October](https://www.w3.org/2021/10/27-wpwg-minutes.html), [26 October](https://www.w3.org/2021/10/26-wpwg-minutes.html), [25 October](https://www.w3.org/2021/10/25-wpwg-minutes.html)
