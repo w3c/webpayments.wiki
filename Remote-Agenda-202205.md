@@ -46,6 +46,7 @@ All times below UTC.
 * Antifraud CG presentation of various proposals?
 * Chrome update (SPC implementation, privacy, etc.)?
 * BPCE presentation?
+* BestBuy presentation?
 
 # Guests
 
