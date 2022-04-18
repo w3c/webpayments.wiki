@@ -15,13 +15,14 @@ All times below UTC.
 
 ## Tuesday, 3 May
 
-* 14:00-15:00: Welcome, Antitrust reminder.
-* 14:15-15:15 TBD
-* 15:00-16:00: TBD
+* 14:00-14:15: Welcome, Antitrust reminder.
+* 14:15-14:30: Idea: Chrome update on SPC
+* 14:30-15:15: Idea: Top SPC issues (not being addressed elsewhere on the agenda)
+* 15:15-16:00: TBD
 
 ## Wednesday, 4 May
 
-* 14:00-15:00: TBD
+* 14:00-15:00: Idea: BPCE presentation
 * 15:00-16:00: Privacy discussion with PING
 
 ## Thursday, 5 May
