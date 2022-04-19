@@ -29,7 +29,7 @@ All times below UTC.
 
 * 14:00-15:00: Hold for Web Authentication WG
 * 15:00-15:30: Hold for Conditional UI flows (Jonathan Grossar)
-* 15:30-16:00: Hold for Best Buy Web Authentication experience
+* 15:30-16:00: Best Buy Web Authentication experience
 * Revisit biweekly meeting schedule (frequency, date, time)
 
 
