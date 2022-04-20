@@ -28,6 +28,8 @@ All times below UTC.
 ## Thursday, 5 May
 
 * 14:00-15:00: Hold for Web Authentication WG
+  * Updates from the WG
+  * Joint WebAuthn/SPC issue discussion
 * 15:00-15:30: Hold for Conditional UI flows (Jonathan Grossar)
 * 15:30-16:00: Best Buy Web Authentication experience
 * Revisit biweekly meeting schedule (frequency, date, time)
