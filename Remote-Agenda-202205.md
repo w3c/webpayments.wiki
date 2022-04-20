@@ -27,7 +27,7 @@ All times below UTC.
 
 ## Thursday, 5 May
 
-* 14:00-15:00: Hold for Web Authentication WG
+* 14:00-15:00: Web Authentication WG
   * Updates from the WG
   * Joint WebAuthn/SPC issue discussion
 * 15:00-15:30: Hold for Conditional UI flows (Jonathan Grossar)
