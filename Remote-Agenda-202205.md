@@ -48,4 +48,5 @@ All times below UTC.
 # Guests
 
 * Sami Tikkala (Modirum)
+* Nick Charpentier (Yubico)
 
