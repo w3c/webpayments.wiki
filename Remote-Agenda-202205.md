@@ -16,8 +16,8 @@ All times below UTC.
 ## Tuesday, 3 May
 
 * 14:00-14:15: Welcome, Antitrust reminder.
-* 14:15-14:30: Idea: Chrome update on SPC
-* 14:30-15:15: Idea: Top SPC issues (not being addressed elsewhere on the agenda)
+* 14:15-14:30: Chrome update on SPC (Stephen McGruer)
+* 14:30-15:15: Top SPC issues (not being addressed elsewhere on the agenda)
 * 15:15-16:00: TBD
 
 ## Wednesday, 4 May
