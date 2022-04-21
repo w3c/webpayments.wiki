@@ -31,6 +31,7 @@ All times below UTC.
 * 14:00-15:00: Web Authentication WG
   * Updates from the WG (WebAuthn WG Chairs)
   * Joint WebAuthn/SPC issue discussion
+  * Standard API used to query authenticator for credentials for an RPID (used with Conditional UI)
   * Scheduling a joint meeting during TPAC (e.g., 13 September)
 * 15:00-15:30: Hold for Conditional UI flows (Jonathan Grossar)
 * 15:30-16:00: Best Buy Web Authentication experience
@@ -40,20 +41,9 @@ All times below UTC.
 # Candidate Agenda items
 
 * Experimental results (Airbnb/Adyen?)
-* Joint discussion with Privacy on SPC
-* Joint discussion with Web Authn
-   * SPC issues
-   * Updates from WebAuthn / FIDO (e.g., synched credentials)
-   * Conditional UI and SRC flow for user recognition
-   * Standard API used to query authenticator for credentials for an RPID (used with Conditional UI)
-   * [WebAuthn 1667](https://github.com/w3c/webauthn/issues/1667#issuecomment-1060941206) and relation to CTAP
-* Highest priority SPC issues (other than auth, privacy)
 * Worldpay / FIS use cases based on checkout as a service
 * MAG hot topics and use cases?
 * Antifraud CG presentation of various proposals?
-* Chrome update (SPC implementation, privacy, etc.)?
-* BPCE presentation?
-* BestBuy presentation?
 
 # Guests
 
