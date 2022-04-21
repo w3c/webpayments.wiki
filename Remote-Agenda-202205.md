@@ -29,9 +29,9 @@ All times below UTC.
 ## Thursday, 5 May
 
 * 14:00-15:00: Web Authentication WG
-  * Updates from the WG
+  * Updates from the WG (WebAuthn WG Chairs)
   * Joint WebAuthn/SPC issue discussion
-  * Joint meeting during TPAC (e.g., 13 September)
+  * Scheduling a joint meeting during TPAC (e.g., 13 September)
 * 15:00-15:30: Hold for Conditional UI flows (Jonathan Grossar)
 * 15:30-16:00: Best Buy Web Authentication experience
 * Revisit biweekly meeting schedule (frequency, date, time)
