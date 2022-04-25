@@ -41,6 +41,9 @@ All times below UTC.
 * 15:30-16:00: Best Buy Web Authentication experience
 * Revisit biweekly meeting schedule (frequency, date, time)
 
+# SPC Issues Not on Agenda
+* [93 (localization)](https://github.com/w3c/secure-payment-confirmation/issues/93). Awaiting proposal from I18N WG to handle this generally in Web Platform.
+* [127 (icon accessibility)](https://github.com/w3c/secure-payment-confirmation/issues/127). Awaiting confirmation from APA that existing feature and guidance suffice]
 
 # Candidate Agenda items
 
