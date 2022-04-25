@@ -43,7 +43,7 @@ All times below UTC.
 
 # SPC Issues Not on Agenda
 * [93 (localization)](https://github.com/w3c/secure-payment-confirmation/issues/93). Awaiting proposal from I18N WG to handle this generally in Web Platform.
-* [127 (icon accessibility)](https://github.com/w3c/secure-payment-confirmation/issues/127). Awaiting confirmation from APA that existing feature and guidance suffice]
+* [127 (icon accessibility)](https://github.com/w3c/secure-payment-confirmation/issues/127). Awaiting confirmation from APA that existing feature and guidance suffice.
 
 # Candidate Agenda items
 
