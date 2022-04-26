@@ -46,7 +46,7 @@ All times below UTC.
 * [93 (localization)](https://github.com/w3c/secure-payment-confirmation/issues/93). Awaiting proposal from I18N WG to handle this generally in Web Platform.
 * [127 (icon accessibility)](https://github.com/w3c/secure-payment-confirmation/issues/127). Awaiting confirmation from APA that existing feature and guidance suffice.
 
-# Candidate Agenda items
+# Candidate Future Agenda Items
 
 * Experimental results (Airbnb/Adyen?)
 * Worldpay / FIS use cases based on checkout as a service
