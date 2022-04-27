@@ -33,12 +33,12 @@ All times below UTC.
 
 ## Thursday, 5 May
 
-* 14:00-15:00: Web Authentication WG
+* 14:00-15:15: Web Authentication WG
   * Updates from the WG (WebAuthn WG Chairs)
   * Joint WebAuthn/SPC issue discussion
   * Standard API used to query authenticator for credentials for an RPID (used with Conditional UI)
   * Scheduling a joint meeting during TPAC (e.g., 13 September)
-* 15:00-15:30: User Recognition
+* 15:15-15:30: User Recognition
 * 15:30-16:00: Best Buy Web Authentication experience
 * Revisit biweekly meeting schedule (frequency, date, time)
 
