@@ -22,8 +22,7 @@ All times below UTC.
 * 14:00-14:10: Welcome, Antitrust reminder.
 * 14:10-14:20: Where we are (Ian Jacobs)
 * 14:30-14:45: Implementation update (Stephen McGruer)
-* 14:45-15:15: Top SPC issues (not being addressed elsewhere on the agenda)
-  * [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172)
+* 14:45-15:15: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172)
 * 15:15-15:30: Airbnb/Adyen pilot update
 * 15:30-16:00: TBD
 
