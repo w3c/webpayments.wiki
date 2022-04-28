@@ -22,9 +22,9 @@ All times below UTC.
 * 14:00-14:10: Welcome, Antitrust reminder.
 * 14:10-14:20: Where we are (Ian Jacobs)
 * 14:20-14:45: Implementation update (Stephen McGruer)
-* 14:45-15:00: Airbnb/Adyen pilot update
+* 14:45-15:00: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
 * 15:00-15:30: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
-* 15:30-16:00: TBD
+* 15:30-16:00: SPC Demo by Modirum (Sami Tikkala)
 
 ## Wednesday, 4 May
 
@@ -37,8 +37,8 @@ All times below UTC.
   * Updates from the WG (WebAuthn WG Chairs)
   * Joint WebAuthn/SPC issue discussion
   * Scheduling a joint meeting during TPAC (e.g., 13 September)
-* 15:15-15:30: User Recognition
-* 15:30-16:00: Best Buy Web Authentication experience
+* 15:15-15:30: User Recognition (Ian Jacobs)
+* 15:30-16:00: Best Buy Web Authentication experience (Joe Vasterling)
 * Revisit biweekly meeting schedule (frequency, date, time)
 
 # SPC Issues Not on Agenda
@@ -46,7 +46,6 @@ All times below UTC.
 
 # Candidate Future Agenda Items
 
-* Experimental results (Airbnb/Adyen?)
 * Worldpay / FIS use cases based on checkout as a service
 * MAG hot topics and use cases?
 * Antifraud CG presentation of various proposals?
@@ -55,4 +54,6 @@ All times below UTC.
 
 * Sami Tikkala (Modirum)
 * Nick Charpentier (Yubico)
+* Joe Vasterling (Best Buy)
+* Anwar Moco (BPCE)
 
