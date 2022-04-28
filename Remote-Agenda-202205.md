@@ -57,3 +57,5 @@ All times below UTC.
 * Joe Vasterling (Best Buy)
 * Anwar Moco (BPCE)
 * Haribalu Venkataramanaraju (PayPal)
+* Jayadevi Natarajan (PayPal)
+* Solaiyappan Perichiappan (PayPal)
