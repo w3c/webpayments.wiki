@@ -29,7 +29,7 @@ All times below UTC.
 ## Wednesday, 4 May
 
 * 14:00-15:00: BPCE use cases (Anwar Moco)
-* 15:00-16:00: Privacy discussion with PING
+* 15:00-16:00: Privacy discussion with PING (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-privacy-202205/wpwgp-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-privacy-202205/wpwgp-202205.pptx))
 
 ## Thursday, 5 May
 
