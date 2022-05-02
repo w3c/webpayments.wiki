@@ -25,6 +25,7 @@ All times below UTC.
 * 14:45-15:00: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
 * 15:00-15:30: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
 * 15:30-16:00: SPC Demo by Modirum (Sami Tikkala)
+* Next call: 26 May
 
 ## Wednesday, 4 May
 
