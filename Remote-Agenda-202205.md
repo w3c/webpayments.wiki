@@ -20,7 +20,7 @@ All times below UTC.
 ## Tuesday, 3 May
 
 * 14:00-14:10: Welcome, Antitrust reminder.
-* 14:10-14:20: Where we are (Ian Jacobs)
+* 14:10-14:20: Where we are (Ian Jacobs) (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-overview-202205/wpwgo-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-overview-202205/wpwgo-202205.pptx))
 * 14:20-14:45: Implementation update (Stephen McGruer)
 * 14:45-15:00: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
 * 15:00-15:30: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
