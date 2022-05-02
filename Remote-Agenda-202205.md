@@ -52,10 +52,11 @@ All times below UTC.
 
 # Guests
 
-* Sami Tikkala (Modirum)
+* Sami Tikkala (Modirum) and colleagues
 * Nick Charpentier (Yubico)
 * Joe Vasterling (Best Buy)
 * Anwar Moco (BPCE)
 * Haribalu Venkataramanaraju (PayPal)
 * Jayadevi Natarajan (PayPal)
 * Solaiyappan Perichiappan (PayPal)
+* Christiaan Brand (Google)
