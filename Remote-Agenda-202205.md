@@ -20,7 +20,7 @@ All times below UTC.
 ## Tuesday, 3 May
 
 * 14:00-14:10: Welcome, Antitrust reminder.
-* 14:10-14:20: Where we are (Ian Jacobs)
+* 14:10-14:20: Where we are (Ian Jacobs) (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.pptx))
 * 14:20-14:45: Implementation update (Stephen McGruer)
 * 14:45-15:00: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
 * 15:00-15:30: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
@@ -35,7 +35,7 @@ All times below UTC.
 
 * 14:00-15:15: Web Authentication WG
   * Updates from the WG (WebAuthn WG Chairs)
-  * Joint WebAuthn/SPC issue discussion (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.key), [ppt](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.pptx))
+  * Joint WebAuthn/SPC issue discussion (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.pptx))
   * Scheduling a joint meeting during TPAC (e.g., 13 September)
 * 15:15-15:30: User Recognition (Ian Jacobs)
 * 15:30-16:00: Best Buy Web Authentication experience (Joe Vasterling)
