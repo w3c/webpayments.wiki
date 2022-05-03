@@ -21,10 +21,10 @@ All times below UTC.
 
 * 14:00-14:10: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder.
 * 14:10-14:20: Where we are (Ian Jacobs) (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-overview-202205/wpwgo-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-overview-202205/wpwgo-202205.pptx))
-* 14:20-14:45: Implementation update (Stephen McGruer)
-* 14:45-15:00: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
-* 15:00-15:30: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
-* 15:30-16:00: SPC Demo by Modirum (Sami Tikkala)
+* 14:20-14:40: Airbnb/Adyen pilot update (Praveena Subrahmanyam, Renan Renner)
+* 14:40-15:00: [Issue 172: Opt-out](https://github.com/w3c/secure-payment-confirmation/issues/172) update
+* 15:00-15:20: Implementation update (Stephen McGruer)
+* 15:20-15:50: SPC Demo by Modirum (Sami Tikkala)
 * Next call: 26 May
 
 ## Wednesday, 4 May
