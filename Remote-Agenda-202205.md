@@ -1,13 +1,9 @@
-This is the agenda of a [WPWG](https://www.w3.org/Payments/WG/) meeting: 3-5 May 2022.
+This is the agenda of the 3-5 May 2022 [WPWG](https://www.w3.org/Payments/WG/) meeting.
 
-* Meeting time each day: 14h00-16h00 UTC (10am-noon ET)
-* [Call information](http://www.w3.org/2022/05/wpwg-202205.ics)
-* irc.w3.org in #wpwg
-* Minutes: [3 May](https://www.w3.org/2022/05/03-wpwg-minutes.html), [4 May](https://www.w3.org/2022/05/04-wpwg-minutes.html)
-
-# Preparation
-
-* [Issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+# Minutes
+* [3 May](https://www.w3.org/2022/05/03-wpwg-minutes.html)
+* [4 May](https://www.w3.org/2022/05/04-wpwg-minutes.html)
+* [5 May](https://www.w3.org/2022/05/05-wpwg-minutes.html)
 
 # Meeting Participation Policies
 
