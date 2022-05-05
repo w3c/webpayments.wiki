@@ -40,8 +40,8 @@ All times below UTC.
   * Updates from the WG (WebAuthn WG Chairs)
   * Joint WebAuthn/SPC issue discussion (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-authn-202205/wpwga-202205.pptx))
   * Scheduling a joint meeting during TPAC (e.g., 13 September)
-* 15:15-15:30: User Recognition (Ian Jacobs)  (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.pptx))
-* 15:30-16:00: Best Buy Web Authentication experience (Joe Vasterling)
+* 15:15-15:45: Best Buy Web Authentication experience (Joe Vasterling)
+* 15:45-16:00: User Recognition (Ian Jacobs)  (slides in [keynote](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.key) and [ppt](http://www.w3.org/2022/Talks/wpwg-recognition-202205/wpwgr-202205.pptx))
 * Revisit biweekly meeting schedule (frequency, date, time)
 
 # SPC Issues Not on Agenda
