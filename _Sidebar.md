@@ -8,7 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [23 June](https://github.com/w3c/webpayments/wiki/Agenda-20220623)
-- TPAC 12-16 September
+- [TPAC 12-16 September](https://github.com/w3c/webpayments/wiki/Agenda-TPAC2022)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
