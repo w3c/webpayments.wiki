@@ -1,3 +1,11 @@
+This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPAC 2022](https://www.w3.org/2022/09/TPAC/).
+
+# Schedule
+
+* Monday, 12 September, 9:00-16:00 PT
+* Tuesday, 13 September, 13-17 PT joint meetings
+* Wednesday, 14 September, Breakouts, etc.
+
 # Candidate Topics
 * Presentation of First Party Sets (with respect to SRC)
 * User recognition
