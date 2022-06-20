@@ -2,7 +2,7 @@ This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPA
 
 # Schedule
 
-* Monday, 12 September, 9:00-16:00 PT
+* Monday, 12 September, 9:00-16:00 PT. Note: We will do our best to ensure that critical agenda items are discussed in the morning session.
 * Tuesday, 13 September, 13-17 PT joint meetings
 * Wednesday, 14 September, Breakouts, etc.
 
