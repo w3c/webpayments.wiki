@@ -10,6 +10,7 @@ Registration is expected to open at the end of June 2022.
 
 # Candidate Topics
 * Status of SPC to CR
+* PR API next features?
 * Presentation of First Party Sets (with respect to SRC)
 * User recognition
 * Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
