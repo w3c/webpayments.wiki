@@ -10,7 +10,7 @@ Registration is expected to open at the end of June 2022.
 
 # Candidate Topics
 * Status of SPC to CR
-* Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) to start, but we can add to this and prioritize.
+* Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start, but we can add to this and prioritize.
 * PR API next features?
 * Presentation on caBLE
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
