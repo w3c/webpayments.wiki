@@ -19,3 +19,4 @@ Registration is expected to open at the end of June 2022.
 * Update on multi-device credentials and impact on financial use cases.
 * Payments in Canada
 * SRC update?
+* What else does the WG want to work on?
