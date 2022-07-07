@@ -14,7 +14,7 @@ Registration is expected to open at the end of June 2022.
 * PR API next features?
 * Presentation on caBLE
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
-* User recognition
+* User recognition, conditional UI, SPC enhancement?
 * Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
 * Update on multi-device credentials and impact on financial use cases.
 * Payments in Canada
