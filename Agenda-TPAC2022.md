@@ -1,6 +1,6 @@
 This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPAC 2022](https://www.w3.org/2022/09/TPAC/).
 
-Registration is expected to open at the end of June 2022.
+* [Registration](https://www.w3.org/2022/09/TPAC/#registration) through 5 September
 
 # Schedule
 
