@@ -2,6 +2,14 @@ This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPA
 
 * [Registration](https://www.w3.org/2022/09/TPAC/#registration) through 5 September
 
+# Meeting Participation Policies
+
+Before attending, please review:
+
+* [Health policies](https://www.w3.org/2022/09/TPAC/health.html) including requirements to enter Canada and venue requirements (e.g., masks indoors and daily testing).
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+
 # Schedule
 
 * Monday, 12 September, 9:00-16:00 PT. Note: We will do our best to ensure that critical agenda items are discussed in the morning session.
