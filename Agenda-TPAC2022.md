@@ -26,6 +26,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 10:30-11:00: Coffee break
 * 11:00-12:00: Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start.
 * 12:00-13:00: Lunch
+* 13:00-14:00: Guest speaker and discussion?
 * 15:00-15:00: Coffee break
 
 
