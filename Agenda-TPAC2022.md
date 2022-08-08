@@ -24,7 +24,7 @@ Before attending, please review:
 # Candidate Topics
 * Status of [vision of SPC to CR](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Candidate-Recommendation-Vision)
 * Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start, but we can add to this and prioritize.
-* PR API next features?
+* PR API (1.1) next features?
 * Presentation on caBLE
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
 * User recognition, conditional UI, SPC enhancement?
@@ -32,4 +32,4 @@ Before attending, please review:
 * Update on multi-device credentials and impact on financial use cases.
 * Payments in Canada
 * SRC update?
-* What else does the WG want to work on?
+* Charter status; what else does the WG want to work on?
