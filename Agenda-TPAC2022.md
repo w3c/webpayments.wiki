@@ -29,6 +29,7 @@ Before attending, please review:
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
 * User recognition, conditional UI, SPC enhancement?
 * Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
+* [Use cases for canMakePayment](https://github.com/w3c/payment-handler/issues/401)
 * Update on multi-device credentials and impact on financial use cases.
 * Payments in Canada
 * SRC update?
