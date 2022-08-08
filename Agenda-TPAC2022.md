@@ -31,6 +31,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 15:30-16:00: Payment Request 
   * Status of 1.0
   * Status of 1.1
+  * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
   * Next features?
 
 
