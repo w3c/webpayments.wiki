@@ -29,9 +29,9 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 13:00-14:00: Guest speaker and discussion?
 * 15:00-15:00: Coffee break
 * 15:00-16:00: Payment Request 
-** Status of 1.0
-** Status of 1.1
-** Next features?
+  * Status of 1.0
+  * Status of 1.1
+  * Next features?
 
 
 # Agenda notes
