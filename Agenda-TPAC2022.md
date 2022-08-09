@@ -29,6 +29,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 13:00-14:00: Guest speaker and discussion?
 * 14:00-15:00: ?
 * 15:00-15:30: Coffee break
+* 15:30-16:00: Open discussion
 
 # 13 September agenda
 
