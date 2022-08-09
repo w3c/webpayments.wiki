@@ -44,6 +44,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * Status of [vision of SPC to CR](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Candidate-Recommendation-Vision)
 * Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start, but we can add to this and prioritize.
 * PR API (1.1) next features?
+* Privacy issues around payment request and payment handlers
 * Presentation on caBLE
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
 * User recognition, conditional UI, SPC enhancement?
