@@ -35,6 +35,8 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 
 This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
 
+TODO: Reconfirm meeting space available morning of 13 September.
+
 * 09:00-10:00: Payment request and payment handlers
   * Status of 1.0
   * Status of 1.1
