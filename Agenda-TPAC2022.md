@@ -32,6 +32,8 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 
 # 13 September agenda
 
+This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
+
 * 09:00-10:00: Payment request and payment handlers
   * Status of 1.0
   * Status of 1.1
@@ -39,9 +41,6 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
   * Privacy topics
   * Next features?
 * 13:00-17:00: Joint meeting with other groups
-
-This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
-
 
 # Agenda notes
 
