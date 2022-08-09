@@ -27,12 +27,20 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 11:00-12:00: Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start.
 * 12:00-13:00: Lunch
 * 13:00-14:00: Guest speaker and discussion?
+* 14:00-15:00: ?
 * 15:00-15:30: Coffee break
-* 15:30-16:00: Payment Request 
+
+# 13 September agenda
+
+* 09:00-10:00: Payment request and payment handlers
   * Status of 1.0
   * Status of 1.1
   * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
+  * Privacy topics
   * Next features?
+* 13:00-17:00: Joint meeting with other groups
+
+This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
 
 
 # Agenda notes
