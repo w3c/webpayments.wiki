@@ -45,6 +45,7 @@ TODO: Reconfirm meeting space available morning of 13 September.
   * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
   * [Privacy topics](https://github.com/rsolomakhin/webpayments/blob/gh-pages/privacy/issues/README.md)
   * Next features?
+* 10:00-11:00: Open discussion / issue discussion
 * 13:00-17:00: Joint meeting with other groups
 
 # Agenda notes
