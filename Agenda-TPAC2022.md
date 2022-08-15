@@ -29,7 +29,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 12:00-13:00: Lunch
 * 13:00-13:30: Guest speaker and discussion?
 * 13:30-14:00: Hot issues from recent horizontal reviews
-* 14:00-15:00: ?
+* 14:00-15:00: PSP use cases?
 * 15:00-15:30: Coffee break
 * 15:30-16:00: Open discussion
 
