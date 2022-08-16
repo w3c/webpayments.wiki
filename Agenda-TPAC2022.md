@@ -15,7 +15,7 @@ Before attending, please review:
 
 * Monday, 12 September, 9:00-16:00 PT. Note: We will do our best to ensure that critical agenda items are discussed in the morning session.
 * Tuesday, 13 September, 13-17 PT joint meetings
-* Wednesday, 14 September, Breakouts, etc.
+* Wednesday, 14 September, [Breakouts](https://www.w3.org/wiki/TPAC/2022/SessionIdeas), etc.
 
 # 12 September agenda
 
