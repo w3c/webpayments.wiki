@@ -25,7 +25,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 * 09:15-10:00: Airbnb/Adyen SPC pilot update (Praveena)
 * 10:00-10:30: SPC on Android (Stephen McGruer). (See [25 Aug annc to WG](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0018.html))
 * 10:30-11:00: Coffee break
-* 11:00-12:00: PSP use cases
+* 11:00-12:00: FIS - Worldpay use cases
 * 12:00-13:00: Lunch
 * 13:00-14:00: Dean Jordaan (Microsoft) 
 * 14:00-14:30: Status of [vision of SPC to CR](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Candidate-Recommendation-Vision); expectations for CR and beyond.
