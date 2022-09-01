@@ -10,6 +10,7 @@ Before attending, please review:
 * [Health policies](https://www.w3.org/2022/09/TPAC/health.html) including requirements to enter Canada and on-site requirements (e.g., masks indoors and **daily** testing with W3C-provided antigen tests).
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+* [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
 
 # Schedule
 
