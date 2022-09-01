@@ -50,6 +50,7 @@ TODO: Reconfirm meeting space available morning of 13 September.
   * [Privacy topics](https://github.com/rsolomakhin/webpayments/blob/gh-pages/privacy/issues/README.md)
   * Next features?
 * 10:00-11:00: Open discussion / issue discussion
+* 12:00-13:00: Lunch
 * 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4)
 
 # Agenda notes
