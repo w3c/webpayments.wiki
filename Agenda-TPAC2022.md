@@ -7,7 +7,7 @@ This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPA
 
 Before attending, please review:
 
-* [Health policies](https://www.w3.org/2022/09/TPAC/health.html) including requirements to enter Canada and on-site requirements (e.g., masks indoors and daily testing with W3C-provided antigen tests).
+* [Health policies](https://www.w3.org/2022/09/TPAC/health.html) including requirements to enter Canada and on-site requirements (e.g., masks indoors and **daily** testing with W3C-provided antigen tests).
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 
