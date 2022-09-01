@@ -22,7 +22,7 @@ Before attending, please review:
 
 This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
 
-* 09:00-09:15: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder.
+* 09:00-09:15: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health rules reminder](https://www.w3.org/2022/09/TPAC/health.html)
 * 09:15-10:00: Airbnb/Adyen SPC pilot update (Praveena)
 * 10:00-10:30: SPC on Android (Stephen McGruer). (See [25 Aug annc to WG](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0018.html))
 * 10:30-11:00: Coffee break
