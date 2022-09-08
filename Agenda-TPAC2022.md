@@ -65,5 +65,4 @@ TODO: Reconfirm meeting space available morning of 13 September.
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
 * User recognition, conditional UI, SPC enhancement?
 * Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
-
 * Charter status; what else does the WG want to work on?
