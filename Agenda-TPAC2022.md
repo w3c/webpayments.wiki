@@ -49,6 +49,7 @@ TODO: Reconfirm meeting space available morning of 13 September.
   * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
   * Addresses
   * [Privacy topics](https://github.com/rsolomakhin/webpayments/blob/gh-pages/privacy/issues/README.md)
+  * [Use cases for canMakePayment](https://github.com/w3c/payment-handler/issues/401)
   * Next features?
 * 10:00-10:30: [Navigation tracking](https://github.com/wanderview/bounce-tracking-mitigations/blob/main/explainer.md) and payments (Ben Kelly, Google)
 * 10:30-11:00: Open discussion / issue discussion
@@ -60,17 +61,9 @@ TODO: Reconfirm meeting space available morning of 13 September.
 * Coffee: 9:30 - 11:00, 15:00 - 16:30
 * Lunches: 11:30 - 14:00
 
-# Candidate Topics
-* Status of [vision of SPC to CR](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Candidate-Recommendation-Vision)
-* Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start, but we can add to this and prioritize.
-* PR API (1.1) next features?
-* Privacy issues around payment request and payment handlers
-* Presentation on caBLE
+# Other Candidate Topics
 * Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
 * User recognition, conditional UI, SPC enhancement?
 * Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
-* [Use cases for canMakePayment](https://github.com/w3c/payment-handler/issues/401)
-* Update on multi-device credentials and impact on financial use cases.
-* Payments in Canada
-* SRC update?
+
 * Charter status; what else does the WG want to work on?
