@@ -44,7 +44,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 TODO: Reconfirm meeting space available morning of 13 September.
 
 * 09:00-10:00: Payment request and payment handlers
-  * Status of 1.0
+  * [Status of PR API 1.0 and PMI](https://lists.w3.org/Archives/Public/public-payments-wg/2022Sep/0002.html)
   * Status of 1.1
   * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
   * Addresses
