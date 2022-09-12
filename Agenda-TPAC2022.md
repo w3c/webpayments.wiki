@@ -30,7 +30,7 @@ Location: Port Mc Neill - North Tower 4th floor
 * 10:30-11:00: Coffee break
 * 11:00-12:00: FIS - Worldpay use cases
 * 12:00-13:00: Lunch
-* 13:00-14:00: Microsoft merchant experiences (Dean Jordaan)
+* 13:00-14:00: [Microsoft merchant experiences with SCA under PSD2](http://www.w3.org/2022/Talks/dean-jordaan-20220912.pdf) (Dean Jordaan)
 * 14:00-14:45: [EMVCo discussion of SPC use cases](http://www.w3.org/2022/Talks/emvco-tpac-2022.pptx) / demo (Doug Fisher)
 * 14:45-15:00: Next version SPC use cases. See [after v1 issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) and [unmet requirements](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation#requirements-not-expected-to-be-satisfied-in-version-1) to start. Can continue this later and tomorrow.
 * 15:00-15:30: Coffee break
