@@ -26,7 +26,7 @@ Location: Port Mc Neill - North Tower 4th floor
 
 * 09:00-09:15: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/2022/09/TPAC/health.html). **Who wants to join dinner?**
 * 09:15-10:00: Airbnb/Adyen SPC pilot update (Praveena Subrahmanyam, Peter Cselenko)
-* 10:00-10:30: SPC on Android (Stephen McGruer). (See [25 Aug annc to WG](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0018.html))
+* 10:00-10:30: [SPC on Android](http://www.w3.org/2022/Talks/spc-google-20220912.pdf) (Stephen McGruer). (See [25 Aug annc to WG](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0018.html))
 * 10:30-11:00: Coffee break
 * 11:00-12:00: FIS - Worldpay use cases
 * 12:00-13:00: Lunch
