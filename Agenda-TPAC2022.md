@@ -28,7 +28,7 @@ Location: Port Mc Neill - North Tower 4th floor
 * 09:15-10:00: Airbnb/Adyen SPC pilot update (Praveena Subrahmanyam, Peter Cselenko)
 * 10:00-10:30: [SPC on Android](http://www.w3.org/2022/Talks/spc-google-20220912.pdf) (Stephen McGruer). (See [25 Aug annc to WG](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0018.html))
 * 10:30-11:00: Coffee break
-* 11:00-12:00: FIS - Worldpay use cases
+* 11:00-12:00: [FIS - Worldpay use cases](http://www.w3.org/2022/Talks/fis-tpac-2022.pptx)
 * 12:00-13:00: Lunch
 * 13:00-14:00: [Microsoft merchant experiences with SCA under PSD2](http://www.w3.org/2022/Talks/dean-jordaan-20220912.pdf) (Dean Jordaan)
 * 14:00-15:00: [EMVCo discussion of SPC use cases](http://www.w3.org/2022/Talks/emvco-tpac-2022.pptx) / demo (Doug Fisher)
