@@ -22,7 +22,7 @@ Before attending, please review:
 
 # 12 September agenda
 
-This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
+Location: Port Mc Neill - North Tower 4th floor
 
 * 09:00-09:15: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/2022/09/TPAC/health.html). **Who wants to join dinner?**
 * 09:15-10:00: Airbnb/Adyen SPC pilot update (Praveena Subrahmanyam, Peter Cselenko)
@@ -39,9 +39,7 @@ This is a **draft**; sessions are not confirmed unless noted. All times Vancouve
 
 # 13 September agenda
 
-This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
-
-TODO: Reconfirm meeting space available morning of 13 September.
+Location: Port Hardy - North Tower 4th floor
 
 * 09:00-10:00: Payment request and payment handlers
   * [Status of PR API 1.0 and PMI](https://lists.w3.org/Archives/Public/public-payments-wg/2022Sep/0002.html)
