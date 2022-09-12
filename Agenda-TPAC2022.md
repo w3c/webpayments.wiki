@@ -4,6 +4,9 @@ This is the (draft) agenda of a WPWG meeting: 12-16 September 2022, part of [TPA
 * [Calendar information](https://www.w3.org/events/meetings/9acf413b-83d2-49cb-8c99-aecc7df60862)
 * irc.w3.org #wpwg
 
+# Minutes
+* [12 September](https://www.w3.org/2022/09/12-wpwg-minutes.html)
+
 # Meeting Participation Policies
 
 Before attending, please review:
