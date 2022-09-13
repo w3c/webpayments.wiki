@@ -51,7 +51,7 @@ Location: Port Hardy - North Tower 4th floor
   * [Privacy topics](https://github.com/rsolomakhin/webpayments/blob/gh-pages/privacy/issues/README.md)
   * [Use cases for canMakePayment](https://github.com/w3c/payment-handler/issues/401)
   * Next features?
-* 10:00-10:30: [Navigation tracking](https://github.com/wanderview/bounce-tracking-mitigations/blob/main/explainer.md) and payments (Ben Kelly, Google)
+* 10:00-10:30: [Navigation tracking](https://github.com/wanderview/bounce-tracking-mitigations/blob/main/explainer.md) and payments (Ben Kelly, Google, [slides](http://www.w3.org/2022/Talks/bounce-track-20220913.pptx))
 * 10:30-11:00: Open discussion / issue discussion
 * 12:00-13:00: Lunch
 * 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4)
