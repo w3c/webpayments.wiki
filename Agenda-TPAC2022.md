@@ -48,12 +48,10 @@ Location: Port Hardy - North Tower 4th floor
   * [Status of PR API 1.0 and PMI](https://lists.w3.org/Archives/Public/public-payments-wg/2022Sep/0002.html)
   * Status of 1.1
   * [Issue 991](https://github.com/w3c/payment-request/issues/991) on PaymentRequestUpdateEvent
-  * Addresses
-  * [Privacy topics](https://github.com/rsolomakhin/webpayments/blob/gh-pages/privacy/issues/README.md)
-  * [Use cases for canMakePayment](https://github.com/w3c/payment-handler/issues/401)
-  * Next features?
+  * Addresses and PR API
 * 10:00-10:30: [Navigation tracking](https://github.com/wanderview/bounce-tracking-mitigations/blob/main/explainer.md) and payments (Ben Kelly, Google, [slides](http://www.w3.org/2022/Talks/bounce-track-20220913.pptx))
-* 10:30-11:00: Open discussion / issue discussion
+* 10:30-11:00: Break
+* 11:00-12:00: [Payment handlers and privacy](http://www.w3.org/2022/Talks/phapi-tpac-2022.pdf) (Stephen McGruer)
 * 12:00-13:00: Lunch
 * 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4)
 
