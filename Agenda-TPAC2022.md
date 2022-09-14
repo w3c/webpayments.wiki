@@ -22,7 +22,7 @@ Before attending, please review:
 
 * Sunday, 11 September: Registration open; people can pick up masks and COVID antigen tests (for daily testing requirement).
 * Monday, 12 September, 9:00-16:00 PT. Note: We will do our best to ensure that critical agenda items are discussed in the morning session.
-* Tuesday, 13 September, 13-17 PT [https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4 joint meetings]
+* Tuesday, 13 September, 13-17 PT [joint meetings](https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4)
 * Wednesday, 14 September, [Breakouts](https://www.w3.org/wiki/TPAC/2022/SessionIdeas), etc.
 
 # 12 September agenda
