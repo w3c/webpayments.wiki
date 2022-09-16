@@ -54,7 +54,7 @@ Location: Port Hardy - North Tower 4th floor
 * 10:30-11:00: Break
 * 11:00-12:00: [Payment handlers and privacy](http://www.w3.org/2022/Talks/phapi-tpac-2022.pdf) (Stephen McGruer)
 * 12:00-13:00: Lunch
-* 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1Bxm7_gc-Wi7ZjWlgOMPbq3Kdv0L3lgvkkcVaQIFgPx8/edit#heading=h.dvz4zyoilau4)
+* 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1W6uCLSI5ZEJf35_mnUrc-PgLViLHv7ajetyiU_zXFlM/edit#heading=h.2gax5cjw9era)
 
 # Agenda notes
 
