@@ -55,14 +55,3 @@ Location: Port Hardy - North Tower 4th floor
 * 11:00-12:00: [Payment handlers and privacy](http://www.w3.org/2022/Talks/phapi-tpac-2022.pdf) (Stephen McGruer)
 * 12:00-13:00: Lunch
 * 13:00-17:00: [Joint meeting with other groups](https://docs.google.com/document/d/1W6uCLSI5ZEJf35_mnUrc-PgLViLHv7ajetyiU_zXFlM/edit#heading=h.2gax5cjw9era)
-
-# Agenda notes
-
-* Coffee: 9:30 - 11:00, 15:00 - 16:30
-* Lunches: 11:30 - 14:00
-
-# Other Candidate Topics
-* Presentation of First Party Sets (with respect to SRC). (Maybe for Tuesday joint discussion?)
-* User recognition, conditional UI, SPC enhancement?
-* Review [SPC evolution from browser cache to full webauthn](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit#)
-* Charter status; what else does the WG want to work on?
