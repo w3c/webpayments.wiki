@@ -25,20 +25,20 @@ See FIDO white papers:
 
 #### Q. How do user experience benefits of SPC compared to those of WebAuthn?
 
-In a issuing bank-initiated flow where the bank is the RP:
+_In a issuing bank-initiated flow where the bank is the RP:_
 
 * If the user is on the bank site / app, either SPC or FIDO could be used (assuming they are supported).
 * If the user is on the merchant site and the bank opens a popup from a cross-origin iframe, either SPC or FIDO could be used.
 
 In either case, SPC user experience benefits include (1) more security about the origin requesting the authentication, and (2) a consistent user experience across the Web.
 
-In a merchant initiated flows where the merchant (or PSP) is RP:
+_In a merchant initiated flows where the merchant (or PSP) is RP:_
 
 * If the PSP opens a popup from a cross-origin iframe, either SPC or FIDO could be used.
 
 Here the user experience benefits with SPC are the same as for bank-initiated flows.
 
-In a merchant initiated flow where the issuing bank is RP:
+_In a merchant initiated flow where the issuing bank is RP:_
 
 * This is only possible with SPC because SPC allows other parties than the RP to initiate authentication. The authentication results are returned to the issuing bank for validation (using other means such as 3DS). This cannot be achieved with Web Authentication.
      
