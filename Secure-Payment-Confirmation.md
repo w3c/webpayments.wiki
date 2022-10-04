@@ -14,7 +14,7 @@ SPC provides a streamlined strong customer authentication experience on the Web 
 
 ### FAQ
 
-#### Where Strong Customer Authentication is required by regulation or sought by merchants, what are the advantages of FIDO or SPC over OTP?
+#### Q. Where Strong Customer Authentication is required by regulation or sought by merchants, what are the advantages of FIDO or SPC over OTP?
 
 See FIDO white papers:
 
@@ -23,7 +23,7 @@ See FIDO white papers:
 * [Stripe experiment](http://www.w3.org/2021/Talks/spc-pilot-202103.pdf) that reported 8% increase in conversions using SPC over OTP
 * To do: include pointers to EBA statements about use of SMS OTP.
 
-#### How do user experience benefits of SPC compared to those of WebAuthn?
+#### Q. How do user experience benefits of SPC compared to those of WebAuthn?
 
 In a issuing bank-initiated flow where the bank is the RP:
 
@@ -44,19 +44,19 @@ In a merchant initiated flow where the issuing bank is RP:
      
 The user experience benefits include (1) the user remains close to the merchant experience instead of being redirected to the issuing bank site or being presented with issuing bank UX (2) consistent user experience with other flows described above.
 
-#### Can you achieve SPC in JavaScript alone?
+#### Q. Could SPC capabilities be achieved without a new API, in JavaScript alone?
 
 No. The SPC assertion includes a signature over the transaction details.  With SPC, native browser UX displays information to the user then passes it to the platform for the user to sign via authentication. With JavaScript it is possible to display transaction details but pass different data to the authenticator for the user to sign. Thus, there are much weaker assurances that the user consented to the transaction details, and therefore a less secure user experience.
 
-#### Does the bank have to trust the merchant?
+#### Q. Does the bank have to trust the merchant?
 
 No. SPC is integrated into 3-D Secure and potentially other protocols.  Together, these protocols enable the issuing bank (as Relying Party) to provide information for the merchant who can initiate the authentication ceremony (without a redirect), then validate the assertion and only approve the authentication if the results meet their expectations.
 
-#### What happens when SPC authentication fails?
+#### Q. What happens when SPC authentication fails?
 
 The caller receives an error message and can initiate a fallback authentication experience (e.g., OTP).
 
-#### What will the user experience be if authentication succeeds but authorization then fails?
+#### Q. What will the user experience be if authentication succeeds but authorization then fails?
    
 It is first worth noting that authorization rates are expected to increase when SCA succeeds (cf, for example, [Microsoft report](http://www.w3.org/2022/Talks/dean-jordaan-20220912.pdf)). It is also worth noting based on discussions with card network representatives, that it is very rare that merchants modify transaction amounts between authentication and authorization; there are many disincentives to doing so.
 
