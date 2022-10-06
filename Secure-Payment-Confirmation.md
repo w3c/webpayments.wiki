@@ -28,7 +28,7 @@ See FIDO white papers:
 _In a issuing bank-initiated flow where the bank is the RP:_
 
 * If the user is on the bank site / app, either SPC or FIDO could be used (assuming they are supported).
-* If the user is on the merchant site and the bank opens a popup from a cross-origin iframe, either SPC or FIDO could be used.
+* If the user is on the merchant site and the bank opens a popup from a cross-origin iframe, either SPC or FIDO could be used. **Note:** EMV&reg; 3-D Secure does not permit the use of popups and the 3-D Secure iframe is therefore sandboxed to prevent them.
 
 In either case, SPC user experience benefits include (1) more security about the origin requesting the authentication, and (2) a consistent user experience across the Web.
 
