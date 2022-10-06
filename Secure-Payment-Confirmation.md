@@ -6,7 +6,7 @@ More information about [Secure Payment Confirmation](https://github.com/w3c/secu
 
 SPC provides a streamlined strong customer authentication experience on the Web that:
 * Can be used to avoid the disruption of leaving the merchant context on the current device (e.g., which might fail if the user's mobile phone is turned off or otherwise not available).
-* Intends to provide a consistent user experience across all a large variety of SCA flows (including merchant-initiated and bank-initiated).
+* Intends to provide a consistent user experience across all a large variety of SCA flows (including merchant-initiated and bank-initiated). This is expected to increase user confidence.
 * Provides greater security to the user through cryptographic evidence to banks or other parties that the user consented to the amount of a transaction. Such assurances are especially valuable in some regulatory contexts, such as satisfying the "dynamic linking" requirement of PSD2.
 * Can streamline registration of FIDO credentials in a cross-origin iframe (unavailable in vanilla Web Authentication).
 * Benefits in other ways from the security and privacy properties of FIDO authentication, now ubiquitously available through platform authenticators on desktops and mobile devices through all modern browsers.
