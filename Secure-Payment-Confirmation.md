@@ -66,6 +66,14 @@ In the case where authorization fails immediately following a successful SPC aut
 
 In the case where authorization fails at some later date, we expect the user will no longer be in the ecommerce context and thus the merchant and/or payment service provider will contact the user through email or other means. We would expect this user experience for any transaction type or payment method where authorization can occur at a later time.
 
+#### Q. Can login credentials be used for payments as well?
+
+Yes, if the Relying Party so wishes.
+
+#### Q. Can existing credentials (not created for SPC) be used with SPC?
+
+Yes, but only by the Relying Party.
+
 ## Payments ecosystem
 
 * Introduce a new FIDO-based authentication value (AV) format, allowing AVs to be generated in secure hardware on the user's device and routed directly on the authorization network. 
