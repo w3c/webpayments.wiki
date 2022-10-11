@@ -11,7 +11,7 @@ Mailing list archives
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
-- [Secure Payment Confirmation](https://w3c.github.io/secure-payment-confirmation/issues)
+- [Secure Payment Confirmation](https://github.com/w3c/secure-payment-confirmation/issues)
 - [Payment Request API](https://github.com/w3c/payment-request/issues)
 - [Payment Method Identifiers](https://github.com/w3c/payment-method-id/issues)
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
