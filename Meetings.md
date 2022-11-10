@@ -26,6 +26,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 ## Previous meetings
 
+* [10 November](https://www.w3.org/2022/11/10-wpwg-minutes.html)
 * [29 September](https://www.w3.org/2022/09/29-wpwg-minutes.html)
 * 12-13 September: [Agenda](https://github.com/w3c/webpayments/wiki/Agenda-TPAC2022), [13 Sep joint meeting minutes](https://www.w3.org/2022/09/antifraud-notes-tpac-2022.pdf), [13 Sep WPWG minutes](https://www.w3.org/2022/09/13-wpwg-minutes.html), [12 Sep minutes](https://www.w3.org/2022/09/12-wpwg-minutes.html)
 * [18 August](https://www.w3.org/2022/08/18-wpwg-minutes.html)
