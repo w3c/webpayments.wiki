@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [19 Jan 2023](https://github.com/w3c/webpayments/wiki/Agenda-20230119)
+- [2 Feb 2023](https://github.com/w3c/webpayments/wiki/Agenda-20230202)
 - 11-15 Sep TPAC in Seville, Spain
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
