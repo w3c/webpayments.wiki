@@ -5,12 +5,6 @@
    * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
    * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](https://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
-Task forces on hiatus:
-
-* The SPC Task Force (no longer meeting on Mondays)
-   * On irc.w3.org #wpwg-spc
-* The Card Payment Security Task Force
-* [Joint task force with the Web Authentication WG](https://github.com/w3c/webauthn-pay/wiki)
 
 ## Meeting policies
 
