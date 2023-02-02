@@ -20,6 +20,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 ## Previous meetings
 
+* [2 February 2023](https://www.w3.org/2023/02/02-wpwg-minutes.html)
 * [19 January 2023](https://www.w3.org/2023/01/19-wpwg-minutes.html)
 * [8 December](https://www.w3.org/2022/12/08-wpwg-minutes.html)
 * [10 November](https://www.w3.org/2022/11/10-wpwg-minutes.html)
