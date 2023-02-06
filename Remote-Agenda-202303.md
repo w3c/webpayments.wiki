@@ -7,6 +7,10 @@ Before attending, please review:
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 
+# Preparation
+
+* [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+
 # Logistics
 * Teleconference details coming soon
 * irc.w3.org, in #wpwg
@@ -25,9 +29,11 @@ All times below UTC.
 
 # Candidate Agenda Items
 
+* Status of SPC specification, implementations
 * Payment pointers, GNAP, and SPC (see [2 Feb 2023 WPWG discussion](https://www.w3.org/2023/02/02-wpwg-minutes.html#t01))
 * Faster payments and SPC
 * Open banking and SPC
+* Pilots (e.g., any results, any feedback on adoption challenges)
 
 
 # Guests
