@@ -1,0 +1,29 @@
+The Web Payments WG is currently developing an agenda for a 27-29 March 2023 **remote** [WPWG](https://www.w3.org/Payments/WG/) meeting.
+
+# Meeting Participation Policies
+
+Before attending, please review:
+
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+
+# Agenda
+All times below UTC.
+
+## Monday, 27 March
+* 14:00-16:00: Details coming soon
+
+## Tuesday, 28 March
+* 14:00-16:00: Details coming soon
+
+## Wednesday, 29 March
+* 14:00-16:00: Details coming soon
+
+# Candidate Agenda Items
+
+* Payment pointers, GNAP, and SPC (see [2 Feb 2023 WPWG discussion](https://www.w3.org/2023/02/02-wpwg-minutes.html#t01))
+* Faster payments and SPC
+* Open banking and SPC
+
+
+# Guests
