@@ -36,6 +36,7 @@ All times below UTC.
 * Pilots (e.g., any results, any feedback on adoption challenges)
 * SPC use cases
    * Updates to EMVCo requests
+* Merchant perspectives
 
 
 # Guests
