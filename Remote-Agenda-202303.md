@@ -34,6 +34,8 @@ All times below UTC.
 * Faster payments and SPC
 * Open banking and SPC
 * Pilots (e.g., any results, any feedback on adoption challenges)
+* SPC use cases
+   * Updates to EMVCo requests
 
 
 # Guests
