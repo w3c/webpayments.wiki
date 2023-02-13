@@ -30,6 +30,7 @@ All times below UTC.
 # Candidate Agenda Items
 
 * Status of SPC specification, implementations
+* SPC UX issues
 * Payment pointers, GNAP, and SPC (see [2 Feb 2023 WPWG discussion](https://www.w3.org/2023/02/02-wpwg-minutes.html#t01))
 * Faster payments and SPC
 * Open banking and SPC
