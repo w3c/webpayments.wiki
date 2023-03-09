@@ -45,4 +45,7 @@ All times below UTC.
 
 
 # Guests
-* Please contact Ian Jacobs
+Please contact Ian Jacobs
+
+* Square
+* Cardinal Commerce
