@@ -33,6 +33,7 @@ All times below UTC.
 * SPC UX issues
    * Can we improve UX / fallback behavior when SPC is called and there are no matching credentials?
 * Payment pointers, GNAP, and SPC (see [2 Feb 2023 WPWG discussion](https://www.w3.org/2023/02/02-wpwg-minutes.html#t01))
+   * Either 28 or 29th, at start of meeting.
 * Faster payments and SPC
 * Open banking and SPC
 * Pilots (e.g., any results, any feedback on adoption challenges)
