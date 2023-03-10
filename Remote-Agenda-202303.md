@@ -50,3 +50,4 @@ Please contact Ian Jacobs
 * Square
 * Cardinal Commerce
 * Faster Payments Council
+* PayPal
