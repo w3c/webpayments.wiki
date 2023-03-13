@@ -43,6 +43,7 @@ All times below UTC.
 * SPC and native apps
 * Merchant perspectives
 * Joint WebAuthn/SPC
+* Payments in cars
 
 
 # Guests
