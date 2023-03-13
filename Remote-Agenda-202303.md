@@ -12,7 +12,7 @@ Before attending, please review:
 * [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 
 # Logistics
-* Teleconference details coming soon
+* [WebEx invitation](http://www.w3.org/2023/03/wpwg-202303.ics)
 * irc.w3.org, in #wpwg
 
 # Agenda
