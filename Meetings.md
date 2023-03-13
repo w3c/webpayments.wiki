@@ -1,5 +1,6 @@
 ## Logistics
 
+* [W3C calendar for WPWG](https://www.w3.org/groups/wg/payments/calendar)
 * The WPWG as a whole meets [every other Thursday](https://www.w3.org/groups/wg/payments/calendar) at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
    * [Calendar invitation for Thursday meeting](http://www.w3.org/2015/11/wpwg.ics) (Member-only information)
    * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
