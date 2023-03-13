@@ -22,7 +22,7 @@ All times below UTC.
 * 14:00-16:00: Details coming soon
 
 ## Tuesday, 28 March
-* 14:00-16:00: Details coming soon
+* 14:00-16:00: Details coming soon. SPC / GNAP goes here.
 
 ## Wednesday, 29 March
 * 14:00-16:00: Details coming soon
