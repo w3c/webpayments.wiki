@@ -23,7 +23,7 @@ All times below UTC.
 
 ## Tuesday, 28 March
 
-* 14:00-15:00: GNAP and SPC for payments (Justin Richer, Adrian Hope-Bailie)
+* 14:00-15:00: GNAP and SPC for payments (Justin Richer, Adrian Hope-Bailie) [CONFIRMED]
 * 15:00-16:00: Details coming soon.
 
 ## Wednesday, 29 March
