@@ -44,8 +44,10 @@ All times below UTC.
    * Updates to EMVCo requests
 * SPC and native apps
 * Merchant perspectives
-* Joint WebAuthn/SPC
 * Payments in cars
+
+## Postponed to a later teleconference
+* Joint WebAuthn/SPC
 
 
 # Guests
