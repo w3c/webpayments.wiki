@@ -15,11 +15,15 @@ Before attending, please review:
 * [WebEx invitation](http://www.w3.org/2023/03/wpwg-202303.ics)
 * irc.w3.org, in #wpwg
 
-# Agenda
+# TENTATIVE Agenda
 All times below UTC.
 
 ## Monday, 27 March
-* 14:00-16:00: Details coming soon
+
+* 14:00-14:10: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder.
+* 14:10-14:30: Where we are (Ian)
+* 14:30-15:00: Pilot update
+* 15:00-16:00: @@
 
 ## Tuesday, 28 March
 
