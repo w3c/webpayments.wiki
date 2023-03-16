@@ -25,6 +25,7 @@ All times below UTC.
 * 14:30-15:00: Pilot update
 * 15:00-16:00: SPC UX topics
    * Fallback experience
+   * EMVCo input
 
 ## Tuesday, 28 March
 
