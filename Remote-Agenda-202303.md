@@ -33,7 +33,7 @@ All times below UTC.
 * 15:00-16:00: Faster payments
 
 ## Wednesday, 29 March
-* 14:00-16:00: Details coming soon
+* 14:00-16:00: Overflow
 
 # Candidate Agenda Items
 
