@@ -21,7 +21,7 @@ All times below UTC.
 ## Monday, 27 March
 
 * 14:00-14:10: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder.
-* 14:10-14:30: Where we are (Ian)
+* 14:10-14:30: Where we are (NickTR)
 * 14:30-15:00: Pilot update
 * 15:00-16:00: @@
 
