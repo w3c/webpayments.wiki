@@ -36,7 +36,7 @@ All times below UTC.
 ## Wednesday, 29 March
 * 14:00-14:15: Working Group topics
    * [Proposal to restore charter text around UI being out of scope](https://github.com/w3c/webpayments/issues/262)
-* 14:00-16:00: Overflow
+* 14:15-16:00: Overflow
 
 # Candidate Agenda Items
 
