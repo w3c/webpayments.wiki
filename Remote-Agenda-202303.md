@@ -16,7 +16,7 @@ Before attending, please review:
 * irc.w3.org, in #wpwg
 
 # TENTATIVE Agenda
-All times below UTC.
+All times below UTC (see [some time zones](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2023&month=3&day=27&hour=14&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152))
 
 ## Monday, 27 March
 
