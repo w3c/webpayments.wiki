@@ -51,6 +51,7 @@ All times below UTC.
    * Updates to EMVCo requests
 * SPC and native apps
 * Merchant perspectives
+* Payment request next features?
 * Payments in cars
 
 ## Postponed to a later teleconference
