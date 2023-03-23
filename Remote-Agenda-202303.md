@@ -22,7 +22,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 
 * 14:00-14:10: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder.
 * 14:10-14:30: Where we are (NickTR)
-* 14:30-15:00: Pilot update
+* 14:30-14:45: [Proposal to restore charter text around UI being out of scope](https://github.com/w3c/webpayments/issues/262)
 * 15:00-16:00: SPC UX topics
    * Fallback experience
    * EMVCo input
@@ -34,9 +34,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 15:00-16:00: Faster payments
 
 ## Wednesday, 29 March
-* 14:00-14:15: Working Group topics
-   * [Proposal to restore charter text around UI being out of scope](https://github.com/w3c/webpayments/issues/262)
-* 14:15-16:00: Overflow
+* 14:00-16:00: Overflow
 
 # Candidate Agenda Items
 
