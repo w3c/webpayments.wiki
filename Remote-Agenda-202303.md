@@ -65,4 +65,5 @@ Please contact Ian Jacobs
 * Cardinal Commerce
 * Faster Payments Council
 * PayPal
+* Trustly
 * Giorgio Mazzucchelli
