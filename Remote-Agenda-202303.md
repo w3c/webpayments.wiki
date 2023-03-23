@@ -30,6 +30,7 @@ All times below UTC.
 ## Tuesday, 28 March
 
 * 14:00-15:00: GNAP and SPC for payments (Justin Richer, Adrian Hope-Bailie) [CONFIRMED]
+   * See [GNAP Secure Payment Confirmation Extension](https://www.ietf.org/archive/id/draft-ozdemir-gnap-spc-extension-00.html)
 * 15:00-16:00: Faster payments
 
 ## Wednesday, 29 March
