@@ -34,7 +34,9 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 15:00-16:00: Faster payments
 
 ## Wednesday, 29 March
-* 14:00-16:00: Overflow
+* 14:00-14:30: Overflow
+* 14:30-15:00: PIX (tentative)
+* 15:00-16:00: Overflow
 
 # Candidate Agenda Items
 
