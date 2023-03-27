@@ -18,7 +18,7 @@ Before attending, please review:
 * [WebEx invitation](http://www.w3.org/2023/03/wpwg-202303.ics)
 * irc.w3.org, in #wpwg
 
-# TENTATIVE Agenda
+# Agenda
 All times below UTC (see [some time zones](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2023&month=3&day=27&hour=14&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152))
 
 ## Monday, 27 March
