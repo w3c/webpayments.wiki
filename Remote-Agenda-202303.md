@@ -39,7 +39,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 Candidate ideas:
 * [Using CredentialsContainer.get() instead of Payment Request API (#56)](https://github.com/w3c/secure-payment-confirmation/issues/56)
 * Payment request next features?
-* Payment handlers next steps?
+* Payment handlers next steps? Relation to half-height modal?
 
 # Postponed to a later teleconference
 * Joint WebAuthn/SPC
