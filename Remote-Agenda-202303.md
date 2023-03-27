@@ -1,5 +1,8 @@
 The Web Payments WG is currently developing an agenda for a 27-29 March 2023 **remote** [WPWG](https://www.w3.org/Payments/WG/) meeting.
 
+Minutes:
+* [27 March](https://www.w3.org/2023/03/27-wpwg-minutes.html)
+
 # Meeting Participation Policies
 
 Before attending, please review:
