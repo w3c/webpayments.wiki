@@ -40,6 +40,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 14:00-16:00: Overflow
 
 Candidate ideas:
+* EMVCo SRC Working Group input on SPC
 * Frictionless flows
 * Recurring payments details
 * [Using CredentialsContainer.get() instead of Payment Request API (#56)](https://github.com/w3c/secure-payment-confirmation/issues/56)
