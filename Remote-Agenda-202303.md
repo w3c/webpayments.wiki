@@ -38,25 +38,16 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 
 # Candidate Agenda Items
 
-* Status of SPC specification, implementations
-   * [Pull request 223 on isSecurePaymentConfirmationAvailable](https://github.com/w3c/secure-payment-confirmation/pull/233)
-* SPC UX issues
-   * Can we improve UX / fallback behavior when SPC is called and there are no matching credentials?
-* Payment pointers, GNAP, and SPC (see [2 Feb 2023 WPWG discussion](https://www.w3.org/2023/02/02-wpwg-minutes.html#t01))
-   * Either 28 or 29th, at start of meeting.
-* Faster payments and SPC
-* Open banking and SPC
-* Pilots (e.g., any results, any feedback on adoption challenges)
-* SPC use cases
-   * Updates to EMVCo requests
-* SPC and native apps
-* Merchant perspectives
 * Payment request next features?
-* Payments in cars
 
 ## Postponed to a later teleconference
 * Joint WebAuthn/SPC
-
+* Faster payments and SPC
+* Open banking and SPC
+* Pilots (e.g., any results, any feedback on adoption challenges)
+* SPC and native apps
+* Merchant hot topics
+* Payments in cars
 
 # Guests
 Please contact Ian Jacobs
