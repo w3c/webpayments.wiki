@@ -42,12 +42,19 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 14:00-16:00: Overflow
 
 Candidate ideas:
-* EMVCo SRC Working Group input on SPC
-* Frictionless flows
-* Recurring payments details
-* [Using CredentialsContainer.get() instead of Payment Request API (#56)](https://github.com/w3c/secure-payment-confirmation/issues/56)
-* Payment request next features?
-* Payment handlers next steps? Relation to half-height modal?
+* Frictionless payments
+   * SPC with "continue" button only (no assertion) for some use cases (e.g,. issuing bank calls SPC)?
+   * Relation to recurring payments use cases (e.g., is re-authentication necessary or avoidable?)
+* Recurring payments
+   * More discussion needed?
+* SRC Working Group input
+* API refactoring
+   * [Using CredentialsContainer.get() instead of Payment Request API (#56)](https://github.com/w3c/secure-payment-confirmation/issues/56)
+* Payment Request
+   * Next features?
+* Payment Handlers
+   * Next features?
+   * Reminder of half-height modal window
 
 # Postponed to a later teleconference
 * Joint WebAuthn/SPC
