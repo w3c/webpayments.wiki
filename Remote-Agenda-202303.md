@@ -44,7 +44,6 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 
 Overflow candiate topics:
 * Frictionless payments
-   * SPC with "continue" button only (no assertion) for some use cases (e.g,. issuing bank calls SPC)?
    * Relation to recurring payments use cases (e.g., is re-authentication necessary or avoidable?)
 * Recurring payments
    * More discussion needed?
