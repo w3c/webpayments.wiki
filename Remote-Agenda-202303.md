@@ -36,7 +36,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 
 * 14:00-15:00: GNAP and SPC for payments (Justin Richer, Adrian Hope-Bailie)
    * See [GNAP Secure Payment Confirmation Extension](https://www.ietf.org/archive/id/draft-ozdemir-gnap-spc-extension-00.html)
-* 15:00-16:00: PIX (tentative)
+* 15:00-16:00: PIX (Gustavo Kok, Victor Thomazetti Machado Silva)
 
 ## Wednesday, 29 March
 * 14:00-16:00: Overflow
