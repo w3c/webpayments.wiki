@@ -29,8 +29,8 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 14:10-14:30: [Where we are](https://drive.google.com/file/d/1-bV6lAq3EsECqgpJkp-sEzZeEJ3tTd98/view?usp=share_link) (NickTR)
 * 14:30-14:45: [Proposal to restore charter text around UI being out of scope](https://github.com/w3c/webpayments/issues/262)
 * 14:45-16:00: SPC UX topics
-   * Fallback experience ([slides](http://www.w3.org/2023/03/spc-fallback.pdf))
-   * EMVCo input
+   * Fallback experience (Ian to present [slides](http://www.w3.org/2023/03/spc-fallback.pdf))
+   * EMVCo input (Doug Fisher)
 
 ## Tuesday, 28 March
 
