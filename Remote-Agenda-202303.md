@@ -50,7 +50,7 @@ Overflow candiate topics:
 * API refactoring
    * [Using CredentialsContainer.get() instead of Payment Request API (#56)](https://github.com/w3c/secure-payment-confirmation/issues/56)
 * SPC integrations
-  * PIX
+  * PIX; how do issuers and merchants communicate?
 * Payment Request
    * Next features?
 * Payment Handlers
