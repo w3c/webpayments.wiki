@@ -71,4 +71,4 @@ Please contact Ian Jacobs
 * Square
 * Cardinal Commerce
 * PayPal
-* Itau
+* Itaú
