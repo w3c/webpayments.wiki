@@ -29,17 +29,17 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 14:10-14:30: [Where we are](https://drive.google.com/file/d/1-bV6lAq3EsECqgpJkp-sEzZeEJ3tTd98/view?usp=share_link) (NickTR)
 * 14:30-14:45: [Proposal to restore charter text around UI being out of scope](https://github.com/w3c/webpayments/issues/262)
 * 14:45-16:00: SPC UX topics
-   * Fallback experience ([Ian slides](http://www.w3.org/2023/03/spc-fallback.pdf))
-   * EMVCo 3DS WG input ([Doug Fisher slides](http://www.w3.org/2023/Talks/emvco-spc-ui-20230327.pptx))
+   * Fallback experience -- Ian Jacobs ([Fallback slides](http://www.w3.org/2023/03/spc-fallback.pdf))
+   * EMVCo 3DS WG input -- Doug Fisher ([3DS slides](http://www.w3.org/2023/Talks/emvco-spc-ui-20230327.pptx))
 
 ## Tuesday, 28 March
 
-* 14:00-15:00: GNAP and SPC for payments (Justin Richer ([Justin slides](http://www.w3.org/2023/Talks/richer-gnap-20230328.pdf)), Adrian Hope-Bailie ([Adrian slides](http://www.w3.org/2023/Talks/ahb-gnap-spc-20230328.pdf)))
+* 14:00-15:00: GNAP and SPC for payments -- Justin Richer ([Justin slides](http://www.w3.org/2023/Talks/richer-gnap-20230328.pdf)) and Adrian Hope-Bailie ([Adrian slides](http://www.w3.org/2023/Talks/ahb-gnap-spc-20230328.pdf))
    * See [GNAP Secure Payment Confirmation Extension](https://www.ietf.org/archive/id/draft-ozdemir-gnap-spc-extension-00.html)
-* 15:00-16:00: PIX (Gustavo Kok, Victor Thomazetti Machado Silva ([Gustavo and Victor slides](http://www.w3.org/2023/Talks/pix-overview-20230328.pdf))
+* 15:00-16:00: PIX -- Gustavo Kok and Victor Thomazetti Machado Silva ([PIX slides](http://www.w3.org/2023/Talks/pix-overview-20230328.pdf)
 
 ## Wednesday, 29 March
-* 14:00-14:20: EMVCo SRC WG input (Clinton Allen [Clinton slides](http://www.w3.org/2023/Talks/emvco-src-spc-20230329.pdf))
+* 14:00-14:20: EMVCo SRC WG input -- Clinton Allen ([SRC slides](http://www.w3.org/2023/Talks/emvco-src-spc-20230329.pdf)
 * 14:20-16:00: Prioritize overflow topics
 
 Overflow candiate topics:
