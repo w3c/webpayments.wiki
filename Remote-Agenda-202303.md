@@ -39,7 +39,7 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 * 15:00-16:00: PIX (Gustavo Kok, Victor Thomazetti Machado Silva)
 
 ## Wednesday, 29 March
-* 14:00-14:20: EMVCo SRC Working Group input on SRC
+* 14:00-14:20: EMVCo SRC Working Group input on SRC ([SRC slides](http://www.w3.org/2023/Talks/emvco-src-spc-20230329.pdf))
 * 14:20-16:00: Prioritize overflow topics
 
 Overflow candiate topics:
