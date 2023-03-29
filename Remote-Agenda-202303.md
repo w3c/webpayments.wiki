@@ -34,9 +34,9 @@ All times below UTC (see [some time zones](https://www.timeanddate.com/worldcloc
 
 ## Tuesday, 28 March
 
-* 14:00-15:00: GNAP and SPC for payments (Justin Richer, Adrian Hope-Bailie)
+* 14:00-15:00: GNAP and SPC for payments (Justin Richer (([Justin slides](http://www.w3.org/2023/Talks/richer-gnap-20230328.pdf)), Adrian Hope-Bailie ((Adrian slides)[http://www.w3.org/2023/Talks/ahb-gnap-spc-20230328.pdf]))
    * See [GNAP Secure Payment Confirmation Extension](https://www.ietf.org/archive/id/draft-ozdemir-gnap-spc-extension-00.html)
-* 15:00-16:00: PIX (Gustavo Kok, Victor Thomazetti Machado Silva)
+* 15:00-16:00: PIX (Gustavo Kok, Victor Thomazetti Machado Silva) ([PIX slides](http://www.w3.org/2023/Talks/pix-overview-20230328.pdf))
 
 ## Wednesday, 29 March
 * 14:00-14:20: EMVCo SRC Working Group input on SRC ([SRC slides](http://www.w3.org/2023/Talks/emvco-src-spc-20230329.pdf))
