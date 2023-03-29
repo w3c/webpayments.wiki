@@ -7,7 +7,6 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [27-29 March remote](https://github.com/w3c/webpayments/wiki/Remote-Agenda-202303)
 - 11-15 Sep TPAC in Seville, Spain
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
