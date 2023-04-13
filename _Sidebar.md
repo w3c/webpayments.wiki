@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [13 April](https://github.com/w3c/webpayments/wiki/Agenda-20230413)
+- [27 April](https://github.com/w3c/webpayments/wiki/Agenda-20230427)
 - 11-15 Sep TPAC in Seville, Spain
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
