@@ -2,9 +2,7 @@
 
 * For logistics about joining the meeting, participants should subscribe to the [W3C calendar for WPWG](https://auth.w3.org/?url=https://www.w3.org/groups/wg/payments/calendar)
 * The WPWG as a whole meets [every other Thursday](https://www.w3.org/groups/wg/payments/calendar) at 10:00 ET, which is 14:00 UTC or 15:00 UTC depending on daylight savings time.
-   * [Calendar invitation for Thursday meeting](http://www.w3.org/2015/11/wpwg.ics) (Member-only information)
-   * To join by phone (without WebEx): +1-617-324-0000, access code: 642 728 835
-   * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](https://irc.w3.org/) if you don't have an IRC client.
+      * The irc channel for the working group is #wpwg on irc.w3.org.  You can use the [W3C IRC Web client](https://irc.w3.org/) if you don't have an IRC client.
    * This schedule began 11 August 2016 based on WPWG participant feedback; see the [4 August WPWG resolution](https://www.w3.org/2016/08/04-wpwg-minutes#item01)
 
 ## Meeting policies
