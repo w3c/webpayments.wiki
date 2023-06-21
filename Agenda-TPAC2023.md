@@ -1,0 +1,48 @@
+This is the (draft) agenda of a WPWG meeting: 11-15 September 2023, part of [TPAC 2022](https://www.w3.org/2023/09/TPAC/).
+
+* [Registration](https://www.w3.org/2023/09/TPAC/registration.html) through 2 September (see [who has registered](https://www.w3.org/register/tpac2023/registrants))
+* [Calendar information](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
+* irc.w3.org #wpwg
+
+# Meeting Participation Policies
+
+Before attending, please review:
+
+* [Health policies](https://www.w3.org/2023/09/TPAC/health.html)
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+* [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
+
+# Schedule
+
+* Monday, 11 September, 9:30-16:30 PT.
+* Tuesday, 12 September, 9:30-16:30 PT.
+* Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
+* Thursday, 14 September, WPSIG meeting
+
+Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authentication WG).
+
+# Agenda
+
+## 12 September
+
+Location: Room TBD
+
+* 09:30-09:45: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
+* Schedule in development.
+
+## 13 September
+
+Location: Room TBD
+
+* Schedule in development.
+
+# Candidate Agenda Items
+
+* SPC Pilot results
+* SPC Deployment updates
+* SPC Interoperability roadmap
+* New use cases
+* Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+* Joint meetings (e.g., WebAuthn WG)
+* Payment Request updates / issues
