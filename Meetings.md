@@ -19,6 +19,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 ## Previous meetings
 
+* [22 June](https://www.w3.org/2023/06/22-wpwg-minutes)
 * [25 May](https://www.w3.org/2023/05/25-wpwg-minutes)
 * [13 April](https://www.w3.org/2023/04/13-wpwg-minutes)
 * 27-29 March: [Agenda](https://github.com/w3c/webpayments/wiki/Remote-Agenda-202303), [29 March](https://www.w3.org/2023/03/29-wpwg-minutes.html), [28 March](https://www.w3.org/2023/03/28-wpwg-minutes.html), [27 March](https://www.w3.org/2023/03/27-wpwg-minutes.html)
