@@ -46,6 +46,9 @@ Location: Room TBD
 * New use cases
   * SPC in delegation scenarios?
 * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
-* Joint meetings (e.g., WebAuthn WG)
+* Joint meetings
+  * WebAuthn
+  * I18N
+  * PING
 * Payment Request updates / issues
 * Returning user recognition?
