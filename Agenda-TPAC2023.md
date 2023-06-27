@@ -47,3 +47,4 @@ Location: Room TBD
 * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 * Joint meetings (e.g., WebAuthn WG)
 * Payment Request updates / issues
+* Returning user recognition?
