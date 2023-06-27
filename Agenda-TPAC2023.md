@@ -44,6 +44,7 @@ Location: Room TBD
 * SPC Interoperability roadmap
 * Status of 3DS 2.3.x deployments
 * New use cases
+  * SPC in delegation scenarios?
 * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 * Joint meetings (e.g., WebAuthn WG)
 * Payment Request updates / issues
