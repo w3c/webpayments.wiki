@@ -42,7 +42,7 @@ Location: Room TBD
 * SPC Pilot results
 * SPC Deployment updates
 * SPC Interoperability roadmap
-* Status of 3DS 2.3 deployments
+* Status of 3DS 2.3.x deployments
 * New use cases
 * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
 * Joint meetings (e.g., WebAuthn WG)
