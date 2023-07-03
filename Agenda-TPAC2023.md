@@ -45,7 +45,7 @@ Location: Room TBD
   * SPC Interoperability roadmap strategies
   * Status of 3DS 2.3.x deployments
 * New use cases
-  * SPC for credential issuance
+  * SPC for credential issuance (Gerard Oosthuizen)
   * SPC in delegation scenarios?
 * Specification
   * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
