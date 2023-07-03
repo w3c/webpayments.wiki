@@ -39,17 +39,21 @@ Location: Room TBD
 
 # Candidate Agenda Items
 
-* SPC Pilot results
-* SPC Deployment updates
-* SPC Interoperability roadmap
-* Status of 3DS 2.3.x deployments
+* Implementation
+  * SPC Pilot results
+  * SPC Deployment updates
+  * SPC Interoperability roadmap strategies
+  * Status of 3DS 2.3.x deployments
 * New use cases
   * SPC in delegation scenarios?
-* Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+* Specification
+  * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
+  * UX needs
 * Payment Request updates / issues
   * Adding addresses back
 * Joint meetings
   * WebAuthn
   * I18N
   * PING
-* Returning user recognition?
+* Other topics
+  * Returning user recognition?
