@@ -55,5 +55,6 @@ Location: Room TBD
   * WebAuthn
   * I18N
   * PING
+  * Open Banking?
 * Other topics
   * Returning user recognition?
