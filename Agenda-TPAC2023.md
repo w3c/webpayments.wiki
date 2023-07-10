@@ -42,7 +42,7 @@ Location: Room TBD
 * Implementation
   * SPC Pilot results
   * SPC Deployment updates
-  * SPC Interoperability roadmap strategies
+  * SPC Interoperability roadmap and strategies
   * Status of 3DS 2.3.x deployments
 * New use cases
   * SPC for credential issuance (Gerard Oosthuizen)
