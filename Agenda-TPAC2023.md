@@ -59,3 +59,4 @@ Location: Room TBD
   * Open Banking?
 * Other topics
   * Returning user recognition?
+  * PSD3
