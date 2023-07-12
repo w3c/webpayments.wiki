@@ -59,5 +59,6 @@ Location: Room TBD
   * PING
   * Open Banking?
 * Other topics
+  * Autofill for 3p?
   * Returning user recognition?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
