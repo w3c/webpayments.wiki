@@ -57,8 +57,11 @@ Location: Room TBD
      * Passkeys and UX
   * I18N
   * PING
-  * Open Banking?
 * Other topics
   * Autofill for 3p?
   * Returning user recognition?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
+
+## Postponed
+
+* Open Banking. Looking at October 2022 based on Berlin Group input.
