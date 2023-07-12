@@ -60,4 +60,4 @@ Location: Room TBD
   * Open Banking?
 * Other topics
   * Returning user recognition?
-  * PSD3 (with EBA, UK Finance)
+  * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
