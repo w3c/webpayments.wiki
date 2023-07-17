@@ -56,7 +56,9 @@ Location: Room TBD
   * WebAuthn
      * Passkeys and UX
   * I18N
+     * Especially for issues related to adding back addresses
   * PING
+     * Especially for issues related to adding back addresses
 * Other topics
   * Autofill for 3p?
   * Returning user recognition?
