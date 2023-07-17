@@ -49,7 +49,7 @@ Location: Room TBD
   * SPC in delegation scenarios?
 * Specification
   * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
-  * UX needs
+  * UX needs (including [issue 253](https://github.com/w3c/secure-payment-confirmation/issues/253))
 * Payment Request updates / issues
   * Adding addresses back
 * Joint meetings
