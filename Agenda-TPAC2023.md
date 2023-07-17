@@ -60,6 +60,7 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
+  * Push payment fraud (also relates to PSD3)
   * Autofill for 3p?
   * Returning user recognition?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
