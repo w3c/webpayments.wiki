@@ -63,7 +63,7 @@ Location: Room TBD
   * Autofill for 3p?
   * Returning user recognition?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
-
+  * Merchant perspective?
 ## Postponed
 
 * Open Banking. Looking at October 2022 based on Berlin Group input.
