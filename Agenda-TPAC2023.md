@@ -43,7 +43,7 @@ Location: Room TBD
   * SPC Pilot results (expecting 2)
   * SPC Deployment updates 
   * Status of 3DS 2.3.x deployments
-  * SPC on Android with custom tabs (Nakjo Shishkov)
+  * Demo of SPC on Android with custom tabs (Nakjo Shishkov)
 * SPC Interoperability roadmap and strategies
 * New use cases
   * SPC for credential issuance (Gerard Oosthuizen)
