@@ -40,7 +40,7 @@ Location: Room TBD
 # Candidate Agenda Items
 
 * Implementation
-  * SPC Pilot results
+  * SPC Pilot results (expecting 2)
   * SPC Deployment updates
   * SPC Interoperability roadmap and strategies
   * Status of 3DS 2.3.x deployments
