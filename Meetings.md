@@ -19,6 +19,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 ## Previous meetings
 
+* [20 July](https://www.w3.org/2023/07/20-wpwg-minutes)
 * [22 June](https://www.w3.org/2023/06/22-wpwg-minutes)
 * [25 May](https://www.w3.org/2023/05/25-wpwg-minutes)
 * [13 April](https://www.w3.org/2023/04/13-wpwg-minutes)
