@@ -60,6 +60,7 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
+  * Topics related to passkeys, returning user recognition, and SPC.
   * Push payment fraud (also relates to PSD3)
   * Autofill for 3p?
   * Returning user recognition?
