@@ -42,7 +42,7 @@ Location: Room TBD
 * Implementation
   * SPC Pilot results (expecting 2)
   * SPC Deployment updates 
-  * Status of 3DS 2.3.x deployments
+  * EMVCo Update (e.g., status of 3DS 2.3.x deployments)
   * Demo of SPC on Android with custom tabs (Nakjo Shishkov)
 * New use cases
   * SPC for credential issuance (Gerard Oosthuizen)
