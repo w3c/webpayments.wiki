@@ -60,7 +60,7 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
-  * Topics related to passkeys, returning user recognition, and SPC.
+  * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
   * Push payment fraud (also relates to PSD3)
   * Autofill for 3p?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
