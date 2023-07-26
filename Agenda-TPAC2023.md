@@ -63,7 +63,6 @@ Location: Room TBD
   * Topics related to passkeys, returning user recognition, and SPC.
   * Push payment fraud (also relates to PSD3)
   * Autofill for 3p?
-  * Returning user recognition?
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
   * Merchant perspective?
   * New implementer perspective?
