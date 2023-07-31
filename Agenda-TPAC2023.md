@@ -45,7 +45,7 @@ Location: Room TBD
   * EMVCo Update (e.g., status of 3DS 2.3.x deployments)
   * Demo of SPC on Android with custom tabs (Nakjo Shishkov)
 * New use cases
-  * SPC for credential issuance (Gerard Oosthuizen)
+  * SPC for credential issuance (Gerhard Oosthuizen)
   * SPC in delegation scenarios?
 * Specification
   * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
