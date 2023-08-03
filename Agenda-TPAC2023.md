@@ -63,9 +63,9 @@ Location: Room TBD
   * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
   * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
   * Push payment fraud (also relates to PSD3)
-  * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
   * Merchant perspective?
   * New implementer perspective?
+
 ## Postponed
 
 * Open Banking. Looking at October 2022 based on Berlin Group input.
