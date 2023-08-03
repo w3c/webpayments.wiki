@@ -60,7 +60,7 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
-  * Privacy changes in browsers and how people are managing the transition
+  * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
   * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
   * Push payment fraud (also relates to PSD3)
   * PSD3 (with EBA, UK Finance). Do this one on Tuesday, but also coordinating with WPSIG.
