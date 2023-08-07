@@ -60,11 +60,13 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
+  * Priorities for the future
   * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
   * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
   * Push payment fraud (also relates to PSD3)
   * Merchant perspective?
   * New implementer perspective?
+  * Introduction to PR API / Payment Handler
 
 ## Postponed
 
