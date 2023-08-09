@@ -54,7 +54,7 @@ Location: Room TBD
   * Adding addresses back
 * Joint meetings
   * WebAuthn
-     * Passkeys and UX
+     * Passkeys and UX; device binding signals
   * I18N
      * Especially for issues related to adding back addresses
   * PING
