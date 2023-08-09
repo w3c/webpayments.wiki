@@ -53,9 +53,9 @@ Location: Room TBD
 * Payment Request updates / issues
   * Adding addresses back
 * Joint meetings
-  * Federated Identity CG
-     * In their morning session they plan to show demos and we are seeking an invitation to participate.
-  * WebAuthn
+  * Federated Identity CG (likely Monday)
+     * In their Monday morning session they plan to show demos and we are seeking an invitation to participate.
+  * WebAuthn (likely Tuesday)
      * Passkeys and UX; device binding signals
      * UX for hybrid, roaming authenticators
   * I18N
