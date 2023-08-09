@@ -58,6 +58,11 @@ Location: Room TBD
   * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
      * Passkeys and UX; device binding signals
      * UX for hybrid, roaming authenticators
+     * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
+     * IANA registration status
+     * Updates from WebAuthn WG to WPWG?
+     * Summary of any pilot findings?
+     * Push payment fraud of interest to WebAuthn WG?
   * I18N
      * Especially for issues related to adding back addresses
   * PING
@@ -65,7 +70,7 @@ Location: Room TBD
 * Other topics
   * Whiteboarding time, Priorities for the future (Gerhard to lead?)
   * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
-  * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
+
   * Push payment fraud (also relates to PSD3)
   * Merchant perspective?
   * New implementer perspective?
