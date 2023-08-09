@@ -55,7 +55,7 @@ Location: Room TBD
 * Joint meetings
   * Federated Identity CG (likely Monday)
      * In their Monday morning session they plan to show demos and we are seeking an invitation to participate.
-  * WebAuthn (likely Tuesday)
+  * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
      * Passkeys and UX; device binding signals
      * UX for hybrid, roaming authenticators
   * I18N
