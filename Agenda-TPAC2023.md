@@ -55,6 +55,7 @@ Location: Room TBD
 * Joint meetings
   * WebAuthn
      * Passkeys and UX; device binding signals
+     * UX for hybrid, roaming authenticators
   * I18N
      * Especially for issues related to adding back addresses
   * PING
