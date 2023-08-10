@@ -28,7 +28,9 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 
 Location: Room TBD
 
-* 09:30-09:45: Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
+* 09:30-10:30: Proposed joint meeting with the FedCM CG to see demos by their participants.
+* 10:30-11:00: Break
+* 11:00-11:15: Formal Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
 * Schedule in development.
 
 ## 13 September
@@ -36,6 +38,7 @@ Location: Room TBD
 Location: Room TBD
 
 * Schedule in development.
+* Early afternoon: Joint discussion with WebAuthn WG and WebAuthn Adoption CG. This might be a good time to do the passkeys/UX/SPC session.
 
 # Candidate Agenda Items
 
