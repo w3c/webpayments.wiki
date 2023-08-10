@@ -40,7 +40,7 @@ Location: Room TBD
 # Candidate Agenda Items
 
 * Implementation
-  * SPC Pilot results (expecting 2)
+  * Update on SPC pilot conducted by Visa (Doug Fisher)
   * SPC Deployment updates 
   * EMVCo Update (e.g., status of 3DS 2.3.x deployments)
   * Demo of SPC on Android with custom tabs (Nakjo Shishkov)
