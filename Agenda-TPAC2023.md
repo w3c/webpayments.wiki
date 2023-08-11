@@ -71,6 +71,7 @@ Location: Room TBD
   * PING
      * Especially for issues related to adding back addresses
 * Other topics
+  * Apple Perspectives (Nick Shearer)
   * Whiteboarding time, Priorities for the future (Gerhard to lead?)
   * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
 
