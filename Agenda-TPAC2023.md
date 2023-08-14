@@ -28,9 +28,9 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 
 Location: Room TBD
 
-* 09:30-10:30: Proposed joint meeting with the FedCM CG to see demos by their participants.
+* 9:30-9:45: Formal Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
 * 10:30-11:00: Break
-* 11:00-11:15: Formal Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
+* 11:30-12:30: Proposed joint meeting with the FedCM CG to see demos by their participants.
 * Schedule in development.
 
 ## 13 September
