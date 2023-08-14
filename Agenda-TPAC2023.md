@@ -58,6 +58,7 @@ Location: Room TBD
 * Joint meetings
   * Federated Identity CG (likely Monday)
      * In their Monday morning session they plan to show demos and we are seeking an invitation to participate.
+     * May have second session in WPWG with FedCM people interested in hearing more about payments flows.
   * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
      * Passkeys and UX; device binding signals
      * UX for hybrid, roaming authenticators
