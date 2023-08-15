@@ -60,9 +60,8 @@ Location: Room TBD
      * In their Monday session (at 11:30) they plan to show demos and we are seeking an invitation to participate.
      * May have second session in WPWG with FedCM people interested in hearing more about payments flows.
   * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
-     * Passkeys and UX; device binding signals
+     * Passkeys and UX; device binding signals. [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174) on impact of extensions (e.g., DPK) on SPC?
      * UX for hybrid, roaming authenticators
-     * [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174) on impact of extensions (e.g., DPK) on SPC?
      * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
      * IANA registration status
      * Updates from WebAuthn WG to WPWG?
