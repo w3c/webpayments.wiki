@@ -62,6 +62,7 @@ Location: Room TBD
   * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
      * Passkeys and UX; device binding signals
      * UX for hybrid, roaming authenticators
+     * [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174)
      * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
      * IANA registration status
      * Updates from WebAuthn WG to WPWG?
