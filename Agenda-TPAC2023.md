@@ -24,7 +24,7 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 
 # Agenda
 
-## 12 September
+## 11 September
 
 Location: Room TBD
 
@@ -33,7 +33,7 @@ Location: Room TBD
 * 11:30-12:30: Proposed joint meeting with the FedCM CG to see demos by their participants.
 * Schedule in development.
 
-## 13 September
+## 12 September
 
 Location: Room TBD
 
