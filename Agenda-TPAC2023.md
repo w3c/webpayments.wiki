@@ -12,6 +12,7 @@ Before attending, please review:
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
+* [TPAC slide template (optional)](https://www.w3.org/2023/Talks/TPAC/Templates/)
 
 # Schedule
 
