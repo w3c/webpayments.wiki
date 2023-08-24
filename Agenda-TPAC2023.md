@@ -1,12 +1,8 @@
 This is the (draft) agenda of a WPWG meeting: 11-15 September 2023, part of [TPAC 2023](https://www.w3.org/2023/09/TPAC/).
 
+Please review:
+
 * [Registration](https://www.w3.org/2023/09/TPAC/registration.html) through 2 September (see [who has registered](https://www.w3.org/register/tpac2023/registrants))
-* irc.w3.org #wpwg
-
-# Meeting Participation Policies
-
-Before attending, please review:
-
 * [Health policies](https://www.w3.org/2023/09/TPAC/health.html)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
