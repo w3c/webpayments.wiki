@@ -1,4 +1,4 @@
-This is the (draft) agenda of a WPWG meeting: 11-15 September 2023, part of [TPAC 2023](https://www.w3.org/2023/09/TPAC/).
+This is the agenda of a [Web Payments WG](https://www.w3.org/groups/wg/payments/) meeting: 11-15 September 2023, part of [TPAC 2023](https://www.w3.org/2023/09/TPAC/).
 
 Please review:
 
