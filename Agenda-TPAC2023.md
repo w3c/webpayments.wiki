@@ -20,8 +20,6 @@ Before attending, please review:
 * Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
 * Thursday, 14 September, WPSIG meeting
 
-Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authentication WG).
-
 # Agenda
 
 Status: This agenda is relatively stable but may still change.
