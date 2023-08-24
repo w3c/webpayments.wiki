@@ -15,6 +15,8 @@ Status: This agenda is relatively stable but may still change.
 
 ## 11 September
 
+Note to Chairs: Turn on Zoom captions.
+
 [Monday meeting details and zoom](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
 
 * 09:20-9:30: Welcome,  [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
@@ -36,6 +38,8 @@ Status: This agenda is relatively stable but may still change.
 * Evening: Dinner
 
 ## 12 September
+
+Note to Chairs: Turn on Zoom captions.
 
 [Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
 
