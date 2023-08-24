@@ -24,6 +24,8 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 
 # Agenda
 
+Status: This agenda is relatively stable but may still change.
+
 ## 11 September
 
 * 09:20-9:30: Welcome,  [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
@@ -32,7 +34,7 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
   * 30 mins: Visa update (Doug Fisher)
   * 30 mins: Discussion / Q&A
 * 11:00-11:30: Break
-* 11:30-12:30: Joint meeting with Federated ID CG; FedCM demos in particular
+* 11:30-12:30: Joint meeting with [Federated ID CG](https://www.w3.org/community/fed-id/); FedCM demos in particular
 * 12:30-12:45: Travel back to our room
 * 12:45-13:30: Update on SPC with passkeys (Jonathan Grossar)
 * 13:30-14:30: Lunch
@@ -53,7 +55,7 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 * 12:00-12:30: Privacy changes in browsers and how people are managing the transition (Stephen McGruer)
 * 12:30-13:00: Continued whiteboard time / continued discussion of issues raised during the meeting.
 * 13:00-14:00: Lunch
-* 14:00-15:00: Joint meeting with WebAuthn, WebAuthn Adoption CG
+* 14:00-15:00: Joint meeting with [WebAuthn](https://www.w3.org/Webauthn/), [WebAuthn Adoption CG](https://www.w3.org/community/webauthn-adoption/)
 * 15:00-16:00: Open discussion time
 * 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
 * 16:30: Adjourn
