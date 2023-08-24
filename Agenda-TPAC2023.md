@@ -59,46 +59,25 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 * 16:30: Adjourn
 
 
-# Candidate Agenda Items
+# Notes from agenda discussions
 
 * Implementation
-  * Update on SPC pilot conducted by Visa (Doug Fisher)
-  * SPC Deployment updates 
   * EMVCo Update (e.g., status of 3DS 2.3.x deployments)
-  * Demo of SPC on Android with custom tabs (Nakjo Shishkov)
 * New use cases
-  * SPC for credential issuance (Gerhard Oosthuizen)
   * SPC in delegation scenarios?
 * Specification
   * Review [SPC issues list](https://github.com/w3c/secure-payment-confirmation/issues)
   * UX needs (including [issue 253](https://github.com/w3c/secure-payment-confirmation/issues/253))
 * Payment Request updates / issues
   * Adding addresses back
+  * Discussions with I18N and/or PING as a result
 * Joint meetings
-  * Federated Identity CG (likely Monday)
-     * In their Monday session (at 11:30) they plan to show demos and we are seeking an invitation to participate.
-     * May have second session in WPWG with FedCM people interested in hearing more about payments flows.
   * WebAuthn and WebAuthn Adoption CG (likely Tuesday afternoon)
      * Passkeys and UX; device binding signals. [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174) on impact of extensions (e.g., DPK) on SPC?
      * UX for hybrid, roaming authenticators
      * Topics related to passkeys, returning user recognition, and SPC. (Jonathan Grossar)
-     * IANA registration status
-     * Updates from WebAuthn WG to WPWG?
-     * Summary of any pilot findings?
+     * [IANA registration status](https://github.com/w3c/secure-payment-confirmation/issues/220)
      * Push payment fraud of interest to WebAuthn WG?
-  * I18N
-     * Especially for issues related to adding back addresses
-  * PING
-     * Especially for issues related to adding back addresses
-* Other topics
-  * Apple Perspectives (Nick Shearer)
-  * Whiteboarding time, Priorities for the future (Gerhard to lead?)
-  * Privacy changes in browsers and how people are managing the transition (Stephen McGruer, 30 mins)
-
-  * Push payment fraud (also relates to PSD3)
-  * Merchant perspective?
-  * New implementer perspective?
-  * Introduction to PR API / Payment Handler
 
 ## Postponed
 
