@@ -1,7 +1,6 @@
 This is the (draft) agenda of a WPWG meeting: 11-15 September 2023, part of [TPAC 2023](https://www.w3.org/2023/09/TPAC/).
 
 * [Registration](https://www.w3.org/2023/09/TPAC/registration.html) through 2 September (see [who has registered](https://www.w3.org/register/tpac2023/registrants))
-* [Calendar information](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
 * irc.w3.org #wpwg
 
 # Meeting Participation Policies
@@ -16,8 +15,8 @@ Before attending, please review:
 
 # Schedule
 
-* Monday, 11 September, 9:30-16:30 PT.
-* Tuesday, 12 September, 9:30-16:30 PT.
+* Monday, 11 September, [Monday meeting details and zoom](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
+* Tuesday, 12 September [Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
 * Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
 * Thursday, 14 September, WPSIG meeting
 
@@ -27,19 +26,38 @@ Note: We anticipate some joint meetings during TPAC (e.g., with the Web Authenti
 
 ## 11 September
 
-Location: Room TBD
-
-* 9:30-9:45: Formal Welcome, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). **Who wants to join dinner?**
-* 10:30-11:00: Break
-* 11:30-12:30: Proposed joint meeting with the FedCM CG to see demos by their participants.
-* Schedule in development.
+* 09:20-9:30: Welcome,  [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
+* 09:30-11:00: SPC pilots and discussion
+  * 30 mins: Stripe update (Aidan Foley)
+  * 30 mins: Visa update (Doug Fisher)
+  * 30 mins: Discussion / Q&A
+* 11:00-11:30: Break
+* 11:30-12:30: Joint meeting with Federated ID CG; FedCM demos in particular
+* 12:30-12:45: Travel back to our room
+* 12:45-13:30: Update on SPC with passkeys (Jonathan Grossar)
+* 13:30-14:30: Lunch
+* 14:30-15:00: Demo of SPC on Android with custom tabs by Netcetera (Nakjo Shishkov)
+* 15:00-15:30: Apple perspectives (Nick Shearer)
+* 15:30-16:30: Open discussion time
+* 16:30-17:00: Break
+* 17:00-18:00: Priorities for the future (Gerhard Oosthuizen)
+* 18:00: Adjourn
+* Evening: Dinner
 
 ## 12 September
 
-Location: Room TBD
+* 09:30-10:30: EMVCo Update (Sameer Tare)
+* 10:30-11:00: SPC for credential issuance (Gerhard Oosthuizen)
+* 11:00-11:30: Break
+* 11:30-12:00: Entersekt demos (Gerhard Oosthuizen)
+* 12:00-12:30: Privacy changes in browsers and how people are managing the transition (Stephen McGruer)
+* 12:30-13:00: Continued whiteboard time / continued discussion of issues raised during the meeting.
+* 13:00-14:00: Lunch
+* 14:00-15:00: Joint meeting with WebAuthn, WebAuthn Adoption CG
+* 15:00-16:00: Open discussion time
+* 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
+* 16:30: Adjourn
 
-* Schedule in development.
-* Early afternoon: Joint discussion with WebAuthn WG and WebAuthn Adoption CG. This might be a good time to do the passkeys/UX/SPC session.
 
 # Candidate Agenda Items
 
