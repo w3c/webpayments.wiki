@@ -13,18 +13,13 @@ Before attending, please review:
 * [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
 * [TPAC slide template (optional)](https://www.w3.org/2023/Talks/TPAC/Templates/)
 
-# Schedule
-
-* Monday, 11 September, [Monday meeting details and zoom](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
-* Tuesday, 12 September [Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
-* Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
-* Thursday, 14 September, WPSIG meeting
-
 # Agenda
 
 Status: This agenda is relatively stable but may still change.
 
 ## 11 September
+
+[Monday meeting details and zoom](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
 
 * 09:20-9:30: Welcome,  [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
 * 09:30-11:00: SPC pilots and discussion
@@ -46,6 +41,8 @@ Status: This agenda is relatively stable but may still change.
 
 ## 12 September
 
+[Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
+
 * 09:30-10:30: EMVCo Update (Sameer Tare)
 * 10:30-11:00: SPC for credential issuance (Gerhard Oosthuizen)
 * 11:00-11:30: Break
@@ -58,6 +55,10 @@ Status: This agenda is relatively stable but may still change.
 * 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
 * 16:30: Adjourn
 
+# Other meetings that may be of interest
+
+* Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
+* Thursday, 14 September, WPSIG meeting
 
 # Notes from agenda discussions
 
