@@ -54,7 +54,7 @@ Status: This agenda is relatively stable but may still change.
 # Other meetings that may be of interest
 
 * Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
-* Thursday, 14 September, WPSIG meeting
+* Thursday, 14 September, [WPSIG meeting](https://www.w3.org/securepay/wiki/Meeting/Sep2023#Agenda:_14_September_2023)
 
 # Notes from agenda discussions
 
