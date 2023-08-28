@@ -11,7 +11,7 @@ Please review:
 
 # Agenda
 
-Status: This agenda is relatively stable but may still change.
+Status: This agenda is stable but may still change.
 
 ## 11 September
 
