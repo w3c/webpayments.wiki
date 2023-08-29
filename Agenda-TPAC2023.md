@@ -83,4 +83,4 @@ Note to Chairs: Turn on Zoom captions.
 
 ## Postponed
 
-* Open Banking. Looking at October 2022 based on Berlin Group input.
+* Open Banking. Berlin Group chat planned for Monday, 30 October.
