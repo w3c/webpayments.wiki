@@ -13,6 +13,8 @@ Please review:
 
 Status: This agenda is stable but may still change.
 
+TODO: Confirm with TAG people whether we will have a joint discussion on the Chrome autofill proposal (see [TAG issue 831](https://github.com/w3ctag/design-reviews/issues/831) and [WPWG discussion](https://www.w3.org/2023/08/03-wpwg-minutes.html#t03)).
+
 ## 11 September
 
 Note to Chairs: Turn on Zoom captions.
