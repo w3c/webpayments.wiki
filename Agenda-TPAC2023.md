@@ -54,6 +54,10 @@ Note to Chairs: Turn on Zoom captions.
 * 12:30-13:00: Open discussion time / parking lot
 * 13:00-14:00: Lunch
 * 14:00-15:00: Joint meeting with [WebAuthn](https://www.w3.org/Webauthn/), [WebAuthn Adoption CG](https://www.w3.org/community/webauthn-adoption/)
+  * 10 mins: Update from the WebAuthn adoption CG
+  * 10 mins: Update from the WebAuthn WG on L3
+  * 10 mins: Update from the Web Payments WG (e.g., highlights/questions from Monday's discussion)
+  * 30 mins: Discussion
 * 15:00-16:00: Open discussion time / parking lot
 * 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
 * 16:30: Adjourn
