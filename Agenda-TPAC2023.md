@@ -9,6 +9,10 @@ Please review:
 * [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
 * [TPAC slide template (optional)](https://www.w3.org/2023/Talks/TPAC/Templates/)
 
+# Logistics
+* In-person: Nervion-Arenal II, Level -1
+* Remote: [11 Sep call info](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/), [12 Sep call info](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
+
 # Agenda
 
 Status: This agenda is stable but may still change.
