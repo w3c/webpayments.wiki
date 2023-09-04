@@ -51,7 +51,7 @@ Note to Chairs: Turn on Zoom captions.
 [Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
 
 * 09:30-10:30: EMVCo Update (Sameer Tare)
-* 10:30-11:00: SPC for credential issuance (Gerhard Oosthuizen)
+* 10:30-11:00: SPC for token provisioning (Gerhard Oosthuizen)
 * 11:00-11:30: Break
 * 11:30-12:00: Entersekt demos (Gerhard Oosthuizen)
 * 12:00-12:30: Privacy changes in browsers and how people are managing the transition (Stephen McGruer)
