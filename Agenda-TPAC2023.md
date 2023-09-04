@@ -25,7 +25,7 @@ Note to Chairs: Turn on Zoom captions.
 
 [Monday meeting details and zoom](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/)
 
-* 09:20-9:30: Welcome,  [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
+* 09:20-9:30: Welcome,  Start Zoom, [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance) reminder; [health requirements at TPAC](https://www.w3.org/202309/TPAC/health.html). Who wants to join dinner? (Nick Telford-Reed)
 * 09:30-11:00: SPC pilots and discussion
   * 30 mins: Stripe update (Aidan Foley)
   * 30 mins: Visa update (Doug Fisher)
