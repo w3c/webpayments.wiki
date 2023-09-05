@@ -58,7 +58,7 @@ Note to Chairs: Turn on Zoom captions.
 * 12:30-13:00: Open discussion time / parking lot
 * 13:00-14:00: Lunch
 * 14:00-15:00: Joint meeting with [WebAuthn](https://www.w3.org/Webauthn/), [WebAuthn Adoption CG](https://www.w3.org/community/webauthn-adoption/)
-  * 10 mins: Update from the WebAuthn adoption CG
+  * 10 mins: Update from the WebAuthn adoption CG (Nicholas Steele)
   * 10 mins: Update from the WebAuthn WG on L3
   * 10 mins: Update from the Web Payments WG (e.g., highlights/questions from Monday's discussion) (NickTR and Ian)
   * 30 mins: Discussion
