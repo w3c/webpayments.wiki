@@ -54,7 +54,7 @@ Note to Chairs: Turn on Zoom captions.
 * 10:30-11:00: SPC for token provisioning (Gerhard Oosthuizen)
 * 11:00-11:30: Break
 * 11:30-12:00: Entersekt demos (Gerhard Oosthuizen)
-* 12:00-12:30: Privacy changes in browsers and how people are managing the transition (Stephen McGruer)
+* 12:00-12:30: [Autofill proposal](https://github.com/w3ctag/design-reviews/issues/831) (Stephen McGruer, Rick Byers) with TAG people
 * 12:30-13:00: Request for feedback: [HTML payment links](https://github.com/aneeshali/paymentlink/blob/main/docs/explainer.md) (Rouslan Solomakhin)
 * 13:00-14:00: Lunch
 * 14:00-15:00: Joint meeting with [WebAuthn](https://www.w3.org/Webauthn/), [WebAuthn Adoption CG](https://www.w3.org/community/webauthn-adoption/)
