@@ -66,6 +66,11 @@ Note to Chairs: Turn on Zoom captions.
 * 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
 * 16:30: Adjourn
 
+### Some questions for Joint WebAuthn meeting:
+
+* For initial SPC registration, any recommendations for registration flow (cf. Doug Fisher question).
+* Is it possible to allow the Relying Party to request biometric authentication explicitly? Is there a plan to allow this?
+
 # Other meetings that may be of interest
 
 * Wednesday, 13 September, [Breakouts](https://github.com/w3c/tpac2023-breakouts/)
