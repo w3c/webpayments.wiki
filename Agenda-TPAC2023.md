@@ -31,7 +31,7 @@ Note to Chairs: Turn on Zoom captions.
   * 30 mins: Visa update (Doug Fisher)
   * 30 mins: Discussion / Q&A
 * 11:00-11:30: Break
-* 11:30-12:30: Joint meeting with [Federated ID CG](https://www.w3.org/community/fed-id/); FedCM demos in particular
+* 11:30-12:30: Joint meeting with [Federated ID CG](https://www.w3.org/community/fed-id/); FedCM demos in particular. In their room: "Prado, Level -1."
 * 12:30-12:45: Travel back to our room
 * 12:45-13:30: Update on SPC with passkeys (Jonathan Grossar)
 * 13:30-14:30: Lunch
