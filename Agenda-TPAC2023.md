@@ -42,7 +42,7 @@ Note to Chairs: Turn on Zoom captions.
 * 16:30-17:00: Break
 * 17:00-18:00: Priorities for the future (Gerhard Oosthuizen)
 * 18:00: Adjourn
-* 20:30: Dinner at [El Paseillo](https://elpaseillosevilla.com/) 
+* 20:30: Dinner at [El Paseillo](https://elpaseillosevilla.com/). The restaurant requests that the group be on time.
 
 ## 12 September
 
