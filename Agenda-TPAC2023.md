@@ -42,7 +42,7 @@ Note to Chairs: Turn on Zoom captions.
 * 16:30-17:00: Break
 * 17:00-18:00: Priorities for the future (Gerhard Oosthuizen)
 * 18:00: Adjourn
-* 20:30: Reservation for 15 at [Adarezo (in El Porvenir)](https://aderezotapas.es/contacto/)  [map](https://goo.gl/maps/D5VdQDoMwdbKhDwe7)
+* 20:30: Dinner
 
 ## 12 September
 
