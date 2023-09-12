@@ -58,8 +58,7 @@ Note to Chairs: Turn on Zoom captions.
 Note to participants - please note start time is now 09:45am local (07h45 GMT)
 
 * 09:45-10:00: Group Photo - let's make ourselves look beautiful and capture an image for posterity (all)
-* 10:00-10:30: EMVCo Update (Sameer Tare)
-* 10:30-11:00: SPC for token provisioning (Gerhard Oosthuizen)
+* 10:00-11:00: EMVCo Update (Sameer Tare)
 * 11:00-11:30: Break
 * 11:30-12:00: Entersekt demos (Gerhard Oosthuizen)
 * 12:00-12:30: [Autofill proposal](https://github.com/w3ctag/design-reviews/issues/831) (Stephen McGruer, Rick Byers) with TAG people
@@ -70,7 +69,8 @@ Note to participants - please note start time is now 09:45am local (07h45 GMT)
   * 10 mins: Update from the WebAuthn WG on L3 (Anthony Nadlin)
   * 10 mins: Update from the Web Payments WG (e.g., highlights/questions from Monday's discussion) (NickTR and Ian)
   * 30 mins: Discussion
-* 15:00-16:00: Open discussion time / parking lot
+* 15:00-15:30: SPC for token provisioning (Gerhard Oosthuizen)
+* 15:30-16:00: Open discussion time / parking lot
 * 16:00-16:30: Wrap-up, summary, actions (Nick Telford-Reed)
 * 16:30: Adjourn
 
