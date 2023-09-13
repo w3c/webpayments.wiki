@@ -2,7 +2,10 @@ This is the agenda of a [Web Payments WG](https://www.w3.org/groups/wg/payments/
 
 # Minutes
 
-These are draft minutes that will change: [11 September](https://www.w3.org/2023/09/11-wpwg-minutes.html), [12 September](https://www.w3.org/2023/09/12-wpwg-minutes.html).
+These are draft minutes that will change:
+
+* [11 September](https://www.w3.org/2023/09/11-wpwg-minutes.html)
+* [12 September](https://www.w3.org/2023/09/12-wpwg-minutes.html).
 
 # Agenda
 
