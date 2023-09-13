@@ -1,23 +1,10 @@
 This is the agenda of a [Web Payments WG](https://www.w3.org/groups/wg/payments/) meeting: 11-15 September 2023, part of [TPAC 2023](https://www.w3.org/2023/09/TPAC/).
 
-Please review:
+# Minutes
 
-* [Registration](https://www.w3.org/2023/09/TPAC/registration.html) through 2 September (see [who has registered](https://www.w3.org/register/tpac2023/registrants))
-* [Health policies](https://www.w3.org/2023/09/TPAC/health.html)
-* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
-* [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
-* [TPAC slide template (optional)](https://www.w3.org/2023/Talks/TPAC/Templates/)
-
-# Logistics
-* In-person: Nervion-Arenal II, Level -1
-* Remote: [11 Sep call info](https://www.w3.org/events/meetings/5048d730-c570-4840-9202-4e9089672457/), [12 Sep call info](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
+These are draft minutes that will change: [11 September](https://www.w3.org/2023/09/11-wpwg-minutes.html), [12 September](https://www.w3.org/2023/09/12-wpwg-minutes.html).
 
 # Agenda
-
-Status: This agenda is stable but may still change.
-
-TODO: Confirm with TAG people whether we will have a joint discussion on the Chrome autofill proposal (see [TAG issue 831](https://github.com/w3ctag/design-reviews/issues/831) and [WPWG discussion](https://www.w3.org/2023/08/03-wpwg-minutes.html#t03)).
 
 ## 11 September
 
@@ -78,6 +65,20 @@ Note to participants - please note start time is now 09:45am local (07h45 GMT)
 
 * For initial SPC registration, any recommendations for registration flow (cf. Doug Fisher question).
 * Is it possible to allow the Relying Party to request biometric authentication explicitly? Is there a plan to allow this?
+
+# Before the meeting
+
+Please review:
+
+* [Registration](https://www.w3.org/2023/09/TPAC/registration.html) through 2 September (see [who has registered](https://www.w3.org/register/tpac2023/registrants))
+* [Health policies](https://www.w3.org/2023/09/TPAC/health.html)
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+* [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
+* [TPAC slide template (optional)](https://www.w3.org/2023/Talks/TPAC/Templates/)
+
+# Logistics
+* In-person: Nervion-Arenal II, Level -1
 
 # Other meetings that may be of interest
 
