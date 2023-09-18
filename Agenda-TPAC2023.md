@@ -32,12 +32,6 @@ These are draft minutes that will change:
 
 ## 12 September
 
-Note to Chairs: Turn on Zoom captions.
-
-[Tuesday meeting details and zoom](https://www.w3.org/events/meetings/02a17c21-1a7f-463a-b95e-5d529c86fec2/)
-
-Note to participants - please note start time is now 09:45am local (07h45 GMT)
-
 * 09:45-10:00: Group Photo - let's make ourselves look beautiful and capture an image for posterity (all)
 * 10:00-11:00: EMVCo Update (Sameer Tare)
 * 11:00-11:30: Break
