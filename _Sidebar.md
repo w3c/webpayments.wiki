@@ -8,7 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [11-12 Sep](https://github.com/w3c/webpayments/wiki/Agenda-TPAC2023) during [TPAC 2023](https://www.w3.org/2023/09/TPAC/)
-- [29 Sep]()
+- [29 Sep](https://github.com/w3c/webpayments/wiki/Agenda-20230829)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 
 Issues
