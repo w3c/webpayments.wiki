@@ -19,6 +19,7 @@ See also W3C's meeting guidance in [Continuity of Operations under Travel Restri
 
 ## Previous meetings
 
+* 11-12 September: [Agenda](https://github.com/w3c/webpayments/wiki/Agenda-TPAC2023), [12 Sep](https://www.w3.org/2023/09/11-wpwg-minutes.html), [11 Sep](https://www.w3.org/2023/09/11-wpwg-minutes.html)
 * [3 August](https://www.w3.org/2023/08/03-wpwg-minutes)
 * [20 July](https://www.w3.org/2023/07/20-wpwg-minutes)
 * [22 June](https://www.w3.org/2023/06/22-wpwg-minutes)
