@@ -28,12 +28,7 @@ These are draft minutes that will change:
 * 16:30-17:00: Break
 * 17:00-18:00: Priorities for the future (Gerhard Oosthuizen)
 * 18:00: Adjourn
-* 20:30: Dinner at [El Paseillo](https://elpaseillosevilla.com/). The restaurant requests that the group be on time.
-(**Important**
-Our restaurant booking has changed.
-We are now heading to [El Paseillo](https://elpaseillosevilla.com/) 
-[map](https://goo.gl/maps/Ce5jzWS3CofiedXL6) - it looks like a 25 minute walk from the Melia hotel, but it is in a nice area of the city centre near the cathedral with lots of bars. 
-We have a reservation for 20 people across three tables at 8:30pm local time. I will be in reception at 8pm to walk over there if you want to walk with me.)
+* 20:30: Dinner at [El Paseillo](https://elpaseillosevilla.com/). 
 
 ## 12 September
 
