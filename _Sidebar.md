@@ -9,6 +9,7 @@ Mailing list archives
 [[Meetings]]
 - [1 Feb 2024](https://github.com/w3c/webpayments/wiki/Agenda-20240201)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
+- [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
 
 Issues
 - [Secure Payment Confirmation](https://github.com/w3c/secure-payment-confirmation/issues)
