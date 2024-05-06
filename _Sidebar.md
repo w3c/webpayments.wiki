@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [9 May 2024](https://github.com/w3c/webpayments/wiki/Agenda-20240509)
+- [23 May 2024](https://github.com/w3c/webpayments/wiki/Agenda-20240523)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 - [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
 
