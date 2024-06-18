@@ -4,5 +4,5 @@
 * Chrome implementation updates
 * Pilot results
 * Joint session with Web authentication. (spk?)
-er ID?
+* Browser ID?
 * Payment request updates
