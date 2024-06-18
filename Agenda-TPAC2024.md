@@ -4,6 +4,5 @@
 * Chrome implementation updates
 * Pilot results
 * Joint session with Web authentication. (spk?)
-
-* Entersekt Browser ID?
+er ID?
 * Payment request updates
