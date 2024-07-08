@@ -7,3 +7,4 @@
 * Joint session with Web authentication. (spk?)
 * Browser ID?
 * Payment request updates
+* Charter valid through July 2024
