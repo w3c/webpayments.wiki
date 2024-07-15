@@ -3,6 +3,7 @@
 * Issue review
 * Chrome implementation updates
 * Pilot results
+  * Presentation by Doug?
 * Device bound key for SPC directions / discussion (perhaps led by Chrome)
 * Joint session with Web authentication. (spk?)
 * Payment request updates
