@@ -2,6 +2,7 @@
 
 * Issue review
 * Chrome implementation updates
+* Feedback on UX changes in Chrome implementation.
 * Pilot results
   * Presentation by Doug (30m)
 * Device bound key for SPC directions / discussion (perhaps led by Chrome)
