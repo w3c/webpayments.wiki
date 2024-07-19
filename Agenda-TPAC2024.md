@@ -7,6 +7,9 @@
   * Presentation by Doug (30m)
 * Device bound key for SPC directions / discussion (perhaps led by Chrome)
 * Joint session with Web authentication. (spk?)
+  * SPK status?
+  * Richer error codes: [2095](https://github.com/w3c/webauthn/pull/2095), [2096](https://github.com/w3c/webauthn/issues/2096), [explainer](https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition))
+ 
 * Payment request updates
 * Possible joint meetings with Privacy and/or I18N groups
 * Charter valid through July 2024
