@@ -1,3 +1,8 @@
+# Registration
+
+* [Registration](https://www.w3.org/register/tpac2024)
+* [Who from the WPWG has registered](https://www.w3.org/register/tpac2024/registrants#meeting-346)
+
 # Candidate agenda items
 
 * Issue review
