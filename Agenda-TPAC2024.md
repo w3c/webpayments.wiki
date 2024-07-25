@@ -16,6 +16,7 @@
   * FIDO FS SIG presentation on what's needed in passkeys for payments. 
   * Richer error codes: [2095](https://github.com/w3c/webauthn/pull/2095), [2096](https://github.com/w3c/webauthn/issues/2096), [explainer]
 (https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition))
+  * Status of [transaction confirmation proposal](https://www.w3.org/TR/webauthn-1/#sctn-simple-txauth-extension) and relation to SPC.
 * Payment request updates
 * Possible joint meetings with Privacy and/or I18N groups
 * Charter valid through July 2024
