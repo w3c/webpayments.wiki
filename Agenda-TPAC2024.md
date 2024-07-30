@@ -6,17 +6,20 @@
 
 # Candidate agenda items
 
+Note: These items are not yet confirmed.
+
 * Issue review
 * Chrome implementation updates
 * Feedback on UX changes in Chrome implementation.
 * Pilot results
   * Presentation by Doug (30m)
-* Joint session with Web authentication.
-  * FIDO FS SIG presentation on what's needed in passkeys for payments. 
-  * Richer error codes: [2095](https://github.com/w3c/webauthn/pull/2095), [2096](https://github.com/w3c/webauthn/issues/2096), [explainer](https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition))
-  * Status of [transaction confirmation proposal](https://www.w3.org/TR/webauthn-1/#sctn-simple-txauth-extension) and relation to SPC.
-  * Status of SPK plans?
-  * Review the [SPC binding proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
+* Joint session with Web Authentication (scheduled for Tuesday afternoon):
+** The FIDO Financial Services Special Interest Group has been working on a set of requirements on passkeys for payments. They previewed a draft of the requirements at the 25 July Web Payment Security IG meeting.
+** There has been some discussion about [new errors codes](https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition)) within the WebAuthn WG. The Web Payments WG has had analogous discussions about error codes in SPC. Our goal is to enable different parties to respond appropriately to errors so that users are not confused during a payment experience.
+** We would like an update on the SPK proposal in WebAuthn L3 and compare with the [device binding in SPC proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
+** We would also like to get an update on [Simple Transaction Authorization Extension (txAuthSimple)](https://www.w3.org/TR/webauthn-1/#sctn-simple-txauth-extension) and its relevance to SPC.
+** During other parts of the Web Payments WG we are likely to hear some pilot results from using SPC (or Web Authn) during checkouts, and if we have any useful news, we’ll be sure to share it with the WebAuthn WG.
+** We always like to hear “the latest from the WebAuthn WG.” It would be great to spend a few minutes on what the latest discussions are, anticipated changes, and the group’s plans for the next year (until TPAC 2025).
 * Payment request updates
 * Possible joint meetings with Privacy and/or I18N groups
 * Charter valid through July 2024
