@@ -25,7 +25,9 @@ Note: These items are not yet confirmed.
 * Merchant perspectives
 * Payment request and payment handlers
   * Possible joint meetings with Privacy and/or I18N groups
-* Interledger protocol / Web Monetization updates
-  * Possible demo in Chrome
+* Payment methods
+  * Interledger protocol / Web Monetization updates
+  * PIX?
+  * Open Banking?
 * Charter 
   * Valid through July 2024
