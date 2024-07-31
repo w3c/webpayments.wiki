@@ -23,6 +23,6 @@ Note: These items are not yet confirmed.
   * During other parts of the Web Payments WG we are likely to hear some pilot results from using SPC (or Web Authn) during checkouts, and if we have any useful news, we’ll be sure to share it with the WebAuthn WG.
   * We always like to hear “the latest from the WebAuthn WG.” It would be great to spend a few minutes on what the latest discussions are, anticipated changes, and the group’s plans for the next year (until TPAC 2025).
 * Payment request and payment handlers
-* Possible joint meetings with Privacy and/or I18N groups
+  * Possible joint meetings with Privacy and/or I18N groups
 * Charter 
   * Valid through July 2024
