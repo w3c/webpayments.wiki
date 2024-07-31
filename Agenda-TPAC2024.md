@@ -15,6 +15,7 @@ Note: These items are not yet confirmed.
   * Presentation by Doug (30m)
 * Joint session with Web Authentication (scheduled for Tuesday afternoon):
   * The FIDO Financial Services Special Interest Group has been working on a set of requirements on passkeys for payments. They previewed a draft of the requirements at the 25 July Web Payment Security IG meeting.
+  * Related to that, are there any discussions happening around WebAuthn related to policies (cf. [UAF policies](https://fidoalliance.org/specs/fido-uaf-v1.2-ps-20201020/fido-uaf-protocol-v1.2-ps-20201020.html#policy-dictionary))?
   * There has been some discussion about [new errors codes](https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition)) within the WebAuthn WG. The Web Payments WG has had analogous discussions about error codes in SPC. Our goal is to enable different parties to respond appropriately to errors so that users are not confused during a payment experience.
   * We would like an update on the SPK proposal in WebAuthn L3 and compare with the [device binding in SPC proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
   * We would also like to get an update on [Simple Transaction Authorization Extension (txAuthSimple)](https://www.w3.org/TR/webauthn-1/#sctn-simple-txauth-extension) and its relevance to SPC.
