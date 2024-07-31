@@ -24,5 +24,7 @@ Note: These items are not yet confirmed.
   * We always like to hear “the latest from the WebAuthn WG.” It would be great to spend a few minutes on what the latest discussions are, anticipated changes, and the group’s plans for the next year (until TPAC 2025).
 * Payment request and payment handlers
   * Possible joint meetings with Privacy and/or I18N groups
+* Interledger protocol?
+  * Possible demo in Chrome
 * Charter 
   * Valid through July 2024
