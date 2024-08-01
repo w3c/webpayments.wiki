@@ -30,4 +30,4 @@ Note: These items are not yet confirmed.
   * PIX?
   * Open Banking?
 * Charter 
-  * Valid through July 2024
+  * Valid through July 2025
