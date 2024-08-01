@@ -25,6 +25,8 @@ Note: These items are not yet confirmed.
 * Merchant perspectives
 * Payment request and payment handlers
   * Possible joint meetings with Privacy and/or I18N groups
+* Authentication
+  * FedCM update?
 * Payment methods
   * Interledger protocol / Web Monetization updates
   * PIX?
