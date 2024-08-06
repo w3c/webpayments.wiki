@@ -10,8 +10,9 @@ Note: These items are not yet confirmed.
 
 * SPC
   * Progress on [device binding in SPC proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
-  * Pilot results
+  * Deployment results
     * Presentation by Doug (30m)
+    * Mastercard passkeys: WebAuthn experiences and getting to SPC (30m)
   * Chrome implementation updates
   * Feedback on UX changes in Chrome implementation.
   * [Issue](https://github.com/w3c/secure-payment-confirmation/issues) review
