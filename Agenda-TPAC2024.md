@@ -16,6 +16,8 @@ Note: These items are not yet confirmed.
   * Chrome implementation updates
   * Feedback on UX changes in Chrome implementation.
   * [Issue](https://github.com/w3c/secure-payment-confirmation/issues) review
+* Fraud trends
+  * Entersekt presentation (30m presentaiton, 30m discussion)
 * Joint session with Web Authentication (scheduled for Tuesday afternoon):
   * The FIDO Financial Services Special Interest Group has been working on a set of requirements on passkeys for payments. They previewed a draft of the requirements at the 25 July Web Payment Security IG meeting.
   * Related to that, are there any discussions happening around WebAuthn related to policies (cf. [UAF policies](https://fidoalliance.org/specs/fido-uaf-v1.2-ps-20201020/fido-uaf-protocol-v1.2-ps-20201020.html#policy-dictionary))?
