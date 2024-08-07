@@ -32,7 +32,7 @@ Note: These items are not yet confirmed.
   * FedCM update?
 * Payment methods
   * Interledger protocol / Web Monetization updates
-  * PIX?
+  * Payments in Brazil (MercadoLibre)
   * Open Banking?
 * Charter 
   * Valid through July 2025
