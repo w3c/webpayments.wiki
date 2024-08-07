@@ -36,6 +36,7 @@ Note: These items are not yet confirmed.
   * Interledger protocol / Web Monetization updates
   * Payments in Brazil (MercadoLibre)
   * Open Banking?
+  * Faster payments in South Africa?
 * Fraud?
 * Charter 
   * Valid through July 2025
