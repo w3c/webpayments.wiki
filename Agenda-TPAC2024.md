@@ -31,8 +31,9 @@ Note: These items are not yet confirmed.
   * Summary of what is back in updated CRs.
   * Possible joint meetings with Privacy and/or I18N groups
 * Authentication
+  * Monday 16:30-18:00: Digital Credentials API (after WICG 2-4pm on Monday, so 16:30-18:00 slot) / WebAuthn /   
   * FedCM update?
-  * Digital Credentials API (after WICG 2-4pm on Monday, so 16:30-18:00 slot) / WebAuthn / Payments
+Payments
 * Payment methods
   * Interledger protocol / Web Monetization updates
   * Payments in Brazil (MercadoLibre)
