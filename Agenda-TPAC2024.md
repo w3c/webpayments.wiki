@@ -32,6 +32,7 @@ Note: These items are not yet confirmed.
   * Possible joint meetings with Privacy and/or I18N groups
 * Authentication
   * FedCM update?
+  * Digital Credentials API (after WICG 2-4pm on Monday, so 16:30-18:00 slot) / WebAuthn / Payments
 * Payment methods
   * Interledger protocol / Web Monetization updates
   * Payments in Brazil (MercadoLibre)
