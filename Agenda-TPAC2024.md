@@ -1,3 +1,5 @@
+The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TPAC 2024](https://www.w3.org/2024/09/TPAC/).
+
 # Registration
 
 * [Registration](https://www.w3.org/register/tpac2024)
