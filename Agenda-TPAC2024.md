@@ -2,6 +2,7 @@
 
 * [Registration](https://www.w3.org/register/tpac2024)
 * [Who from the WPWG has registered](https://www.w3.org/register/tpac2024/registrants#meeting-346)
+* See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Sep2024)
 * [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
 
 # Candidate agenda items
