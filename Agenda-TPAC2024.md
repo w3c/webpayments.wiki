@@ -34,7 +34,7 @@ Note: These items are not yet confirmed.
 * Payment request and payment handlers (Monday?)
   * Summary of what is back in updated CRs.
   * Possible joint meetings with Privacy and/or I18N groups
-* Authentication
+* Authentication / Identity
   * Monday 16:30-18:00: Digital Credentials API (after WICG 2-4pm on Monday, so 16:30-18:00 slot) / WebAuthn /   
   * FedCM update?
 Payments
