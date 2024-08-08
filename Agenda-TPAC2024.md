@@ -34,15 +34,14 @@ Note: These items are not yet confirmed.
 * Payment request and payment handlers (Monday?)
   * Summary of what is back in updated CRs.
   * Possible joint meetings with Privacy and/or I18N groups
+  * [Improving address autofill](https://github.com/WICG/proposals/issues/162)
 * Authentication / Identity
   * Monday 16:30-18:00: Digital Credentials API (after WICG 2-4pm on Monday, so 16:30-18:00 slot) / WebAuthn /   
   * FedCM update?
-Payments
 * Payment methods
   * Interledger protocol / Web Monetization updates
   * Payments in Brazil (MercadoLibre)
   * Open Banking?
   * Faster payments in South Africa? (Gerhard looking into this.)
-* Fraud?
 * Charter 
   * Valid through July 2025
