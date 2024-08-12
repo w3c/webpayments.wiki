@@ -23,13 +23,12 @@ Status: **Draft**.
     * Visa presentation by Doug (30m)
     * Mastercard passkeys: WebAuthn experiences and getting to SPC (30m)
 * 12:30-14:00: Lunch
-* 14:00-15:00: Chrome updates (Stephen / Rouslan)
+* 14:00-15:30: Chrome updates (Stephen / Rouslan)
   - SPC device key proposal 
   - UX changes and feedback
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (@@Not confirmed with Yoav Weiss)
-* 15:00-16:00:
+* 15:30-16:00:
   - One option is for people to attend the [WICG discussion of Digital Credentials API](https://www.w3.org/events/meetings/456057ed-2184-4870-86a4-f01c8158d3c0/)
-  - Or overflow from today
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
