@@ -37,7 +37,7 @@ Status: **Draft**.
 
 * 09:00-10:30:
   - Faster payments in South Africa (Gerhard finding a speaker)
-  - Payments in Brazil (MercadoLibre)
+  - Authentication for Payments in Brazil (MercadoLibre)
   - ILP and Web Monetization updates (Alex)
 * 10:30-11:00: Break
 * 11:00-12:30:
