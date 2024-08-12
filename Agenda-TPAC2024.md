@@ -7,6 +7,50 @@ The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TP
 * See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Sep2024)
 * [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
 
+# Agenda
+
+Status: **Draft**. 
+
+## Monday, 23 September
+
+* 09:00-10:30:
+  - (5m) Housekeeping, welcome, dinner plans (NickTR)
+  - (60m) Fraud trends (Gerhard)
+  - (25m) Regulatory trends (Jean-Luc)
+* 10:30-11:00: Break
+* 11:00-12:30:
+  - Passkey deployment experience and SPC
+    * Visa presentation by Doug (30m)
+    * Mastercard passkeys: WebAuthn experiences and getting to SPC (30m)
+* 12:30-14:00: Lunch
+* 14:00-15:00: Chrome updates (Stephen / Rouslan)
+  - SPC device key proposal 
+  - UX changes and feedback
+* 15:00-16:00:
+  - Merchant perspectives (Steve Cole)
+  - Improving address autofil (@@Not confirmed with Yoav Weiss)
+* 16:00-16:30: Break
+* 16:30-18:00:
+  - Digital Credentials and Payments (?)
+
+## Tuesday, 24 September
+
+* 09:00-10:30:
+  - Faster payments in South Africa (Gerhard finding a speaker)
+  - Payments in Brazil (MercadoLibre)
+  - ILP and Web Monetization updates (Alex)
+* 10:30-11:00: Break
+* 11:00-12:30:
+  - Payment Request and Payment Handlers. Also: Contact Picker API. (?)
+  - Joint discussion with Privacy folks on re-opened issue(s).
+  - Either add I18N folks here if they prefer, or talk about I18N issues over lunch.
+* 12:30-14:00: Lunch
+* 14:00-16:00:
+  - One option is the [WICG discussion of Digital Credentials API](https://www.w3.org/events/meetings/456057ed-2184-4870-86a4-f01c8158d3c0/)
+* 16:00-16:30: Break
+* 16:30-18:00:
+  - Joint meeting with Web Authentication WG (pick a room; maybe WebAuthn)
+
 # Candidate agenda items
 
 Note: These items are not yet confirmed.
