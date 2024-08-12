@@ -28,10 +28,10 @@ Status: **Draft**.
   - UX changes and feedback
 * 15:00-16:00:
   - Merchant perspectives (Steve Cole)
-  - Improving address autofil (@@Not confirmed with Yoav Weiss)
+  - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (@@Not confirmed with Yoav Weiss)
 * 16:00-16:30: Break
 * 16:30-18:00:
-  - Digital Credentials and Payments (?)
+  - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
 
 ## Tuesday, 24 September
 
