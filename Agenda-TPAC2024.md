@@ -43,5 +43,6 @@ Note: These items are not yet confirmed.
   * Payments in Brazil (MercadoLibre)
   * Open Banking?
   * Faster payments in South Africa? (Gerhard looking into this.)
+  * GooglePay Secure Authentication?
 * Charter 
   * Valid through July 2025
