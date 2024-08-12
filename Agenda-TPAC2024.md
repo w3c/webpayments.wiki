@@ -9,7 +9,7 @@ The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TP
 
 # Agenda
 
-Status: **Draft**. 
+Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240923&p1=137).
 
 ## Monday, 23 September
 
