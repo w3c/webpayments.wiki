@@ -26,9 +26,10 @@ Status: **Draft**.
 * 14:00-15:00: Chrome updates (Stephen / Rouslan)
   - SPC device key proposal 
   - UX changes and feedback
-* 15:00-16:00:
-  - Merchant perspectives (Steve Cole)
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (@@Not confirmed with Yoav Weiss)
+* 15:00-16:00:
+  - One option is for people to attend the [WICG discussion of Digital Credentials API](https://www.w3.org/events/meetings/456057ed-2184-4870-86a4-f01c8158d3c0/)
+  - Or overflow from today
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
@@ -46,7 +47,8 @@ Status: **Draft**.
   - Either add I18N folks here if they prefer, or talk about I18N issues over lunch.
 * 12:30-14:00: Lunch
 * 14:00-16:00:
-  - One option is the [WICG discussion of Digital Credentials API](https://www.w3.org/events/meetings/456057ed-2184-4870-86a4-f01c8158d3c0/)
+  - Merchant perspectives (Steve Cole)
+  - Other options for this time frame: overflow, issue review, charter review
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Joint meeting with Web Authentication WG (pick a room; maybe WebAuthn)
