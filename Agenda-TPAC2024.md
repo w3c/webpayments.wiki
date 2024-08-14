@@ -32,6 +32,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
+* Group dinner
 
 ## Tuesday, 24 September
 
