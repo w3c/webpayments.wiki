@@ -19,7 +19,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - (25m) Regulatory trends (Jean-Luc)
 * 10:30-11:00: Break
 * 11:00-12:30: Passkey deployment experience and SPC
-  - (45m) Visa
+  - (45m) Visa SPC experience
   - (45m) Mastercard: WebAuthn experiences and getting to SPC
 * 12:30-14:00: Lunch
 * 14:00-15:30: Chrome updates (Stephen / Rouslan)
