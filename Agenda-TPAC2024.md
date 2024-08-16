@@ -37,7 +37,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 ## Tuesday, 24 September
 
 * 09:00-10:30:
-  - Faster payments in South Africa (Gerhard finding a speaker)
+  - Faster payments in South Africa (BankServe Africa)
   - Authentication for Payments in Brazil (MercadoLibre)
   - ILP and Web Monetization updates (Alex)
 * 10:30-11:00: Break
