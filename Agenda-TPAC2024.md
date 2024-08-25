@@ -26,12 +26,12 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - (10m) Ian summary of APIs and how they might be combined
   - [SPC device key proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
   - UX changes and feedback
-  - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (@@Not confirmed with Yoav Weiss)
 * 15:30-16:00:
-  - One option is for people to attend the [WICG discussion of Digital Credentials API](https://www.w3.org/events/meetings/456057ed-2184-4870-86a4-f01c8158d3c0/)
+  - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
+
 * Group dinner
 
 ## Tuesday, 24 September
