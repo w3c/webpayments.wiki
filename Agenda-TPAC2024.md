@@ -23,7 +23,6 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - (45m) Mastercard: WebAuthn experiences and getting to SPC
 * 12:30-14:00: Lunch
 * 14:00-15:30: Chrome updates (Stephen / Rouslan)
-  - (10m) Ian summary of APIs and how they might be combined
   - [SPC device key proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
   - UX changes and feedback
 * 15:30-16:00:
