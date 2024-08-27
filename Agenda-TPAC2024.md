@@ -26,6 +26,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - [SPC device key proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
   - UX changes and feedback
   - Other UX requests?
+  - Any changes to SPC deployments? Any updates on native app integration?
 * 15:30-16:00:
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
