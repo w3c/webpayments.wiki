@@ -66,6 +66,7 @@ Note: These items are not yet confirmed.
   * Entersekt presentation (30m presentation, 30m discussion)
 * Joint session with Web Authentication (scheduled for Tuesday afternoon 4:30-6pm): 
   * Survey of evolving regulatory requirements related to authentication and payments.
+  * How emerging APIs might work together to give 2FA.
   * The FIDO Financial Services Special Interest Group has been working on a set of requirements on passkeys for payments. They previewed a draft of the requirements at the 25 July Web Payment Security IG meeting.
   * Related to that, are there any discussions happening around WebAuthn related to policies (cf. [UAF policies](https://fidoalliance.org/specs/fido-uaf-v1.2-ps-20201020/fido-uaf-protocol-v1.2-ps-20201020.html#policy-dictionary))?
   * There has been some discussion about [new errors codes](https://github.com/w3c/webauthn/wiki/Explainer:-New-Error-Codes-(2024-Edition)) within the WebAuthn WG. The Web Payments WG has had analogous discussions about error codes in SPC. Our goal is to enable different parties to respond appropriately to errors so that users are not confused during a payment experience.
