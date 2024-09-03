@@ -40,6 +40,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 09:00-10:30:
   - Faster payments in South Africa (BankServe Africa)
   - Authentication for Payments in Brazil (MercadoLibre)
+  - Hold for Secure Payment Authentication presentation
 * 10:30-11:00: Break
 * 11:00-12:30:
   - Payment Request and Payment Handlers. Also: Contact Picker API. (?)
