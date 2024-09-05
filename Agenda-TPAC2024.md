@@ -25,7 +25,8 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 14:00-15:30: Chrome updates (Stephen / Rouslan)
   - [SPC device key proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
   - UX changes and feedback
-  - Other UX requests?
+  - Other UX requests? 
+  - Are we closer to support for roaming authenticators?
   - Any changes to SPC deployments? Any updates on native app integration?
 * 15:30-16:00:
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
