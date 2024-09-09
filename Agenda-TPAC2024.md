@@ -36,6 +36,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
+  - In particular from WPWG perspective: how do new APIs relate to PR API and PH API?
 
 * Group dinner
 
@@ -47,7 +48,8 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - Hold for Secure Payment Authentication presentation
 * 10:30-11:00: Break
 * 11:00-12:30:
-  - Payment Request and Payment Handlers.
+  - Payment Handlers
+  - Payment Request
   - Confirmed with I18N: Discussion with I18N WG to refresh our memories about [closed issues](https://github.com/w3c/payment-request/pull/955) related to addresses with the publication of a Recommendation. We have since added back addresses in the [7 August 2024 CRD](https://www.w3.org/TR/2024/CRD-payment-request-20240807/). 
 * 12:30-14:00: Lunch
 * 14:00-16:00:
