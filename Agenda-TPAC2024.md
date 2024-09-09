@@ -15,8 +15,8 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 
 * 09:00-10:30:
   - (5m) Housekeeping, welcome, dinner plans (NickTR)
-  - (60m) Fraud trends (Gerhard)
-  - (25m) Regulatory trends (Jean-Luc)
+  - (45m) Fraud trends (Gerhard)
+  - (30m) Regulatory trends (Jean-Luc)
 * 10:30-11:00: Break
 * 11:00-12:30: Passkey deployment experience and SPC
   - (45m) Visa SPC experience (Doug)
