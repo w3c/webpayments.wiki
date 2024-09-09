@@ -29,7 +29,8 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - Discussion
     * Other UX requests? 
     * Are we closer to support for roaming authenticators?
-    * Any changes to SPC deployments? Any updates on native app integration?
+    * Any changes to SPC deployments in browsers? 
+    * Any updates on native app integration?
 * 15:30-16:00:
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
