@@ -38,7 +38,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
   - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
   - In particular from WPWG perspective: how do new APIs relate to PR API and PH API?
 
-* Group dinner
+* 19:00: Group dinner
 
 ## Tuesday, 24 September
 
