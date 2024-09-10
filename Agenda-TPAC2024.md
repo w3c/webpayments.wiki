@@ -45,7 +45,6 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 09:00-10:30:
   - Faster payments in South Africa (BankServe Africa)
   - Authentication for Payments in Brazil (MercadoLibre)
-  - Hold for Secure Payment Authentication presentation
 * 10:30-11:00: Break
 * 11:00-12:30:
   - Payment Handlers
@@ -99,6 +98,6 @@ Note: These items are not yet confirmed.
   * Payments in Brazil (MercadoLibre)
   * Open Banking?
   * Faster payments in South Africa? (Gerhard looking into this.)
-  * GooglePay Secure Authentication?
+  * GooglePay Secure Authentication? (Could not get approval this time; will aim for a future meeting.)
 * Charter 
   * Valid through July 2025
