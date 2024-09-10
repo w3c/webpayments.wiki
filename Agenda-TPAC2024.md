@@ -55,6 +55,7 @@ Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com
 * 14:00-16:00:
   - Merchant perspectives (Steve Cole, MAG)
   - Other options for this time frame: overflow, issue review, charter review, ideas for new work
+  - Next TPAC: 10-14 November in Kobe, Japan
 * 16:00-16:30: Break
 * 16:30-18:00:
   - Joint meeting with Web Authentication WG (pick a room; maybe WebAuthn)
