@@ -5,7 +5,7 @@ Logistics:
 * Meeting Room: 4 Concourse Level - Huntington
 * Zoom information is available in the calendar entries:
   * [23 September calendar entry](https://www.w3.org/events/meetings/2162efdd-653e-43ab-8b91-6570e1791853/)
-  * [23 September calendar entry for Digital Credentials and payments](https://www.w3.org/events/  meetings/47b69f98-794f-4aa4-9aa5-b8a9f0c1473e/)
+  * [23 September calendar entry for Digital Credentials and payments](https://www.w3.org/events/meetings/47b69f98-794f-4aa4-9aa5-b8a9f0c1473e/)
   * [24 September calendar entry](https://www.w3.org/events/meetings/48627a85-c65d-41f8-b513-b172d36abb12/)
   * [25 September calendar entry for joint discussion with WebAuthn WG](https://www.w3.org/events/meetings/ad4b8e60-35ce-4c2c-b52b-df4c92f148ff/)
 
