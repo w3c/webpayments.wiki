@@ -64,9 +64,9 @@ Zoom information is available in the calendar entries:
 * 16:30-18:00:
   - Joint meeting with Web Authentication WG (pick a room; maybe WebAuthn)
 
-# Candidate agenda items
+# Archived
 
-Note: These items are not yet confirmed.
+Note: These were candidate agenda items.
 
 * SPC
   * Progress on [device binding in SPC proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
