@@ -1,5 +1,12 @@
 The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TPAC 2024](https://www.w3.org/2024/09/TPAC/).
 
+Zoom information is available in the calendar entries:
+
+* [23 September calendar entry](https://www.w3.org/events/meetings/2162efdd-653e-43ab-8b91-6570e1791853/)
+* [23 September calendar entry for Digital Credentials and payments](https://www.w3.org/events/meetings/47b69f98-794f-4aa4-9aa5-b8a9f0c1473e/)
+* [24 September calendar entry](https://www.w3.org/events/meetings/48627a85-c65d-41f8-b513-b172d36abb12/)
+* [25 September calendar entry for joint discussion with WebAuthn WG](https://www.w3.org/events/meetings/ad4b8e60-35ce-4c2c-b52b-df4c92f148ff/)
+
 # Registration
 
 * [Registration](https://www.w3.org/register/tpac2024)
@@ -8,8 +15,6 @@ The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TP
 * [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
 
 # Agenda
-
-Status: **Draft**. All times below are [Los Angeles](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240923&p1=137).
 
 ## Monday, 23 September
 
