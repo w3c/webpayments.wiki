@@ -42,7 +42,7 @@ Logistics:
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
 * 16:30-18:00:
-  - Digital Credentials and Payments. See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
+  - [Digital Credentials and Payments](https://docs.google.com/presentation/d/1hCd4xZSsZ_TsyeiVAyrhLk6T7LkCb2OE/edit#slide=id.g3021d8ee486_0_6). See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
   - In particular from WPWG perspective: how do new APIs relate to PR API and PH API?
 
 * 19:00: Group dinner
