@@ -54,7 +54,7 @@ Logistics:
   - Authentication for Payments in Brazil (MercadoLibre)
 * 10:30-11:00: Break
 * 11:00-12:30:
-  - Payment Handlers
+  - Payment Handlers (e.g., [review issues](https://github.com/w3c/payment-request/issues/)).
   - Payment Request
   - Confirmed with I18N: Discussion with I18N WG to refresh our memories about [closed issues](https://github.com/w3c/payment-request/pull/955) related to addresses with the publication of a Recommendation. We have since added back addresses in the [7 August 2024 CRD](https://www.w3.org/TR/2024/CRD-payment-request-20240807/). 
 * 12:30-14:00: Lunch
