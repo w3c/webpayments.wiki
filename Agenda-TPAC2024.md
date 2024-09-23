@@ -49,7 +49,8 @@ Logistics:
 
 ## Tuesday, 24 September
 
-* 09:00-10:30:
+* 09:00-09:05: Group photo
+* 09:05-10:30:
   - Faster payments in South Africa (BankServe Africa)
   - Authentication for Payments in Brazil (MercadoLibre)
 * 10:30-11:00: Break
