@@ -53,8 +53,8 @@ Logistics:
 
 * 09:00-09:05: Group photo
 * 09:05-10:30:
-  - Faster payments in South Africa (BankServe Africa)
   - Authentication for Payments in Brazil / Latam (MercadoLibre)
+  - Extra time
 * 10:30-11:00: Break
 * 11:00-12:30:
   - Payment Handlers (e.g., [review issues](https://github.com/w3c/payment-request/issues/)).
