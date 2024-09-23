@@ -39,6 +39,7 @@ Logistics:
     * Are we closer to support for roaming authenticators?
     * Any changes to SPC deployments in browsers? 
     * Any updates on native app integration?
+    * Nick Steele presentation?
 * 15:30-16:00:
   - [Improving address autofill](https://github.com/WICG/proposals/issues/162) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
