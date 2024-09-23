@@ -47,7 +47,7 @@ Logistics:
   - [Digital Credentials and Payments](https://docs.google.com/presentation/d/1hCd4xZSsZ_TsyeiVAyrhLk6T7LkCb2OE/edit#slide=id.g3021d8ee486_0_6). See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
   - In particular from WPWG perspective: how do new APIs relate to PR API and PH API?
 
-* 19:00: Group dinner
+* 19:00: Group dinner at Koobikland
 
 ## Tuesday, 24 September
 
