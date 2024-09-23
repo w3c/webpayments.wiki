@@ -14,6 +14,7 @@ Logistics:
 * [Registration](https://www.w3.org/register/tpac2024)
 * [Who from the WPWG has registered](https://www.w3.org/register/tpac2024/registrants#meeting-346)
 * See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Sep2024)
+* Please read the [Antitrust and competition policy - 2024 version](https://www.w3.org/policies/antitrust-2024/) before the meeting
 * [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
 
 # Agenda
