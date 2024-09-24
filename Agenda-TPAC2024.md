@@ -67,7 +67,7 @@ Logistics:
   - Next TPAC: 10-14 November in Kobe, Japan
 * 16:00-16:30: Break
 * 16:30-18:00:
-  - Joint meeting with Web Authentication WG (pick a room; maybe WebAuthn). [Slides for agenda](https://www.w3.org/2024/Talks/TPAC/wpwg-webauthn/)
+  - Joint meeting with Web Authentication WG in California A. [Slides for agenda](https://www.w3.org/2024/Talks/TPAC/wpwg-webauthn/)
 
 # Archived
 
