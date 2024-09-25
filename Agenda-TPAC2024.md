@@ -53,7 +53,7 @@ Logistics:
 
 * 09:00-09:05: Group photo
 * 09:05-10:30:
-  - Authentication for Payments in Brazil / Latam (MercadoLibre)
+  - [Authentication for Payments in Brazil / Latam](https://www.w3.org/2024/Talks/TPAC/mercadolibre-20240924.pdf) (MercadoLibre)
 * 10:30-14:00: Power outage / lunch
 * 14:00-15:00
   - [Payment Handlers](https://www.w3.org/2024/Talks/TPAC/chrome-ph-20240924.pdf) (e.g., [review issues](https://github.com/w3c/payment-request/issues/)).
