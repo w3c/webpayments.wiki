@@ -58,7 +58,7 @@ Logistics:
 * 14:00-15:00
   - [Payment Handlers](https://www.w3.org/2024/Talks/TPAC/chrome-ph-20240924.pdf) (e.g., [review issues](https://github.com/w3c/payment-request/issues/)).
 * 15:00-16:00:
-  - Merchant perspectives (Steve Cole, MAG)
+  - Merchant perspectives (Steve Cole, MAG) (No slides)
   - Next TPAC: 10-14 November in Kobe, Japan
 * 16:00-16:30: Break
 * 16:30-18:00:
