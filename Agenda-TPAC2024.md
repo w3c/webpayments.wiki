@@ -30,16 +30,10 @@ Logistics:
   - (45m) Visa SPC experience (Doug)
   - (45m) Mastercard: WebAuthn experiences and getting to SPC (Jonathan)
 * 12:30-14:00: Lunch
-* 14:00-15:30: [Chrome updates around SPC](https://www.w3.org/2024/Talks/TPAC/chrome-spc-20240923.pdf) (Stephen / Rouslan)
+* 14:00-15:30: Chrome updates (Stephen / Rouslan)
   - Presentations
     * [SPC device key proposal](https://github.com/w3c/secure-payment-confirmation/issues/271)
-    * UX changes and feedback
-  - Discussion
-    * Other UX requests? 
-    * Are we closer to support for roaming authenticators?
-    * Any changes to SPC deployments in browsers? 
-    * Any updates on native app integration?
-    * Nick Steele presentation?
+    * [UX updates around SPC](https://www.w3.org/2024/Talks/TPAC/chrome-spc-20240923.pdf)
 * 15:30-16:00:
   - [Improving address autofill](https://github.com/WICG/address-autofill) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
