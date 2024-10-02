@@ -38,7 +38,7 @@ Logistics:
   - [Improving address autofill](https://github.com/WICG/address-autofill) (Yoav Weiss, confirmed)
 * 16:00-16:30: Break
 * 16:30-18:00:
-  - [Digital Credentials and Payments](https://docs.google.com/presentation/d/1hCd4xZSsZ_TsyeiVAyrhLk6T7LkCb2OE/edit#slide=id.g3021d8ee486_0_6). See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
+  - [Digital Credentials and Payments](https://www.w3.org/2024/Talks/TPAC/digital-credentials-payments-20240923.pdf). See the [Digital Credentials API](https://wicg.github.io/digital-credentials/)
 
 * 19:00: Group dinner at Koobikland
 
