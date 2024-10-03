@@ -1,27 +1,16 @@
 The Web Payments Working Group is meeting on 23-24 September 2024 as part of [TPAC 2024](https://www.w3.org/2024/09/TPAC/).
 
-Logistics:
+Minutes:
 
-* Meeting Room: 4 Concourse Level - Huntington
-* Zoom information is available in the calendar entries:
-  * [23 September calendar entry](https://www.w3.org/events/meetings/2162efdd-653e-43ab-8b91-6570e1791853/)
-  * [23 September calendar entry for Digital Credentials and payments](https://www.w3.org/events/meetings/47b69f98-794f-4aa4-9aa5-b8a9f0c1473e/)
-  * [24 September calendar entry](https://www.w3.org/events/meetings/48627a85-c65d-41f8-b513-b172d36abb12/)
-  * [25 September calendar entry for joint discussion with WebAuthn WG](https://www.w3.org/events/meetings/ad4b8e60-35ce-4c2c-b52b-df4c92f148ff/)
-
-# Registration
-
-* [Registration](https://www.w3.org/register/tpac2024)
-* [Who from the WPWG has registered](https://www.w3.org/register/tpac2024/registrants#meeting-346)
-* See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Sep2024)
-* Please read the [Antitrust and competition policy - 2024 version](https://www.w3.org/policies/antitrust-2024/) before the meeting
-* [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
+* [23 September](https://www.w3.org/2024/09/23-wpwg-minutes.html)
+* [24 September](https://www.w3.org/2024/09/24-wpwg-minutes.html)
 
 # Agenda
 
 ## Monday, 23 September
 
 * 09:00-10:30:
+  - Please read the [Antitrust and competition policy - 2024 version](https://www.w3.org/policies/antitrust-2024/) before the meeting
   - (5m) Housekeeping, welcome, dinner plans (NickTR)
   - (45m) [Fraud trends](https://www.w3.org/2024/Talks/TPAC/entersekt-fraud-20240923.pdf) (Gerhard)
   - (30m) [Regulatory trends](https://www.w3.org/2024/Talks/TPAC/fime-worldline-regs.pdf) (Jean-Luc)
@@ -60,6 +49,14 @@ Logistics:
 Postponed due to power outage at Hotel:
 
 * Confirmed with I18N: Discussion with I18N WG to refresh our memories about [closed issues](https://github.com/w3c/payment-request/pull/955) related to addresses with the publication of a Recommendation. We have since added back addresses in the [7 August 2024 CRD](https://www.w3.org/TR/2024/CRD-payment-request-20240807/). 
+
+
+# Registration
+
+* [Who from the WPWG has registered](https://www.w3.org/register/tpac2024/registrants#meeting-346)
+* See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Sep2024)
+* [More on TPAC 2024](https://www.w3.org/2024/09/TPAC/)
+
 
 # Archived
 
