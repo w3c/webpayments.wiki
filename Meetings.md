@@ -8,7 +8,7 @@
 ## Meeting policies
 
 1. In general, the Chairs and staff contact build the agenda.
-1. Participants are also invited to send agenda requests to the group's mailing list with the subject starting "agenda+".
+1. Group participants are also invited to send agenda requests to the group's mailing list with the subject starting "agenda+".
 1. We try to finalize the agenda no later than 24 hours before the meeting. If there is no agenda 24 hours before the meeting, the staff contact generally cancels the meeting.
 1. All agendas are sent to the group's public list
 1. Minutes are generally made public immediately. However, participants may request that they remain in Member-only space for review for a few days.
