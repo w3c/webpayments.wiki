@@ -8,12 +8,13 @@
 ## Meeting policies
 
 1. All agendas are sent to the group's public list
-2. Minutes are generally made public immediately. However, participants may request that they remain in Member-only space for review for a few days.
-3. The URI of the minutes will be published immediately after the meeting on the public list and linked to the Github wiki.
-4. People can comment on the minutes on email.  Comments should (but not must) be limited to the following cases:
+1. 
+1. Minutes are generally made public immediately. However, participants may request that they remain in Member-only space for review for a few days.
+1. The URI of the minutes will be published immediately after the meeting on the public list and linked to the Github wiki.
+1. People can comment on the minutes on email.  Comments should (but not must) be limited to the following cases:
         a. Where the commenter has been misquoted or under-quoted.
         b. Where the commenter had said something that was missed in the minutes.
-5. On the following telcon, it will still be possible to comment on the minutes, but discussion without first having sent email will be frowned on ☹.
+1. On the following telcon, it will still be possible to comment on the minutes, but discussion without first having sent email will be frowned on ☹.
 
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
