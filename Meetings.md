@@ -8,7 +8,7 @@
 ## Meeting policies
 
 1. All agendas are sent to the group's public list
-1. 
+1. We try to finalize the agenda no later than 24 hours before the meeting. If there is no agenda 24 hours before the meeting, the staff contact generally cancels the meeting.
 1. Minutes are generally made public immediately. However, participants may request that they remain in Member-only space for review for a few days.
 1. The URI of the minutes will be published immediately after the meeting on the public list and linked to the Github wiki.
 1. People can comment on the minutes on email.  Comments should (but not must) be limited to the following cases:
