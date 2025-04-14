@@ -8,6 +8,7 @@ Mailing list archives
 
 [[Meetings]]
 - [24 April](https://github.com/w3c/webpayments/wiki/Agenda-20250424)
+- 10-14 November 2025 during TPAC
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 - [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
 
