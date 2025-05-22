@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [22 May](https://github.com/w3c/webpayments/wiki/Agenda-20250522)
+- [6 June](https://github.com/w3c/webpayments/wiki/Agenda-20250605)
 - 10-14 November 2025 during TPAC
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 - [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
