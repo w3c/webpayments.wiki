@@ -12,3 +12,7 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 ## Tuesday, 11 November 2025
 
 # Candidate agenda items
+
+## Joint discussion with WebAuthn WG on 11 November
+
+* [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
