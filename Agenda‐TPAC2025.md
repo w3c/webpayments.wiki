@@ -16,6 +16,8 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 ## Joint discussion with WebAuthn WG on 11 November
 
 * [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
+* Questions from the WPWG:
+  * Status of immediate mediation (related to fallback UX)?
 
 ## SPC
 
