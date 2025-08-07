@@ -20,4 +20,7 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 ## SPC
 
 * BBK learnings
+  * Double authentication situation?
 * SPC implementation updates
+
+## Agentic payments
