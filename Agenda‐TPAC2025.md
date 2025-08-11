@@ -26,6 +26,8 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 * SPC implementation updates
   * Desktop
   * Other operating systems
+* Authenticators
+  * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
 
 ## Facilitated payment links proposal
 
