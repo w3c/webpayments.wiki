@@ -27,4 +27,7 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
   * Desktop
   * Other operating systems
 
+## Facilitated payment links proposal
+
 ## Agentic payments
+
