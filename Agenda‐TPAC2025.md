@@ -29,7 +29,11 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 * Authenticators
   * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
 
-## Facilitated payment links proposal
+## Facilitated payment links
+
+* Status of taking up [facilitated payment links proposal](https://wicg.github.io/paymentlink/)
+
+## Payment Request / Payment handlers
 
 ## Agentic payments
 
