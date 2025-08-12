@@ -41,5 +41,9 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 
 ## Payment Request / Payment handlers
 
+## Digital wallets
+
+* Long term relationship of digital credentials for payments and other WPWG deliverables (e.g., SPC)
+
 ## Agentic payments
 
