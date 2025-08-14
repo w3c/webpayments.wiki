@@ -21,6 +21,7 @@
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
 ## Previous meetings
+* [14 August 2025](https://www.w3.org/2025/08/14-wpwg-minutes.html)
 * [31 July 2025](https://www.w3.org/2025/07/31-wpwg-minutes.html)
 * [17 July 2025](https://www.w3.org/2025/07/17-wpwg-minutes.html)
 * [3 July 2025](https://www.w3.org/2025/07/03-wpwg-minutes.html)
