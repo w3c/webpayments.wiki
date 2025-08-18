@@ -20,6 +20,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 ## Joint discussion with WebAuthn WG on 11 November
 
 * [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
+* FIDO requirements for payments (and impact on designs for both digital identity and payments) (Jean-Luc)
 * Questions from the WPWG:
   * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
   * Latest on Level 3? 
