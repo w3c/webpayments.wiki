@@ -53,3 +53,4 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 ## Agentic payments
 
 * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
+* How can SPC be used in an agentic payments context?
