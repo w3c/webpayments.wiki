@@ -33,6 +33,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * BBK learnings
   * Double authentication situation?
   * POC findings (Mastercard)
+  * POC findings (Visa)
 * SPC implementation updates
   * Desktop
   * Other operating systems
