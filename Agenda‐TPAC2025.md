@@ -40,6 +40,8 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * Authenticators
   * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
 * Prioritization of next use cases
+  * Agentic
+  * Recurring
 
 ## Facilitated payment links
 
