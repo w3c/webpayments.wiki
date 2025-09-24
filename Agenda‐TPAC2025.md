@@ -41,6 +41,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
   * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
 * Prioritization of next use cases
   * Agentic
+     * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
   * Recurring
 
 ## Facilitated payment links
@@ -54,7 +55,3 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 * Long term relationship of digital credentials for payments and other WPWG deliverables (e.g., SPC)
 
-## Agentic payments
-
-* [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
-* How can SPC be used in an agentic payments context?
