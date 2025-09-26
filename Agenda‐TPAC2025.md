@@ -28,7 +28,9 @@ The Chairs anticipate a group dinner on Monday.
 
 There will be breakout sessions before the group meeting starts
 
-* 09:45-11:00: @@
+* 09:45-11:00: Digital wallets
+  * Facilitated payment links
+  * Payment request / payment handler
 * 11:00-11:30: Break
 * 11:30-13:00: @@
 * 13:00-14:15: Lunch
