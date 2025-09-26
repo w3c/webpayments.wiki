@@ -11,7 +11,31 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 ## Monday, 10 November 2025
 
+* 09:00-09:30: Welcome, intros, admin, state of the group, dinner
+* 09:30-10:30: @@
+* 10:30-11:00: Break
+* 11:00-12:30: @@
+* 12:30-13:45: Lunch
+* 13:45-15:00: @@
+* 15:00-15:30: Break
+* 15:30-16:45: @@
+
+Followed by breakout sessions.
+
+The Chairs anticipate a group dinner on Monday.
+
 ## Tuesday, 11 November 2025
+
+There will be breakout sessions before the group meeting starts
+
+* 09:45-11:00: @@
+* 11:00-11:30: Break
+* 11:30-13:00: @@
+* 13:00-14:15: Lunch
+* 14:15-16:00: @@
+* 16:00-16:30: Break
+* 16:30-18:00: @@
+
 
 * Joint meeting with WebAuthn
 
