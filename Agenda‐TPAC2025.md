@@ -47,11 +47,13 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 ## Digital wallets
 
-### Adoption updates?
-
 ### Facilitated payment links
 
 * Status of taking up [facilitated payment links proposal](https://wicg.github.io/paymentlink/)
 * Since WHATWG will be at TPAC, great opportunity to present to them or discuss the proposal.
 
 ### Payment Request / Payment handlers
+
+* Any adoption updates?
+* Any demand for SPC within a payment handler?
+
