@@ -39,6 +39,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
   * Other operating systems
 * Authenticators
   * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
+  * Should we add support for roaming authenticators for the specific case where they are plugged in?
 * Prioritization of next use cases
   * Agentic
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
