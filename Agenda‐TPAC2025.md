@@ -18,7 +18,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
 * 15:00-15:30: Break
-* 15:30-16:45: @@
+* 15:30-16:45: SPC use cases and issues (continued)
 
 Followed by breakout sessions.
 
