@@ -56,4 +56,5 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 * Any adoption updates?
 * Any demand for SPC within a payment handler?
+* Any Agentic AI scenarios that could involve payment handlers?
 
