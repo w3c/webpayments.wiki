@@ -34,10 +34,7 @@ There will be breakout sessions before the group meeting starts
 * 13:00-14:15: Lunch
 * 14:15-16:00: @@
 * 16:00-16:30: Break
-* 16:30-18:00: @@
-
-
-* Joint meeting with WebAuthn
+* 16:30-18:00: Joint meeting with Web Authentication WG
 
 # Candidate agenda items
 
