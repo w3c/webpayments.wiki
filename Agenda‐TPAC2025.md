@@ -48,9 +48,9 @@ There will be breakout sessions before the group meeting starts
 * Questions from the WPWG:
   * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
   * Agentic AI and authentication discussions?
-  * Passkeys and verifiable credentials
   * Latest on Level 3? 
   * Plans for Level 4?
+* Passkeys and verifiable credentials
 * DBSC updates?
 
 ## SPC
