@@ -45,9 +45,13 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
   * Recurring
 
-## Facilitated payment links
+## Digital wallets
+
+### Adoption updates?
+
+### Facilitated payment links
 
 * Status of taking up [facilitated payment links proposal](https://wicg.github.io/paymentlink/)
 * Since WHATWG will be at TPAC, great opportunity to present to them or discuss the proposal.
 
-## Payment Request / Payment handlers
+### Payment Request / Payment handlers
