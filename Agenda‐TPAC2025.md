@@ -44,6 +44,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
   * Agentic
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
   * Recurring
+* [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 
 ## Digital wallets
 
