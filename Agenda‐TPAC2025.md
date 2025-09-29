@@ -60,10 +60,10 @@ There will be breakout sessions before the group meeting starts
 ## SPC
 
 * BBK learnings
-  * Double authentication situation?
   * POC findings (Mastercard)
   * POC findings (Visa)
 * SPC implementation updates
+  * Double authentication situation?
   * Desktop
   * Other operating systems
 * Authenticators
