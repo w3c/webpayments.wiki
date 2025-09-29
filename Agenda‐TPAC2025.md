@@ -48,6 +48,7 @@ There will be breakout sessions before the group meeting starts
   * E.g., EIDAS use cases.
   * See also [previous presentation from TPAC 2024](https://www.w3.org/2024/Talks/TPAC/wpwg-webauthn/)
 * [Passkey endpoints](https://www.w3.org/TR/passkey-endpoints-1/)
+  * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
 * Questions from the WPWG:
   * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
   * Agentic AI and authentication discussions?
