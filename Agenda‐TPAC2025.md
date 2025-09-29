@@ -69,6 +69,7 @@ There will be breakout sessions before the group meeting starts
   * Agentic
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
   * Recurring
+  * Single-factor authentication
 * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 
 ## Digital wallets
