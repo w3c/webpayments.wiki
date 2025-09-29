@@ -42,6 +42,7 @@ There will be breakout sessions before the group meeting starts
 
 ## Joint discussion with WebAuthn WG on 11 November
 
+* [Issues for joint discussion](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22WebAuthn%20liaison%22)
 * [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
 * FIDO requirements for payments (and impact on designs for both digital identity and payments) (Jean-Luc)
 * [Passkey endpoints](https://www.w3.org/TR/passkey-endpoints-1/)
