@@ -79,6 +79,8 @@ There will be breakout sessions before the group meeting starts
   * Recurring
   * Single-factor authentication / registrationless authentication / SMS replacement
 * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
+* Other updates 
+  * 3DS updates (and relation, if any, to SPC)
 
 ## Digital wallets
 
