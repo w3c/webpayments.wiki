@@ -41,6 +41,7 @@ There will be breakout sessions before the group meeting starts
 * 14:15-16:00: @@
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
+  * Passkeys and VCs (Tim Cappalli, 30 mins with discussion)
 
 # Candidate agenda items
 
