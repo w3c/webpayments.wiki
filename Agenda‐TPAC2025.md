@@ -36,7 +36,7 @@ There will be breakout sessions before the group meeting starts
   * [Facilitated payment links](https://wicg.github.io/paymentlink/)
   * Payment request / payment handler
 * 11:00-11:30: Break
-* 11:30-13:00: @@
+* 11:30-13:00: Payments in Japan
 * 13:00-14:15: Lunch
 * 14:15-16:00: @@
 * 16:00-16:30: Break
@@ -94,4 +94,11 @@ There will be breakout sessions before the group meeting starts
 * Any adoption updates?
 * Any demand for SPC within a payment handler?
 * Any Agentic AI scenarios that could involve payment handlers?
+
+### Payments in Japan
+
+* Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
+* Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
+** Potential for SPC in Japan?
+* Rakuten Pay demo (Julien Cayzac)?
 
