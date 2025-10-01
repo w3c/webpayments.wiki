@@ -59,6 +59,7 @@ There will be breakout sessions before the group meeting starts
   * Latest on Level 3? 
   * Plans for Level 4?
 * Passkeys and verifiable credentials
+  * See [Tim Cappalli presentation: Passkeys and Verifiable Digital Credentials: Friends or Foes?](https://blog.timcappalli.me/p/preso-idv25/)
 * DBSC updates?
 
 ## SPC
