@@ -95,7 +95,7 @@ There will be breakout sessions before the group meeting starts
 * Any demand for SPC within a payment handler?
 * Any Agentic AI scenarios that could involve payment handlers?
 
-### Payments in Japan
+## Payments in Japan
 
 * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
 * Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
