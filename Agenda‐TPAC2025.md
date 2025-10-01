@@ -99,6 +99,6 @@ There will be breakout sessions before the group meeting starts
 
 * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
 * Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
-** Potential for SPC in Japan?
+  * Potential for SPC in Japan?
 * Rakuten Pay demo (Julien Cayzac)?
 
