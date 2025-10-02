@@ -35,6 +35,7 @@ There will be breakout sessions before the group meeting starts
 * 09:45-11:00: Digital wallets
   * [Facilitated payment links](https://wicg.github.io/paymentlink/)
   * Payment request / payment handler
+  * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
 * 13:00-14:15: Lunch
