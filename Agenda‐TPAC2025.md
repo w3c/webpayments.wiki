@@ -82,6 +82,7 @@ There will be breakout sessions before the group meeting starts
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
   * Recurring
   * Single-factor authentication / registrationless authentication / SMS replacement
+  * In general, how to encourage more experimentation of new ideas.
 * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 * Other updates 
   * 3DS updates (and relation, if any, to SPC)
