@@ -80,7 +80,7 @@ There will be breakout sessions before the group meeting starts
 * Prioritization of next use cases
   * Agentic
      * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
-  * Recurring
+  * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
   * Single-factor authentication / registrationless authentication / SMS replacement
   * In general, how to encourage more experimentation of new ideas.
 * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
