@@ -44,6 +44,7 @@ There will be breakout sessions before the group meeting starts
 * 16:30-18:00: Joint meeting with Web Authentication WG
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and VCs (Tim Cappalli, 30 mins with discussion)
+  * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
 
 # Candidate agenda items
 
