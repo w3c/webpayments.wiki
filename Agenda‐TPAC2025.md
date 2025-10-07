@@ -64,6 +64,7 @@ There will be breakout sessions before the group meeting starts
 * Passkeys and verifiable credentials
   * See [Tim Cappalli presentation: Passkeys and Verifiable Digital Credentials: Friends or Foes?](https://blog.timcappalli.me/p/preso-idv25/)
 * DBSC updates?
+* How can passkeys integrate in Agentic AI scenarios?
 
 ## SPC
 
