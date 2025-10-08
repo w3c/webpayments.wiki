@@ -46,7 +46,7 @@ There will be breakout sessions before the group meeting starts
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
-  * SPC issues related to WebAuthn (Ian)
+  * [SPC issues related to WebAuthn](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22WebAuthn%20liaison%22) (Ian)
   * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
   * [Passkey endpoints / existing WebAuthn well-known URL](https://www.w3.org/TR/passkey-endpoints-1/)
   * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/
