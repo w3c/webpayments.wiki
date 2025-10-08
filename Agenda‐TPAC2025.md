@@ -73,7 +73,7 @@ There will be breakout sessions before the group meeting starts
   * Experimentation findings (Mastercard)
   * Experimentation findings (Visa)
 * SPC implementation updates
-  * Double authentication situation?
+  * Double step-up situation? (see [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287) and [issue 315](https://github.com/w3c/secure-payment-confirmation/issues/315))
   * Desktop
   * Other operating systems
 * Authenticators
