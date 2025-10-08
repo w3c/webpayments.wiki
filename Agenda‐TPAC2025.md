@@ -40,7 +40,7 @@ There will be breakout sessions before the group meeting starts
 * 11:30-13:00: Payments in Japan
 * 13:00-14:15: Lunch
 * 14:15-15:00: @@
-* 15:00-16:00 Joint meeting with Web Authentication WG
+* 15:00-16:00 Joint meeting with Web Authentication WG (@@This start time to be confirmed by WebAuthn WG)
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and VCs (Tim Cappalli, 20 mins with discussion)
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
