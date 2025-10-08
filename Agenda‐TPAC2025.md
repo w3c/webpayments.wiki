@@ -39,12 +39,19 @@ There will be breakout sessions before the group meeting starts
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
 * 13:00-14:15: Lunch
-* 14:15-16:00: @@
-* 16:00-16:30: Break
-* 16:30-18:00: Joint meeting with Web Authentication WG
+* 14:15-15:00: @@
+* 15:00-16:00 Joint meeting with Web Authentication WG
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and VCs (Tim Cappalli, 20 mins with discussion)
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
+* 16:00-16:30: Break
+* 16:30-18:00: Joint meeting with Web Authentication WG
+  * SPC issues related to WebAuthn (Ian)
+  * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
+  * [Passkey endpoints / existing WebAuthn well-known URL](https://www.w3.org/TR/passkey-endpoints-1/)
+  * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/
+  * Update on WebAuth L3 and L4 plans
+  * Input from WPWG to WebAuthn discussion of L4 requirements
 
 # Candidate agenda items
 
