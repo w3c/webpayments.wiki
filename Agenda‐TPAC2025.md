@@ -33,7 +33,7 @@ The Chairs anticipate a group dinner on Monday.
 There will be breakout sessions before the group meeting starts
 
 * 09:45-11:00: Digital wallets
-  * [Facilitated payment links](https://wicg.github.io/paymentlink/)
+  * [Facilitated payment links](https://wicg.github.io/paymentlink/) (see [comparison of wallet technologies](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))
   * Payment request / payment handler
   * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
 * 11:00-11:30: Break
