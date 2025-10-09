@@ -38,6 +38,9 @@ There will be breakout sessions before the group meeting starts
   * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
+  * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
+  * Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
+  * Rakuten perspectives on ecommerce in Japan (Julien Cayzac / Rogerio Matsui (30 minutes)
 * 13:00-14:15: Lunch
 * 14:15-15:00: Open discussion
 * 15:00-16:00 Joint meeting with Web Authentication WG (@@This start time to be confirmed by WebAuthn WG)
