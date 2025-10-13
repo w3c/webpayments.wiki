@@ -36,6 +36,7 @@ There will be breakout sessions before the group meeting starts
   * [Facilitated payment links](https://wicg.github.io/paymentlink/) (see [comparison of wallet technologies](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))
     * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
   * Payment request / payment handler
+    * Anything to do for agentic payments?
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
   * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
