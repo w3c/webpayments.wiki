@@ -39,6 +39,7 @@ There will be breakout sessions before the group meeting starts
   * Payment request / payment handler
     * Implementation updates
     * Anything to do for agentic payments?
+    * Relation to DC API wallets?
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
   * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
