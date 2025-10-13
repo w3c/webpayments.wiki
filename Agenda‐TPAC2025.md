@@ -41,7 +41,7 @@ There will be breakout sessions before the group meeting starts
     * Anything to do for agentic payments?
     * Relation to DC API wallets?
   * Other topics
-    * Do we have advice for proof of identity when an instrument is added to a call?
+    * Do we have advice for proof of identity when an instrument is added to a call? (See also Thursday trust signals discussion.)
 * 11:00-11:30: Break
 * 11:30-13:00: Payments in Japan
   * Japan governmental agencies on phishing-resistant MFA (Morimori for 15-20 minutes)
