@@ -35,6 +35,7 @@ There will be breakout sessions before the group meeting starts
 * 09:45-11:00: Digital wallets
   * [Facilitated payment links](https://wicg.github.io/paymentlink/) (see [comparison of wallet technologies](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))
     * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
+    * Relation to payment handlers and DC API wallets
   * Payment request / payment handler
     * Implementation updates
     * Anything to do for agentic payments?
