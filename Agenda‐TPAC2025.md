@@ -50,6 +50,7 @@ There will be breakout sessions before the group meeting starts
 * 13:00-14:15: Lunch
 * 14:15-15:00: Open discussion. Potential topics:
   * Fraud mitigation; what signals would be useful to merchants?
+  * DBSC update
 * 15:00-16:00 Joint meeting with Web Authentication WG (@@This start time to be confirmed by WebAuthn WG)
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and VCs (Tim Cappalli, 20 mins with discussion)
@@ -69,22 +70,7 @@ There will be breakout sessions before the group meeting starts
 
 ## Joint discussion with WebAuthn WG on 11 November
 
-* [Issues for joint discussion](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22WebAuthn%20liaison%22)
 * [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
-* FIDO requirements for payments (and impact on passkey and other technology designs for both digital identity and payments) (Jean-Luc)
-  * E.g., EIDAS use cases.
-  * See also [previous presentation from TPAC 2024](https://www.w3.org/2024/Talks/TPAC/wpwg-webauthn/)
-* [Passkey endpoints / existing WebAuthn well-known URL](https://www.w3.org/TR/passkey-endpoints-1/)
-  * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
-* Questions from the WPWG:
-  * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
-  * Agentic AI and authentication discussions?
-  * Latest on Level 3? 
-  * Plans for Level 4?
-* Passkeys and verifiable credentials
-  * See [Tim Cappalli presentation: Passkeys and Verifiable Digital Credentials: Friends or Foes?](https://blog.timcappalli.me/p/preso-idv25/)
-* DBSC updates?
-* How can passkeys integrate in Agentic AI scenarios?
 
 ## SPC
 
