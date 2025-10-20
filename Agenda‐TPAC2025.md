@@ -25,6 +25,11 @@ Focus on SPC!
     * Other operating systems
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
+    * Agentic
+    * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
+    * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
+    * Single-factor authentication / registrationless authentication / SMS replacement
+    * In general, how to encourage more experimentation of new ideas.
 * 15:00-15:30: Break
 * 15:30-16:45: SPC use cases and issues (continued)
 
@@ -74,22 +79,10 @@ There will be breakout sessions before the group meeting starts
 
 ## SPC
 
-* BBK learnings
-  * Experimentation findings (Mastercard)
-  * Experimentation findings (Visa)
-* SPC implementation updates
-  * Double step-up situation? (see [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287) and [issue 315](https://github.com/w3c/secure-payment-confirmation/issues/315))
-  * Desktop
-  * Other operating systems
 * Authenticators
-  * See [Authenticators and SPC](https://github.com/w3c/secure-payment-confirmation/blob/main/authenticators-and-spc.md)
   * Should we add support for roaming authenticators for the specific case where they are plugged in?
 * Prioritization of next use cases
-  * Agentic
-     * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
-  * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
-  * Single-factor authentication / registrationless authentication / SMS replacement
-  * In general, how to encourage more experimentation of new ideas.
+
 * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 * Other updates 
   * 3DS updates (and relation, if any, to SPC)
