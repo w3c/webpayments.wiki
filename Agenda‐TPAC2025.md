@@ -32,6 +32,7 @@ Focus on SPC!
     * In general, how to encourage more experimentation of new ideas.
 * 15:00-15:30: Break
 * 15:30-16:45: SPC use cases and issues (continued)
+    * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 
 Followed by breakout sessions.
 
@@ -81,9 +82,6 @@ There will be breakout sessions before the group meeting starts
 
 * Authenticators
   * Should we add support for roaming authenticators for the specific case where they are plugged in?
-* Prioritization of next use cases
-
-* [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 * Other updates 
   * 3DS updates (and relation, if any, to SPC)
 
