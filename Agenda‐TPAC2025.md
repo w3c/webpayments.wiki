@@ -47,8 +47,10 @@ There will be breakout sessions before the group meeting starts
     * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
     * Relation to payment handlers and DC API wallets
   * Payment request / payment handler
-    * Implementation updates
-    * Anything to do for agentic payments?
+    * Any implementation updates?
+    * Any adoption update?
+    * Any real-world demand for SPC in a payment handler?
+    * Are any changes needed to support agentic payment scenarios?
     * Relation to DC API wallets?
   * Other topics
     * See also Thursday trust signals discussion.
@@ -84,18 +86,3 @@ There will be breakout sessions before the group meeting starts
   * Should we add support for roaming authenticators for the specific case where they are plugged in?
 * Other updates 
   * 3DS updates (and relation, if any, to SPC)
-
-## Digital wallets
-
-### Facilitated payment links
-
-* Status of taking up [facilitated payment links proposal](https://wicg.github.io/paymentlink/)
-* Since WHATWG will be at TPAC, great opportunity to present to them or discuss the proposal.
-
-### Payment Request / Payment handlers
-
-* Any adoption updates?
-* Any demand for SPC within a payment handler?
-* Any Agentic AI scenarios that could involve payment handlers?
-
-
