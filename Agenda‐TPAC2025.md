@@ -15,6 +15,7 @@ Focus on SPC!
 
 * 09:00-09:30: Welcome, intros, admin, state of the group, dinner
 * 09:30-10:30: SPC experimentation findings
+  * Visa, Mastercard, possibly others
 * 10:30-11:00: Break
 * 11:00-12:30: 
   * Possibly more findings from pilots
@@ -67,10 +68,6 @@ There will be breakout sessions before the group meeting starts
   * Authentication and payments (see also DBSC and [WebBotAuth](https://datatracker.ietf.org/wg/webbotauth/about/) and [HTTP SIG](https://oauth.net/http-signatures/))
 
 # Candidate agenda items
-
-## Joint discussion with WebAuthn WG on 11 November
-
-* [Authenticators and SPC](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
 
 ## SPC
 
