@@ -11,7 +11,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 ## Monday, 10 November 2025
 
-Focus on SPC!
+**SPC focus.**
 
 * 09:00-09:30: Welcome, intros, admin, state of the group, dinner
 * 09:30-10:30: SPC experimentation findings
