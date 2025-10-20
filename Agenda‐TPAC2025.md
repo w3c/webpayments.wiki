@@ -48,7 +48,7 @@ There will be breakout sessions before the group meeting starts
   * Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
   * Rakuten perspectives on ecommerce in Japan (Julien Cayzac / Rogerio Matsui) (30 minutes)
 * 13:00-14:15: Lunch
-* 14:15-15:00: Open discussion. Potential topics:
+* 14:15-15:00: Authentication and Payments
   * Fraud mitigation; what signals would be useful to merchants?
   * DBSC update (Daniel Rubery)
 * 15:00-16:00 Joint meeting with Web Authentication WG (@@This start time to be confirmed by WebAuthn WG)
