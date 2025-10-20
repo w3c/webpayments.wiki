@@ -18,7 +18,7 @@ Focus on SPC!
 * 10:30-11:00: Break
 * 11:00-12:30: 
   * Possibly more findings from pilots
-  * SPC implementation updates and authenticator discussion
+  * SPC implementation updates and [authenticator discussion](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
 * 15:00-15:30: Break
