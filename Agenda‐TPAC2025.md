@@ -30,6 +30,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
     * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
     * Single-factor authentication / registrationless authentication / SMS replacement
     * In general, how to encourage more experimentation of new ideas.
+    * How are people thinking about SPC in light of emerging wallets and digital payment credentials (see [wallet comparison](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))?
 * 15:00-15:30: Break
 * 15:30-16:00: SPC use cases and issues (continued)
     * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
