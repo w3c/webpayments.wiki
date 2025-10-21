@@ -13,7 +13,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 **SPC focus.**
 
-* 09:00-09:30: Welcome, intros, admin, state of the group, dinner
+* 09:00-09:30: Welcome, intros, admin, state of the group, goals, dinner
 * 09:30-10:30: SPC experimentation findings
   * Visa, Mastercard, possibly others
 * 10:30-11:00: Break
