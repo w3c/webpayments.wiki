@@ -31,8 +31,10 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
     * Single-factor authentication / registrationless authentication / SMS replacement
     * In general, how to encourage more experimentation of new ideas.
 * 15:00-15:30: Break
-* 15:30-16:45: SPC use cases and issues (continued)
+* 15:30-16:00: SPC use cases and issues (continued)
     * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
+* 16:00-16:45: Priorities, activities, longer term plans
+
 
 Followed by breakout sessions.
 
