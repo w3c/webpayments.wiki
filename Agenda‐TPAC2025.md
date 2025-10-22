@@ -25,6 +25,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
     * Other operating systems
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
+    * [Support for multiple RPs in the Payment Request API for SPC](https://github.com/w3c/secure-payment-confirmation/issues/310)
     * Agentic
     * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
     * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
