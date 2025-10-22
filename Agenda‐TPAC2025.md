@@ -26,12 +26,13 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
     * [Support for multiple RPs in the Payment Request API for SPC](https://github.com/w3c/secure-payment-confirmation/issues/310)
-    * Agentic
-    * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
-    * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
+    * Can SPC be designed to accommodate more use cases more easily? Examples:
+       * Agentic
+       * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
+       * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
+    * In general, how to encourage more experimentation of new ideas?
+    * This might help as people think about SPC in light of emerging wallets and digital payment credentials (see [wallet comparison](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))?
     * Single-factor authentication / registrationless authentication / SMS replacement
-    * In general, how to encourage more experimentation of new ideas.
-    * How are people thinking about SPC in light of emerging wallets and digital payment credentials (see [wallet comparison](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))?
 * 15:00-15:30: Break
 * 15:30-16:00: SPC use cases and issues (continued)
     * [Issue review](https://github.com/w3c/secure-payment-confirmation/issues)
