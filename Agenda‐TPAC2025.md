@@ -69,7 +69,7 @@ There will be breakout sessions before the group meeting starts
 * 14:15-15:00: Authentication and Payments
   * DBSC update (Daniel Rubery)
   * Fraud mitigation; what signals would be useful to merchants?
-* 15:00-16:00 Joint meeting with Web Authentication WG (@@This start time to be confirmed by WebAuthn WG)
+* 15:00-16:00 Joint meeting with Web Authentication WG
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and VCs (Tim Cappalli, 20 mins with discussion)
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
