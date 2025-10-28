@@ -68,6 +68,7 @@ There will be breakout sessions before the group meeting starts
 * 13:00-14:15: Lunch
 * 14:15-15:00: Authentication and Payments
   * DBSC update (Daniel Rubery)
+    * Authentication and payments (see also DBSC and [WebBotAuth](https://datatracker.ietf.org/wg/webbotauth/about/) and [HTTP SIG](https://oauth.net/http-signatures/))
   * Fraud mitigation; what signals would be useful to merchants?
 * 15:00-16:00 Joint meeting with Web Authentication WG
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
@@ -83,7 +84,6 @@ There will be breakout sessions before the group meeting starts
      * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
   * Update on WebAuth L3 and L4 plans
      * Input from WPWG to WebAuthn discussion of L4 requirements
-  * Authentication and payments (see also DBSC and [WebBotAuth](https://datatracker.ietf.org/wg/webbotauth/about/) and [HTTP SIG](https://oauth.net/http-signatures/))
 
 # Candidate agenda items
 
