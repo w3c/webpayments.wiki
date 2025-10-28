@@ -82,7 +82,7 @@ There will be breakout sessions before the group meeting starts
   * [Passkey endpoints / existing WebAuthn well-known URL](https://www.w3.org/TR/passkey-endpoints-1/)
      * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
   * Update on WebAuth L3 and L4 plans
-  * Input from WPWG to WebAuthn discussion of L4 requirements
+     * Input from WPWG to WebAuthn discussion of L4 requirements
   * Authentication and payments (see also DBSC and [WebBotAuth](https://datatracker.ietf.org/wg/webbotauth/about/) and [HTTP SIG](https://oauth.net/http-signatures/))
 
 # Candidate agenda items
