@@ -51,6 +51,7 @@ There will be breakout sessions before the group meeting starts
   * [Facilitated payment links](https://wicg.github.io/paymentlink/) (see [comparison of wallet technologies](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))
     * [TAG review issue 1015](https://github.com/w3ctag/design-reviews/issues/1015). (Are TAG members available for this discussion?)
     * Relation to payment handlers and DC API wallets
+    * Ask for show of hands whether to take this up (see [call for consensus thread with limited support](https://lists.w3.org/Archives/Public/public-payments-wg/2025Nov/0000.html))
   * Payment request / payment handler
     * [Improved error codes in Payment Request](https://github.com/w3c/payment-request/issues/1040)
     * Any implementation updates?
