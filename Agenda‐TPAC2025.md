@@ -36,6 +36,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * 15:00-15:30: Break
 * 15:30-16:00: SPC use cases and issues (continued)
     * Double step-up issues ([315](https://github.com/w3c/secure-payment-confirmation/issues/315) and [287](https://github.com/w3c/secure-payment-confirmation/issues/287))
+    * [Should SPC be limited to passkeys with the payment bit set?](https://github.com/w3c/secure-payment-confirmation/issues/299)
     * [Other issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 * 16:00-16:45: Priorities, activities, longer term plans
 
