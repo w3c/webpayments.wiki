@@ -31,6 +31,8 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
        * [Proposal: Extending Payment Confirmation experience to include line items](https://github.com/w3c/secure-payment-confirmation/issues/313)
        * Recurring (see [issue 185](https://github.com/w3c/secure-payment-confirmation/issues/185#issuecomment-3372062838))
        * This might also help as people think about SPC in light of emerging wallets and digital payment credentials (see [wallet comparison](https://github.com/w3c/webpayments/blob/gh-pages/wallet-tech.md))?
+       * SPC without passkeys (BBKs alone)
+       * [SPC with cards as authenticators](https://github.com/w3c/secure-payment-confirmation/issues/276)
     * In general, how to encourage more experimentation of new ideas?
     * Single-factor authentication / registrationless authentication / SMS replacement
 * 15:00-15:30: Break
