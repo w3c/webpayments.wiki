@@ -90,12 +90,3 @@ There will be breakout sessions before the group meeting starts
       * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
     * Update on WebAuth L3 and L4 plans
       * Input from WPWG to WebAuthn discussion of L4 requirements
-
-# Candidate agenda items
-
-## SPC
-
-* Authenticators
-  * Should we add support for roaming authenticators for the specific case where they are plugged in?
-* Other updates 
-  * 3DS updates (and relation, if any, to SPC)
