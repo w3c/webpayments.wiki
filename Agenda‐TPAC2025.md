@@ -78,6 +78,7 @@ There will be breakout sessions before the group meeting starts
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
+  * [Ian's slides with agenda](https://docs.google.com/presentation/d/1Iw0KuNtwp8Hqw1O2PSmaXDj_6IYt3AT4YMlLcXjTOGI/edit?slide=id.p#slide=id.p)
   * Updates from WPWG to WebAuthn
      * Short update on browser-bound key (BBK) enhancement to SPC (Ian? Stephen?)
   * SPC issues where WPWG would like WebAuthn input
