@@ -109,3 +109,4 @@ There will be breakout sessions before the group meeting starts
 
 * SPC relationship with passkeys
 * Can SPC leverage existing credentials that might be on a device (e.g., in a wallet)?
+* Make UX guidance more prominent (via pull request)
