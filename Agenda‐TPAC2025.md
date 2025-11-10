@@ -4,6 +4,7 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 
 * [Monday](https://www.w3.org/events/meetings/145277e4-38e8-4454-b065-836171473b42/)
 * [Tuesday](https://www.w3.org/events/meetings/23cc79d9-d1d2-4cab-9f54-2b3d7bc13633/)
+* [Tuesday joint meeting with WebAuthn](https://www.w3.org/events/meetings/ca2eef4b-fe56-4339-b194-d035a7070a60/)
 
 # Registration
 
