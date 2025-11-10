@@ -8,11 +8,6 @@ Calendar entries include Zoom information.
 * [Tuesday](https://www.w3.org/events/meetings/23cc79d9-d1d2-4cab-9f54-2b3d7bc13633/)
 * [Tuesday joint meeting with WebAuthn](https://www.w3.org/events/meetings/ca2eef4b-fe56-4339-b194-d035a7070a60/)
 
-# Registration
-
-* [Registration](https://www.w3.org/register/tpac2025)
-* [Who has registered](https://www.w3.org/register/tpac2025/registrants#meeting-439)
-
 # Policies
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
@@ -102,3 +97,9 @@ There will be breakout sessions before the group meeting starts
       * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
     * Update on WebAuth L3 and L4 plans
       * Input from WPWG to WebAuthn discussion of L4 requirements
+
+# Registration
+
+* [Registration](https://www.w3.org/register/tpac2025)
+* [Who has registered](https://www.w3.org/register/tpac2025/registrants#meeting-439)
+
