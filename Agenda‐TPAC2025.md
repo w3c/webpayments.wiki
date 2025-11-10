@@ -105,3 +105,7 @@ There will be breakout sessions before the group meeting starts
 * [Registration](https://www.w3.org/register/tpac2025)
 * [Who has registered](https://www.w3.org/register/tpac2025/registrants#meeting-439)
 
+# Notes from discussion
+
+* SPC relationship with passkeys
+* Can SPC leverage existing credentials that might be on a device (e.g., in a wallet)?
