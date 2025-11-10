@@ -47,6 +47,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
     * [Should SPC be limited to passkeys with the payment bit set?](https://github.com/w3c/secure-payment-confirmation/issues/299)
     * [Other issue review](https://github.com/w3c/secure-payment-confirmation/issues)
 * 16:00-16:45: Priorities, activities, longer term plans
+* 19:00: Dinner at "Shukei En" restaurant on 29th floor of the Portopia Hotel
 
 
 Followed by breakout sessions.
