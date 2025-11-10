@@ -106,7 +106,9 @@ There will be breakout sessions before the group meeting starts
 
 # Notes from discussion
 
-* SPC relationship with passkeys
+* Key questions: 
+   * Resolve SPC relationship with passkeys
+   * Prioritize MVP features beyond BBK.
 * Can SPC leverage existing credentials that might be on a device (e.g., in a wallet)?
 * Make UX guidance more prominent (via pull request)
    * Do we need more support for dark mode?
