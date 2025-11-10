@@ -23,8 +23,6 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 
 ## Monday, 10 November 2025
 
-**SPC focus.**
-
 * 09:00-09:30: [Welcome, intros, admin, state of the group, goals, dinner](https://docs.google.com/presentation/d/11e3agvUiK1r8Z1_yhL1XSt44kTHZBQz_pfyS1flJZWU/edit?usp=sharing)
 * 09:30-10:30: SPC experimentation findings
   * Visa, Mastercard, Stripe
