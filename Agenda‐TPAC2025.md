@@ -32,6 +32,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
     * Other operating systems
 * 12:30-13:45: Lunch
 * 13:45-15:00: SPC use cases and issues
+    * Topic came up of dropping passkeys from SPC. Discussion.
     * [Support for multiple RPs in the Payment Request API for SPC](https://github.com/w3c/secure-payment-confirmation/issues/310)
     * Can SPC be designed to grow to accommodate more use cases more easily? Examples:
        * Agentic
