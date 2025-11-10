@@ -24,6 +24,7 @@ See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) d
 * 09:30-10:30: SPC experimentation findings
   * Visa, Mastercard, Stripe
 * 10:30-11:00: Break
+  * Show of hands for dinner
 * 11:00-12:30: 
   * SPC implementation updates and [authenticator discussion](https://lists.w3.org/Archives/Public/public-payments-wg/2025Aug/0000.html)
     * Double step-up situation? (see [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287) and [issue 315](https://github.com/w3c/secure-payment-confirmation/issues/315))
