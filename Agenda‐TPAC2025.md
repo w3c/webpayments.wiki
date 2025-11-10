@@ -10,6 +10,12 @@ The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 202
 * [Registration](https://www.w3.org/register/tpac2025)
 * [Who has registered](https://www.w3.org/register/tpac2025/registrants#meeting-439)
 
+# Policies
+
+* [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
+* [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/)
+
+
 # Agenda
 
 See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) during TPAC.
