@@ -1,4 +1,4 @@
-The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 2025](https://www.w3.org/2025/11/TPAC/).
+The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 2025](https://www.w3.org/2025/11/TPAC/). See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) during TPAC.
 
 # Calendar info
 
@@ -15,8 +15,6 @@ Calendar entries include Zoom information.
 
 
 # Agenda
-
-See also the [WPSIG agenda](https://www.w3.org/securepay/wiki/Meeting/Nov2025) during TPAC.
 
 ## Monday, 10 November 2025
 
