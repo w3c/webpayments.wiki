@@ -1,5 +1,10 @@
 The Web Payments Working Group is meeting on 10-11 November as part of [TPAC 2025](https://www.w3.org/2025/11/TPAC/).
 
+# Calendar info
+
+* [Monday](https://www.w3.org/events/meetings/145277e4-38e8-4454-b065-836171473b42/)
+* [Tuesday](https://www.w3.org/events/meetings/23cc79d9-d1d2-4cab-9f54-2b3d7bc13633/)
+
 # Registration
 
 * [Registration](https://www.w3.org/register/tpac2025)
