@@ -109,6 +109,7 @@ There will be breakout sessions before the group meeting starts
 * Key questions: 
    * Resolve SPC relationship with passkeys
    * Prioritize MVP features beyond BBK.
+* Relationship between SPC project (immediate benefit) and digital payment credentials (more comprehensive architecture, longer term target)
 * Can SPC leverage existing credentials that might be on a device (e.g., in a wallet)?
 * Make UX guidance more prominent (via pull request)
    * Do we need more support for dark mode?
