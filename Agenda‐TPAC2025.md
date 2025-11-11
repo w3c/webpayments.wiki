@@ -83,21 +83,11 @@ There will be breakout sessions before the group meeting starts
   * SPC issues to address in MVP
 * 15:20-16:00 Joint meeting with Web Authentication WG
   * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
-  * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
+  * SPC MVP discussion
+  * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
   * [Ian's slides with agenda](https://docs.google.com/presentation/d/1Iw0KuNtwp8Hqw1O2PSmaXDj_6IYt3AT4YMlLcXjTOGI/edit?slide=id.p#slide=id.p)
-  * Updates from WPWG to WebAuthn
-     * Short update on browser-bound key (BBK) enhancement to SPC (Ian? Stephen?)
-  * SPC issues where WPWG would like WebAuthn input
-     * [Multiple RPs](https://github.com/w3c/secure-payment-confirmation/issues/310)
-     * [Other SPC issues related to WebAuthn](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22WebAuthn%20liaison%22) (Ian)
-  * Questions from WPWG to WebAuthn
-    * Status of [immediate mediation](https://github.com/w3c/webauthn/issues/2228) (related to fallback UX)?
-    * [Passkey endpoints / existing WebAuthn well-known URL](https://www.w3.org/TR/passkey-endpoints-1/)
-      * Could this be used to reach out to RP during SPC call (cf. [issue 287](https://github.com/w3c/secure-payment-confirmation/issues/287))?
-    * Update on WebAuth L3 and L4 plans
-      * Input from WPWG to WebAuthn discussion of L4 requirements
 
 # Registration
 
