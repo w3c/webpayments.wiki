@@ -76,13 +76,13 @@ There will be breakout sessions before the group meeting starts
   * Survey of state of Japan payment industry, the status of interbank networks, and CBDCs (Takashi Minamii/JCB for 30 minutes)
   * Rakuten perspectives on ecommerce in Japan (Julien Cayzac / Rogerio Matsui) (30 minutes)
 * 13:00-14:15: Lunch
-* 14:15-15:00: Authentication and Payments
-  * SPC issues to address in MVP
+* 14:15-15:20: Authentication and Payments
   * DBSC update (Daniel Rubery)
     * Authentication and payments (see also DBSC and [WebBotAuth](https://datatracker.ietf.org/wg/webbotauth/about/) and [HTTP SIG](https://oauth.net/http-signatures/))
-* 15:00-16:00 Joint meeting with Web Authentication WG
-  * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * SPC and immediate mediation (Tim Cappalli, 20 mins with discussion)
+  * SPC issues to address in MVP
+* 15:20-16:00 Joint meeting with Web Authentication WG
+  * FIDO requirements for payments (Jean-Luc di Manno, 15 mins)
   * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
