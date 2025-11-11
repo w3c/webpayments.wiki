@@ -86,7 +86,7 @@ There will be breakout sessions before the group meeting starts
 * 16:00-16:30: Break
 * 16:30-18:00: Joint meeting with Web Authentication WG
   * SPC MVP discussion
-  * Passkeys and Agentic AI (Fahad Saleem, 15 mins with discussion)
+  * Passkeys and Agentic Commerce (Fahad Saleem, 15 mins with discussion)
   * [Ian's slides with agenda](https://docs.google.com/presentation/d/1Iw0KuNtwp8Hqw1O2PSmaXDj_6IYt3AT4YMlLcXjTOGI/edit?slide=id.p#slide=id.p)
 
 # Registration
