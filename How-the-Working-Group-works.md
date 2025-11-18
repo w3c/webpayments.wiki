@@ -12,6 +12,8 @@ We encourage participants to contribute and there are many ways to do so, includ
 * Help communicate the group's work (e.g., via developer documentation, visuals, slide decks, etc.)
 * Raise awareness in other fora about the group's work.
 
+Note: To post to a W3C mailing list you need to first agree that your post will be archived (publicly). You'll be prompted by email the first time you post; if you don't see the prompt please check your junk folder.
+
 # Decisions
 
 * We have a [decision policy in our charter](https://www.w3.org/Payments/WG/charter-201510.html#decisions).
