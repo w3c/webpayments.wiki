@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [18 December](https://github.com/w3c/webpayments/wiki/Agenda-20251218)
+- [15 January](https://github.com/w3c/webpayments/wiki/Agenda-20260115)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 - [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
 
