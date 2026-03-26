@@ -21,6 +21,7 @@
 See also W3C's meeting guidance in [Continuity of Operations under Travel Restrictions](https://www.w3.org/Guide/meetings/continuity.html).
 
 ## Previous meetings
+* [26 March 2026](https://www.w3.org/2026/03/26-wpwg-minutes.html)
 * [12 March 2026](https://www.w3.org/2026/03/12-wpwg-minutes.html)
 * [26 February 2026](https://www.w3.org/2026/02/26-wpwg-minutes.html)
 * [29 January 2026](https://www.w3.org/2026/01/29-wpwg-minutes.html)
