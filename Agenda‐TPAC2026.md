@@ -9,3 +9,36 @@ The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https:
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/)
+
+# Agenda
+
+Under discussion; see candidate topics below
+
+# Candidate topics
+
+Note: This list is aspirational and does not indicate commitments unless so noted.
+
+## Secure Payment Confirmation (SPC)
+
+* Pilot status / updates / feedback 
+  * Anticipating (at least) two.
+* Support for roaming authenticators
+* Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
+* What's next for SPC?
+
+## Payment request
+
+* Any implementation updates from browser vendors
+* Payment Request and digital credentials
+
+## Device bound session credentials (DBSC)
+
+* We have had discussions with the [Web Application Security Working Group](https://www.w3.org/groups/wg/webappsec) about this API and it would be good to hear the latest.
+
+## Autofill
+
+* We hope to hear updates on activities in the [Autofill CG](https://www.w3.org/groups/cg/autofill/) especially as they relate to ecommerce.
+
+## Agentic payments
+
+* In September 2026 W3C and GS1 co-host a Workshop on [E-commerce for Humans and AI Agents ](https://www.w3.org/2026/ecommerce-agents/). There will undoubtedly be discussion on the findings from that meeting at the WPSIG meeting early in the week at TPAC, and we should leave time for follow-on discussion at the WPWG meeting.
