@@ -26,10 +26,14 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
 * What's next for SPC?
 
-## Payment request
+## Payment Request
 
 * Any implementation updates from browser vendors
 * Payment Request and digital credentials
+
+## Payment Handlers
+
+* Any implementation updates from browser vendors
 
 ## Device bound session credentials (DBSC)
 
