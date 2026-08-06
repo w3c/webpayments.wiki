@@ -3,7 +3,7 @@ The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https:
 # Registration
 
 * [Register for TPAC 2026](https://www.w3.org/register/tpac2026)
-* [Who has registered](https://www.w3.org/register/tpac2026/registrants) (requires a Member account).\\
+* [Who has registered](https://www.w3.org/register/tpac2026/registrants) (requires a Member account).
 * See also the [WPSIG agenda during TPAC](https://www.w3.org/securepay/wiki/Meeting/Oct2026) (26-27 October)
 
 # Policies
