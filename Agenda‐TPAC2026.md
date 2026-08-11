@@ -25,6 +25,7 @@ Note: This list is aspirational and does not indicate commitments unless so note
   * Anticipating (at least) two.
 * Support for roaming authenticators
 * Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
+* Bank perspective on SPC (possible presentation)
 * What's next for SPC?
   * Getting to Recommendation
 
