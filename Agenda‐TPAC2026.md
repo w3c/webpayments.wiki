@@ -26,7 +26,6 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * Support for roaming authenticators
 * Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
 * What's next for SPC?
-  * How could SPC interact with Verifiable Credentials?
   * Getting to Recommendation
 
 ## Payment Request
