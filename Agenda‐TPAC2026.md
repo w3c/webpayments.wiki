@@ -49,6 +49,10 @@ Note: This list is aspirational and does not indicate commitments unless so note
 
 * In September 2026 W3C and GS1 co-host a Workshop on **[E-commerce for Humans and AI Agents ](https://www.w3.org/2026/ecommerce-agents/)**. There will undoubtedly be discussion on the findings from that meeting at the WPSIG meeting early in the week at TPAC, and we should leave time for follow-on discussion at the WPWG meeting.
 
+## Fraud mitigation
+
+* Fraud is growing due to AI, better social engineering, etc. What signals from the browser can be added to help mitigate fraud?
+
 ## Working Group status
 * [WPWG charter](https://www.w3.org/Payments/WG/charter-2025.html) expires 31 July 2027.
-* Are there new workstreams that should be added in a rechartering?
+* New workstreams for rechartering?
