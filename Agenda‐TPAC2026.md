@@ -44,7 +44,7 @@ Note: This list is aspirational and does not indicate commitments unless so note
 
 ## Autofill
 
-* We hope to hear updates on activities in the [Autofill CG](https://www.w3.org/groups/cg/autofill/) especially as they relate to ecommerce.
+* We hope to hear updates on activities in the [Autofill CG](https://www.w3.org/groups/cg/autofill/) especially as they relate to ecommerce. Note: Likely to be a breakout session.
 
 ## Agentic payments
 
