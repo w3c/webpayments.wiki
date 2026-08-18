@@ -37,6 +37,7 @@ Note: This list is aspirational and does not indicate commitments unless so note
 ## Payment Handlers
 
 * Any implementation updates from browser vendors
+* Tracking issues raised by Shopify
 
 ## Device bound session credentials (DBSC)
 
