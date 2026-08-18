@@ -44,10 +44,6 @@ Note: This list is aspirational and does not indicate commitments unless so note
 
 * We have had discussions with the [Web Application Security Working Group](https://www.w3.org/groups/wg/webappsec) about this API and it would be good to hear the latest.
 
-## Autofill
-
-* We hope to hear updates on activities in the [Autofill CG](https://www.w3.org/groups/cg/autofill/) especially as they relate to ecommerce. Note: Likely to be a breakout session.
-
 ## Agentic payments
 
 * In September 2026 W3C and GS1 co-host a Workshop on **[E-commerce for Humans and AI Agents ](https://www.w3.org/2026/ecommerce-agents/)**. There will undoubtedly be discussion on the findings from that meeting at the WPSIG meeting early in the week at TPAC, and we should leave time for follow-on discussion at the WPWG meeting.
