@@ -27,8 +27,7 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
 * Bank perspective on SPC (possible presentation)
 * What's next for SPC?
-  * Priority adjustments
-  * Priority new features
+  * Any new feature requirements since TPAC 2025 for v1? (Recall [MVP for SPC survey](https://www.w3.org/wbs/83744/spc-mvp-2025/results))
   * Getting to Recommendation
 
 ## Payment Request
