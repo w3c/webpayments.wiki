@@ -27,6 +27,8 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * Chrome report on SPC support (e.g., percentage of devices capable of supporting SPC)
 * Bank perspective on SPC (possible presentation)
 * What's next for SPC?
+  * Priority adjustments
+  * Priority new features
   * Getting to Recommendation
 
 ## Payment Request
