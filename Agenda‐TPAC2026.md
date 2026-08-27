@@ -30,15 +30,15 @@ Note: This list is aspirational and does not indicate commitments unless so note
   * Any new feature requirements since TPAC 2025 for v1? (Recall [MVP for SPC survey](https://www.w3.org/wbs/83744/spc-mvp-2025/results))
   * Getting to Recommendation
 
-## Payment Request
+## Payment Request / Payment Handlers
 
 * Any implementation updates from browser vendors
 * Payment Request and digital credentials
-
-## Payment Handlers
-
-* Any implementation updates from browser vendors
-* Tracking issues raised by Shopify
+* [Chrome Team work on native-app payment handler specs](https://lists.w3.org/Archives/Public/public-payments-wg/2026Aug/0010.html)
+  * Question: Is this WG interested in taking up these specifications?
+* [Allow a payment handler to request a larger initial window size #1075](https://github.com/w3c/payment-request/issues/1075)
+* [Proposal: Structured Payment Handler Errors via a DOMException-Derived Interface](https://github.com/w3c/payment-request/issues/1076)
+* From 13 August: [Daniel to raise issues on the payment handler repo regarding desired functionality](https://www.w3.org/2026/08/13-wpwg-minutes.html#c348)
 
 ## Device bound session credentials (DBSC)
 
