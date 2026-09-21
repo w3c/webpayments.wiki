@@ -53,6 +53,10 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * Fraud is growing due to AI, better social engineering, etc. What signals from the browser can be added to help mitigate fraud?
   * Should we try to organize a joint discussion with the privacy folks?
 
+## Other topics
+
+* Improving the user experience of virtual card management.
+
 ## Working Group status
 * [WPWG charter](https://www.w3.org/Payments/WG/charter-2025.html) expires 31 July 2027.
 * New workstreams for rechartering?
