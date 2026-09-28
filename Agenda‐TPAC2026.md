@@ -39,6 +39,7 @@ Note: This list is aspirational and does not indicate commitments unless so note
 * [Allow a payment handler to request a larger initial window size #1075](https://github.com/w3c/payment-request/issues/1075)
 * [Proposal: Structured Payment Handler Errors via a DOMException-Derived Interface](https://github.com/w3c/payment-request/issues/1076)
 * From 13 August: [Daniel to raise issues on the payment handler repo regarding desired functionality](https://www.w3.org/2026/08/13-wpwg-minutes.html#c348)
+* Continuation of embedded checkout discussion from WPSIG related to payment handlers
 
 ## Device bound session credentials (DBSC)
 
