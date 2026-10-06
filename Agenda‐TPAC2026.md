@@ -14,7 +14,7 @@ The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https:
 # Meeting goals
 
 * Share updates on adoption and implementation progress, especially around SPC and PR/PH API.
-* Identify opportunities for the WG around agentic.
+* Identify opportunities for the next Working Group charter.
 
 # Agenda
 
