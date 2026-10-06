@@ -11,6 +11,8 @@ The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https:
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/)
 
+# Meeting goals
+
 # Agenda
 
 Under discussion; see candidate topics below
