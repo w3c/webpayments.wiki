@@ -1,4 +1,4 @@
-The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https://www.w3.org/news-events/tpac/2026/). 
+The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [TPAC 2026](https://www.w3.org/news-events/tpac/2026/). 
 
 # Registration
 
