@@ -14,11 +14,44 @@ The Web Payments Working Group meets on 29 October as part of [TPAC 2026](https:
 # Meeting goals
 
 * Share updates on adoption and implementation progress, especially around SPC and PR/PH API.
-* Identify opportunities for the next Working Group charter (e.g., around agentic).
+* Calibrate expectations about the future of current deliverables and identify opportunities for the next Working Group charter (e.g., around agentic payments).
 
 # Agenda
 
-Under discussion; see candidate topics below
+* 09:00-09:10: Welcome, participation policies, meeting goals
+* 09:10-10:30: Secure Payment Confirmation (SPC)
+  * 09:10-09:45: Pilot updates (Visa, Mastercard) (35m)
+  * 09:45-10:15: SEB perspectives on SPC (Magnus Hanno, SEB)
+  * 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
+* 10:30-11:00: Break
+* 11:00-11:30 SPC continued
+  * 11:00-11:15: Increasing support for non-platform authenticators (continued)
+  * 11:15-11:30 Future of SPC
+    * Pilots / adoption updates? Any obstacles?
+    * Low friction flows (even with passkeys)
+    * Chrome implementation updates or plans? Adoption info?
+* 11:30-12:30: Payments, digital credentials and wallets
+  * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
+  * 12:00-12:30: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025)
+* 12:30-13:45: Lunch
+* 13:45-14:15: Agentic payments and where we need improvements (Cathy Li, Meta)
+* 14:15-15:00: Open discussion - Where are we in the WG vision for payments on the Web?
+  * Are there new use cases for our existing APIs?
+  * Are existing APIs being superseded by newer APIs?
+  * Are there new workstreams we should prioritize (e.g., agentic opportunities)?
+  * WPWG charter expires 31 July 2027; what would our priorities be?
+* 15:00-15:30: Break
+* 15:30-16:45: Payment handlers
+  * 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
+  * 16:00-16:30 Issues
+    * Provide more modal window control to handler (PayPal, Shopify)
+    https://github.com/w3c/payment-request/issues/1075
+    * Discussion of structured payment handler errors
+    https://github.com/w3c/payment-request/issues/1076
+    * Nested payment handlers
+    https://github.com/w3c/payment-request/issues/1077
+  * 16:30-16:45: Chrome implementation updates? Adoption info?
+  * Next meeting: 19 November
 
 # Candidate topics
 
