@@ -28,7 +28,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
   * 11:00-11:15: Increasing support for non-platform authenticators (continued)
   * 11:15-11:30 Future of SPC
     * Pilots / adoption updates? Any obstacles?
-    * Low friction flows (even with passkeys)
+    * Low friction flows (passkeys optional SPC parameter)
     * Chrome implementation updates or plans? Adoption info?
 * 11:30-12:30: **Payments, digital credentials and wallets**
   * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
