@@ -53,6 +53,8 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
   * 16:30-16:45: Chrome implementation updates? Adoption info?
   * Next meeting: 19 November
 
+We plan to organize a dinner as well.
+
 # Candidate topics
 
 Note: This list is aspirational and does not indicate commitments unless so noted.
