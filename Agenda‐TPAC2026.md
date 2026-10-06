@@ -38,6 +38,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
   * Where we need improvements (Cathy Li, Meta)
 * 14:15-15:00: **Open discussion** - Where are we in the WG vision for payments on the Web?
   * Are there new use cases for our existing APIs?
+     * See, for example [TPAC 2025 MVP list of features/use cases](https://www.w3.org/2025/12/04-wpwg-minutes#spc-mvp)
   * Are existing APIs being superseded by newer APIs?
   * Are there new workstreams we should prioritize (e.g., agentic opportunities)?
   * WPWG charter expires 31 July 2027; what would our priorities be?
