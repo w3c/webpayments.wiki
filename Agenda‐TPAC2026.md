@@ -37,15 +37,15 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
   * Emerging regulatory requirements that have an impact on SPC
   * Chrome implementation updates or plans? Adoption info?
 
-## Payments, digital credentials and wallets
+## Wallets and agentic
 
 * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
 * 12:00-12:45: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025, Sami Tikkala)
 * 12:45-13:45: Lunch
+* 13:45-14:15: Where we need improvements for agentic payments(Cathy Li, Meta)
 
-## Agentic payments and open discussion
+## Open discussion
 
-* 13:45-14:15: Where we need improvements (Cathy Li, Meta)
 * 14:15-15:00: Open discussion - Where are we in the WG vision for payments on the Web?
   * Are there new use cases for our existing APIs?
      * See, for example [TPAC 2025 MVP list of features/use cases](https://www.w3.org/2025/12/04-wpwg-minutes#spc-mvp)
