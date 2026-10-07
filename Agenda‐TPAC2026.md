@@ -31,7 +31,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 * 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
 * 10:30-11:00: Break
 * 11:00-11:15: Increasing support for non-platform authenticators (continued)
-* 11:15-11:30 Future of SPC
+* 11:15-11:30: Future of SPC
   * Pilots / adoption updates? Any obstacles?
   * Low friction flows (passkeys optional SPC parameter)
   * Emerging regulatory requirements that have an impact on SPC
@@ -57,7 +57,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 ## Payment handlers
 
 * 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
-* 16:00-16:30 Issues
+* 16:00-16:30: Issues
     * Provide more modal window control to handler (PayPal, Shopify)
     https://github.com/w3c/payment-request/issues/1075
     * Discussion of structured payment handler errors
@@ -70,7 +70,7 @@ The Chairs are organizing a dinner for the WPWG in the evening.
 
 # Candidate topics
 
-Note: This list is aspirational and does not indicate commitments unless so noted.
+This was a scratch pad for developing the agenda.
 
 ## Secure Payment Confirmation (SPC)
 
