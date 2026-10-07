@@ -20,45 +20,53 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 Status: This is a draft agenda. Although it is fairly stable, it may still change.
 
+## Welcome
+
 * 09:00-09:10: Welcome, participation policies, meeting goals
-* 09:10-10:30: **Secure Payment Confirmation (SPC)**
-  * 09:10-09:45: Pilot updates (Visa, Mastercard) (35m)
-  * 09:45-10:15: SEB perspectives on SPC (Magnus Hanno, SEB)
-  * 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
+
+## Secure Payment Confirmation (SPC)
+
+* 09:10-09:45: Pilot updates (Visa, Mastercard) (35m)
+* 09:45-10:15: SEB perspectives on SPC (Magnus Hanno, SEB)
+* 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
 * 10:30-11:00: Break
-* 11:00-11:30 **SPC continued**
-  * 11:00-11:15: Increasing support for non-platform authenticators (continued)
-  * 11:15-11:30 Future of SPC
-    * Pilots / adoption updates? Any obstacles?
-    * Low friction flows (passkeys optional SPC parameter)
-    * Emerging regulatory requirements that have an impact on SPC
-    * Chrome implementation updates or plans? Adoption info?
-* 11:30-12:45: **Payments, digital credentials and wallets**
-  * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
-  * 12:00-12:45: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025, Sami Tikkala)
+* 11:00-11:15: Increasing support for non-platform authenticators (continued)
+* 11:15-11:30 Future of SPC
+  * Pilots / adoption updates? Any obstacles?
+  * Low friction flows (passkeys optional SPC parameter)
+  * Emerging regulatory requirements that have an impact on SPC
+  * Chrome implementation updates or plans? Adoption info?
+
+## Payments, digital credentials and wallets
+
+* 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
+* 12:00-12:45: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025, Sami Tikkala)
 * 12:45-13:45: Lunch
-* 13:45-14:15: **Agentic payments**
-  * Where we need improvements (Cathy Li, Meta)
-* 14:15-15:00: **Open discussion** - Where are we in the WG vision for payments on the Web?
+
+## Agentic payments and open discussion
+
+* 13:45-14:15: Where we need improvements (Cathy Li, Meta)
+* 14:15-15:00: Open discussion - Where are we in the WG vision for payments on the Web?
   * Are there new use cases for our existing APIs?
      * See, for example [TPAC 2025 MVP list of features/use cases](https://www.w3.org/2025/12/04-wpwg-minutes#spc-mvp)
   * Are existing APIs being superseded by newer APIs?
   * Are there new workstreams we should prioritize (e.g., agentic opportunities)?
   * WPWG charter expires 31 July 2027; what would our priorities be?
 * 15:00-15:30: Break
-* 15:30-16:45: **Payment handlers**
-  * 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
-  * 16:00-16:30 Issues
+
+## Payment handlers
+
+* 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
+* 16:00-16:30 Issues
     * Provide more modal window control to handler (PayPal, Shopify)
     https://github.com/w3c/payment-request/issues/1075
     * Discussion of structured payment handler errors
     https://github.com/w3c/payment-request/issues/1076
     * Nested payment handlers
     https://github.com/w3c/payment-request/issues/1077
-  * 16:30-16:45: Chrome implementation updates? Adoption info?
-  * Next meeting: 19 November
+* 16:30-16:45: Chrome implementation updates? Adoption info?
 
-We plan to organize a dinner as well.
+The Chairs are organizing a dinner for the WPWG in the evening.
 
 # Candidate topics
 
