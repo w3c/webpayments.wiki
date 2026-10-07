@@ -31,10 +31,10 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
     * Low friction flows (passkeys optional SPC parameter)
     * Emerging regulatory requirements that have an impact on SPC
     * Chrome implementation updates or plans? Adoption info?
-* 11:30-12:30: **Payments, digital credentials and wallets**
+* 11:30-12:45: **Payments, digital credentials and wallets**
   * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos)
   * 12:00-12:30: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025)
-* 12:30-13:45: Lunch
+* 12:45-13:45: Lunch
 * 13:45-14:15: **Agentic payments**
   * Where we need improvements (Cathy Li, Meta)
 * 14:15-15:00: **Open discussion** - Where are we in the WG vision for payments on the Web?
