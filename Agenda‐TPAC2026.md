@@ -18,8 +18,6 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 # Agenda
 
-Status: This is a draft agenda. Although it is fairly stable, it may still change.
-
 ## Welcome
 
 * 09:00-09:10: Welcome, participation policies, meeting goals
