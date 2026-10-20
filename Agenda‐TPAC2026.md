@@ -20,7 +20,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 ## Welcome
 
-* 09:00-09:10: Welcome, participation policies, meeting goals
+* 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner.
 
 ## Secure Payment Confirmation (SPC)
 
@@ -28,6 +28,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 * 09:45-10:15: SEB perspectives on SPC (Magnus Hanno, SEB)
 * 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
 * 10:30-11:00: Break
+   * Ian to solidify dinner numbers with the restaurant.
 * 11:00-11:15: Increasing support for non-platform authenticators (continued)
 * 11:15-11:30: Future of SPC
   * Pilots / adoption updates? Any obstacles?
