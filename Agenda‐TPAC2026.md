@@ -20,7 +20,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 ## Welcome
 
-* 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner.
+* 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner. (Nick Telford-Reed)
 
 ## Secure Payment Confirmation (SPC)
 
