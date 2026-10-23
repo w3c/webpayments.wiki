@@ -24,18 +24,16 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 ## Secure Payment Confirmation (SPC)
 
-* 09:10-09:45: Pilot updates (Visa, Mastercard) (35m)
-* 09:45-10:15: SEB perspectives on SPC (Magnus Hanno, SEB)
-* 10:15-10:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
-* 10:30-11:00: Break
-   * Ian to solidify dinner numbers with the restaurant.
-* 11:00-11:15: Increasing support for non-platform authenticators (continued)
-* 11:15-11:30: Future of SPC
-  * Pilots / adoption updates? Any obstacles?
+* 09:10-10:00: Pilot updates and views on the future of SPC (Visa, Mastercard)
+ * Pilots / adoption updates? Any obstacles?
   * Low friction flows (passkeys optional SPC parameter)
   * Emerging regulatory requirements that have an impact on SPC
   * Chrome implementation updates or plans? Adoption info?
-
+* 10:00-10:30: SEB perspectives on SPC (Magnus Hanno, SEB)
+* 10:30-11:00: Break
+   * Ian to solidify dinner numbers with the restaurant.
+* 11:00-11:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
+ 
 ## Wallets and agentic
 
 * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos) ([DBSC slides](https://www.w3.org/2026/Talks/TPAC/dbsc-tpac-2026/))
