@@ -25,7 +25,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 ## Secure Payment Confirmation (SPC)
 
 * 09:10-10:00: Pilot updates and views on the future of SPC (Visa, Mastercard)
- * Pilots / adoption updates? Any obstacles?
+  * Pilots / adoption updates? Any obstacles?
   * Low friction flows (passkeys optional SPC parameter)
   * Emerging regulatory requirements that have an impact on SPC
   * Chrome implementation updates or plans? Adoption info?
