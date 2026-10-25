@@ -4,6 +4,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 * [Register for TPAC 2026](https://www.w3.org/register/tpac2026)
 * [Who has registered](https://www.w3.org/register/tpac2026/registrants#meeting-463) (requires a Member account).
+* [Calendar entry](https://www.w3.org/events/meetings/ac42cfe0-e46f-4fae-b778-850da97c4e74/)
 * See also the [WPSIG agenda during TPAC](https://github.com/w3c/wpsig/wiki/TPAC-2026-face%E2%80%90to%E2%80%90face-meeting-(26%E2%80%9027-October)) (26-27 October)
 
 # Participation policies
