@@ -65,7 +65,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 * 16:30-16:45: Chrome implementation updates? Adoption info?
 * Break / Next up at TPAC
     * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)
-* 19:00 dinner at the [Canal Bank Cafe](https://www.canalbankcafe.ie/]
+* 19:00 dinner at the [Canal Bank Cafe](https://www.canalbankcafe.ie/)
 
 # Candidate topics
 
