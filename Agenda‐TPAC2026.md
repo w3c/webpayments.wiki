@@ -6,7 +6,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 * [Who has registered](https://www.w3.org/register/tpac2026/registrants#meeting-463) (requires a Member account).
 * See also the [WPSIG agenda during TPAC](https://github.com/w3c/wpsig/wiki/TPAC-2026-face%E2%80%90to%E2%80%90face-meeting-(26%E2%80%9027-October)) (26-27 October)
 
-# Policies
+# Participation policies
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/)
