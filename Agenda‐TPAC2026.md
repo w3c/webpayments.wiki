@@ -46,25 +46,26 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 
 ## Open discussion
 
-* 14:15-15:00: Open discussion - Where are we in the WG vision for payments on the Web?
+* 14:15-14:30: Updates from Chrome Team on SPC (deployment, feature enhancements)
+* 14:50-15:00: Recap of SPC next steps
+  * Discuss Visa/Mastercard capability requests
+  * Discuss SEB / roaming authenticator request
+* 14:30-14:50: Open discussion - Where are we in the WG vision for payments on the Web?
   * Are there new use cases for our existing APIs?
      * See, for example [TPAC 2025 MVP list of features/use cases](https://www.w3.org/2025/12/04-wpwg-minutes#spc-mvp)
-  * Are existing APIs being superseded by newer APIs?
-  * Are there new workstreams we should prioritize (e.g., agentic opportunities)?
-  * WPWG charter expires 31 July 2027; what would our priorities be?
 * 15:00-15:30: Break
 
 ## Payment handlers
 
 * 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
-* 16:00-16:30: Issues
+* 16:00-16:15: Chrome implementation updates? Adoption info?
+* 16:15-16:45: Issues
     * Provide more modal window control to handler (PayPal, Shopify)
     https://github.com/w3c/payment-request/issues/1075
     * Discussion of structured payment handler errors
     https://github.com/w3c/payment-request/issues/1076
     * Nested payment handlers
     https://github.com/w3c/payment-request/issues/1077
-* 16:30-16:45: Chrome implementation updates? Adoption info?
 * Break / Next up at TPAC
     * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)
 * 19:00 dinner at the [Canal Bank Cafe](https://www.canalbankcafe.ie/)
