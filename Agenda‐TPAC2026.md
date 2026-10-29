@@ -35,7 +35,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 * 10:00-10:30: SEB perspectives on SPC (Magnus Hanno, SEB)
 * 10:30-11:00: Break
    * Ian to solidify dinner numbers with the restaurant.
-* 11:00-11:30: Increasing support for non-platform authenticators (Darwin Yang, Google)
+* 11:00-11:30: Increasing support for non-platform authenticators (Darwin Yang, Google) ([Darwin slides](https://www.w3.org/2026/Talks/TPAC/chrome-nonqueryable-tpac2026.pdf))
  
 ## Wallets and agentic
 
