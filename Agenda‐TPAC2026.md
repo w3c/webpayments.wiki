@@ -47,10 +47,10 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 ## Open discussion
 
 * 14:15-14:30: Updates from Chrome Team on SPC (deployment, feature enhancements)
-* 14:50-15:00: Recap of SPC next steps
+* 14:30-14:45: Recap of SPC next steps
   * Discuss Visa/Mastercard capability requests
   * Discuss SEB / roaming authenticator request
-* 14:30-14:50: Open discussion - Where are we in the WG vision for payments on the Web?
+* 14:45-15:00: Open discussion - Where are we in the WG vision for payments on the Web?
   * Are there new use cases for our existing APIs?
      * See, for example [TPAC 2025 MVP list of features/use cases](https://www.w3.org/2025/12/04-wpwg-minutes#spc-mvp)
 * 15:00-15:30: Break
