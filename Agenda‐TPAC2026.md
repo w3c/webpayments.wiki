@@ -58,7 +58,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 ## Payment handlers
 
 * 15:30-16:00: Experimental support for Payment Request and Payment Handlers (Dustin Jones, PayPal)
-* 16:00-16:15: Chrome implementation updates? Adoption info?
+* 16:00-16:15: Chrome implementation updates on payment handlers ([Stephen McGruer slides](https://www.w3.org/2026/Talks/TPAC/chrome-ph-updates-tpac2026.pdf))
 * 16:15-16:45: Issues
     * Provide more modal window control to handler (PayPal, Shopify)
     https://github.com/w3c/payment-request/issues/1075
