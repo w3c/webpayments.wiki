@@ -46,7 +46,7 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 ## Open discussion
 
 * 13:45-14:15: Where we need improvements for agentic payments (Cathy Li, Meta)
-* 14:15-14:30: Updates from Chrome Team on SPC (deployment, feature enhancements)
+* 14:15-14:30: Updates from Chrome Team on SPC (deployment, feature enhancements) ([Stephen McGruer slides](https://www.w3.org/2026/Talks/TPAC/chrome-spc-updates-tpac2026.pdf))
 * 14:30-14:45: Recap of SPC next steps
   * Discuss Visa/Mastercard capability requests
   * Discuss SEB / roaming authenticator request
