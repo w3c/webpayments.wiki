@@ -42,10 +42,10 @@ The Web Payments Working Group meets 09:00-16:45 UTC on 29 October as part of [T
 * 11:30-12:00: Device Bound Session Credentials update (Confirmed Artiom Casapu and Lucas Santos) ([DBSC slides](https://www.w3.org/2026/Talks/TPAC/dbsc-tpac-2026/))
 * 12:00-12:45: Payment Request and digital credentials (brainstorming, grounded in TPAC 2025, Sami Tikkala)
 * 12:45-13:45: Lunch
-* 13:45-14:15: Where we need improvements for agentic payments (Cathy Li, Meta)
 
 ## Open discussion
 
+* 13:45-14:15: Where we need improvements for agentic payments (Cathy Li, Meta)
 * 14:15-14:30: Updates from Chrome Team on SPC (deployment, feature enhancements)
 * 14:30-14:45: Recap of SPC next steps
   * Discuss Visa/Mastercard capability requests
