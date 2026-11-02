@@ -7,7 +7,7 @@ Mailing list archives
 - [Members-only Mailing List](https://lists.w3.org/Archives/Member/member-payments-wg/)
 
 [[Meetings]]
-- [TPAC 2026 - 29 October](https://github.com/w3c/webpayments/wiki/Agenda%E2%80%90TPAC2026)
+- [19 November](https://github.com/w3c/webpayments/wiki/Agenda-20261119)
 - [Past meetings](https://github.com/w3c/webpayments/wiki/Meetings#previous-meetings)
 - [Group calendar](https://www.w3.org/groups/wg/payments/calendar/)
 
