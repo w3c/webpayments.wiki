@@ -17,6 +17,7 @@ Issues
 - [Payment Method Identifiers](https://github.com/w3c/payment-method-id/issues)
 - [Payment Handler API](https://github.com/w3c/payment-handler/issues)
 - [Payment Method Manifest](https://github.com/w3c/payment-method-manifest/issues)
+- [Digital Credential Payment Method](https://github.com/w3c/digital-credential-payment-method/)
 - [General](https://github.com/w3c/webpayments/issues)
 
 Tests
